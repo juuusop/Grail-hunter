@@ -1,5 +1,157 @@
 [
  {
+  "id": "3FGBRoGYAT",
+  "brand": "Barbour",
+  "title": "Barbour Pullover",
+  "price": 28.0,
+  "value": 63,
+  "score": 2.25,
+  "label": "✅ DIILI",
+  "category": "neule",
+  "condition": "Hyvä",
+  "size": "MEN-INT-XL",
+  "link": "https://www.sellpy.fi/item/3FGBRoGYAT",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-6-k-3/3FGBRoGYAT-5c3e-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 98 €",
+   "⚠️ kate ~-4 € (ROI -12%, myy vinted ~33 €; brändiarvio ~47 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1795910114,
+  "resale": 33,
+  "profit": -4,
+  "roi": -0.12,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~47 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~33 € → käteen ~30 € kulujen ja tinkimisen jälkeen",
+   "osto 28 € + toimitus = 34 €"
+  ],
+  "risk": {
+   "fake": 6,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "PKfY599TRA",
+  "brand": "Jean Paul Gaultier",
+  "title": "Jean Paul Gaultier Käsilaukku",
+  "price": 52.5,
+  "value": 162,
+  "score": 3.09,
+  "label": "📉 🔥 KOVA DIILI",
+  "category": "laukku",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/PKfY599TRA",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-l-2/E7GeOlSMW8-a3a1-0.jpg",
+  "reasons": [
+   "hinta laski 56 → 52 €",
+   "taso A",
+   "Sellpyn mediaani tälle brändille 102 €",
+   "Japanissa myyty (laukku) mediaani 58 € (n=10)",
+   "⚠️ kate ~-31 € (ROI -53%, myy vestiaire ~40 €; Yahoo JP toteutuneet (laukku): mediaani 58 €, p25 20 € (n=10) → geneerinen ~39 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": 55.5,
+  "ts": 1795910114,
+  "resale": 40,
+  "profit": -31,
+  "roi": -0.53,
+  "exit": "vestiaire",
+  "resale_why": [
+   "Yahoo JP toteutuneet (laukku): mediaani 58 €, p25 20 € (n=10) → geneerinen ~39 € × 1.15 EU-taso",
+   "myynti vestiaire ~40 € → käteen ~27 € kulujen ja tinkimisen jälkeen",
+   "osto 52 € + toimitus = 58 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "Iqvu3fDskk",
+  "brand": "Raf Simons",
+  "title": "Raf Simons Solmio",
+  "price": 77.0,
+  "value": 147,
+  "score": 1.91,
+  "label": "📉 💎 HARVINAINEN",
+  "category": "asuste",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/Iqvu3fDskk",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-23-l-2/Iqvu3fDskk-ff71-single.jpg",
+  "reasons": [
+   "hinta laski 88 → 77 €",
+   "harvinainen brändi",
+   "taso S",
+   "silkki ×1.05",
+   "Japanissa myyty mediaani 125 € (n=56)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": 88.0,
+  "ts": 1795910115,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 12,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "asuste: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "gGR9dXDnXC",
+  "brand": "New Balance (haku: made in usa new balance)",
+  "title": "New Balance Urheilukengät 993",
+  "price": 74.0,
+  "value": 129,
+  "score": 1.74,
+  "label": "📉 💎 HARVINAINEN",
+  "category": "kengät",
+  "condition": "Hyvä",
+  "size": "SHOES-EU-44",
+  "link": "https://www.sellpy.fi/item/gGR9dXDnXC",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-l-1/gGR9dXDnXC-0e7f-0.jpg",
+  "reasons": [
+   "hinta laski 82 → 74 €",
+   "tiedoissa 'made in usa', brändiksi listattu 'New Balance'",
+   "harvinainen: verkko"
+  ],
+  "source": "haku",
+  "old_price": 82.0,
+  "ts": 1795910116,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "blocket-28542655",
   "brand": "Canada Goose · Blocket 🇸🇪",
   "title": "Canada Goose jacka",
@@ -51916,91 +52068,6 @@
   "image": "https://prod.images.sellpy.net/photoRobot-hanging-9-k-11/sr5dUZWNqf-df83-0.jpg",
   "reasons": [
    "Sellpyn mediaani tälle brändille 67 €"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794348606
- },
- {
-  "id": "SDuuBon9cv",
-  "brand": "Barbour",
-  "title": "Barbour international Untuvatakki",
-  "price": 38.0,
-  "value": 121,
-  "score": 3.18,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Hyvä",
-  "size": "MEN-INT-XXL",
-  "link": "https://www.sellpy.fi/item/SDuuBon9cv",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-6-k-9/sAtooeTeuS-9547-0.jpg",
-  "reasons": [
-   "international ×1.2",
-   "Sellpyn mediaani tälle brändille 101 €"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794348606
- },
- {
-  "id": "PnHm5OqX7q",
-  "brand": "Givenchy",
-  "title": "Givenchy Slip-ons Pervert 17 Slip-On",
-  "price": 82.0,
-  "value": 219,
-  "score": 2.68,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Hyväksyttävä",
-  "size": "SHOES-EU-36.5",
-  "link": "https://www.sellpy.fi/item/PnHm5OqX7q",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-6-k-21/PnHm5OqX7q-56c1-0.jpg",
-  "reasons": [
-   "nahka ×1.1",
-   "Sellpyn mediaani tälle brändille 90 €"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794348606
- },
- {
-  "id": "k09WxzGDvR",
-  "brand": "Valentino",
-  "title": "Valentino Garavani Lenkkarit Rockrunner",
-  "price": 62.0,
-  "value": 219,
-  "score": 3.54,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Hyväksyttävä",
-  "size": "SHOES-EU-37",
-  "link": "https://www.sellpy.fi/item/k09WxzGDvR",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-6-k-21/ikeMZYT3rM-30df-0.jpg",
-  "reasons": [
-   "nahka ×1.1",
-   "Sellpyn mediaani tälle brändille 135 €"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794348606
- },
- {
-  "id": "HNjLJzwEhY",
-  "brand": "Balmain",
-  "title": "Balmain Huppari",
-  "price": 88.0,
-  "value": 120,
-  "score": 1.36,
-  "label": "💎 HARVINAINEN",
-  "category": "huppari",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-INT-S",
-  "link": "https://www.sellpy.fi/item/HNjLJzwEhY",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-21/459UvmqIay-90bc-0.jpg",
-  "reasons": [
-   "runway ×1.4",
-   "harvinainen: runway",
-   "Sellpyn mediaani tälle brändille 100 €"
   ],
   "source": "brändi",
   "old_price": null,
