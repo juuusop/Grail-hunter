@@ -1,6 +1,6 @@
 # Feikki- ja kuntoriski löydöissä
 
-1452 löytöä (data/finds.json). Heuristiikka: risk.py.
+1450 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **13%**, keskitaso: 26%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 33%
@@ -9,7 +9,7 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 752 | 0% | 17% | 28% | 0% |
+| sellpy.fi | 750 | 0% | 17% | 28% | 0% |
 | tradera.com | 227 | 5% | 34% | 0% | 100% |
 | marktplaats.nl | 163 | 45% | 36% | 6% | 6% |
 | tori.fi | 162 | 35% | 39% | 0% | 100% |
@@ -23,15 +23,15 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 407 | 34% | 15% |
-| takki | 311 | 38% | 19% |
-| kengät | 246 | 65% | 15% |
-| neule | 131 | 16% | 14% |
-| housut | 89 | 12% | 12% |
+| muu | 406 | 34% | 15% |
+| takki | 313 | 38% | 19% |
+| kengät | 245 | 65% | 14% |
+| neule | 132 | 16% | 14% |
+| housut | 87 | 13% | 13% |
 | laukku | 77 | 60% | 6% |
 | asuste | 54 | 72% | 7% |
 | kauluspaita | 45 | 0% | 24% |
-| huppari | 44 | 30% | 27% |
+| huppari | 43 | 30% | 26% |
 | t-paita | 43 | 26% | 23% |
 | korut | 3 | 67% | 0% |
 | nahkatakki | 2 | 100% | 0% |
@@ -54,7 +54,7 @@
 | Enfants Riches Déprimés | 3 | 100% | 0% |
 | Arc'teryx | 53 | 96% | 0% |
 | Canada Goose | 68 | 96% | 0% |
-| Valentino | 39 | 95% | 10% |
+| Valentino | 38 | 95% | 8% |
 | Dior | 36 | 94% | 8% |
 | Saint Laurent | 10 | 90% | 0% |
 | Alexander McQueen | 15 | 87% | 0% |
