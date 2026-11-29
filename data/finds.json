@@ -1,5 +1,133 @@
 [
  {
+  "id": "tori-50506065",
+  "brand": "Jil Sander · Tori",
+  "title": "Jil Sander harmaa bleiseri 40",
+  "price": 100.0,
+  "value": 243,
+  "score": 2.43,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50506065",
+  "image": "https://img.tori.net/dynamic/default/item/50506065/c09c38cf-c43f-4faf-b8fb-5b37a260924c",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 108 €",
+   "Japanissa myyty (takki) mediaani 145 € (n=13)",
+   "⚠️ kate ~-33 € (ROI -30%, myy grailed ~107 €; Yahoo JP toteutuneet (takki): mediaani 145 €, p25 51 € (n=13) → geneerinen ~98 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1795910908,
+  "resale": 107,
+  "profit": -33,
+  "roi": -0.3,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 145 €, p25 51 € (n=13) → geneerinen ~98 € × 1.15 EU-taso",
+   "myynti grailed ~107 € → käteen ~74 € kulujen ja tinkimisen jälkeen",
+   "osto 100 € + toimitus = 107 €"
+  ],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "?",
+   "why": [
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50349270",
+  "brand": "Arc'teryx · Tori",
+  "title": "Arcteryx takki",
+  "price": 120.0,
+  "value": 243,
+  "score": 2.03,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50349270",
+  "image": "https://img.tori.net/dynamic/default/item/50349270/3aa30330-12ad-4703-ae43-fe9a2cd89780",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 100 €",
+   "Japanissa myyty (takki) mediaani 321 € (n=28)",
+   "kate ~15 € (ROI 12%, myy grailed ~204 €; Yahoo JP toteutuneet (takki): mediaani 321 €, p25 212 € (n=28) → geneerinen ~266 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1795910908,
+  "resale": 204,
+  "profit": 15,
+  "roi": 0.12,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 321 €, p25 212 € (n=28) → geneerinen ~266 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~204 € → käteen ~142 € kulujen ja tinkimisen jälkeen",
+   "osto 120 € + toimitus = 127 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2471012172",
+  "brand": "Saint Laurent · Marktplaats 🇳🇱",
+  "title": "Saint Laurent SL/01 sneakers bordeauxrood",
+  "price": 120.0,
+  "value": 308,
+  "score": 2.57,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2471012172-saint-laurent-sl-01-sneakers-bordeauxrood",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/636bf30e-159a-4c95-b78a-371401c592df?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 153 €",
+   "Japanissa myyty mediaani 17 € (n=72)",
+   "⚠️ kate ~-7 € (ROI -6%, myy grailed ~162 €; brändiarvio ~231 € (ei mallivertailua eikä Yahoo-dataa))",
+   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1795910908,
+  "resale": 162,
+  "profit": -7,
+  "roi": -0.06,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~231 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~162 € → käteen ~113 € kulujen ja tinkimisen jälkeen",
+   "osto 120 € + toimitus = 120 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "3FGBRoGYAT",
   "brand": "Barbour",
   "title": "Barbour Pullover",
@@ -52008,66 +52136,6 @@
   "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-4/4rXGqeQoeo-96ae-0.jpg",
   "reasons": [
    "Sellpyn mediaani tälle brändille 24 €"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794348606
- },
- {
-  "id": "crIghe1zVu",
-  "brand": "Eton",
-  "title": "Eton Paita Contemporary",
-  "price": 11.0,
-  "value": 30,
-  "score": 2.76,
-  "label": "🔥 KOVA DIILI",
-  "category": "kauluspaita",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-EU_COLLAR-43",
-  "link": "https://www.sellpy.fi/item/crIghe1zVu",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-4/crIghe1zVu-e594-0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 24 €"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794348606
- },
- {
-  "id": "BWzWi2VYzc",
-  "brand": "Carhartt WIP",
-  "title": "Carhartt WIP Chinos-housut Sid Pant",
-  "price": 12.0,
-  "value": 30,
-  "score": 2.49,
-  "label": "✅ DIILI",
-  "category": "housut",
-  "condition": "Hyväksyttävä",
-  "size": "PANTS-INCH-28",
-  "link": "https://www.sellpy.fi/item/BWzWi2VYzc",
-  "image": "https://prod.images.sellpy.net/photoRobot-hanging-9-k-6/BWzWi2VYzc-8a1b-0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 40 €"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794348606
- },
- {
-  "id": "sr5dUZWNqf",
-  "brand": "Eytys",
-  "title": "Eytys Farkut Solstice",
-  "price": 23.0,
-  "value": 60,
-  "score": 2.6,
-  "label": "🔥 KOVA DIILI",
-  "category": "housut",
-  "condition": "Hyväksyttävä",
-  "size": "PANTS-INCH-28",
-  "link": "https://www.sellpy.fi/item/sr5dUZWNqf",
-  "image": "https://prod.images.sellpy.net/photoRobot-hanging-9-k-11/sr5dUZWNqf-df83-0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 67 €"
   ],
   "source": "brändi",
   "old_price": null,
