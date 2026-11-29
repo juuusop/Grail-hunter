@@ -1,11 +1,68 @@
 {
- "generated": 1795783986,
+ "generated": 1795954663,
  "brands": {
-  "Damir Doma": {
+  "Pal Offner": {
+   "n": 3,
+   "ok": 0,
+   "drop": {
+    "poissulkusana": 2,
+    "ei sun koko": 1
+   }
+  },
+  "Wales Bonner": {
    "n": 7,
    "ok": 0,
    "drop": {
     "ei sun koko": 6,
+    "poissulkusana": 1
+   }
+  },
+  "Berluti": {
+   "n": 6,
+   "ok": 3,
+   "drop": {
+    "ei sun koko": 3
+   }
+  },
+  "Marsèll": {
+   "n": 11,
+   "ok": 1,
+   "drop": {
+    "ei sun koko": 7,
+    "poissulkusana": 1,
+    "liian kallis arvoon nähden": 1,
+    "alle minimihinnan": 1
+   }
+  },
+  "Masnada": {
+   "n": 6,
+   "ok": 1,
+   "drop": {
+    "ei sun koko": 3,
+    "alle minimihinnan": 2
+   }
+  },
+  "45R": {
+   "n": 6,
+   "ok": 0,
+   "drop": {
+    "ei sun koko": 4,
+    "alle minimihinnan": 2
+   }
+  },
+  "Isabel Benenato": {
+   "n": 5,
+   "ok": 0,
+   "drop": {
+    "poissulkusana": 1,
+    "ei sun koko": 4
+   }
+  },
+  "Damir Doma": {
+   "n": 6,
+   "ok": 0,
+   "drop": {
+    "ei sun koko": 5,
     "liian kallis arvoon nähden": 1
    }
   },
@@ -31,16 +88,6 @@
     "ei sun koko": 3
    }
   },
-  "Marsèll": {
-   "n": 10,
-   "ok": 1,
-   "drop": {
-    "ei sun koko": 6,
-    "poissulkusana": 1,
-    "liian kallis arvoon nähden": 1,
-    "alle minimihinnan": 1
-   }
-  },
   "Nemen": {
    "n": 3,
    "ok": 0,
@@ -64,14 +111,6 @@
     "ei sun koko": 2
    }
   },
-  "45R": {
-   "n": 5,
-   "ok": 0,
-   "drop": {
-    "ei sun koko": 3,
-    "alle minimihinnan": 2
-   }
-  },
   "Private White V.C.": {
    "n": 10,
    "ok": 2,
@@ -79,13 +118,6 @@
     "ei sun koko": 6,
     "liian kallis arvoon nähden": 1,
     "poissulkusana": 1
-   }
-  },
-  "Berluti": {
-   "n": 5,
-   "ok": 2,
-   "drop": {
-    "ei sun koko": 3
    }
   },
   "Number (N)ine": {
@@ -123,10 +155,10 @@
    }
   },
   "MMY Maison Mihara Yasuhiro": {
-   "n": 7,
+   "n": 6,
    "ok": 0,
    "drop": {
-    "ei sun koko": 7
+    "ei sun koko": 6
    }
   },
   "Martine Rose": {
@@ -168,20 +200,11 @@
    }
   },
   "Craig Green": {
-   "n": 4,
+   "n": 3,
    "ok": 0,
    "drop": {
     "ei sun koko": 2,
-    "liian kallis arvoon nähden": 1,
     "alle minimihinnan": 1
-   }
-  },
-  "Masnada": {
-   "n": 5,
-   "ok": 1,
-   "drop": {
-    "ei sun koko": 2,
-    "alle minimihinnan": 2
    }
   },
   "Visvim": {
@@ -288,15 +311,6 @@
     "alle minimihinnan": 3
    }
   },
-  "Poème Bohémien": {
-   "n": 8,
-   "ok": 1,
-   "drop": {
-    "liian kallis arvoon nähden": 1,
-    "ei sun koko": 5,
-    "poissulkusana": 1
-   }
-  },
   "Post Archive Faction": {
    "n": 2,
    "ok": 0,
@@ -320,19 +334,12 @@
     "ei sun koko": 1
    }
   },
-  "Isabel Benenato": {
-   "n": 4,
-   "ok": 0,
-   "drop": {
-    "ei sun koko": 4
-   }
-  },
   "Arc'teryx Veilance": {
-   "n": 6,
+   "n": 5,
    "ok": 1,
    "drop": {
     "poissulkusana": 3,
-    "ei sun koko": 2
+    "ei sun koko": 1
    }
   },
   "Hussein Chalayan": {
@@ -348,6 +355,14 @@
    "drop": {
     "ei sun koko": 2,
     "varattu": 1
+   }
+  },
+  "Poème Bohémien": {
+   "n": 7,
+   "ok": 1,
+   "drop": {
+    "ei sun koko": 5,
+    "poissulkusana": 1
    }
   },
   "Sugar Cane": {
@@ -382,12 +397,12 @@
    }
   },
   "Human Made": {
-   "n": 9,
-   "ok": 1,
+   "n": 7,
+   "ok": 0,
    "drop": {
     "ei sun koko": 4,
     "liian kallis arvoon nähden": 2,
-    "poissulkusana": 2
+    "poissulkusana": 1
    }
   },
   "Carol Christian Poell": {
@@ -429,20 +444,6 @@
     "ei sun koko": 2
    }
   },
-  "Wales Bonner": {
-   "n": 3,
-   "ok": 0,
-   "drop": {
-    "ei sun koko": 3
-   }
-  },
-  "Pal Offner": {
-   "n": 1,
-   "ok": 0,
-   "drop": {
-    "ei sun koko": 1
-   }
-  },
   "Nonnative": {
    "n": 2,
    "ok": 1,
@@ -475,8 +476,8 @@
    "n": 3,
    "ok": 0,
    "drop": {
-    "ei sun koko": 2,
-    "alle minimihinnan": 1
+    "ei sun koko": 1,
+    "alle minimihinnan": 2
    }
   },
   "Doublet": {
@@ -537,32 +538,120 @@
     "varattu": 3
    }
   },
+  "Comme des Garçons Homme": {
+   "n": 18,
+   "ok": 0,
+   "drop": {
+    "ei sun koko": 6,
+    "poissulkusana": 2,
+    "liian kallis arvoon nähden": 4,
+    "varattu": 6
+   }
+  },
+  "Grenson": {
+   "n": 35,
+   "ok": 2,
+   "drop": {
+    "yli Sellpy-mediaanin": 3,
+    "poissulkusana": 2,
+    "ei sun koko": 24,
+    "alle minimihinnan": 4
+   }
+  },
   "Montbell": {
-   "n": 17,
+   "n": 18,
    "ok": 4,
    "drop": {
     "liian kallis arvoon nähden": 6,
-    "ei sun koko": 7
+    "ei sun koko": 8
    }
   },
-  "Cole Buxton": {
-   "n": 33,
-   "ok": 1,
+  "Rhude": {
+   "n": 30,
+   "ok": 0,
    "drop": {
-    "ei sun koko": 20,
-    "liian kallis arvoon nähden": 2,
+    "ei sun koko": 12,
+    "yli Sellpy-mediaanin": 12,
+    "poissulkusana": 3,
+    "alle minimihinnan": 3
+   }
+  },
+  "Brain Dead": {
+   "n": 16,
+   "ok": 2,
+   "drop": {
+    "ei sun koko": 8,
+    "liian kallis arvoon nähden": 4,
+    "poissulkusana": 2
+   }
+  },
+  "Colombo": {
+   "n": 23,
+   "ok": 3,
+   "drop": {
+    "alle minimihinnan": 12,
+    "poissulkusana": 3,
+    "ei sun koko": 3,
+    "liian kallis arvoon nähden": 2
+   }
+  },
+  "Porter": {
+   "n": 18,
+   "ok": 4,
+   "drop": {
+    "poissulkusana": 4,
+    "ei sun koko": 2,
+    "liian kallis arvoon nähden": 4,
+    "alle minimihinnan": 4
+   }
+  },
+  "Drumohr": {
+   "n": 28,
+   "ok": 5,
+   "drop": {
+    "ei sun koko": 9,
     "yli Sellpy-mediaanin": 7,
-    "poissulkusana": 2,
-    "alle minimihinnan": 1
+    "poissulkusana": 5,
+    "alle minimihinnan": 1,
+    "varattu": 1
+   }
+  },
+  "William Lockie": {
+   "n": 33,
+   "ok": 2,
+   "drop": {
+    "poissulkusana": 8,
+    "ei sun koko": 17,
+    "liian kallis arvoon nähden": 6
    }
   },
   "Mackintosh": {
-   "n": 18,
+   "n": 19,
+   "ok": 2,
+   "drop": {
+    "ei sun koko": 10,
+    "poissulkusana": 4,
+    "liian kallis arvoon nähden": 3
+   }
+  },
+  "Cole Buxton": {
+   "n": 34,
+   "ok": 2,
+   "drop": {
+    "yli Sellpy-mediaanin": 8,
+    "ei sun koko": 19,
+    "liian kallis arvoon nähden": 1,
+    "alle minimihinnan": 2,
+    "poissulkusana": 2
+   }
+  },
+  "Sacai": {
+   "n": 15,
    "ok": 1,
    "drop": {
-    "poissulkusana": 4,
-    "ei sun koko": 9,
-    "liian kallis arvoon nähden": 4
+    "ei sun koko": 12,
+    "liian kallis arvoon nähden": 1,
+    "alle minimihinnan": 1
    }
   },
   "Studio Nicholson": {
@@ -583,33 +672,13 @@
     "liian kallis arvoon nähden": 1
    }
   },
-  "Grenson": {
-   "n": 34,
-   "ok": 2,
-   "drop": {
-    "ei sun koko": 25,
-    "yli Sellpy-mediaanin": 1,
-    "liian kallis arvoon nähden": 1,
-    "alle minimihinnan": 4,
-    "varattu": 1
-   }
-  },
   "Hysteric Glamour": {
-   "n": 16,
+   "n": 14,
    "ok": 1,
    "drop": {
-    "ei sun koko": 13,
+    "ei sun koko": 11,
     "liian kallis arvoon nähden": 1,
     "alle minimihinnan": 1
-   }
-  },
-  "Brain Dead": {
-   "n": 15,
-   "ok": 2,
-   "drop": {
-    "ei sun koko": 7,
-    "liian kallis arvoon nähden": 4,
-    "poissulkusana": 2
    }
   },
   "A.F. Vandevorst": {
@@ -624,17 +693,8 @@
    "n": 15,
    "ok": 3,
    "drop": {
-    "alle minimihinnan": 6,
-    "ei sun koko": 6
-   }
-  },
-  "William Lockie": {
-   "n": 30,
-   "ok": 2,
-   "drop": {
-    "ei sun koko": 16,
-    "liian kallis arvoon nähden": 6,
-    "poissulkusana": 6
+    "alle minimihinnan": 7,
+    "ei sun koko": 5
    }
   },
   "Fear of God": {
@@ -663,58 +723,39 @@
     "liian kallis arvoon nähden": 1
    }
   },
-  "Chrome Hearts": {
-   "n": 8,
-   "ok": 0,
-   "drop": {
-    "ei sun koko": 3,
-    "liian kallis arvoon nähden": 5
-   }
-  },
   "Alden": {
-   "n": 12,
+   "n": 11,
    "ok": 4,
    "drop": {
-    "ei sun koko": 7,
+    "ei sun koko": 6,
     "liian kallis arvoon nähden": 1
    }
   },
   "Paraboot": {
-   "n": 22,
+   "n": 19,
    "ok": 0,
    "drop": {
     "poissulkusana": 3,
-    "ei sun koko": 17,
+    "ei sun koko": 14,
     "liian kallis arvoon nähden": 2
    }
   },
   "Olivier Theyskens": {
-   "n": 21,
+   "n": 20,
    "ok": 0,
    "drop": {
     "ei sun koko": 14,
     "alle minimihinnan": 3,
-    "poissulkusana": 3,
-    "varattu": 1
+    "poissulkusana": 3
    }
   },
   "Pleats Please": {
-   "n": 13,
+   "n": 12,
    "ok": 0,
    "drop": {
-    "ei sun koko": 9,
+    "ei sun koko": 8,
     "liian kallis arvoon nähden": 1,
     "varattu": 3
-   }
-  },
-  "Rhude": {
-   "n": 29,
-   "ok": 0,
-   "drop": {
-    "ei sun koko": 11,
-    "yli Sellpy-mediaanin": 12,
-    "poissulkusana": 3,
-    "alle minimihinnan": 3
    }
   },
   "Carpe Diem": {
@@ -727,31 +768,12 @@
   },
   "Mfpen": {
    "n": 29,
-   "ok": 0,
+   "ok": 1,
    "drop": {
     "yli Sellpy-mediaanin": 6,
-    "liian kallis arvoon nähden": 3,
+    "liian kallis arvoon nähden": 2,
     "ei sun koko": 18,
     "poissulkusana": 2
-   }
-  },
-  "Comme des Garçons Homme": {
-   "n": 17,
-   "ok": 0,
-   "drop": {
-    "ei sun koko": 5,
-    "poissulkusana": 2,
-    "liian kallis arvoon nähden": 4,
-    "varattu": 6
-   }
-  },
-  "Junya Watanabe": {
-   "n": 19,
-   "ok": 0,
-   "drop": {
-    "ei sun koko": 13,
-    "alle minimihinnan": 1,
-    "varattu": 5
    }
   },
   "Claude Montana": {
@@ -764,42 +786,22 @@
     "poissulkusana": 1
    }
   },
-  "Porter": {
-   "n": 17,
-   "ok": 3,
-   "drop": {
-    "poissulkusana": 4,
-    "ei sun koko": 2,
-    "liian kallis arvoon nähden": 4,
-    "alle minimihinnan": 4
-   }
-  },
   "Isaia": {
-   "n": 16,
+   "n": 15,
    "ok": 3,
    "drop": {
-    "ei sun koko": 10,
+    "ei sun koko": 9,
     "liian kallis arvoon nähden": 1,
     "alle minimihinnan": 2
    }
   },
-  "Sacai": {
-   "n": 14,
-   "ok": 1,
+  "Junya Watanabe": {
+   "n": 17,
+   "ok": 0,
    "drop": {
     "ei sun koko": 11,
-    "liian kallis arvoon nähden": 1,
-    "alle minimihinnan": 1
-   }
-  },
-  "Colombo": {
-   "n": 21,
-   "ok": 3,
-   "drop": {
-    "alle minimihinnan": 10,
-    "poissulkusana": 3,
-    "ei sun koko": 3,
-    "liian kallis arvoon nähden": 2
+    "alle minimihinnan": 1,
+    "varattu": 5
    }
   },
   "Haider Ackermann": {
@@ -814,11 +816,11 @@
    "n": 33,
    "ok": 0,
    "drop": {
-    "ei sun koko": 22,
+    "ei sun koko": 21,
     "yli Sellpy-mediaanin": 2,
     "poissulkusana": 6,
     "liian kallis arvoon nähden": 2,
-    "alle minimihinnan": 1
+    "alle minimihinnan": 2
    }
   },
   "Samuji": {
@@ -839,25 +841,22 @@
     "alle minimihinnan": 1
    }
   },
-  "Drumohr": {
-   "n": 27,
-   "ok": 4,
-   "drop": {
-    "yli Sellpy-mediaanin": 8,
-    "ei sun koko": 8,
-    "poissulkusana": 5,
-    "alle minimihinnan": 1,
-    "varattu": 1
-   }
-  },
   "Dior Homme": {
    "n": 27,
    "ok": 3,
    "drop": {
     "poissulkusana": 12,
-    "yli Sellpy-mediaanin": 6,
+    "yli Sellpy-mediaanin": 7,
     "ei sun koko": 1,
-    "varattu": 5
+    "varattu": 4
+   }
+  },
+  "Chrome Hearts": {
+   "n": 7,
+   "ok": 0,
+   "drop": {
+    "liian kallis arvoon nähden": 5,
+    "ei sun koko": 2
    }
   },
   "Nigel Cabourn": {
@@ -887,84 +886,31 @@
     "varattu": 15
    }
   },
-  "Entire Studios": {
-   "n": 38,
+  "Geoffrey Beene": {
+   "n": 36,
+   "ok": 0,
+   "drop": {
+    "yli Sellpy-mediaanin": 6,
+    "alle minimihinnan": 28,
+    "poissulkusana": 2
+   }
+  },
+  "Snow Peak": {
+   "n": 41,
+   "ok": 2,
+   "drop": {
+    "yli Sellpy-mediaanin": 9,
+    "ei sun koko": 26,
+    "poissulkusana": 4
+   }
+  },
+  "Vetements": {
+   "n": 41,
    "ok": 1,
    "drop": {
-    "ei sun koko": 31,
-    "poissulkusana": 5,
-    "yli Sellpy-mediaanin": 1
-   }
-  },
-  "Goldwin": {
-   "n": 32,
-   "ok": 2,
-   "drop": {
-    "yli Sellpy-mediaanin": 7,
-    "ei sun koko": 16,
-    "poissulkusana": 5,
-    "alle minimihinnan": 2
-   }
-  },
-  "Allen Edmonds": {
-   "n": 48,
-   "ok": 3,
-   "drop": {
-    "ei sun koko": 28,
-    "yli Sellpy-mediaanin": 3,
-    "liian kallis arvoon nähden": 8,
-    "poissulkusana": 1,
-    "varattu": 5
-   }
-  },
-  "A-Cold-Wall*": {
-   "n": 42,
-   "ok": 0,
-   "drop": {
-    "poissulkusana": 5,
-    "ei sun koko": 21,
-    "yli Sellpy-mediaanin": 12,
-    "alle minimihinnan": 3,
-    "varattu": 1
-   }
-  },
-  "Geoffrey Beene": {
-   "n": 33,
-   "ok": 0,
-   "drop": {
-    "alle minimihinnan": 27,
-    "poissulkusana": 2,
-    "yli Sellpy-mediaanin": 4
-   }
-  },
-  "Romeo Gigli": {
-   "n": 43,
-   "ok": 2,
-   "drop": {
-    "yli Sellpy-mediaanin": 12,
-    "ei sun koko": 19,
-    "poissulkusana": 4,
-    "alle minimihinnan": 6
-   }
-  },
-  "Buttero": {
-   "n": 46,
-   "ok": 5,
-   "drop": {
-    "ei sun koko": 34,
-    "yli Sellpy-mediaanin": 1,
-    "poissulkusana": 2,
-    "alle minimihinnan": 4
-   }
-  },
-  "Massimo Alba": {
-   "n": 44,
-   "ok": 3,
-   "drop": {
-    "ei sun koko": 25,
-    "yli Sellpy-mediaanin": 8,
-    "poissulkusana": 3,
-    "alle minimihinnan": 5
+    "poissulkusana": 11,
+    "ei sun koko": 18,
+    "yli Sellpy-mediaanin": 11
    }
   },
   "Bless": {
@@ -977,14 +923,102 @@
     "poissulkusana": 4
    }
   },
-  "Vetements": {
+  "Entire Studios": {
    "n": 40,
    "ok": 1,
    "drop": {
-    "poissulkusana": 10,
-    "ei sun koko": 17,
-    "yli Sellpy-mediaanin": 11,
+    "yli Sellpy-mediaanin": 3,
+    "ei sun koko": 31,
+    "poissulkusana": 5
+   }
+  },
+  "Goldwin": {
+   "n": 30,
+   "ok": 1,
+   "drop": {
+    "poissulkusana": 6,
+    "yli Sellpy-mediaanin": 7,
+    "ei sun koko": 16
+   }
+  },
+  "A-Cold-Wall*": {
+   "n": 45,
+   "ok": 0,
+   "drop": {
+    "yli Sellpy-mediaanin": 13,
+    "poissulkusana": 7,
+    "ei sun koko": 22,
+    "alle minimihinnan": 3
+   }
+  },
+  "Red Wing": {
+   "n": 44,
+   "ok": 2,
+   "drop": {
+    "ei sun koko": 27,
+    "liian kallis arvoon nähden": 10,
+    "poissulkusana": 5
+   }
+  },
+  "Allen Edmonds": {
+   "n": 50,
+   "ok": 2,
+   "drop": {
+    "ei sun koko": 31,
+    "poissulkusana": 2,
+    "yli Sellpy-mediaanin": 5,
+    "liian kallis arvoon nähden": 9,
     "varattu": 1
+   }
+  },
+  "Buttero": {
+   "n": 47,
+   "ok": 5,
+   "drop": {
+    "ei sun koko": 35,
+    "yli Sellpy-mediaanin": 1,
+    "poissulkusana": 2,
+    "alle minimihinnan": 4
+   }
+  },
+  "Undercover": {
+   "n": 28,
+   "ok": 1,
+   "drop": {
+    "yli Sellpy-mediaanin": 5,
+    "ei sun koko": 15,
+    "poissulkusana": 4,
+    "alle minimihinnan": 3
+   }
+  },
+  "Avant Toi": {
+   "n": 35,
+   "ok": 2,
+   "drop": {
+    "ei sun koko": 25,
+    "liian kallis arvoon nähden": 1,
+    "yli Sellpy-mediaanin": 2,
+    "varattu": 5
+   }
+  },
+  "Romeo Gigli": {
+   "n": 41,
+   "ok": 2,
+   "drop": {
+    "yli Sellpy-mediaanin": 12,
+    "ei sun koko": 18,
+    "poissulkusana": 3,
+    "alle minimihinnan": 6
+   }
+  },
+  "Massimo Alba": {
+   "n": 44,
+   "ok": 3,
+   "drop": {
+    "ei sun koko": 25,
+    "yli Sellpy-mediaanin": 8,
+    "poissulkusana": 3,
+    "alle minimihinnan": 5
    }
   },
   "1017 Alyx 9SM": {
@@ -994,25 +1028,6 @@
     "ei sun koko": 20,
     "yli Sellpy-mediaanin": 8,
     "alle minimihinnan": 9
-   }
-  },
-  "Red Wing": {
-   "n": 41,
-   "ok": 2,
-   "drop": {
-    "ei sun koko": 25,
-    "poissulkusana": 5,
-    "liian kallis arvoon nähden": 9
-   }
-  },
-  "Undercover": {
-   "n": 28,
-   "ok": 1,
-   "drop": {
-    "ei sun koko": 16,
-    "poissulkusana": 4,
-    "yli Sellpy-mediaanin": 4,
-    "alle minimihinnan": 3
    }
   },
   "Caruso": {
@@ -1047,22 +1062,14 @@
    }
   },
   "Needles": {
-   "n": 37,
+   "n": 36,
    "ok": 5,
    "drop": {
-    "ei sun koko": 20,
+    "ei sun koko": 21,
     "poissulkusana": 4,
-    "yli Sellpy-mediaanin": 5,
-    "varattu": 3
-   }
-  },
-  "Snow Peak": {
-   "n": 41,
-   "ok": 2,
-   "drop": {
-    "ei sun koko": 26,
-    "yli Sellpy-mediaanin": 9,
-    "poissulkusana": 4
+    "yli Sellpy-mediaanin": 4,
+    "liian kallis arvoon nähden": 1,
+    "varattu": 1
    }
   },
   "Toga": {
@@ -1074,85 +1081,138 @@
     "poissulkusana": 6
    }
   },
-  "Avant Toi": {
-   "n": 35,
-   "ok": 2,
-   "drop": {
-    "yli Sellpy-mediaanin": 3,
-    "ei sun koko": 24,
-    "liian kallis arvoon nähden": 1,
-    "varattu": 5
-   }
-  },
-  "A Kind of Guise": {
-   "n": 61,
-   "ok": 6,
-   "drop": {
-    "ei sun koko": 39,
-    "liian kallis arvoon nähden": 2,
-    "poissulkusana": 7,
-    "yli Sellpy-mediaanin": 6,
-    "alle minimihinnan": 1
-   }
-  },
-  "Crockett & Jones": {
-   "n": 62,
-   "ok": 4,
-   "drop": {
-    "ei sun koko": 37,
-    "liian kallis arvoon nähden": 11,
-    "yli Sellpy-mediaanin": 5,
-    "poissulkusana": 2,
-    "varattu": 3
-   }
-  },
-  "YMC": {
-   "n": 50,
-   "ok": 0,
-   "drop": {
-    "ei sun koko": 23,
-    "poissulkusana": 4,
-    "yli Sellpy-mediaanin": 6,
-    "alle minimihinnan": 17
-   }
-  },
   "Agnona": {
-   "n": 57,
+   "n": 59,
    "ok": 7,
    "drop": {
-    "ei sun koko": 37,
+    "ei sun koko": 39,
     "poissulkusana": 4,
     "yli Sellpy-mediaanin": 8,
     "alle minimihinnan": 1
    }
   },
-  "Diemme": {
-   "n": 62,
-   "ok": 4,
+  "Gosha Rubchinskiy": {
+   "n": 49,
+   "ok": 3,
    "drop": {
-    "ei sun koko": 48,
-    "liian kallis arvoon nähden": 1,
-    "yli Sellpy-mediaanin": 5,
-    "poissulkusana": 1,
-    "alle minimihinnan": 3
+    "yli Sellpy-mediaanin": 20,
+    "ei sun koko": 22,
+    "poissulkusana": 4
    }
   },
   "Mackage": {
    "n": 47,
    "ok": 3,
    "drop": {
+    "ei sun koko": 29,
     "liian kallis arvoon nähden": 1,
-    "ei sun koko": 30,
     "poissulkusana": 4,
     "yli Sellpy-mediaanin": 4,
+    "alle minimihinnan": 1,
     "varattu": 5
    }
   },
-  "Noah": {
-   "n": 53,
+  "Ivana Helsinki": {
+   "n": 55,
    "ok": 2,
    "drop": {
+    "yli Sellpy-mediaanin": 9,
+    "ei sun koko": 29,
+    "alle minimihinnan": 9,
+    "poissulkusana": 6
+   }
+  },
+  "Premiata": {
+   "n": 56,
+   "ok": 5,
+   "drop": {
+    "ei sun koko": 38,
+    "poissulkusana": 3,
+    "alle minimihinnan": 7,
+    "yli Sellpy-mediaanin": 3
+   }
+  },
+  "Moose Knuckles": {
+   "n": 55,
+   "ok": 10,
+   "drop": {
+    "yli Sellpy-mediaanin": 5,
+    "liian kallis arvoon nähden": 4,
+    "ei sun koko": 31,
+    "poissulkusana": 3,
+    "alle minimihinnan": 1,
+    "varattu": 1
+   }
+  },
+  "YMC": {
+   "n": 53,
+   "ok": 0,
+   "drop": {
+    "yli Sellpy-mediaanin": 9,
+    "ei sun koko": 22,
+    "poissulkusana": 4,
+    "alle minimihinnan": 18
+   }
+  },
+  "Margaret Howell": {
+   "n": 44,
+   "ok": 2,
+   "drop": {
+    "poissulkusana": 4,
+    "ei sun koko": 31,
+    "yli Sellpy-mediaanin": 3,
+    "alle minimihinnan": 3,
+    "varattu": 1
+   }
+  },
+  "A Kind of Guise": {
+   "n": 63,
+   "ok": 7,
+   "drop": {
+    "ei sun koko": 39,
+    "poissulkusana": 8,
+    "liian kallis arvoon nähden": 2,
+    "yli Sellpy-mediaanin": 6,
+    "alle minimihinnan": 1
+   }
+  },
+  "Ralph Lauren Purple Label": {
+   "n": 47,
+   "ok": 1,
+   "drop": {
     "ei sun koko": 25,
+    "liian kallis arvoon nähden": 1,
+    "poissulkusana": 4,
+    "yli Sellpy-mediaanin": 1,
+    "varattu": 15
+   }
+  },
+  "Diemme": {
+   "n": 63,
+   "ok": 4,
+   "drop": {
+    "ei sun koko": 48,
+    "liian kallis arvoon nähden": 1,
+    "yli Sellpy-mediaanin": 5,
+    "poissulkusana": 1,
+    "alle minimihinnan": 4
+   }
+  },
+  "Crockett & Jones": {
+   "n": 63,
+   "ok": 5,
+   "drop": {
+    "liian kallis arvoon nähden": 14,
+    "ei sun koko": 37,
+    "yli Sellpy-mediaanin": 5,
+    "poissulkusana": 2
+   }
+  },
+  "Noah": {
+   "n": 52,
+   "ok": 2,
+   "drop": {
+    "ei sun koko": 24,
     "yli Sellpy-mediaanin": 15,
     "alle minimihinnan": 9,
     "liian kallis arvoon nähden": 1,
@@ -1160,177 +1220,45 @@
    }
   },
   "Lemaire": {
-   "n": 58,
+   "n": 57,
    "ok": 2,
    "drop": {
     "yli Sellpy-mediaanin": 8,
-    "ei sun koko": 41,
-    "poissulkusana": 6,
-    "varattu": 1
-   }
-  },
-  "Premiata": {
-   "n": 55,
-   "ok": 5,
-   "drop": {
     "ei sun koko": 37,
-    "poissulkusana": 3,
-    "alle minimihinnan": 7,
-    "yli Sellpy-mediaanin": 3
-   }
-  },
-  "Gosha Rubchinskiy": {
-   "n": 46,
-   "ok": 3,
-   "drop": {
-    "ei sun koko": 22,
-    "yli Sellpy-mediaanin": 17,
-    "poissulkusana": 4
-   }
-  },
-  "Ralph Lauren Purple Label": {
-   "n": 46,
-   "ok": 1,
-   "drop": {
-    "liian kallis arvoon nähden": 1,
-    "ei sun koko": 21,
-    "poissulkusana": 4,
-    "yli Sellpy-mediaanin": 1,
-    "varattu": 18
-   }
-  },
-  "Margaret Howell": {
-   "n": 42,
-   "ok": 2,
-   "drop": {
-    "ei sun koko": 31,
-    "yli Sellpy-mediaanin": 3,
-    "poissulkusana": 3,
-    "alle minimihinnan": 3
-   }
-  },
-  "Moose Knuckles": {
-   "n": 54,
-   "ok": 11,
-   "drop": {
-    "liian kallis arvoon nähden": 3,
-    "ei sun koko": 30,
-    "poissulkusana": 3,
-    "alle minimihinnan": 1,
-    "yli Sellpy-mediaanin": 4,
-    "varattu": 2
-   }
-  },
-  "Ivana Helsinki": {
-   "n": 55,
-   "ok": 2,
-   "drop": {
-    "ei sun koko": 29,
-    "yli Sellpy-mediaanin": 8,
-    "alle minimihinnan": 10,
-    "poissulkusana": 6
-   }
-  },
-  "Cecilie Bahnsen": {
-   "n": 73,
-   "ok": 2,
-   "drop": {
-    "ei sun koko": 41,
-    "poissulkusana": 20,
-    "yli Sellpy-mediaanin": 2,
-    "varattu": 8
-   }
-  },
-  "Descente": {
-   "n": 64,
-   "ok": 6,
-   "drop": {
-    "ei sun koko": 35,
-    "yli Sellpy-mediaanin": 7,
-    "poissulkusana": 2,
-    "alle minimihinnan": 14
-   }
-  },
-  "Bode": {
-   "n": 79,
-   "ok": 4,
-   "drop": {
-    "poissulkusana": 12,
-    "ei sun koko": 19,
-    "yli Sellpy-mediaanin": 17,
-    "alle minimihinnan": 26,
-    "varattu": 1
-   }
-  },
-  "Kiton": {
-   "n": 77,
-   "ok": 4,
-   "drop": {
-    "poissulkusana": 7,
-    "ei sun koko": 29,
-    "yli Sellpy-mediaanin": 32,
-    "liian kallis arvoon nähden": 3,
-    "varattu": 2
+    "poissulkusana": 6,
+    "varattu": 4
    }
   },
   "Beams": {
-   "n": 47,
+   "n": 50,
    "ok": 0,
    "drop": {
-    "yli Sellpy-mediaanin": 16,
+    "yli Sellpy-mediaanin": 18,
+    "ei sun koko": 24,
     "alle minimihinnan": 4,
     "poissulkusana": 3,
-    "ei sun koko": 23,
     "liian kallis arvoon nähden": 1
    }
   },
-  "Tao Comme des Garçons": {
-   "n": 61,
-   "ok": 0,
+  "Cecilie Bahnsen": {
+   "n": 76,
+   "ok": 2,
    "drop": {
-    "alle minimihinnan": 54,
-    "yli Sellpy-mediaanin": 3,
-    "ei sun koko": 2,
-    "poissulkusana": 2
-   }
-  },
-  "Azzedine Alaïa": {
-   "n": 56,
-   "ok": 1,
-   "drop": {
-    "ei sun koko": 39,
-    "poissulkusana": 3,
-    "yli Sellpy-mediaanin": 3,
-    "liian kallis arvoon nähden": 2,
-    "varattu": 8
-   }
-  },
-  "Khaite": {
-   "n": 77,
-   "ok": 0,
-   "drop": {
-    "ei sun koko": 51,
-    "poissulkusana": 5,
-    "yli Sellpy-mediaanin": 4,
-    "varattu": 17
-   }
-  },
-  "The Row": {
-   "n": 66,
-   "ok": 0,
-   "drop": {
-    "ei sun koko": 54,
+    "poissulkusana": 20,
+    "ei sun koko": 43,
     "yli Sellpy-mediaanin": 2,
-    "poissulkusana": 8,
-    "varattu": 2
+    "varattu": 9
    }
   },
-  "Deepti": {
-   "n": 71,
-   "ok": 3,
+  "Bode": {
+   "n": 81,
+   "ok": 4,
    "drop": {
-    "alle minimihinnan": 61,
-    "ei sun koko": 7
+    "ei sun koko": 19,
+    "yli Sellpy-mediaanin": 18,
+    "poissulkusana": 12,
+    "alle minimihinnan": 27,
+    "varattu": 1
    }
   },
   "Officine Creative": {
@@ -1344,89 +1272,158 @@
     "alle minimihinnan": 1
    }
   },
-  "Lardini": {
-   "n": 93,
-   "ok": 5,
-   "drop": {
-    "ei sun koko": 60,
-    "yli Sellpy-mediaanin": 20,
-    "liian kallis arvoon nähden": 1,
-    "poissulkusana": 4,
-    "alle minimihinnan": 3
-   }
-  },
-  "Levi's": {
-   "n": 60,
-   "ok": 0,
-   "drop": {
-    "poissulkusana": 5,
-    "ei sun koko": 27,
-    "alle minimihinnan": 23,
-    "yli Sellpy-mediaanin": 4,
-    "varattu": 1
-   }
-  },
-  "Corteiz": {
-   "n": 93,
-   "ok": 7,
-   "drop": {
-    "ei sun koko": 63,
-    "yli Sellpy-mediaanin": 17,
-    "alle minimihinnan": 2,
-    "poissulkusana": 3,
-    "varattu": 1
-   }
-  },
-  "Neighborhood": {
-   "n": 92,
-   "ok": 0,
-   "drop": {
-    "alle minimihinnan": 48,
-    "ei sun koko": 26,
-    "yli Sellpy-mediaanin": 12,
-    "poissulkusana": 6
-   }
-  },
-  "Pertti Palmroth": {
-   "n": 81,
+  "Azzedine Alaïa": {
+   "n": 59,
    "ok": 1,
    "drop": {
-    "ei sun koko": 39,
-    "alle minimihinnan": 34,
+    "ei sun koko": 41,
     "poissulkusana": 4,
+    "yli Sellpy-mediaanin": 3,
+    "liian kallis arvoon nähden": 2,
+    "varattu": 8
+   }
+  },
+  "The Row": {
+   "n": 68,
+   "ok": 0,
+   "drop": {
+    "poissulkusana": 9,
+    "ei sun koko": 51,
     "yli Sellpy-mediaanin": 2,
+    "varattu": 6
+   }
+  },
+  "Kiton": {
+   "n": 77,
+   "ok": 4,
+   "drop": {
+    "ei sun koko": 29,
+    "poissulkusana": 7,
+    "yli Sellpy-mediaanin": 33,
+    "liian kallis arvoon nähden": 3,
     "varattu": 1
+   }
+  },
+  "Khaite": {
+   "n": 79,
+   "ok": 0,
+   "drop": {
+    "ei sun koko": 54,
+    "poissulkusana": 5,
+    "yli Sellpy-mediaanin": 4,
+    "varattu": 16
+   }
+  },
+  "Descente": {
+   "n": 64,
+   "ok": 6,
+   "drop": {
+    "ei sun koko": 34,
+    "yli Sellpy-mediaanin": 7,
+    "poissulkusana": 2,
+    "alle minimihinnan": 15
+   }
+  },
+  "Tao Comme des Garçons": {
+   "n": 59,
+   "ok": 0,
+   "drop": {
+    "alle minimihinnan": 53,
+    "yli Sellpy-mediaanin": 2,
+    "ei sun koko": 2,
+    "poissulkusana": 2
+   }
+  },
+  "Deepti": {
+   "n": 71,
+   "ok": 3,
+   "drop": {
+    "alle minimihinnan": 61,
+    "ei sun koko": 7
+   }
+  },
+  "Thom Krom": {
+   "n": 86,
+   "ok": 0,
+   "drop": {
+    "yli Sellpy-mediaanin": 20,
+    "ei sun koko": 54,
+    "poissulkusana": 8,
+    "alle minimihinnan": 1,
+    "liian kallis arvoon nähden": 3
    }
   },
   "Eleventy": {
    "n": 83,
    "ok": 11,
    "drop": {
-    "ei sun koko": 45,
+    "ei sun koko": 46,
     "poissulkusana": 9,
-    "yli Sellpy-mediaanin": 11,
-    "alle minimihinnan": 6,
-    "varattu": 1
-   }
-  },
-  "Thom Krom": {
-   "n": 87,
-   "ok": 0,
-   "drop": {
-    "ei sun koko": 54,
-    "poissulkusana": 8,
-    "yli Sellpy-mediaanin": 21,
-    "alle minimihinnan": 1,
-    "liian kallis arvoon nähden": 3
+    "yli Sellpy-mediaanin": 10,
+    "alle minimihinnan": 5,
+    "varattu": 2
    }
   },
   "Simone Rocha": {
-   "n": 75,
+   "n": 77,
+   "ok": 2,
+   "drop": {
+    "poissulkusana": 64,
+    "ei sun koko": 8,
+    "yli Sellpy-mediaanin": 2,
+    "varattu": 1
+   }
+  },
+  "Pertti Palmroth": {
+   "n": 83,
    "ok": 1,
    "drop": {
-    "poissulkusana": 63,
-    "ei sun koko": 8,
+    "ei sun koko": 40,
+    "alle minimihinnan": 35,
+    "poissulkusana": 4,
     "yli Sellpy-mediaanin": 3
+   }
+  },
+  "Lardini": {
+   "n": 93,
+   "ok": 6,
+   "drop": {
+    "ei sun koko": 60,
+    "yli Sellpy-mediaanin": 19,
+    "liian kallis arvoon nähden": 1,
+    "poissulkusana": 4,
+    "alle minimihinnan": 3
+   }
+  },
+  "Levi's": {
+   "n": 58,
+   "ok": 0,
+   "drop": {
+    "poissulkusana": 5,
+    "ei sun koko": 24,
+    "alle minimihinnan": 24,
+    "yli Sellpy-mediaanin": 4,
+    "varattu": 1
+   }
+  },
+  "Corteiz": {
+   "n": 90,
+   "ok": 7,
+   "drop": {
+    "ei sun koko": 62,
+    "yli Sellpy-mediaanin": 16,
+    "alle minimihinnan": 2,
+    "poissulkusana": 3
+   }
+  },
+  "Neighborhood": {
+   "n": 92,
+   "ok": 0,
+   "drop": {
+    "alle minimihinnan": 50,
+    "ei sun koko": 25,
+    "yli Sellpy-mediaanin": 11,
+    "poissulkusana": 6
    }
   },
   "Issey Miyake": {
@@ -1438,69 +1435,37 @@
     "poissulkusana": 4
    }
   },
-  "Johnstons of Elgin": {
-   "n": 83,
-   "ok": 4,
-   "drop": {
-    "poissulkusana": 10,
-    "ei sun koko": 19,
-    "yli Sellpy-mediaanin": 38,
-    "liian kallis arvoon nähden": 5,
-    "varattu": 7
-   }
-  },
   "Rundholz": {
-   "n": 98,
-   "ok": 0,
+   "n": 100,
+   "ok": 1,
    "drop": {
+    "ei sun koko": 71,
+    "yli Sellpy-mediaanin": 10,
     "poissulkusana": 7,
-    "ei sun koko": 70,
-    "liian kallis arvoon nähden": 10,
-    "yli Sellpy-mediaanin": 9,
+    "liian kallis arvoon nähden": 9,
     "alle minimihinnan": 2
    }
   },
-  "Malo": {
-   "n": 96,
-   "ok": 13,
+  "Johnstons of Elgin": {
+   "n": 81,
+   "ok": 3,
    "drop": {
-    "poissulkusana": 10,
-    "ei sun koko": 54,
-    "yli Sellpy-mediaanin": 14,
-    "alle minimihinnan": 4,
+    "yli Sellpy-mediaanin": 42,
+    "liian kallis arvoon nähden": 7,
+    "ei sun koko": 19,
+    "poissulkusana": 9,
     "varattu": 1
    }
   },
   "Common Projects": {
-   "n": 104,
+   "n": 108,
    "ok": 11,
    "drop": {
-    "ei sun koko": 59,
-    "yli Sellpy-mediaanin": 8,
-    "poissulkusana": 9,
+    "ei sun koko": 61,
+    "poissulkusana": 10,
+    "yli Sellpy-mediaanin": 9,
     "liian kallis arvoon nähden": 12,
     "alle minimihinnan": 5
-   }
-  },
-  "Brioni": {
-   "n": 99,
-   "ok": 14,
-   "drop": {
-    "yli Sellpy-mediaanin": 46,
-    "ei sun koko": 24,
-    "poissulkusana": 13,
-    "liian kallis arvoon nähden": 1,
-    "varattu": 1
-   }
-  },
-  "Moma": {
-   "n": 97,
-   "ok": 4,
-   "drop": {
-    "poissulkusana": 4,
-    "ei sun koko": 78,
-    "alle minimihinnan": 10,
-    "yli Sellpy-mediaanin": 1
    }
   },
   "Kith": {
@@ -1514,139 +1479,120 @@
     "liian kallis arvoon nähden": 7
    }
   },
-  "Courrèges": {
-   "n": 87,
-   "ok": 9,
+  "Brioni": {
+   "n": 98,
+   "ok": 15,
    "drop": {
-    "ei sun koko": 50,
+    "yli Sellpy-mediaanin": 45,
+    "ei sun koko": 24,
+    "poissulkusana": 14
+   }
+  },
+  "Malo": {
+   "n": 94,
+   "ok": 13,
+   "drop": {
+    "poissulkusana": 10,
+    "ei sun koko": 51,
+    "yli Sellpy-mediaanin": 14,
+    "alle minimihinnan": 4,
+    "varattu": 2
+   }
+  },
+  "Moma": {
+   "n": 91,
+   "ok": 4,
+   "drop": {
+    "poissulkusana": 4,
+    "ei sun koko": 73,
+    "alle minimihinnan": 10
+   }
+  },
+  "Courrèges": {
+   "n": 85,
+   "ok": 10,
+   "drop": {
+    "ei sun koko": 48,
     "yli Sellpy-mediaanin": 12,
     "poissulkusana": 5,
-    "liian kallis arvoon nähden": 1,
     "alle minimihinnan": 4,
     "varattu": 6
    }
   },
+  "Boglioli": {
+   "n": 121,
+   "ok": 20,
+   "drop": {
+    "ei sun koko": 61,
+    "poissulkusana": 13,
+    "liian kallis arvoon nähden": 15,
+    "yli Sellpy-mediaanin": 10,
+    "alle minimihinnan": 2
+   }
+  },
+  "Loake": {
+   "n": 103,
+   "ok": 3,
+   "drop": {
+    "ei sun koko": 70,
+    "liian kallis arvoon nähden": 15,
+    "yli Sellpy-mediaanin": 9,
+    "poissulkusana": 5,
+    "varattu": 1
+   }
+  },
   "Heron Preston": {
-   "n": 114,
+   "n": 115,
    "ok": 0,
    "drop": {
+    "ei sun koko": 73,
     "yli Sellpy-mediaanin": 28,
-    "ei sun koko": 72,
     "poissulkusana": 12,
     "liian kallis arvoon nähden": 2
    }
   },
-  "Boglioli": {
-   "n": 120,
-   "ok": 20,
-   "drop": {
-    "ei sun koko": 59,
-    "liian kallis arvoon nähden": 15,
-    "yli Sellpy-mediaanin": 11,
-    "poissulkusana": 12,
-    "alle minimihinnan": 2,
-    "varattu": 1
-   }
-  },
-  "Rick Owens": {
-   "n": 105,
-   "ok": 2,
-   "drop": {
-    "ei sun koko": 68,
-    "poissulkusana": 10,
-    "yli Sellpy-mediaanin": 11,
-    "liian kallis arvoon nähden": 1,
-    "varattu": 13
-   }
-  },
-  "Loake": {
-   "n": 106,
-   "ok": 3,
-   "drop": {
-    "liian kallis arvoon nähden": 16,
-    "ei sun koko": 70,
-    "yli Sellpy-mediaanin": 9,
-    "poissulkusana": 5,
-    "varattu": 3
-   }
-  },
-  "Aquascutum": {
-   "n": 109,
-   "ok": 13,
-   "drop": {
-    "yli Sellpy-mediaanin": 27,
-    "poissulkusana": 9,
-    "liian kallis arvoon nähden": 2,
-    "ei sun koko": 49,
-    "alle minimihinnan": 9
-   }
-  },
   "Universal Works": {
-   "n": 110,
+   "n": 111,
    "ok": 0,
    "drop": {
     "ei sun koko": 65,
-    "liian kallis arvoon nähden": 19,
+    "yli Sellpy-mediaanin": 18,
+    "liian kallis arvoon nähden": 18,
     "poissulkusana": 8,
-    "yli Sellpy-mediaanin": 16,
     "alle minimihinnan": 2
    }
   },
+  "Aquascutum": {
+   "n": 110,
+   "ok": 13,
+   "drop": {
+    "ei sun koko": 50,
+    "yli Sellpy-mediaanin": 27,
+    "poissulkusana": 9,
+    "liian kallis arvoon nähden": 2,
+    "alle minimihinnan": 9
+   }
+  },
+  "Rick Owens": {
+   "n": 103,
+   "ok": 2,
+   "drop": {
+    "ei sun koko": 65,
+    "poissulkusana": 8,
+    "yli Sellpy-mediaanin": 11,
+    "liian kallis arvoon nähden": 1,
+    "varattu": 16
+   }
+  },
   "A Bathing Ape": {
-   "n": 99,
+   "n": 98,
    "ok": 2,
    "drop": {
     "yli Sellpy-mediaanin": 29,
-    "poissulkusana": 18,
-    "ei sun koko": 46,
-    "liian kallis arvoon nähden": 2,
-    "varattu": 2
-   }
-  },
-  "Aimé Leon Dore": {
-   "n": 121,
-   "ok": 5,
-   "drop": {
-    "yli Sellpy-mediaanin": 48,
-    "ei sun koko": 49,
-    "liian kallis arvoon nähden": 10,
-    "poissulkusana": 8,
-    "alle minimihinnan": 1
-   }
-  },
-  "Church's": {
-   "n": 117,
-   "ok": 11,
-   "drop": {
-    "yli Sellpy-mediaanin": 8,
-    "liian kallis arvoon nähden": 6,
-    "ei sun koko": 74,
-    "poissulkusana": 8,
-    "alle minimihinnan": 1,
-    "varattu": 9
-   }
-  },
-  "Gramicci": {
-   "n": 138,
-   "ok": 0,
-   "drop": {
-    "yli Sellpy-mediaanin": 28,
-    "ei sun koko": 69,
     "poissulkusana": 17,
-    "liian kallis arvoon nähden": 23,
-    "alle minimihinnan": 1
-   }
-  },
-  "Evisu": {
-   "n": 125,
-   "ok": 4,
-   "drop": {
-    "ei sun koko": 79,
-    "liian kallis arvoon nähden": 8,
-    "yli Sellpy-mediaanin": 17,
-    "poissulkusana": 11,
-    "alle minimihinnan": 5,
-    "varattu": 1
+    "ei sun koko": 45,
+    "liian kallis arvoon nähden": 2,
+    "varattu": 3
    }
   },
   "Woolpower": {
@@ -1659,26 +1605,93 @@
     "liian kallis arvoon nähden": 7
    }
   },
-  "Tagliatore": {
-   "n": 126,
-   "ok": 12,
+  "Gramicci": {
+   "n": 139,
+   "ok": 0,
    "drop": {
-    "ei sun koko": 81,
-    "liian kallis arvoon nähden": 18,
-    "yli Sellpy-mediaanin": 5,
-    "poissulkusana": 9,
+    "yli Sellpy-mediaanin": 28,
+    "ei sun koko": 69,
+    "poissulkusana": 18,
+    "liian kallis arvoon nähden": 23,
     "alle minimihinnan": 1
    }
   },
+  "Church's": {
+   "n": 117,
+   "ok": 12,
+   "drop": {
+    "ei sun koko": 77,
+    "yli Sellpy-mediaanin": 11,
+    "liian kallis arvoon nähden": 9,
+    "poissulkusana": 8
+   }
+  },
+  "Tagliatore": {
+   "n": 129,
+   "ok": 13,
+   "drop": {
+    "ei sun koko": 84,
+    "liian kallis arvoon nähden": 18,
+    "yli Sellpy-mediaanin": 3,
+    "poissulkusana": 9,
+    "alle minimihinnan": 1,
+    "varattu": 1
+   }
+  },
+  "Aimé Leon Dore": {
+   "n": 124,
+   "ok": 5,
+   "drop": {
+    "yli Sellpy-mediaanin": 51,
+    "poissulkusana": 8,
+    "ei sun koko": 48,
+    "alle minimihinnan": 2,
+    "liian kallis arvoon nähden": 10
+   }
+  },
+  "Evisu": {
+   "n": 124,
+   "ok": 4,
+   "drop": {
+    "ei sun koko": 78,
+    "liian kallis arvoon nähden": 8,
+    "yli Sellpy-mediaanin": 17,
+    "poissulkusana": 11,
+    "alle minimihinnan": 5,
+    "varattu": 1
+   }
+  },
   "Herno": {
-   "n": 173,
+   "n": 178,
    "ok": 15,
    "drop": {
-    "poissulkusana": 12,
-    "ei sun koko": 94,
-    "liian kallis arvoon nähden": 20,
-    "yli Sellpy-mediaanin": 15,
-    "varattu": 17
+    "ei sun koko": 102,
+    "liian kallis arvoon nähden": 22,
+    "yli Sellpy-mediaanin": 17,
+    "poissulkusana": 14,
+    "varattu": 8
+   }
+  },
+  "Casablanca": {
+   "n": 137,
+   "ok": 2,
+   "drop": {
+    "ei sun koko": 39,
+    "alle minimihinnan": 48,
+    "yli Sellpy-mediaanin": 36,
+    "poissulkusana": 10,
+    "varattu": 2
+   }
+  },
+  "Klättermusen": {
+   "n": 177,
+   "ok": 13,
+   "drop": {
+    "yli Sellpy-mediaanin": 45,
+    "ei sun koko": 92,
+    "poissulkusana": 17,
+    "liian kallis arvoon nähden": 9,
+    "varattu": 1
    }
   },
   "Transit Par-Such": {
@@ -1686,289 +1699,267 @@
    "ok": 0,
    "drop": {
     "ei sun koko": 117,
-    "poissulkusana": 14,
-    "alle minimihinnan": 25,
+    "poissulkusana": 15,
+    "alle minimihinnan": 24,
     "yli Sellpy-mediaanin": 9
    }
   },
-  "Klättermusen": {
-   "n": 176,
-   "ok": 12,
-   "drop": {
-    "ei sun koko": 92,
-    "yli Sellpy-mediaanin": 44,
-    "poissulkusana": 18,
-    "liian kallis arvoon nähden": 10
-   }
-  },
-  "Casablanca": {
-   "n": 137,
-   "ok": 4,
-   "drop": {
-    "ei sun koko": 37,
-    "yli Sellpy-mediaanin": 37,
-    "poissulkusana": 9,
-    "alle minimihinnan": 45,
-    "varattu": 5
-   }
-  },
   "John Smedley": {
-   "n": 170,
-   "ok": 9,
+   "n": 165,
+   "ok": 10,
    "drop": {
-    "ei sun koko": 101,
-    "poissulkusana": 24,
-    "yli Sellpy-mediaanin": 33,
-    "liian kallis arvoon nähden": 2,
-    "varattu": 1
+    "ei sun koko": 97,
+    "poissulkusana": 25,
+    "yli Sellpy-mediaanin": 31,
+    "liian kallis arvoon nähden": 2
    }
   },
   "Loewe": {
-   "n": 151,
+   "n": 146,
    "ok": 7,
    "drop": {
-    "ei sun koko": 69,
-    "yli Sellpy-mediaanin": 28,
-    "poissulkusana": 27,
+    "ei sun koko": 67,
+    "yli Sellpy-mediaanin": 27,
+    "poissulkusana": 26,
     "liian kallis arvoon nähden": 3,
     "alle minimihinnan": 3,
-    "varattu": 14
+    "varattu": 13
    }
   },
   "Palace": {
    "n": 170,
-   "ok": 15,
+   "ok": 12,
    "drop": {
-    "ei sun koko": 58,
-    "yli Sellpy-mediaanin": 66,
+    "yli Sellpy-mediaanin": 67,
+    "ei sun koko": 59,
     "poissulkusana": 26,
-    "liian kallis arvoon nähden": 1,
-    "alle minimihinnan": 2,
-    "varattu": 2
+    "liian kallis arvoon nähden": 2,
+    "alle minimihinnan": 3,
+    "varattu": 1
    }
   },
   "Comme des Garçons": {
-   "n": 159,
+   "n": 158,
    "ok": 3,
    "drop": {
-    "poissulkusana": 26,
-    "yli Sellpy-mediaanin": 29,
     "ei sun koko": 71,
+    "poissulkusana": 26,
+    "yli Sellpy-mediaanin": 28,
     "liian kallis arvoon nähden": 2,
     "varattu": 28
    }
   },
+  "Séfr": {
+   "n": 197,
+   "ok": 12,
+   "drop": {
+    "ei sun koko": 105,
+    "yli Sellpy-mediaanin": 42,
+    "poissulkusana": 21,
+    "liian kallis arvoon nähden": 8,
+    "alle minimihinnan": 9
+   }
+  },
   "Ulvang": {
-   "n": 69,
+   "n": 71,
    "ok": 0,
    "drop": {
-    "ei sun koko": 35,
     "yli Sellpy-mediaanin": 21,
+    "ei sun koko": 37,
     "poissulkusana": 9,
     "liian kallis arvoon nähden": 1,
     "alle minimihinnan": 3
    }
   },
-  "Séfr": {
-   "n": 197,
-   "ok": 14,
-   "drop": {
-    "ei sun koko": 103,
-    "yli Sellpy-mediaanin": 40,
-    "liian kallis arvoon nähden": 8,
-    "poissulkusana": 20,
-    "alle minimihinnan": 11,
-    "varattu": 1
-   }
-  },
   "Hannes Roether": {
-   "n": 202,
-   "ok": 14,
+   "n": 203,
+   "ok": 15,
    "drop": {
     "ei sun koko": 130,
-    "yli Sellpy-mediaanin": 37,
+    "yli Sellpy-mediaanin": 39,
     "poissulkusana": 11,
-    "alle minimihinnan": 9,
+    "liian kallis arvoon nähden": 1,
+    "alle minimihinnan": 6,
     "varattu": 1
    }
   },
   "Emilio Pucci": {
-   "n": 156,
+   "n": 154,
    "ok": 7,
    "drop": {
     "ei sun koko": 96,
     "poissulkusana": 23,
-    "yli Sellpy-mediaanin": 24,
+    "yli Sellpy-mediaanin": 23,
     "liian kallis arvoon nähden": 1,
-    "varattu": 5
+    "varattu": 4
    }
   },
   "Barena Venezia": {
-   "n": 217,
-   "ok": 18,
+   "n": 223,
+   "ok": 19,
    "drop": {
-    "ei sun koko": 155,
+    "ei sun koko": 156,
+    "yli Sellpy-mediaanin": 23,
     "poissulkusana": 15,
-    "yli Sellpy-mediaanin": 21,
-    "alle minimihinnan": 7,
+    "alle minimihinnan": 9,
     "varattu": 1
-   }
-  },
-  "Loro Piana": {
-   "n": 184,
-   "ok": 12,
-   "drop": {
-    "ei sun koko": 91,
-    "yli Sellpy-mediaanin": 26,
-    "liian kallis arvoon nähden": 1,
-    "poissulkusana": 28,
-    "varattu": 26
    }
   },
   "Canali": {
-   "n": 196,
+   "n": 198,
    "ok": 2,
    "drop": {
-    "yli Sellpy-mediaanin": 43,
-    "liian kallis arvoon nähden": 30,
-    "ei sun koko": 84,
-    "poissulkusana": 23,
+    "liian kallis arvoon nähden": 35,
+    "yli Sellpy-mediaanin": 44,
+    "ei sun koko": 88,
+    "poissulkusana": 25,
     "alle minimihinnan": 1,
-    "varattu": 13
+    "varattu": 3
    }
   },
-  "Sunspel": {
-   "n": 230,
-   "ok": 0,
+  "Loro Piana": {
+   "n": 183,
+   "ok": 13,
    "drop": {
-    "ei sun koko": 124,
-    "poissulkusana": 20,
-    "yli Sellpy-mediaanin": 67,
-    "liian kallis arvoon nähden": 11,
-    "alle minimihinnan": 7,
-    "varattu": 1
-   }
-  },
-  "Dirk Bikkembergs": {
-   "n": 194,
-   "ok": 6,
-   "drop": {
-    "ei sun koko": 95,
-    "yli Sellpy-mediaanin": 39,
-    "alle minimihinnan": 39,
-    "poissulkusana": 14,
-    "liian kallis arvoon nähden": 1
+    "yli Sellpy-mediaanin": 27,
+    "ei sun koko": 89,
+    "liian kallis arvoon nähden": 1,
+    "poissulkusana": 32,
+    "varattu": 21
    }
   },
   "R.M. Williams": {
-   "n": 210,
-   "ok": 25,
+   "n": 208,
+   "ok": 24,
    "drop": {
-    "ei sun koko": 146,
+    "ei sun koko": 141,
+    "yli Sellpy-mediaanin": 15,
     "liian kallis arvoon nähden": 8,
     "poissulkusana": 12,
-    "yli Sellpy-mediaanin": 13,
     "alle minimihinnan": 5,
-    "varattu": 1
+    "varattu": 3
+   }
+  },
+  "Sunspel": {
+   "n": 237,
+   "ok": 0,
+   "drop": {
+    "yli Sellpy-mediaanin": 67,
+    "ei sun koko": 132,
+    "poissulkusana": 19,
+    "liian kallis arvoon nähden": 12,
+    "alle minimihinnan": 7
+   }
+  },
+  "Dirk Bikkembergs": {
+   "n": 199,
+   "ok": 6,
+   "drop": {
+    "ei sun koko": 99,
+    "yli Sellpy-mediaanin": 39,
+    "alle minimihinnan": 39,
+    "poissulkusana": 15,
+    "liian kallis arvoon nähden": 1
+   }
+  },
+  "Devold": {
+   "n": 142,
+   "ok": 0,
+   "drop": {
+    "ei sun koko": 80,
+    "yli Sellpy-mediaanin": 42,
+    "liian kallis arvoon nähden": 4,
+    "poissulkusana": 13,
+    "varattu": 3
    }
   },
   "Santoni": {
-   "n": 242,
-   "ok": 35,
+   "n": 247,
+   "ok": 36,
    "drop": {
-    "ei sun koko": 132,
+    "ei sun koko": 135,
     "yli Sellpy-mediaanin": 39,
-    "liian kallis arvoon nähden": 21,
+    "liian kallis arvoon nähden": 22,
     "poissulkusana": 10,
     "alle minimihinnan": 4,
     "varattu": 1
    }
   },
-  "Devold": {
-   "n": 138,
-   "ok": 0,
-   "drop": {
-    "ei sun koko": 79,
-    "yli Sellpy-mediaanin": 40,
-    "poissulkusana": 14,
-    "liian kallis arvoon nähden": 3,
-    "varattu": 2
-   }
-  },
   "Vivienne Westwood": {
-   "n": 216,
+   "n": 212,
    "ok": 4,
    "drop": {
-    "ei sun koko": 111,
     "yli Sellpy-mediaanin": 48,
-    "poissulkusana": 30,
+    "ei sun koko": 109,
+    "poissulkusana": 27,
     "liian kallis arvoon nähden": 9,
-    "varattu": 14
-   }
-  },
-  "Iceberg": {
-   "n": 217,
-   "ok": 7,
-   "drop": {
-    "yli Sellpy-mediaanin": 48,
-    "poissulkusana": 25,
-    "ei sun koko": 85,
-    "alle minimihinnan": 49,
-    "lasten koko": 1,
-    "varattu": 2
-   }
-  },
-  "Gianfranco Ferré": {
-   "n": 243,
-   "ok": 21,
-   "drop": {
-    "ei sun koko": 105,
-    "yli Sellpy-mediaanin": 70,
-    "poissulkusana": 25,
-    "alle minimihinnan": 22
+    "varattu": 15
    }
   },
   "Canada Goose": {
    "n": 154,
    "ok": 13,
    "drop": {
-    "ei sun koko": 100,
+    "ei sun koko": 95,
+    "poissulkusana": 33,
+    "yli Sellpy-mediaanin": 7,
+    "liian kallis arvoon nähden": 2,
+    "varattu": 4
+   }
+  },
+  "Gianfranco Ferré": {
+   "n": 245,
+   "ok": 21,
+   "drop": {
+    "ei sun koko": 108,
+    "yli Sellpy-mediaanin": 68,
+    "poissulkusana": 24,
+    "alle minimihinnan": 23,
+    "varattu": 1
+   }
+  },
+  "Iceberg": {
+   "n": 215,
+   "ok": 6,
+   "drop": {
+    "ei sun koko": 89,
+    "yli Sellpy-mediaanin": 47,
+    "poissulkusana": 23,
+    "alle minimihinnan": 48,
+    "lasten koko": 1,
+    "varattu": 1
+   }
+  },
+  "Paco Rabanne": {
+   "n": 176,
+   "ok": 8,
+   "drop": {
+    "poissulkusana": 100,
+    "yli Sellpy-mediaanin": 15,
+    "ei sun koko": 41,
     "liian kallis arvoon nähden": 3,
-    "poissulkusana": 28,
-    "yli Sellpy-mediaanin": 6,
+    "alle minimihinnan": 5,
     "varattu": 4
    }
   },
   "Alan Paine": {
-   "n": 266,
-   "ok": 2,
+   "n": 267,
+   "ok": 3,
    "drop": {
-    "poissulkusana": 34,
+    "liian kallis arvoon nähden": 40,
     "yli Sellpy-mediaanin": 64,
+    "poissulkusana": 33,
     "ei sun koko": 107,
-    "liian kallis arvoon nähden": 39,
-    "alle minimihinnan": 8,
-    "varattu": 12
-   }
-  },
-  "Paco Rabanne": {
-   "n": 177,
-   "ok": 8,
-   "drop": {
-    "poissulkusana": 103,
-    "yli Sellpy-mediaanin": 15,
-    "ei sun koko": 42,
-    "liian kallis arvoon nähden": 3,
-    "alle minimihinnan": 4,
-    "varattu": 2
+    "alle minimihinnan": 7,
+    "varattu": 13
    }
   },
   "Maison Margiela": {
-   "n": 200,
-   "ok": 7,
+   "n": 197,
+   "ok": 6,
    "drop": {
-    "poissulkusana": 37,
-    "ei sun koko": 102,
+    "poissulkusana": 38,
+    "ei sun koko": 99,
     "yli Sellpy-mediaanin": 15,
     "alle minimihinnan": 1,
     "varattu": 38
@@ -1978,1201 +1969,1201 @@
    "n": 242,
    "ok": 21,
    "drop": {
-    "yli Sellpy-mediaanin": 65,
+    "yli Sellpy-mediaanin": 66,
     "ei sun koko": 127,
-    "poissulkusana": 23,
-    "alle minimihinnan": 6
+    "poissulkusana": 21,
+    "alle minimihinnan": 6,
+    "varattu": 1
    }
   },
   "Y-3": {
    "n": 297,
-   "ok": 18,
+   "ok": 16,
    "drop": {
     "ei sun koko": 185,
-    "liian kallis arvoon nähden": 10,
-    "yli Sellpy-mediaanin": 51,
-    "poissulkusana": 24,
-    "alle minimihinnan": 5,
-    "varattu": 4
+    "yli Sellpy-mediaanin": 52,
+    "liian kallis arvoon nähden": 11,
+    "poissulkusana": 25,
+    "alle minimihinnan": 6,
+    "varattu": 2
    }
   },
   "Bottega Veneta": {
-   "n": 264,
-   "ok": 20,
+   "n": 258,
+   "ok": 23,
    "drop": {
+    "poissulkusana": 34,
+    "ei sun koko": 116,
     "yli Sellpy-mediaanin": 63,
-    "poissulkusana": 36,
-    "ei sun koko": 115,
-    "varattu": 30
+    "varattu": 22
    }
   },
   "Thierry Mugler": {
    "n": 216,
-   "ok": 6,
+   "ok": 5,
    "drop": {
-    "ei sun koko": 71,
-    "poissulkusana": 117,
-    "yli Sellpy-mediaanin": 16,
+    "poissulkusana": 119,
+    "ei sun koko": 70,
+    "yli Sellpy-mediaanin": 18,
     "alle minimihinnan": 1,
-    "varattu": 5
+    "varattu": 3
+   }
+  },
+  "Annette Görtz": {
+   "n": 348,
+   "ok": 15,
+   "drop": {
+    "ei sun koko": 268,
+    "poissulkusana": 7,
+    "yli Sellpy-mediaanin": 39,
+    "alle minimihinnan": 15,
+    "varattu": 4
    }
   },
   "Palm Angels": {
    "n": 263,
    "ok": 0,
    "drop": {
-    "poissulkusana": 25,
-    "ei sun koko": 143,
-    "yli Sellpy-mediaanin": 77,
-    "liian kallis arvoon nähden": 16,
-    "varattu": 2
-   }
-  },
-  "Annette Görtz": {
-   "n": 342,
-   "ok": 15,
-   "drop": {
-    "ei sun koko": 265,
-    "yli Sellpy-mediaanin": 38,
-    "alle minimihinnan": 15,
-    "poissulkusana": 6,
-    "varattu": 3
-   }
-  },
-  "Jean Paul Gaultier": {
-   "n": 234,
-   "ok": 19,
-   "drop": {
-    "poissulkusana": 64,
-    "ei sun koko": 117,
-    "yli Sellpy-mediaanin": 24,
-    "lasten koko": 1,
-    "alle minimihinnan": 2,
-    "varattu": 7
-   }
-  },
-  "Stutterheim": {
-   "n": 329,
-   "ok": 23,
-   "drop": {
-    "ei sun koko": 230,
-    "poissulkusana": 40,
-    "yli Sellpy-mediaanin": 11,
-    "liian kallis arvoon nähden": 13,
-    "alle minimihinnan": 11,
+    "yli Sellpy-mediaanin": 78,
+    "poissulkusana": 26,
+    "ei sun koko": 141,
+    "liian kallis arvoon nähden": 17,
     "varattu": 1
    }
   },
-  "Corneliani": {
-   "n": 349,
-   "ok": 4,
+  "Stutterheim": {
+   "n": 335,
+   "ok": 22,
    "drop": {
-    "ei sun koko": 147,
-    "yli Sellpy-mediaanin": 72,
-    "poissulkusana": 40,
-    "liian kallis arvoon nähden": 72,
-    "alle minimihinnan": 10,
+    "ei sun koko": 235,
+    "poissulkusana": 41,
+    "yli Sellpy-mediaanin": 12,
+    "liian kallis arvoon nähden": 13,
+    "alle minimihinnan": 12
+   }
+  },
+  "Jean Paul Gaultier": {
+   "n": 235,
+   "ok": 19,
+   "drop": {
+    "ei sun koko": 122,
+    "poissulkusana": 63,
+    "yli Sellpy-mediaanin": 25,
+    "lasten koko": 1,
+    "alle minimihinnan": 1,
     "varattu": 4
    }
   },
+  "Corneliani": {
+   "n": 354,
+   "ok": 6,
+   "drop": {
+    "ei sun koko": 146,
+    "liian kallis arvoon nähden": 74,
+    "yli Sellpy-mediaanin": 75,
+    "poissulkusana": 40,
+    "alle minimihinnan": 11,
+    "varattu": 2
+   }
+  },
   "Gran Sasso": {
-   "n": 348,
+   "n": 354,
    "ok": 0,
    "drop": {
-    "ei sun koko": 142,
-    "yli Sellpy-mediaanin": 74,
-    "liian kallis arvoon nähden": 49,
+    "ei sun koko": 143,
+    "yli Sellpy-mediaanin": 75,
+    "poissulkusana": 34,
+    "liian kallis arvoon nähden": 50,
     "alle minimihinnan": 13,
-    "poissulkusana": 30,
-    "varattu": 40
+    "varattu": 39
    }
   },
   "Lyle & Scott Vintage": {
-   "n": 344,
+   "n": 349,
    "ok": 0,
    "drop": {
-    "poissulkusana": 51,
-    "yli Sellpy-mediaanin": 52,
-    "ei sun koko": 39,
-    "alle minimihinnan": 199,
-    "varattu": 3
+    "poissulkusana": 52,
+    "alle minimihinnan": 200,
+    "yli Sellpy-mediaanin": 55,
+    "ei sun koko": 40,
+    "varattu": 2
    }
   },
   "Dries Van Noten": {
-   "n": 402,
-   "ok": 5,
+   "n": 400,
+   "ok": 6,
    "drop": {
-    "liian kallis arvoon nähden": 12,
+    "ei sun koko": 265,
+    "liian kallis arvoon nähden": 11,
     "poissulkusana": 56,
-    "ei sun koko": 268,
     "yli Sellpy-mediaanin": 18,
-    "varattu": 43
+    "varattu": 44
+   }
+  },
+  "Edwin": {
+   "n": 400,
+   "ok": 0,
+   "drop": {
+    "ei sun koko": 187,
+    "alle minimihinnan": 81,
+    "poissulkusana": 39,
+    "yli Sellpy-mediaanin": 72,
+    "liian kallis arvoon nähden": 16,
+    "varattu": 5
    }
   },
   "Ann-Sofie Back": {
-   "n": 339,
+   "n": 338,
    "ok": 0,
    "drop": {
-    "ei sun koko": 78,
-    "alle minimihinnan": 213,
-    "yli Sellpy-mediaanin": 24,
+    "yli Sellpy-mediaanin": 25,
+    "alle minimihinnan": 212,
+    "ei sun koko": 77,
     "poissulkusana": 23,
     "liian kallis arvoon nähden": 1
    }
   },
-  "Edwin": {
-   "n": 399,
-   "ok": 0,
+  "Moschino": {
+   "n": 303,
+   "ok": 21,
    "drop": {
-    "alle minimihinnan": 77,
-    "ei sun koko": 190,
-    "poissulkusana": 41,
-    "yli Sellpy-mediaanin": 73,
+    "yli Sellpy-mediaanin": 144,
+    "ei sun koko": 61,
+    "poissulkusana": 47,
     "liian kallis arvoon nähden": 16,
-    "varattu": 2
+    "alle minimihinnan": 7,
+    "varattu": 7
    }
   },
   "Hermès": {
-   "n": 270,
+   "n": 269,
    "ok": 6,
    "drop": {
-    "yli Sellpy-mediaanin": 113,
-    "ei sun koko": 54,
-    "poissulkusana": 34,
+    "yli Sellpy-mediaanin": 137,
+    "ei sun koko": 64,
+    "poissulkusana": 38,
     "liian kallis arvoon nähden": 2,
-    "varattu": 61
-   }
-  },
-  "Moschino": {
-   "n": 299,
-   "ok": 20,
-   "drop": {
-    "yli Sellpy-mediaanin": 141,
-    "poissulkusana": 47,
-    "liian kallis arvoon nähden": 19,
-    "ei sun koko": 60,
-    "alle minimihinnan": 7,
-    "varattu": 5
-   }
-  },
-  "Pringle of Scotland": {
-   "n": 394,
-   "ok": 4,
-   "drop": {
-    "poissulkusana": 251,
-    "ei sun koko": 59,
-    "yli Sellpy-mediaanin": 44,
-    "alle minimihinnan": 35,
-    "varattu": 1
+    "varattu": 22
    }
   },
   "Norse Projects": {
-   "n": 431,
-   "ok": 9,
+   "n": 429,
+   "ok": 10,
    "drop": {
+    "yli Sellpy-mediaanin": 96,
+    "ei sun koko": 179,
     "poissulkusana": 50,
-    "ei sun koko": 181,
-    "liian kallis arvoon nähden": 35,
-    "yli Sellpy-mediaanin": 94,
-    "alle minimihinnan": 60,
-    "varattu": 2
+    "liian kallis arvoon nähden": 34,
+    "alle minimihinnan": 57,
+    "varattu": 3
+   }
+  },
+  "Pringle of Scotland": {
+   "n": 393,
+   "ok": 3,
+   "drop": {
+    "poissulkusana": 248,
+    "ei sun koko": 60,
+    "yli Sellpy-mediaanin": 45,
+    "alle minimihinnan": 33,
+    "varattu": 4
    }
   },
   "C.P. Company": {
-   "n": 400,
-   "ok": 31,
-   "drop": {
-    "poissulkusana": 39,
-    "yli Sellpy-mediaanin": 129,
-    "ei sun koko": 185,
-    "liian kallis arvoon nähden": 11,
-    "alle minimihinnan": 4,
-    "varattu": 1
-   }
-  },
-  "Sportmax": {
-   "n": 455,
-   "ok": 5,
-   "drop": {
-    "ei sun koko": 339,
-    "yli Sellpy-mediaanin": 15,
-    "poissulkusana": 33,
-    "alle minimihinnan": 40,
-    "varattu": 23
-   }
-  },
-  "Fendi": {
-   "n": 407,
+   "n": 416,
    "ok": 35,
    "drop": {
-    "poissulkusana": 62,
-    "ei sun koko": 144,
-    "yli Sellpy-mediaanin": 106,
-    "liian kallis arvoon nähden": 16,
-    "alle minimihinnan": 3,
-    "varattu": 41
-   }
-  },
-  "Supreme": {
-   "n": 439,
-   "ok": 39,
-   "drop": {
-    "yli Sellpy-mediaanin": 151,
-    "ei sun koko": 145,
-    "poissulkusana": 66,
-    "liian kallis arvoon nähden": 27,
-    "alle minimihinnan": 9,
+    "yli Sellpy-mediaanin": 136,
+    "ei sun koko": 189,
+    "liian kallis arvoon nähden": 10,
+    "poissulkusana": 40,
+    "alle minimihinnan": 4,
     "varattu": 2
    }
   },
-  "Alexander McQueen": {
+  "Sportmax": {
    "n": 463,
-   "ok": 18,
-   "drop": {
-    "ei sun koko": 320,
-    "yli Sellpy-mediaanin": 36,
-    "poissulkusana": 59,
-    "liian kallis arvoon nähden": 9,
-    "alle minimihinnan": 1,
-    "varattu": 20
-   }
-  },
-  "Brunello Cucinelli": {
-   "n": 494,
-   "ok": 32,
-   "drop": {
-    "ei sun koko": 296,
-    "yli Sellpy-mediaanin": 56,
-    "poissulkusana": 50,
-    "liian kallis arvoon nähden": 1,
-    "varattu": 59
-   }
-  },
-  "Hestra": {
-   "n": 228,
-   "ok": 1,
-   "drop": {
-    "yli Sellpy-mediaanin": 195,
-    "poissulkusana": 18,
-    "lasten koko": 1,
-    "ei sun koko": 3,
-    "liian kallis arvoon nähden": 5,
-    "alle minimihinnan": 4,
-    "varattu": 1
-   }
-  },
-  "Helmut Lang": {
-   "n": 480,
-   "ok": 10,
-   "drop": {
-    "ei sun koko": 359,
-    "poissulkusana": 60,
-    "yli Sellpy-mediaanin": 35,
-    "alle minimihinnan": 7,
-    "varattu": 9
-   }
-  },
-  "Off-White": {
-   "n": 480,
    "ok": 6,
    "drop": {
-    "ei sun koko": 257,
-    "yli Sellpy-mediaanin": 107,
-    "poissulkusana": 75,
-    "liian kallis arvoon nähden": 30,
-    "varattu": 5
+    "poissulkusana": 37,
+    "alle minimihinnan": 46,
+    "ei sun koko": 351,
+    "yli Sellpy-mediaanin": 16,
+    "varattu": 7
    }
   },
-  "Mulberry": {
-   "n": 404,
-   "ok": 20,
+  "Fendi": {
+   "n": 401,
+   "ok": 35,
    "drop": {
-    "yli Sellpy-mediaanin": 153,
-    "ei sun koko": 106,
+    "ei sun koko": 149,
     "poissulkusana": 64,
-    "liian kallis arvoon nähden": 28,
+    "yli Sellpy-mediaanin": 104,
+    "liian kallis arvoon nähden": 16,
     "alle minimihinnan": 3,
     "varattu": 30
    }
   },
-  "Norrøna": {
-   "n": 483,
-   "ok": 26,
+  "Supreme": {
+   "n": 447,
+   "ok": 39,
    "drop": {
-    "ei sun koko": 326,
+    "liian kallis arvoon nähden": 33,
+    "poissulkusana": 70,
+    "yli Sellpy-mediaanin": 152,
+    "ei sun koko": 144,
+    "alle minimihinnan": 8,
+    "varattu": 1
+   }
+  },
+  "Alexander McQueen": {
+   "n": 468,
+   "ok": 19,
+   "drop": {
+    "ei sun koko": 327,
+    "poissulkusana": 61,
+    "yli Sellpy-mediaanin": 34,
+    "liian kallis arvoon nähden": 10,
+    "alle minimihinnan": 1,
+    "varattu": 16
+   }
+  },
+  "Brunello Cucinelli": {
+   "n": 498,
+   "ok": 33,
+   "drop": {
+    "poissulkusana": 52,
+    "ei sun koko": 297,
     "yli Sellpy-mediaanin": 57,
+    "liian kallis arvoon nähden": 1,
+    "varattu": 58
+   }
+  },
+  "Hestra": {
+   "n": 224,
+   "ok": 1,
+   "drop": {
+    "yli Sellpy-mediaanin": 189,
+    "poissulkusana": 18,
+    "lasten koko": 1,
+    "ei sun koko": 3,
+    "liian kallis arvoon nähden": 5,
+    "alle minimihinnan": 3,
+    "varattu": 4
+   }
+  },
+  "Helmut Lang": {
+   "n": 487,
+   "ok": 10,
+   "drop": {
+    "ei sun koko": 361,
+    "yli Sellpy-mediaanin": 37,
+    "poissulkusana": 61,
+    "alle minimihinnan": 8,
+    "varattu": 10
+   }
+  },
+  "Off-White": {
+   "n": 473,
+   "ok": 5,
+   "drop": {
+    "ei sun koko": 259,
+    "yli Sellpy-mediaanin": 106,
+    "poissulkusana": 75,
+    "liian kallis arvoon nähden": 28
+   }
+  },
+  "Mulberry": {
+   "n": 402,
+   "ok": 18,
+   "drop": {
+    "poissulkusana": 70,
+    "ei sun koko": 111,
+    "yli Sellpy-mediaanin": 167,
+    "liian kallis arvoon nähden": 29,
+    "alle minimihinnan": 3,
+    "varattu": 4
+   }
+  },
+  "Norrøna": {
+   "n": 488,
+   "ok": 27,
+   "drop": {
+    "ei sun koko": 324,
+    "yli Sellpy-mediaanin": 59,
     "poissulkusana": 51,
-    "liian kallis arvoon nähden": 7,
-    "alle minimihinnan": 16
+    "liian kallis arvoon nähden": 8,
+    "alle minimihinnan": 15,
+    "varattu": 4
    }
   },
   "Tom Ford": {
    "n": 357,
-   "ok": 26,
+   "ok": 27,
    "drop": {
-    "liian kallis arvoon nähden": 22,
-    "poissulkusana": 84,
-    "ei sun koko": 39,
-    "yli Sellpy-mediaanin": 160,
-    "varattu": 26
+    "yli Sellpy-mediaanin": 157,
+    "poissulkusana": 85,
+    "ei sun koko": 40,
+    "liian kallis arvoon nähden": 21,
+    "varattu": 27
    }
   },
   "Balmain": {
-   "n": 473,
+   "n": 470,
    "ok": 22,
    "drop": {
-    "poissulkusana": 195,
-    "ei sun koko": 162,
-    "yli Sellpy-mediaanin": 42,
+    "yli Sellpy-mediaanin": 44,
+    "ei sun koko": 165,
+    "poissulkusana": 193,
     "liian kallis arvoon nähden": 12,
     "alle minimihinnan": 1,
-    "varattu": 39
+    "varattu": 33
    }
   },
   "Ermenegildo Zegna": {
-   "n": 567,
-   "ok": 79,
+   "n": 558,
+   "ok": 71,
    "drop": {
-    "ei sun koko": 154,
-    "poissulkusana": 84,
-    "yli Sellpy-mediaanin": 206,
-    "liian kallis arvoon nähden": 35,
-    "alle minimihinnan": 7,
+    "poissulkusana": 85,
+    "yli Sellpy-mediaanin": 204,
+    "ei sun koko": 152,
+    "liian kallis arvoon nähden": 36,
+    "alle minimihinnan": 8,
     "varattu": 2
    }
   },
   "Lanvin": {
-   "n": 520,
-   "ok": 37,
+   "n": 521,
+   "ok": 39,
    "drop": {
-    "ei sun koko": 279,
-    "yli Sellpy-mediaanin": 74,
-    "poissulkusana": 102,
+    "yli Sellpy-mediaanin": 75,
+    "poissulkusana": 105,
     "liian kallis arvoon nähden": 14,
+    "ei sun koko": 281,
     "alle minimihinnan": 5,
-    "varattu": 9
+    "varattu": 2
    }
   },
   "Roberto Cavalli": {
-   "n": 524,
-   "ok": 38,
+   "n": 528,
+   "ok": 40,
    "drop": {
-    "ei sun koko": 318,
-    "yli Sellpy-mediaanin": 79,
-    "poissulkusana": 57,
+    "poissulkusana": 59,
+    "ei sun koko": 320,
+    "yli Sellpy-mediaanin": 78,
     "alle minimihinnan": 14,
-    "liian kallis arvoon nähden": 3,
-    "varattu": 15
+    "liian kallis arvoon nähden": 4,
+    "varattu": 13
    }
   },
   "Aspesi": {
-   "n": 612,
-   "ok": 48,
+   "n": 629,
+   "ok": 51,
    "drop": {
-    "ei sun koko": 411,
-    "poissulkusana": 59,
-    "yli Sellpy-mediaanin": 48,
-    "alle minimihinnan": 40,
-    "liian kallis arvoon nähden": 2,
+    "poissulkusana": 62,
+    "ei sun koko": 422,
+    "yli Sellpy-mediaanin": 50,
+    "alle minimihinnan": 39,
+    "liian kallis arvoon nähden": 1,
     "varattu": 4
    }
   },
   "Saint Laurent": {
-   "n": 545,
+   "n": 543,
    "ok": 27,
    "drop": {
-    "ei sun koko": 245,
-    "poissulkusana": 75,
-    "yli Sellpy-mediaanin": 83,
-    "liian kallis arvoon nähden": 10,
-    "varattu": 105
+    "ei sun koko": 250,
+    "yli Sellpy-mediaanin": 93,
+    "poissulkusana": 79,
+    "liian kallis arvoon nähden": 12,
+    "varattu": 82
    }
   },
   "Celine": {
-   "n": 586,
-   "ok": 70,
+   "n": 584,
+   "ok": 74,
    "drop": {
-    "ei sun koko": 197,
-    "yli Sellpy-mediaanin": 156,
+    "poissulkusana": 118,
+    "yli Sellpy-mediaanin": 165,
+    "ei sun koko": 203,
     "liian kallis arvoon nähden": 13,
-    "poissulkusana": 116,
-    "varattu": 34
+    "varattu": 11
    }
   },
   "Arc'teryx": {
-   "n": 642,
-   "ok": 75,
+   "n": 647,
+   "ok": 80,
    "drop": {
-    "poissulkusana": 52,
-    "ei sun koko": 400,
-    "yli Sellpy-mediaanin": 105,
-    "liian kallis arvoon nähden": 3,
+    "yli Sellpy-mediaanin": 106,
+    "ei sun koko": 394,
+    "poissulkusana": 53,
+    "liian kallis arvoon nähden": 4,
     "alle minimihinnan": 1,
-    "varattu": 6
+    "varattu": 9
    }
   },
   "Comme des Garçons Play": {
-   "n": 630,
+   "n": 628,
    "ok": 0,
    "drop": {
-    "ei sun koko": 388,
-    "yli Sellpy-mediaanin": 110,
-    "poissulkusana": 103,
-    "liian kallis arvoon nähden": 20,
-    "alle minimihinnan": 4,
-    "varattu": 5
+    "yli Sellpy-mediaanin": 108,
+    "ei sun koko": 391,
+    "poissulkusana": 102,
+    "liian kallis arvoon nähden": 21,
+    "alle minimihinnan": 3,
+    "varattu": 3
    }
   },
   "Givenchy": {
-   "n": 443,
-   "ok": 41,
+   "n": 441,
+   "ok": 38,
    "drop": {
-    "ei sun koko": 209,
-    "yli Sellpy-mediaanin": 106,
-    "poissulkusana": 53,
+    "yli Sellpy-mediaanin": 114,
+    "ei sun koko": 212,
+    "poissulkusana": 52,
     "liian kallis arvoon nähden": 1,
-    "varattu": 33
+    "varattu": 24
    }
   },
   "Oakley": {
-   "n": 632,
+   "n": 638,
    "ok": 45,
    "drop": {
-    "yli Sellpy-mediaanin": 157,
-    "ei sun koko": 179,
-    "alle minimihinnan": 141,
-    "poissulkusana": 99,
+    "alle minimihinnan": 142,
+    "yli Sellpy-mediaanin": 165,
+    "ei sun koko": 177,
+    "poissulkusana": 101,
     "liian kallis arvoon nähden": 4,
-    "varattu": 7
+    "varattu": 4
    }
   },
   "Versace": {
-   "n": 534,
-   "ok": 36,
+   "n": 537,
+   "ok": 42,
    "drop": {
     "ei sun koko": 232,
-    "liian kallis arvoon nähden": 19,
-    "poissulkusana": 78,
-    "yli Sellpy-mediaanin": 146,
+    "yli Sellpy-mediaanin": 149,
+    "liian kallis arvoon nähden": 18,
+    "poissulkusana": 77,
     "alle minimihinnan": 2,
-    "varattu": 21
+    "varattu": 17
    }
   },
   "Parajumpers": {
-   "n": 589,
-   "ok": 29,
+   "n": 581,
+   "ok": 31,
    "drop": {
-    "yli Sellpy-mediaanin": 14,
     "ei sun koko": 342,
-    "liian kallis arvoon nähden": 95,
     "poissulkusana": 93,
+    "liian kallis arvoon nähden": 94,
+    "yli Sellpy-mediaanin": 13,
     "alle minimihinnan": 4,
-    "varattu": 12
+    "varattu": 4
    }
   },
   "Louis Vuitton": {
-   "n": 532,
-   "ok": 30,
+   "n": 521,
+   "ok": 31,
    "drop": {
-    "ei sun koko": 143,
-    "yli Sellpy-mediaanin": 165,
-    "poissulkusana": 63,
+    "yli Sellpy-mediaanin": 203,
+    "poissulkusana": 65,
+    "ei sun koko": 161,
     "liian kallis arvoon nähden": 4,
-    "varattu": 127
+    "varattu": 57
    }
   },
   "Miu Miu": {
-   "n": 695,
-   "ok": 12,
+   "n": 697,
+   "ok": 13,
    "drop": {
     "ei sun koko": 458,
-    "poissulkusana": 102,
-    "yli Sellpy-mediaanin": 73,
-    "liian kallis arvoon nähden": 32,
-    "varattu": 18
+    "poissulkusana": 103,
+    "yli Sellpy-mediaanin": 75,
+    "liian kallis arvoon nähden": 33,
+    "varattu": 15
    }
   },
   "Balenciaga": {
-   "n": 658,
-   "ok": 31,
+   "n": 666,
+   "ok": 34,
    "drop": {
     "alle minimihinnan": 1,
-    "poissulkusana": 87,
-    "ei sun koko": 403,
-    "varattu": 39,
-    "liian kallis arvoon nähden": 11,
-    "yli Sellpy-mediaanin": 86
+    "poissulkusana": 89,
+    "ei sun koko": 412,
+    "varattu": 33,
+    "liian kallis arvoon nähden": 12,
+    "yli Sellpy-mediaanin": 85
    }
   },
   "Han Kjøbenhavn": {
-   "n": 874,
-   "ok": 25,
+   "n": 882,
+   "ok": 26,
    "drop": {
-    "alle minimihinnan": 284,
-    "poissulkusana": 103,
-    "varattu": 5,
-    "ei sun koko": 308,
-    "yli Sellpy-mediaanin": 136,
-    "liian kallis arvoon nähden": 13
+    "alle minimihinnan": 288,
+    "poissulkusana": 106,
+    "varattu": 1,
+    "ei sun koko": 309,
+    "yli Sellpy-mediaanin": 140,
+    "liian kallis arvoon nähden": 12
    }
   },
   "Marni": {
-   "n": 783,
-   "ok": 10,
+   "n": 785,
+   "ok": 11,
    "drop": {
-    "alle minimihinnan": 9,
-    "poissulkusana": 229,
-    "ei sun koko": 477,
-    "varattu": 16,
-    "yli Sellpy-mediaanin": 38,
-    "liian kallis arvoon nähden": 4
+    "alle minimihinnan": 10,
+    "poissulkusana": 233,
+    "ei sun koko": 474,
+    "yli Sellpy-mediaanin": 46,
+    "liian kallis arvoon nähden": 5,
+    "varattu": 6
    }
   },
   "Chanel": {
    "n": 441,
    "ok": 35,
    "drop": {
-    "varattu": 54,
-    "poissulkusana": 108,
-    "ei sun koko": 91,
-    "yli Sellpy-mediaanin": 153
+    "poissulkusana": 111,
+    "ei sun koko": 110,
+    "varattu": 18,
+    "yli Sellpy-mediaanin": 167
    }
   },
   "Valentino": {
-   "n": 806,
-   "ok": 74,
+   "n": 802,
+   "ok": 77,
    "drop": {
-    "alle minimihinnan": 3,
-    "poissulkusana": 102,
-    "varattu": 39,
+    "alle minimihinnan": 2,
+    "poissulkusana": 104,
     "ei sun koko": 433,
-    "liian kallis arvoon nähden": 34,
-    "yli Sellpy-mediaanin": 121
+    "varattu": 20,
+    "liian kallis arvoon nähden": 41,
+    "yli Sellpy-mediaanin": 125
    }
   },
   "Bally": {
-   "n": 896,
-   "ok": 79,
+   "n": 895,
+   "ok": 76,
    "drop": {
-    "poissulkusana": 56,
-    "alle minimihinnan": 24,
-    "ei sun koko": 566,
-    "varattu": 15,
-    "yli Sellpy-mediaanin": 132,
-    "liian kallis arvoon nähden": 24
+    "poissulkusana": 54,
+    "alle minimihinnan": 26,
+    "ei sun koko": 562,
+    "varattu": 14,
+    "yli Sellpy-mediaanin": 137,
+    "liian kallis arvoon nähden": 26
    }
   },
   "Asket": {
-   "n": 1011,
+   "n": 1292,
    "ok": 0,
    "drop": {
     "alle minimihinnan": 54,
-    "poissulkusana": 110,
-    "ei sun koko": 697,
-    "liian kallis arvoon nähden": 52,
-    "yli Sellpy-mediaanin": 97,
-    "varattu": 1
+    "poissulkusana": 130,
+    "ei sun koko": 937,
+    "liian kallis arvoon nähden": 53,
+    "yli Sellpy-mediaanin": 118
    }
   },
   "A.P.C.": {
-   "n": 1009,
-   "ok": 30,
+   "n": 998,
+   "ok": 28,
    "drop": {
-    "alle minimihinnan": 119,
-    "poissulkusana": 75,
-    "ei sun koko": 622,
-    "yli Sellpy-mediaanin": 117,
-    "varattu": 5,
-    "liian kallis arvoon nähden": 41
+    "alle minimihinnan": 113,
+    "poissulkusana": 73,
+    "varattu": 8,
+    "ei sun koko": 623,
+    "liian kallis arvoon nähden": 40,
+    "yli Sellpy-mediaanin": 113
    }
   },
   "Etro": {
-   "n": 1033,
-   "ok": 94,
+   "n": 1035,
+   "ok": 97,
    "drop": {
-    "poissulkusana": 75,
-    "alle minimihinnan": 32,
-    "varattu": 17,
-    "ei sun koko": 505,
-    "liian kallis arvoon nähden": 71,
-    "yli Sellpy-mediaanin": 239
+    "alle minimihinnan": 36,
+    "poissulkusana": 73,
+    "varattu": 25,
+    "ei sun koko": 496,
+    "liian kallis arvoon nähden": 68,
+    "yli Sellpy-mediaanin": 240
    }
   },
   "Jacob Cohen": {
-   "n": 1074,
+   "n": 1093,
    "ok": 11,
    "drop": {
-    "alle minimihinnan": 28,
-    "varattu": 16,
-    "ei sun koko": 659,
-    "liian kallis arvoon nähden": 188,
-    "poissulkusana": 88,
-    "yli Sellpy-mediaanin": 84
+    "alle minimihinnan": 29,
+    "varattu": 15,
+    "ei sun koko": 679,
+    "liian kallis arvoon nähden": 190,
+    "poissulkusana": 87,
+    "yli Sellpy-mediaanin": 82
    }
   },
   "Dior": {
-   "n": 682,
-   "ok": 78,
+   "n": 675,
+   "ok": 72,
    "drop": {
     "alle minimihinnan": 2,
-    "poissulkusana": 135,
-    "varattu": 53,
+    "poissulkusana": 139,
     "ei sun koko": 207,
-    "liian kallis arvoon nähden": 20,
-    "yli Sellpy-mediaanin": 187
+    "varattu": 38,
+    "liian kallis arvoon nähden": 21,
+    "yli Sellpy-mediaanin": 196
    }
   },
   "Our Legacy": {
-   "n": 1028,
-   "ok": 59,
+   "n": 1017,
+   "ok": 58,
    "drop": {
-    "poissulkusana": 121,
-    "alle minimihinnan": 10,
-    "ei sun koko": 622,
-    "varattu": 129,
-    "yli Sellpy-mediaanin": 80,
-    "liian kallis arvoon nähden": 7
-   }
-  },
-  "Giorgio Armani": {
-   "n": 917,
-   "ok": 130,
-   "drop": {
-    "alle minimihinnan": 56,
-    "poissulkusana": 132,
-    "ei sun koko": 391,
-    "yli Sellpy-mediaanin": 202,
-    "liian kallis arvoon nähden": 2,
-    "varattu": 4
-   }
-  },
-  "Jil Sander": {
-   "n": 1074,
-   "ok": 45,
-   "drop": {
-    "alle minimihinnan": 5,
-    "poissulkusana": 189,
-    "ei sun koko": 698,
-    "varattu": 30,
-    "yli Sellpy-mediaanin": 102,
+    "poissulkusana": 119,
+    "alle minimihinnan": 12,
+    "ei sun koko": 610,
+    "varattu": 135,
+    "yli Sellpy-mediaanin": 78,
     "liian kallis arvoon nähden": 5
    }
   },
+  "Giorgio Armani": {
+   "n": 924,
+   "ok": 130,
+   "drop": {
+    "alle minimihinnan": 55,
+    "poissulkusana": 137,
+    "ei sun koko": 399,
+    "yli Sellpy-mediaanin": 196,
+    "varattu": 5,
+    "liian kallis arvoon nähden": 2
+   }
+  },
+  "Jil Sander": {
+   "n": 1070,
+   "ok": 42,
+   "drop": {
+    "alle minimihinnan": 5,
+    "poissulkusana": 186,
+    "ei sun koko": 699,
+    "varattu": 31,
+    "yli Sellpy-mediaanin": 101,
+    "liian kallis arvoon nähden": 6
+   }
+  },
   "Mammut": {
-   "n": 1185,
-   "ok": 10,
+   "n": 1181,
+   "ok": 11,
    "drop": {
     "alle minimihinnan": 83,
     "poissulkusana": 121,
-    "ei sun koko": 673,
-    "liian kallis arvoon nähden": 189,
-    "yli Sellpy-mediaanin": 106,
-    "varattu": 3
+    "varattu": 6,
+    "ei sun koko": 666,
+    "liian kallis arvoon nähden": 188,
+    "yli Sellpy-mediaanin": 106
    }
   },
   "Chloé": {
-   "n": 789,
-   "ok": 6,
+   "n": 780,
+   "ok": 5,
    "drop": {
-    "alle minimihinnan": 2,
-    "poissulkusana": 101,
-    "ei sun koko": 525,
-    "varattu": 23,
+    "alle minimihinnan": 3,
+    "poissulkusana": 103,
+    "ei sun koko": 530,
+    "varattu": 10,
     "liian kallis arvoon nähden": 22,
-    "yli Sellpy-mediaanin": 110
+    "yli Sellpy-mediaanin": 107
    }
   },
   "Stüssy": {
-   "n": 1493,
-   "ok": 20,
+   "n": 1498,
+   "ok": 21,
    "drop": {
-    "alle minimihinnan": 36,
-    "poissulkusana": 173,
+    "poissulkusana": 175,
+    "alle minimihinnan": 40,
     "ei sun koko": 787,
-    "liian kallis arvoon nähden": 102,
-    "varattu": 6,
-    "yli Sellpy-mediaanin": 369
+    "liian kallis arvoon nähden": 104,
+    "yli Sellpy-mediaanin": 366,
+    "varattu": 5
    }
   },
   "Lundhags": {
-   "n": 1321,
+   "n": 1333,
    "ok": 7,
    "drop": {
     "alle minimihinnan": 29,
-    "poissulkusana": 136,
-    "ei sun koko": 884,
-    "liian kallis arvoon nähden": 142,
-    "yli Sellpy-mediaanin": 123
+    "poissulkusana": 134,
+    "ei sun koko": 895,
+    "liian kallis arvoon nähden": 143,
+    "varattu": 1,
+    "yli Sellpy-mediaanin": 124
    }
   },
   "Stone Island": {
-   "n": 1473,
-   "ok": 91,
+   "n": 1465,
+   "ok": 94,
    "drop": {
-    "ei sun koko": 505,
+    "ei sun koko": 492,
     "poissulkusana": 255,
-    "varattu": 140,
-    "liian kallis arvoon nähden": 119,
-    "yli Sellpy-mediaanin": 363
+    "varattu": 143,
+    "liian kallis arvoon nähden": 120,
+    "yli Sellpy-mediaanin": 361
    }
   },
   "Isabel Marant": {
-   "n": 1452,
+   "n": 1440,
    "ok": 13,
    "drop": {
-    "alle minimihinnan": 12,
-    "poissulkusana": 348,
-    "ei sun koko": 974,
-    "varattu": 24,
-    "liian kallis arvoon nähden": 27,
-    "yli Sellpy-mediaanin": 54
+    "alle minimihinnan": 10,
+    "poissulkusana": 343,
+    "ei sun koko": 971,
+    "varattu": 25,
+    "liian kallis arvoon nähden": 26,
+    "yli Sellpy-mediaanin": 52
    }
   },
   "Moncler": {
-   "n": 954,
-   "ok": 114,
+   "n": 943,
+   "ok": 117,
    "drop": {
     "ei sun koko": 445,
-    "poissulkusana": 130,
-    "varattu": 102,
+    "poissulkusana": 131,
+    "varattu": 82,
     "liian kallis arvoon nähden": 17,
-    "yli Sellpy-mediaanin": 146
+    "yli Sellpy-mediaanin": 151
    }
   },
   "Tod's": {
-   "n": 1583,
-   "ok": 79,
+   "n": 1592,
+   "ok": 81,
    "drop": {
-    "alle minimihinnan": 19,
-    "poissulkusana": 79,
-    "ei sun koko": 1244,
-    "varattu": 41,
-    "liian kallis arvoon nähden": 38,
-    "yli Sellpy-mediaanin": 83
+    "alle minimihinnan": 22,
+    "poissulkusana": 80,
+    "ei sun koko": 1262,
+    "varattu": 18,
+    "liian kallis arvoon nähden": 41,
+    "yli Sellpy-mediaanin": 88
    }
   },
   "Missoni": {
-   "n": 1528,
-   "ok": 45,
+   "n": 1534,
+   "ok": 44,
    "drop": {
-    "alle minimihinnan": 8,
-    "poissulkusana": 123,
-    "ei sun koko": 993,
-    "liian kallis arvoon nähden": 154,
-    "varattu": 15,
-    "yli Sellpy-mediaanin": 190
+    "alle minimihinnan": 10,
+    "poissulkusana": 126,
+    "ei sun koko": 988,
+    "liian kallis arvoon nähden": 159,
+    "varattu": 16,
+    "yli Sellpy-mediaanin": 191
    }
   },
   "Paul Smith": {
-   "n": 1620,
-   "ok": 79,
+   "n": 1631,
+   "ok": 84,
    "drop": {
-    "alle minimihinnan": 303,
-    "poissulkusana": 132,
-    "varattu": 10,
-    "ei sun koko": 664,
-    "liian kallis arvoon nähden": 96,
-    "yli Sellpy-mediaanin": 336
+    "alle minimihinnan": 304,
+    "poissulkusana": 135,
+    "varattu": 12,
+    "ei sun koko": 666,
+    "liian kallis arvoon nähden": 91,
+    "yli Sellpy-mediaanin": 339
    }
   },
   "Eytys": {
-   "n": 1983,
-   "ok": 86,
+   "n": 1994,
+   "ok": 88,
    "drop": {
-    "poissulkusana": 188,
-    "alle minimihinnan": 344,
-    "ei sun koko": 1220,
-    "varattu": 13,
-    "liian kallis arvoon nähden": 43,
+    "alle minimihinnan": 348,
+    "poissulkusana": 187,
+    "ei sun koko": 1233,
+    "liian kallis arvoon nähden": 42,
+    "varattu": 7,
     "yli Sellpy-mediaanin": 89
    }
   },
   "Houdini": {
-   "n": 1821,
+   "n": 1837,
    "ok": 4,
    "drop": {
-    "alle minimihinnan": 78,
-    "poissulkusana": 209,
-    "ei sun koko": 1177,
-    "liian kallis arvoon nähden": 158,
-    "yli Sellpy-mediaanin": 192,
-    "varattu": 3
+    "alle minimihinnan": 79,
+    "poissulkusana": 211,
+    "liian kallis arvoon nähden": 162,
+    "ei sun koko": 1183,
+    "varattu": 4,
+    "yli Sellpy-mediaanin": 194
    }
   },
   "Wood Wood": {
-   "n": 2174,
+   "n": 2180,
    "ok": 33,
    "drop": {
-    "poissulkusana": 232,
-    "alle minimihinnan": 842,
+    "alle minimihinnan": 843,
+    "poissulkusana": 230,
     "varattu": 10,
-    "ei sun koko": 773,
-    "yli Sellpy-mediaanin": 240,
-    "liian kallis arvoon nähden": 44
+    "ei sun koko": 780,
+    "yli Sellpy-mediaanin": 243,
+    "liian kallis arvoon nähden": 41
    }
   },
   "Carhartt": {
-   "n": 2175,
-   "ok": 40,
+   "n": 2210,
+   "ok": 37,
    "drop": {
-    "alle minimihinnan": 112,
-    "poissulkusana": 328,
-    "liian kallis arvoon nähden": 234,
-    "ei sun koko": 1071,
-    "varattu": 5,
-    "yli Sellpy-mediaanin": 382,
-    "lasten koko": 3
+    "alle minimihinnan": 118,
+    "poissulkusana": 331,
+    "liian kallis arvoon nähden": 245,
+    "ei sun koko": 1093,
+    "varattu": 3,
+    "lasten koko": 4,
+    "yli Sellpy-mediaanin": 379
    }
   },
   "Fred Perry": {
-   "n": 2398,
-   "ok": 38,
+   "n": 2405,
+   "ok": 37,
    "drop": {
-    "alle minimihinnan": 129,
-    "poissulkusana": 167,
-    "ei sun koko": 1311,
-    "liian kallis arvoon nähden": 194,
-    "varattu": 7,
-    "yli Sellpy-mediaanin": 552
+    "alle minimihinnan": 130,
+    "poissulkusana": 175,
+    "ei sun koko": 1316,
+    "liian kallis arvoon nähden": 190,
+    "varattu": 11,
+    "yli Sellpy-mediaanin": 546
    }
   },
   "Stine Goya": {
-   "n": 2575,
+   "n": 2562,
    "ok": 2,
    "drop": {
-    "poissulkusana": 143,
-    "alle minimihinnan": 88,
-    "ei sun koko": 2123,
-    "varattu": 19,
-    "liian kallis arvoon nähden": 96,
-    "yli Sellpy-mediaanin": 104
+    "alle minimihinnan": 89,
+    "poissulkusana": 140,
+    "ei sun koko": 2118,
+    "liian kallis arvoon nähden": 100,
+    "varattu": 10,
+    "yli Sellpy-mediaanin": 103
    }
   },
   "Max Mara": {
-   "n": 2550,
+   "n": 2542,
    "ok": 141,
    "drop": {
-    "alle minimihinnan": 49,
-    "poissulkusana": 191,
-    "ei sun koko": 1927,
-    "varattu": 15,
-    "liian kallis arvoon nähden": 34,
-    "yli Sellpy-mediaanin": 193
+    "alle minimihinnan": 48,
+    "poissulkusana": 188,
+    "ei sun koko": 1921,
+    "varattu": 17,
+    "liian kallis arvoon nähden": 32,
+    "yli Sellpy-mediaanin": 195
    }
   },
   "Kenzo": {
-   "n": 2499,
-   "ok": 48,
+   "n": 2488,
+   "ok": 49,
    "drop": {
-    "poissulkusana": 586,
-    "alle minimihinnan": 181,
-    "varattu": 22,
-    "ei sun koko": 1236,
-    "liian kallis arvoon nähden": 118,
-    "yli Sellpy-mediaanin": 308
+    "poissulkusana": 593,
+    "alle minimihinnan": 184,
+    "varattu": 9,
+    "ei sun koko": 1232,
+    "liian kallis arvoon nähden": 117,
+    "yli Sellpy-mediaanin": 304
    }
   },
   "Totême": {
-   "n": 2676,
-   "ok": 24,
+   "n": 2707,
+   "ok": 26,
    "drop": {
     "alle minimihinnan": 9,
     "poissulkusana": 224,
     "varattu": 30,
-    "ei sun koko": 2252,
-    "liian kallis arvoon nähden": 33,
-    "yli Sellpy-mediaanin": 104
+    "ei sun koko": 2278,
+    "liian kallis arvoon nähden": 34,
+    "yli Sellpy-mediaanin": 106
    }
   },
   "Gucci": {
-   "n": 2156,
-   "ok": 92,
+   "n": 2164,
+   "ok": 96,
    "drop": {
-    "poissulkusana": 366,
     "alle minimihinnan": 1,
-    "ei sun koko": 744,
-    "varattu": 259,
-    "liian kallis arvoon nähden": 157,
-    "yli Sellpy-mediaanin": 537
+    "poissulkusana": 371,
+    "ei sun koko": 771,
+    "varattu": 170,
+    "liian kallis arvoon nähden": 163,
+    "yli Sellpy-mediaanin": 592
    }
   },
   "Dsquared2": {
-   "n": 2302,
-   "ok": 7,
+   "n": 2298,
+   "ok": 8,
    "drop": {
-    "alle minimihinnan": 34,
-    "poissulkusana": 278,
-    "varattu": 28,
-    "ei sun koko": 1311,
-    "liian kallis arvoon nähden": 297,
-    "yli Sellpy-mediaanin": 347
+    "alle minimihinnan": 39,
+    "poissulkusana": 270,
+    "varattu": 13,
+    "ei sun koko": 1315,
+    "liian kallis arvoon nähden": 303,
+    "yli Sellpy-mediaanin": 350
    }
   },
   "Prada": {
-   "n": 2736,
-   "ok": 155,
+   "n": 2746,
+   "ok": 157,
    "drop": {
     "alle minimihinnan": 2,
-    "poissulkusana": 401,
-    "ei sun koko": 1502,
-    "varattu": 185,
-    "liian kallis arvoon nähden": 203,
-    "yli Sellpy-mediaanin": 288
+    "poissulkusana": 413,
+    "ei sun koko": 1528,
+    "varattu": 137,
+    "liian kallis arvoon nähden": 210,
+    "yli Sellpy-mediaanin": 299
    }
   },
   "Dolce & Gabbana": {
-   "n": 2762,
-   "ok": 100,
+   "n": 2747,
+   "ok": 101,
    "drop": {
-    "alle minimihinnan": 10,
-    "poissulkusana": 377,
-    "varattu": 169,
-    "ei sun koko": 1511,
-    "liian kallis arvoon nähden": 209,
-    "yli Sellpy-mediaanin": 386
+    "poissulkusana": 392,
+    "alle minimihinnan": 9,
+    "ei sun koko": 1491,
+    "varattu": 153,
+    "liian kallis arvoon nähden": 213,
+    "yli Sellpy-mediaanin": 388
    }
   },
   "Burberry": {
-   "n": 2379,
-   "ok": 83,
+   "n": 2373,
+   "ok": 92,
    "drop": {
-    "poissulkusana": 459,
-    "alle minimihinnan": 2,
-    "varattu": 96,
-    "ei sun koko": 1059,
-    "liian kallis arvoon nähden": 333,
-    "yli Sellpy-mediaanin": 344,
+    "poissulkusana": 474,
+    "alle minimihinnan": 3,
+    "ei sun koko": 1096,
+    "liian kallis arvoon nähden": 335,
+    "varattu": 13,
+    "yli Sellpy-mediaanin": 357,
     "lasten koko": 3
    }
   },
   "Barbour": {
-   "n": 3422,
-   "ok": 231,
+   "n": 3470,
+   "ok": 237,
    "drop": {
-    "alle minimihinnan": 97,
-    "poissulkusana": 277,
-    "varattu": 28,
-    "ei sun koko": 2019,
-    "liian kallis arvoon nähden": 573,
-    "yli Sellpy-mediaanin": 197
+    "alle minimihinnan": 100,
+    "poissulkusana": 288,
+    "varattu": 27,
+    "ei sun koko": 2044,
+    "liian kallis arvoon nähden": 570,
+    "yli Sellpy-mediaanin": 204
    }
   },
   "Salomon": {
-   "n": 3333,
+   "n": 3360,
    "ok": 229,
    "drop": {
-    "alle minimihinnan": 369,
-    "poissulkusana": 242,
-    "varattu": 14,
-    "ei sun koko": 2090,
-    "liian kallis arvoon nähden": 207,
+    "alle minimihinnan": 378,
+    "poissulkusana": 249,
+    "varattu": 25,
+    "ei sun koko": 2091,
+    "liian kallis arvoon nähden": 206,
     "yli Sellpy-mediaanin": 182
    }
   },
   "Marimekko": {
-   "n": 3715,
-   "ok": 120,
+   "n": 3711,
+   "ok": 119,
    "drop": {
-    "alle minimihinnan": 71,
+    "alle minimihinnan": 75,
     "poissulkusana": 807,
-    "ei sun koko": 1814,
-    "varattu": 22,
-    "liian kallis arvoon nähden": 327,
+    "ei sun koko": 1802,
+    "liian kallis arvoon nähden": 335,
+    "varattu": 19,
     "yli Sellpy-mediaanin": 554
    }
   },
   "Haglöfs": {
-   "n": 3951,
-   "ok": 34,
+   "n": 3976,
+   "ok": 33,
    "drop": {
-    "alle minimihinnan": 203,
-    "poissulkusana": 372,
-    "ei sun koko": 2286,
-    "liian kallis arvoon nähden": 727,
+    "alle minimihinnan": 206,
+    "poissulkusana": 376,
     "varattu": 19,
-    "yli Sellpy-mediaanin": 310
+    "ei sun koko": 2300,
+    "liian kallis arvoon nähden": 734,
+    "yli Sellpy-mediaanin": 308
    }
   },
   "Stenströms": {
-   "n": 4270,
+   "n": 4258,
    "ok": 35,
    "drop": {
-    "alle minimihinnan": 1082,
-    "poissulkusana": 233,
-    "varattu": 23,
-    "ei sun koko": 1886,
+    "alle minimihinnan": 1076,
+    "poissulkusana": 239,
+    "varattu": 30,
+    "ei sun koko": 1865,
     "liian kallis arvoon nähden": 301,
-    "yli Sellpy-mediaanin": 710
+    "yli Sellpy-mediaanin": 712
    }
   },
   "Eton": {
-   "n": 4270,
-   "ok": 5,
+   "n": 4316,
+   "ok": 4,
    "drop": {
-    "alle minimihinnan": 1092,
-    "poissulkusana": 197,
-    "varattu": 11,
-    "ei sun koko": 1390,
-    "liian kallis arvoon nähden": 644,
-    "yli Sellpy-mediaanin": 931
+    "alle minimihinnan": 1110,
+    "poissulkusana": 199,
+    "ei sun koko": 1405,
+    "liian kallis arvoon nähden": 643,
+    "yli Sellpy-mediaanin": 948,
+    "varattu": 7
    }
   },
   "House of Dagmar": {
-   "n": 4085,
-   "ok": 5,
+   "n": 4095,
+   "ok": 3,
    "drop": {
-    "alle minimihinnan": 1021,
-    "poissulkusana": 316,
-    "ei sun koko": 2594,
-    "varattu": 15,
-    "liian kallis arvoon nähden": 35,
-    "yli Sellpy-mediaanin": 99
+    "ei sun koko": 2599,
+    "alle minimihinnan": 1015,
+    "poissulkusana": 317,
+    "varattu": 19,
+    "liian kallis arvoon nähden": 37,
+    "yli Sellpy-mediaanin": 105
    }
   },
   "Whyred": {
-   "n": 3957,
-   "ok": 39,
+   "n": 4013,
+   "ok": 40,
    "drop": {
-    "alle minimihinnan": 2109,
-    "poissulkusana": 386,
-    "ei sun koko": 1209,
-    "yli Sellpy-mediaanin": 186,
-    "varattu": 17,
+    "alle minimihinnan": 2149,
+    "ei sun koko": 1219,
+    "poissulkusana": 395,
+    "yli Sellpy-mediaanin": 187,
+    "varattu": 12,
     "liian kallis arvoon nähden": 11
    }
   },
   "Patagonia": {
-   "n": 4309,
-   "ok": 124,
+   "n": 4338,
+   "ok": 126,
    "drop": {
-    "alle minimihinnan": 66,
-    "poissulkusana": 335,
-    "varattu": 11,
+    "alle minimihinnan": 72,
+    "poissulkusana": 337,
     "ei sun koko": 2722,
-    "liian kallis arvoon nähden": 374,
-    "yli Sellpy-mediaanin": 677
+    "liian kallis arvoon nähden": 384,
+    "varattu": 19,
+    "yli Sellpy-mediaanin": 678
    }
   },
   "Oscar Jacobson": {
-   "n": 4696,
-   "ok": 205,
+   "n": 4720,
+   "ok": 222,
    "drop": {
-    "alle minimihinnan": 906,
-    "poissulkusana": 556,
-    "varattu": 15,
-    "ei sun koko": 1925,
-    "liian kallis arvoon nähden": 562,
-    "yli Sellpy-mediaanin": 527
+    "poissulkusana": 558,
+    "alle minimihinnan": 898,
+    "varattu": 14,
+    "ei sun koko": 1932,
+    "liian kallis arvoon nähden": 565,
+    "yli Sellpy-mediaanin": 531
    }
   },
   "Carhartt WIP": {
-   "n": 6828,
-   "ok": 1,
+   "n": 6832,
+   "ok": 0,
    "drop": {
-    "alle minimihinnan": 514,
-    "poissulkusana": 932,
-    "varattu": 28,
-    "liian kallis arvoon nähden": 436,
-    "ei sun koko": 4111,
-    "yli Sellpy-mediaanin": 806
+    "poissulkusana": 937,
+    "alle minimihinnan": 523,
+    "varattu": 23,
+    "ei sun koko": 4106,
+    "liian kallis arvoon nähden": 434,
+    "yli Sellpy-mediaanin": 809
    }
   },
   "Hope": {
-   "n": 7512,
-   "ok": 14,
+   "n": 7569,
+   "ok": 13,
    "drop": {
-    "alle minimihinnan": 2967,
-    "poissulkusana": 598,
-    "varattu": 20,
-    "ei sun koko": 3651,
-    "liian kallis arvoon nähden": 104,
-    "yli Sellpy-mediaanin": 158
+    "alle minimihinnan": 3002,
+    "poissulkusana": 608,
+    "varattu": 17,
+    "ei sun koko": 3664,
+    "yli Sellpy-mediaanin": 163,
+    "liian kallis arvoon nähden": 102
    }
   },
   "Acne Studios": {
-   "n": 9599,
-   "ok": 152,
+   "n": 9654,
+   "ok": 151,
    "drop": {
-    "alle minimihinnan": 889,
-    "poissulkusana": 1090,
-    "varattu": 611,
-    "ei sun koko": 6204,
-    "liian kallis arvoon nähden": 93,
-    "yli Sellpy-mediaanin": 560
+    "poissulkusana": 1101,
+    "alle minimihinnan": 891,
+    "varattu": 592,
+    "ei sun koko": 6269,
+    "liian kallis arvoon nähden": 87,
+    "yli Sellpy-mediaanin": 563
    }
   },
   "Diesel": {
-   "n": 9789,
-   "ok": 4,
+   "n": 9834,
+   "ok": 6,
    "drop": {
-    "alle minimihinnan": 2051,
-    "poissulkusana": 786,
-    "liian kallis arvoon nähden": 381,
-    "ei sun koko": 5449,
-    "varattu": 127,
-    "yli Sellpy-mediaanin": 990,
+    "ei sun koko": 5484,
+    "alle minimihinnan": 2097,
+    "poissulkusana": 781,
+    "liian kallis arvoon nähden": 393,
+    "varattu": 52,
+    "yli Sellpy-mediaanin": 1020,
     "lasten koko": 1
    }
   },
   "Ganni": {
-   "n": 11314,
+   "n": 11354,
    "ok": 10,
    "drop": {
-    "alle minimihinnan": 743,
-    "poissulkusana": 688,
-    "varattu": 100,
-    "ei sun koko": 9175,
-    "liian kallis arvoon nähden": 271,
+    "alle minimihinnan": 717,
+    "poissulkusana": 692,
+    "varattu": 99,
+    "ei sun koko": 9237,
+    "liian kallis arvoon nähden": 272,
     "yli Sellpy-mediaanin": 327
    }
   },
   "The North Face": {
-   "n": 10511,
-   "ok": 930,
+   "n": 10440,
+   "ok": 889,
    "drop": {
-    "alle minimihinnan": 965,
-    "poissulkusana": 941,
-    "varattu": 38,
-    "ei sun koko": 6051,
-    "liian kallis arvoon nähden": 419,
-    "lasten koko": 11,
-    "yli Sellpy-mediaanin": 1156
+    "alle minimihinnan": 1024,
+    "poissulkusana": 934,
+    "varattu": 48,
+    "ei sun koko": 5950,
+    "liian kallis arvoon nähden": 421,
+    "lasten koko": 12,
+    "yli Sellpy-mediaanin": 1162
    }
   },
   "Tiger of Sweden": {
-   "n": 14400,
-   "ok": 155,
+   "n": 14560,
+   "ok": 157,
    "drop": {
-    "ei sun koko": 6733,
-    "liian kallis arvoon nähden": 389,
-    "poissulkusana": 1385,
-    "yli Sellpy-mediaanin": 1348,
+    "ei sun koko": 6797,
+    "liian kallis arvoon nähden": 396,
+    "yli Sellpy-mediaanin": 1374,
+    "poissulkusana": 1403,
     "varattu": 54,
-    "alle minimihinnan": 4336
+    "alle minimihinnan": 4379
    }
   },
   "Filippa K": {
-   "n": 24550,
-   "ok": 158,
+   "n": 24700,
+   "ok": 154,
    "drop": {
-    "ei sun koko": 13716,
-    "yli Sellpy-mediaanin": 1200,
-    "poissulkusana": 2098,
-    "varattu": 78,
-    "liian kallis arvoon nähden": 494,
+    "ei sun koko": 13779,
+    "yli Sellpy-mediaanin": 1198,
+    "poissulkusana": 2122,
+    "varattu": 88,
+    "liian kallis arvoon nähden": 497,
     "lasten koko": 1,
-    "alle minimihinnan": 6805
+    "alle minimihinnan": 6861
    }
   },
   "Yves Saint Laurent": {
-   "n": 530,
-   "ok": 32,
+   "n": 532,
+   "ok": 37,
    "drop": {
-    "ei sun koko": 226,
-    "yli Sellpy-mediaanin": 115,
-    "poissulkusana": 106,
-    "liian kallis arvoon nähden": 29,
-    "varattu": 22
+    "poissulkusana": 113,
+    "yli Sellpy-mediaanin": 120,
+    "ei sun koko": 230,
+    "liian kallis arvoon nähden": 30,
+    "varattu": 2
    }
   }
  }
