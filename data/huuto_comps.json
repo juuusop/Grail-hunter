@@ -6,7 +6,7 @@
    "price": 14.0,
    "title": "CARPE DIEM - En Regardant Passer le Temps CD",
    "closed": "2026-10-02T17:04:46+0300",
-   "ts": 1795450991
+   "ts": 1795962632
   },
   "654565291": {
    "brand": "Undercover",
@@ -174,7 +174,7 @@
    "price": 55.0,
    "title": "LOUIS VUITTON PIPO ONE SIZE",
    "closed": "2026-11-17T23:58:55+0200",
-   "ts": 1795450999
+   "ts": 1795962640
   },
   "654737059": {
    "brand": "Casablanca",
@@ -183,9 +183,17 @@
    "title": "Wildcats over Casablanca",
    "closed": "2026-11-22T18:24:00+0200",
    "ts": 1795707594
+  },
+  "655134175": {
+   "brand": "Supreme",
+   "cat": "muu",
+   "price": 2.05,
+   "title": "War Of Ages – Supreme Chaos",
+   "closed": "2026-11-26T19:20:00+0200",
+   "ts": 1795962570
   }
  },
- "i": 258,
+ "i": 298,
  "groups": {
   "Carpe Diem|muu": {
    "n": 1,
@@ -288,7 +296,13 @@
    "median": 16.0,
    "p25": 16.0,
    "p75": 16.0
+  },
+  "Supreme|muu": {
+   "n": 1,
+   "median": 2.0,
+   "p25": 2.0,
+   "p75": 2.0
   }
  },
- "generated": 1795876167
+ "generated": 1795962648
 }
