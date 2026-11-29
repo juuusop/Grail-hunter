@@ -1,5 +1,93 @@
 [
  {
+  "id": "Tiqr6FoJHo",
+  "brand": "Jean Paul Gaultier",
+  "title": "Jean Paul Gaultier Hihaton toppi Soleil",
+  "price": 130.5,
+  "value": 320,
+  "score": 2.45,
+  "label": "📉 ✅ DIILI",
+  "category": "t-paita",
+  "condition": "Erittäin hyvä",
+  "size": "WMN-INT-XL",
+  "link": "https://www.sellpy.fi/item/Tiqr6FoJHo",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-21/Tiqr6FoJHo-6a4f-0.jpg",
+  "reasons": [
+   "hinta laski 145 → 130 €",
+   "taso A",
+   "soleil ×1.3",
+   "mesh ×1.6",
+   "harvinainen: mesh",
+   "malli 'mesh' ~320 €",
+   "Sellpyn mediaani tälle brändille 102 €",
+   "Japanissa myyty mediaani 52 € (n=70)",
+   "💰 kate ~87 € (ROI 64%, myy grailed ~320 €; malli 'mesh' ~320 € (taulukko: 90-luvun mesh/tattoo-kappaleet ovat viraaleja))"
+  ],
+  "source": "brändi",
+  "old_price": 145.0,
+  "ts": 1795931930,
+  "resale": 320,
+  "profit": 87,
+  "roi": 0.64,
+  "exit": "grailed",
+  "resale_why": [
+   "malli 'mesh' ~320 € (taulukko: 90-luvun mesh/tattoo-kappaleet ovat viraaleja)",
+   "myynti grailed ~320 € → käteen ~224 € kulujen ja tinkimisen jälkeen",
+   "osto 130 € + toimitus = 136 €",
+   "t-paita: matala kate-kategoria, paljon tarjontaa"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "GwLNDi9f5t",
+  "brand": "Chanel",
+  "title": "Chanel Olkalaukku N°1 De Chanel",
+  "price": 80.0,
+  "value": 336,
+  "score": 4.2,
+  "label": "📉 🚨 INSANE",
+  "category": "laukku",
+  "condition": "Hyväksyttävä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/GwLNDi9f5t",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/GwLNDi9f5t-3f7b-0-timed-sequence.jpg",
+  "reasons": [
+   "hinta laski 200 → 80 €",
+   "taso S",
+   "Sellpyn mediaani tälle brändille 132 €",
+   "Japanissa myyty (laukku) mediaani 175 € (n=27)",
+   "⚠️ kate ~-23 € (ROI -26%, myy vestiaire ~93 €; Yahoo JP toteutuneet (laukku): mediaani 175 €, p25 56 € (n=27) → geneerinen ~116 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": 200.0,
+  "ts": 1795931930,
+  "resale": 93,
+  "profit": -23,
+  "roi": -0.26,
+  "exit": "vestiaire",
+  "resale_why": [
+   "Yahoo JP toteutuneet (laukku): mediaani 175 €, p25 56 € (n=27) → geneerinen ~116 € × 1.15 EU-taso",
+   "myynti vestiaire ~93 € → käteen ~63 € kulujen ja tinkimisen jälkeen",
+   "osto 80 € + toimitus = 86 €"
+  ],
+  "risk": {
+   "fake": 36,
+   "fake_level": "keski",
+   "cond": "kulunut",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
+   ]
+  }
+ },
+ {
   "id": "tori-50506065",
   "brand": "Jil Sander · Tori",
   "title": "Jil Sander harmaa bleiseri 40",
@@ -52096,46 +52184,6 @@
   "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-2/9OI6Vi6Sj6-2179-0.jpg",
   "reasons": [
    "Sellpyn mediaani tälle brändille 72 €"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794348606
- },
- {
-  "id": "hzlXMdr38X",
-  "brand": "Eton",
-  "title": "Eton Paita Contemporary",
-  "price": 10.0,
-  "value": 30,
-  "score": 3.04,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-EU_COLLAR-43",
-  "link": "https://www.sellpy.fi/item/hzlXMdr38X",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-4/hzlXMdr38X-4267-0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 24 €"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794348606
- },
- {
-  "id": "4rXGqeQoeo",
-  "brand": "Eton",
-  "title": "Eton Paita Contemporary",
-  "price": 11.0,
-  "value": 30,
-  "score": 2.76,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-EU_COLLAR-43",
-  "link": "https://www.sellpy.fi/item/4rXGqeQoeo",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-4/4rXGqeQoeo-96ae-0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 24 €"
   ],
   "source": "brändi",
   "old_price": null,

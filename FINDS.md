@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 29.11.2026 00:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 29.11.2026 05:58 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,8 @@ Päivitetty 29.11.2026 00:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/Tiqr6FoJHo"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-21/Tiqr6FoJHo-6a4f-0.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Jean Paul Gaultier](https://www.sellpy.fi/item/Tiqr6FoJHo)**<br>Jean Paul Gaultier Hihaton toppi Soleil | **130 €** (oli 145)<br>arvio ~320 €<br>kate ~87 € | 2.45 | t-paita<br>WMN-INT-XL | 29.11. 05:58 |
+| <a href="https://www.sellpy.fi/item/GwLNDi9f5t"><img src="https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/GwLNDi9f5t-3f7b-0-timed-sequence.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Chanel](https://www.sellpy.fi/item/GwLNDi9f5t)**<br>Chanel Olkalaukku N°1 De Chanel | **80 €** (oli 200)<br>arvio ~336 €<br>kate ~-23 €<br>🟡 feikkiriski 36 · 🩹 kunto: kulunut | 4.2 | laukku<br>- | 29.11. 05:58 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/50506065"><img src="https://img.tori.net/dynamic/default/item/50506065/c09c38cf-c43f-4faf-b8fb-5b37a260924c" width="90"></a> | ✅ DIILI<br>**[Jil Sander · Tori](https://www.tori.fi/recommerce/forsale/item/50506065)**<br>Jil Sander harmaa bleiseri 40 | **100 €**<br>arvio ~243 €<br>kate ~-33 € | 2.43 | takki<br>- | 29.11. 00:08 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/50349270"><img src="https://img.tori.net/dynamic/default/item/50349270/3aa30330-12ad-4703-ae43-fe9a2cd89780" width="90"></a> | ✅ DIILI<br>**[Arc'teryx · Tori](https://www.tori.fi/recommerce/forsale/item/50349270)**<br>Arcteryx takki | **120 €**<br>arvio ~243 €<br>kate ~15 €<br>🟡 feikkiriski 40 | 2.03 | takki<br>- | 29.11. 00:08 |
 | <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2471012172-saint-laurent-sl-01-sneakers-bordeauxrood"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/636bf30e-159a-4c95-b78a-371401c592df?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Saint Laurent · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2471012172-saint-laurent-sl-01-sneakers-bordeauxrood)**<br>Saint Laurent SL/01 sneakers bordeauxrood | **120 €**<br>arvio ~308 €<br>kate ~-7 €<br>⚠️ feikkiriski 52 | 2.57 | kengät<br>- | 29.11. 00:08 |
@@ -109,5 +111,3 @@ Päivitetty 29.11.2026 00:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/qBmt9W7wKD"><img src="https://prod.images.sellpy.net/photoRobot-standard-8-l-3/u3rlOKdkhg-4382-0.jpg" width="90"></a> | ✅ DIILI<br>**[Burberry](https://www.sellpy.fi/item/qBmt9W7wKD)**<br>Burberrys Miesten takki | **167 €**<br>arvio ~336 €<br>kate ~3 € | 2.01 | takki<br>MEN-EU-54 | 27.11. 19:40 |
 | <a href="https://www.sellpy.fi/item/iHZpcT52cF"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-5/iHZpcT52cF-4045-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/iHZpcT52cF)**<br>New Balance Lenkkarit 990Td2 | **125 €**<br>arvio ~129 € | 1.03 | kengät<br>SHOES-EU-44 | 27.11. 19:40 |
 | <a href="https://www.sellpy.fi/item/onrgCtr7CP"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-11/onrgCtr7CP-2598-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/onrgCtr7CP)**<br>Arc'teryx Pipo | **26 €**<br>arvio ~67 €<br>kate ~-13 €<br>🟡 feikkiriski 27 | 2.58 | asuste<br>ONE SIZE | 27.11. 19:40 |
-| <a href="https://www.sellpy.fi/item/gseDWc1fKG"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-11/gseDWc1fKG-8355-single.jpg" width="90"></a> | ✅ DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/gseDWc1fKG)**<br>Arc'teryx Pipo Word Head Toque | **27 €**<br>arvio ~67 €<br>kate ~-14 €<br>🟡 feikkiriski 27 | 2.49 | asuste<br>ONE SIZE | 27.11. 19:40 |
-| <a href="https://www.sellpy.fi/item/bfvMIAYvHA"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-11/bfvMIAYvHA-226e-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/bfvMIAYvHA)**<br>Arc'teryx Pipo | **26 €**<br>arvio ~67 €<br>kate ~-13 €<br>🟡 feikkiriski 27 | 2.58 | asuste<br>ONE SIZE | 27.11. 19:40 |
