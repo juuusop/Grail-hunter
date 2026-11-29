@@ -1,5 +1,5 @@
 {
- "generated": 1795970344,
+ "generated": 1795993313,
  "items": [
   {
    "id": "tori-33268564",
@@ -2510,20 +2510,20 @@
    "reasons": [
     "harvinainen brändi",
     "taso S",
-    "Japanissa myyty (takki) mediaani 384 € (n=6)",
-    "⚠️ kate ~-33 € (ROI -28%, myy grailed ~121 €; Yahoo JP toteutuneet (takki): mediaani 384 €, p25 249 € (n=6) → geneerinen ~316 € × 1.15 EU-taso)"
+    "Japanissa myyty mediaani 122 € (n=56)",
+    "⚠️ kate ~-20 € (ROI -17%, myy grailed ~140 €; brändiarvio ~140 € (ei mallivertailua eikä Yahoo-dataa))"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1795806356,
-   "resale": 121,
-   "profit": -33,
-   "roi": -0.28,
+   "ts": 1795993313,
+   "resale": 140,
+   "profit": -20,
+   "roi": -0.17,
    "exit": "grailed",
    "resale_why": [
-    "Yahoo JP toteutuneet (takki): mediaani 384 €, p25 249 € (n=6) → geneerinen ~316 € × 1.15 EU-taso",
+    "brändiarvio ~140 € (ei mallivertailua eikä Yahoo-dataa)",
     "massakollaboraatio/diffuusio 'calvin klein' ×0.35",
-    "myynti grailed ~121 € → käteen ~84 € kulujen ja tinkimisen jälkeen",
+    "myynti grailed ~140 € → käteen ~97 € kulujen ja tinkimisen jälkeen",
     "osto 110 € + toimitus = 117 €"
    ],
    "thumb": "data:image/jpeg;base64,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",
@@ -3829,12 +3829,12 @@
    "reasons": [
     "taso B",
     "Sellpyn mediaani tälle brändille 115 €",
-    "Japanissa myyty mediaani 25 € (n=27)",
+    "Japanissa myyty mediaani 18 € (n=28)",
     "kate ~30 € (ROI 80%, myy grailed ~96 €; brändiarvio ~96 € (ei mallivertailua eikä Yahoo-dataa))"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1795770719,
+   "ts": 1795993313,
    "resale": 96,
    "profit": 30,
    "roi": 0.8,
@@ -8432,7 +8432,7 @@
    "id": "finn-468252719",
    "brand": "Mackintosh · Finn 🇳🇴",
    "title": "Mackintosh Philosophy liten veske",
-   "price": 46.15,
+   "price": 46.18,
    "value": 152,
    "score": 3.29,
    "label": "🔥 KOVA DIILI",
@@ -8443,20 +8443,20 @@
    "image": "https://images.finncdn.no/dynamic/default/item/468252719/fc26f0a3-5021-4204-96de-ec0b4b1224dd",
    "reasons": [
     "taso B",
-    "Japanissa myyty (muu) mediaani 32 € (n=40)",
-    "⚠️ kate ~-31 € (ROI -68%, myy grailed ~22 €; Yahoo JP toteutuneet (muu): mediaani 32 €, p25 8 € (n=40) → geneerinen ~20 € × 1.15 EU-taso)",
+    "Japanissa myyty (muu) mediaani 17 € (n=33)",
+    "⚠️ kate ~-38 € (ROI -82%, myy grailed ~13 €; Yahoo JP toteutuneet (muu): mediaani 17 €, p25 6 € (n=33) → geneerinen ~12 € × 1.15 EU-taso)",
     "90 NOK + ~22 € posti + ALV 25.5 % + 8 € tullaus (Norja ei EU) = 46 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
    ],
    "source": "finn",
    "old_price": null,
-   "ts": 1795740127,
-   "resale": 22,
-   "profit": -31,
-   "roi": -0.68,
+   "ts": 1795993313,
+   "resale": 13,
+   "profit": -38,
+   "roi": -0.82,
    "exit": "grailed",
    "resale_why": [
-    "Yahoo JP toteutuneet (muu): mediaani 32 €, p25 8 € (n=40) → geneerinen ~20 € × 1.15 EU-taso",
-    "myynti grailed ~22 € → käteen ~15 € kulujen ja tinkimisen jälkeen",
+    "Yahoo JP toteutuneet (muu): mediaani 17 €, p25 6 € (n=33) → geneerinen ~12 € × 1.15 EU-taso",
+    "myynti grailed ~13 € → käteen ~8 € kulujen ja tinkimisen jälkeen",
     "osto 46 € + toimitus = 46 €"
    ],
    "thumb": "data:image/jpeg;base64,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",
@@ -18956,20 +18956,20 @@
    "reasons": [
     "harvinainen brändi",
     "taso S",
-    "Japanissa myyty (takki) mediaani 556 € (n=35)",
-    "⚠️ kate ~-310 € (ROI -76%, myy grailed ~139 €; Yahoo JP toteutuneet (takki): mediaani 556 €, p25 172 € (n=35) → geneerinen ~364 € × 1.15 EU-taso)"
+    "Japanissa myyty (takki) mediaani 529 € (n=39)",
+    "⚠️ kate ~-314 € (ROI -77%, myy grailed ~134 €; Yahoo JP toteutuneet (takki): mediaani 529 €, p25 172 € (n=39) → geneerinen ~350 € × 1.15 EU-taso)"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1795770719,
-   "resale": 139,
-   "profit": -310,
-   "roi": -0.76,
+   "ts": 1795993313,
+   "resale": 134,
+   "profit": -314,
+   "roi": -0.77,
    "exit": "grailed",
    "resale_why": [
-    "Yahoo JP toteutuneet (takki): mediaani 556 €, p25 172 € (n=35) → geneerinen ~364 € × 1.15 EU-taso",
+    "Yahoo JP toteutuneet (takki): mediaani 529 €, p25 172 € (n=39) → geneerinen ~350 € × 1.15 EU-taso",
     "massakollaboraatio/diffuusio 'nike' ×0.35",
-    "myynti grailed ~139 € → käteen ~97 € kulujen ja tinkimisen jälkeen",
+    "myynti grailed ~134 € → käteen ~93 € kulujen ja tinkimisen jälkeen",
     "osto 400 € + toimitus = 407 €"
    ],
    "thumb": "data:image/jpeg;base64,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",
@@ -20496,7 +20496,7 @@
    ],
    "source": "marktplaats",
    "old_price": null,
-   "ts": 1795770719,
+   "ts": 1795993313,
    "resale": 90,
    "profit": 8,
    "roi": 0.14,
@@ -23692,7 +23692,7 @@
    "id": "finn-469585332",
    "brand": "Deepti · Finn 🇳🇴",
    "title": "Deepti S.C vest str. L",
-   "price": 56.68,
+   "price": 56.76,
    "value": 114,
    "score": 2.01,
    "label": "✅ DIILI",
@@ -23710,7 +23710,7 @@
    ],
    "source": "finn",
    "old_price": null,
-   "ts": 1795770719,
+   "ts": 1795993313,
    "resale": 86,
    "profit": 3,
    "roi": 0.05,
@@ -24899,19 +24899,19 @@
    "reasons": [
     "harvinainen brändi",
     "taso S",
-    "Japanissa myyty (takki) mediaani 720 € (n=30)",
-    "💰 kate ~172 € (ROI 61%, myy grailed ~650 €; Yahoo JP toteutuneet (takki): mediaani 720 €, p25 257 € (n=30) → geneerinen ~488 € × 1.4 EU-taso)"
+    "Japanissa myyty (takki) mediaani 595 € (n=16)",
+    "kate ~101 € (ROI 36%, myy grailed ~547 €; Yahoo JP toteutuneet (takki): mediaani 595 €, p25 228 € (n=16) → geneerinen ~412 € × 1.4 EU-taso)"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1795806356,
-   "resale": 650,
-   "profit": 172,
-   "roi": 0.61,
+   "ts": 1795993313,
+   "resale": 547,
+   "profit": 101,
+   "roi": 0.36,
    "exit": "grailed",
    "resale_why": [
-    "Yahoo JP toteutuneet (takki): mediaani 720 €, p25 257 € (n=30) → geneerinen ~488 € × 1.4 EU-taso",
-    "myynti grailed ~650 € → käteen ~454 € kulujen ja tinkimisen jälkeen",
+    "Yahoo JP toteutuneet (takki): mediaani 595 €, p25 228 € (n=16) → geneerinen ~412 € × 1.4 EU-taso",
+    "myynti grailed ~547 € → käteen ~383 € kulujen ja tinkimisen jälkeen",
     "osto 275 € + toimitus = 282 €"
    ],
    "thumb": "data:image/jpeg;base64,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",
@@ -25024,19 +25024,19 @@
    "reasons": [
     "harvinainen brändi",
     "taso S",
-    "Japanissa myyty (neule) mediaani 113 € (n=12)",
-    "⚠️ kate ~-121 € (ROI -65%, myy grailed ~95 €; Yahoo JP toteutuneet (neule): mediaani 113 €, p25 61 € (n=12) → geneerinen ~87 € × 1.15 EU-taso)"
+    "Japanissa myyty (neule) mediaani 114 € (n=14)",
+    "⚠️ kate ~-123 € (ROI -66%, myy grailed ~92 €; Yahoo JP toteutuneet (neule): mediaani 114 €, p25 55 € (n=14) → geneerinen ~84 € × 1.15 EU-taso)"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1795806356,
-   "resale": 95,
-   "profit": -121,
-   "roi": -0.65,
+   "ts": 1795993313,
+   "resale": 92,
+   "profit": -123,
+   "roi": -0.66,
    "exit": "grailed",
    "resale_why": [
-    "Yahoo JP toteutuneet (neule): mediaani 113 €, p25 61 € (n=12) → geneerinen ~87 € × 1.15 EU-taso",
-    "myynti grailed ~95 € → käteen ~66 € kulujen ja tinkimisen jälkeen",
+    "Yahoo JP toteutuneet (neule): mediaani 114 €, p25 55 € (n=14) → geneerinen ~84 € × 1.15 EU-taso",
+    "myynti grailed ~92 € → käteen ~64 € kulujen ja tinkimisen jälkeen",
     "osto 180 € + toimitus = 187 €"
    ],
    "thumb": "data:image/jpeg;base64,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",
@@ -25067,19 +25067,19 @@
    "reasons": [
     "harvinainen brändi",
     "taso S",
-    "Japanissa myyty (muu) mediaani 104 € (n=12)",
-    "⚠️ kate ~-92 € (ROI -61%, myy grailed ~86 €; Yahoo JP toteutuneet (muu): mediaani 104 €, p25 54 € (n=12) → geneerinen ~79 € × 1.15 EU-taso)"
+    "Japanissa myyty (muu) mediaani 113 € (n=13)",
+    "⚠️ kate ~-87 € (ROI -58%, myy grailed ~93 €; Yahoo JP toteutuneet (muu): mediaani 113 €, p25 57 € (n=13) → geneerinen ~85 € × 1.15 EU-taso)"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1795806356,
-   "resale": 86,
-   "profit": -92,
-   "roi": -0.61,
+   "ts": 1795993313,
+   "resale": 93,
+   "profit": -87,
+   "roi": -0.58,
    "exit": "grailed",
    "resale_why": [
-    "Yahoo JP toteutuneet (muu): mediaani 104 €, p25 54 € (n=12) → geneerinen ~79 € × 1.15 EU-taso",
-    "myynti grailed ~86 € → käteen ~60 € kulujen ja tinkimisen jälkeen",
+    "Yahoo JP toteutuneet (muu): mediaani 113 €, p25 57 € (n=13) → geneerinen ~85 € × 1.15 EU-taso",
+    "myynti grailed ~93 € → käteen ~65 € kulujen ja tinkimisen jälkeen",
     "osto 145 € + toimitus = 152 €"
    ],
    "thumb": "data:image/jpeg;base64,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",
@@ -25460,12 +25460,12 @@
     "harvinainen brändi",
     "taso S",
     "sterling ruby ×1.5",
-    "Japanissa myyty mediaani 125 € (n=56)",
+    "Japanissa myyty mediaani 122 € (n=56)",
     "⚠️ kate ~-61 € (ROI -24%, myy grailed ~280 €; brändiarvio ~280 € (ei mallivertailua eikä Yahoo-dataa))"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1795806356,
+   "ts": 1795993313,
    "resale": 280,
    "profit": -61,
    "roi": -0.24,
@@ -25503,12 +25503,12 @@
    "reasons": [
     "harvinainen brändi",
     "taso S",
-    "Japanissa myyty mediaani 125 € (n=56)",
+    "Japanissa myyty mediaani 122 € (n=56)",
     "⚠️ kate ~-47 € (ROI -26%, myy grailed ~187 €; brändiarvio ~187 € (ei mallivertailua eikä Yahoo-dataa))"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1795806356,
+   "ts": 1795993313,
    "resale": 187,
    "profit": -47,
    "roi": -0.26,
@@ -26191,19 +26191,19 @@
    "reasons": [
     "harvinainen brändi",
     "taso A",
-    "Japanissa myyty (takki) mediaani 450 € (n=9)",
-    "⚠️ kate ~-231 € (ROI -46%, myy grailed ~394 €; Yahoo JP toteutuneet (takki): mediaani 450 €, p25 272 € (n=9) → geneerinen ~361 € × 1.15 EU-taso)"
+    "Japanissa myyty (takki) mediaani 501 € (n=10)",
+    "⚠️ kate ~-209 € (ROI -41%, myy grailed ~426 €; Yahoo JP toteutuneet (takki): mediaani 501 €, p25 279 € (n=10) → geneerinen ~390 € × 1.15 EU-taso)"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1795770719,
-   "resale": 394,
-   "profit": -231,
-   "roi": -0.46,
+   "ts": 1795993313,
+   "resale": 426,
+   "profit": -209,
+   "roi": -0.41,
    "exit": "grailed",
    "resale_why": [
-    "Yahoo JP toteutuneet (takki): mediaani 450 €, p25 272 € (n=9) → geneerinen ~361 € × 1.15 EU-taso",
-    "myynti grailed ~394 € → käteen ~276 € kulujen ja tinkimisen jälkeen",
+    "Yahoo JP toteutuneet (takki): mediaani 501 €, p25 279 € (n=10) → geneerinen ~390 € × 1.15 EU-taso",
+    "myynti grailed ~426 € → käteen ~298 € kulujen ja tinkimisen jälkeen",
     "osto 500 € + toimitus = 507 €"
    ],
    "thumb": "data:image/jpeg;base64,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",
@@ -26320,19 +26320,19 @@
    "reasons": [
     "harvinainen brändi",
     "taso S",
-    "Japanissa myyty (t-paita) mediaani 40 € (n=21)",
-    "⚠️ kate ~-119 € (ROI -81%, myy grailed ~41 €; Yahoo JP toteutuneet (t-paita): mediaani 40 €, p25 22 € (n=21) → geneerinen ~31 € × 1.4 EU-taso)"
+    "Japanissa myyty (t-paita) mediaani 46 € (n=21)",
+    "⚠️ kate ~-113 € (ROI -77%, myy grailed ~49 €; Yahoo JP toteutuneet (t-paita): mediaani 46 €, p25 28 € (n=21) → geneerinen ~37 € × 1.4 EU-taso)"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1795806356,
-   "resale": 41,
-   "profit": -119,
-   "roi": -0.81,
+   "ts": 1795993313,
+   "resale": 49,
+   "profit": -113,
+   "roi": -0.77,
    "exit": "grailed",
    "resale_why": [
-    "Yahoo JP toteutuneet (t-paita): mediaani 40 €, p25 22 € (n=21) → geneerinen ~31 € × 1.4 EU-taso",
-    "myynti grailed ~41 € → käteen ~28 € kulujen ja tinkimisen jälkeen",
+    "Yahoo JP toteutuneet (t-paita): mediaani 46 €, p25 28 € (n=21) → geneerinen ~37 € × 1.4 EU-taso",
+    "myynti grailed ~49 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
     "osto 140 € + toimitus = 147 €",
     "t-paita: matala kate-kategoria, paljon tarjontaa"
    ],
@@ -26533,12 +26533,12 @@
    "reasons": [
     "harvinainen brändi",
     "taso S",
-    "Japanissa myyty mediaani 125 € (n=56)",
+    "Japanissa myyty mediaani 122 € (n=56)",
     "⚠️ kate ~-70 € (ROI -45%, myy grailed ~124 €; brändiarvio ~124 € (ei mallivertailua eikä Yahoo-dataa))"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1795806356,
+   "ts": 1795993313,
    "resale": 124,
    "profit": -70,
    "roi": -0.45,
@@ -26577,20 +26577,20 @@
    "reasons": [
     "harvinainen brändi",
     "taso A",
-    "Japanissa myyty (t-paita) mediaani 45 € (n=13)",
-    "⚠️ kate ~-136 € (ROI -87%, myy grailed ~30 €; Yahoo JP toteutuneet (t-paita): mediaani 45 €, p25 34 € (n=13) → geneerinen ~40 € × 1.15 EU-taso)"
+    "Japanissa myyty (t-paita) mediaani 75 € (n=12)",
+    "⚠️ kate ~-129 € (ROI -82%, myy grailed ~41 €; Yahoo JP toteutuneet (t-paita): mediaani 75 €, p25 33 € (n=12) → geneerinen ~54 € × 1.15 EU-taso)"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1795806356,
-   "resale": 30,
-   "profit": -136,
-   "roi": -0.87,
+   "ts": 1795993313,
+   "resale": 41,
+   "profit": -129,
+   "roi": -0.82,
    "exit": "grailed",
    "resale_why": [
-    "Yahoo JP toteutuneet (t-paita): mediaani 45 €, p25 34 € (n=13) → geneerinen ~40 € × 1.15 EU-taso",
+    "Yahoo JP toteutuneet (t-paita): mediaani 75 €, p25 33 € (n=12) → geneerinen ~54 € × 1.15 EU-taso",
     "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-    "myynti grailed ~30 € → käteen ~21 € kulujen ja tinkimisen jälkeen",
+    "myynti grailed ~41 € → käteen ~28 € kulujen ja tinkimisen jälkeen",
     "osto 150 € + toimitus = 157 €",
     "t-paita: matala kate-kategoria, paljon tarjontaa"
    ],
@@ -26832,19 +26832,19 @@
    "reasons": [
     "harvinainen brändi",
     "taso S",
-    "Japanissa myyty (takki) mediaani 720 € (n=30)",
-    "⚠️ kate ~-73 € (ROI -14%, myy grailed ~650 €; Yahoo JP toteutuneet (takki): mediaani 720 €, p25 257 € (n=30) → geneerinen ~488 € × 1.4 EU-taso)"
+    "Japanissa myyty (takki) mediaani 595 € (n=16)",
+    "⚠️ kate ~-144 € (ROI -27%, myy grailed ~547 €; Yahoo JP toteutuneet (takki): mediaani 595 €, p25 228 € (n=16) → geneerinen ~412 € × 1.4 EU-taso)"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1795806356,
-   "resale": 650,
-   "profit": -73,
-   "roi": -0.14,
+   "ts": 1795993313,
+   "resale": 547,
+   "profit": -144,
+   "roi": -0.27,
    "exit": "grailed",
    "resale_why": [
-    "Yahoo JP toteutuneet (takki): mediaani 720 €, p25 257 € (n=30) → geneerinen ~488 € × 1.4 EU-taso",
-    "myynti grailed ~650 € → käteen ~454 € kulujen ja tinkimisen jälkeen",
+    "Yahoo JP toteutuneet (takki): mediaani 595 €, p25 228 € (n=16) → geneerinen ~412 € × 1.4 EU-taso",
+    "myynti grailed ~547 € → käteen ~383 € kulujen ja tinkimisen jälkeen",
     "osto 520 € + toimitus = 527 €"
    ],
    "risk": {
