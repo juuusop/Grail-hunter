@@ -1,6 +1,6 @@
 # Feikki- ja kuntoriski löydöissä
 
-1448 löytöä (data/finds.json). Heuristiikka: risk.py.
+1447 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **13%**, keskitaso: 27%
 - kulunut/huono kunto: **15%**, kunto ei tiedossa: 33%
@@ -9,11 +9,11 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 729 | 0% | 17% | 27% | 0% |
+| sellpy.fi | 725 | 0% | 17% | 27% | 0% |
 | tradera.com | 227 | 5% | 34% | 0% | 100% |
-| marktplaats.nl | 175 | 43% | 38% | 6% | 5% |
-| tori.fi | 164 | 34% | 39% | 0% | 100% |
-| 2dehands.be | 82 | 22% | 34% | 7% | 16% |
+| marktplaats.nl | 176 | 43% | 38% | 6% | 5% |
+| tori.fi | 165 | 35% | 39% | 0% | 100% |
+| 2dehands.be | 83 | 23% | 34% | 7% | 16% |
 | blocket.se | 30 | 50% | 50% | 0% | 100% |
 | dba.dk | 21 | 43% | 38% | 0% | 100% |
 | finn.no | 17 | 12% | 24% | 0% | 100% |
@@ -23,12 +23,12 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 406 | 34% | 15% |
-| takki | 312 | 40% | 18% |
-| kengät | 244 | 65% | 13% |
+| muu | 405 | 34% | 14% |
+| takki | 311 | 40% | 18% |
+| kengät | 245 | 65% | 13% |
 | neule | 137 | 20% | 13% |
-| housut | 82 | 13% | 11% |
-| laukku | 79 | 59% | 8% |
+| housut | 81 | 14% | 11% |
+| laukku | 80 | 60% | 8% |
 | asuste | 54 | 72% | 7% |
 | kauluspaita | 44 | 0% | 23% |
 | huppari | 43 | 30% | 26% |
@@ -54,8 +54,8 @@
 | Enfants Riches Déprimés | 3 | 100% | 0% |
 | Arc'teryx | 54 | 96% | 0% |
 | Canada Goose | 69 | 96% | 0% |
-| Valentino | 37 | 95% | 5% |
-| Dior | 36 | 94% | 8% |
+| Dior | 38 | 95% | 8% |
+| Valentino | 37 | 95% | 3% |
 | Saint Laurent | 11 | 91% | 0% |
 | Moncler | 63 | 87% | 10% |
 | Alexander McQueen | 15 | 87% | 0% |
@@ -77,6 +77,7 @@
 - 80 · [Valentino olkalaukku, vaaleanpunainen](https://www.tori.fi/recommerce/forsale/item/49429923) 49 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Käyttämätön Valentino tum.sininen medium laukku käsilaukku.,.,](https://www.tori.fi/recommerce/forsale/item/48775403) 50 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Valentino Nero laukku, UUSI 💼](https://www.tori.fi/recommerce/forsale/item/48415990) 45 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
+- 65 · [Dior B30 Zwarte Sneakers Maat 45](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2470448241-dior-b30-zwarte-sneakers-maat-45) 80 € (arvio 280 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
 - 65 · [Saint laurent kengät](https://www.tori.fi/recommerce/forsale/item/50424525) 85 € (arvio 293 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Maison Margiela Sneakers Beige/Wit Maat 45](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2470813092-maison-margiela-sneakers-beige-wit-maat-45) 100 € (arvio 368 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
 - 65 · [Louis Vuitton Sneakers Wit/Grijs – Maat 43 – Nieuw](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2470881615-louis-vuitton-sneakers-wit-grijs-maat-43-nieuw) 120 € (arvio 441 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
@@ -87,4 +88,3 @@
 - 65 · [Givenchy tennarit koko 45 TARJOA](https://www.tori.fi/recommerce/forsale/item/50246258) 50 € (arvio 200 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Miu Miu kengät](https://www.tori.fi/recommerce/forsale/item/50207634) 60 € (arvio 213 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Dior B22 Miesten Kengät](https://www.tori.fi/recommerce/forsale/item/50196240) 70 € (arvio 266 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
-- 65 · [Loro Piana Loafers](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2467456763-loro-piana-loafers) 125 € (arvio 514 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
