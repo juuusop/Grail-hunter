@@ -1,5 +1,5 @@
 {
- "generated": 1795925135,
+ "generated": 1795960293,
  "items": {
   "Läppäriteline MacBookille": [
    {
@@ -163,6 +163,14 @@
     "image": "https://img.tori.net/dynamic/default/item/38429025/18963fd0-d204-43cd-beed-73505a38f850"
    },
    {
+    "id": "tori-40673703",
+    "source": "tori",
+    "title": "Stand for a laptop. Connects to office chair",
+    "price": 10.0,
+    "url": "https://www.tori.fi/recommerce/forsale/item/40673703",
+    "image": "https://img.tori.net/dynamic/default/item/40673703/a1705c19-3ca2-457c-bfac-03122e68b0f8"
+   },
+   {
     "id": "tori-50539014",
     "source": "tori",
     "title": "Kannettavan pöytäteline",
@@ -243,6 +251,14 @@
     "image": "https://img.tori.net/dynamic/default/item/50019255/4acaacb8-637c-4950-96c1-92beb2029f05"
    },
    {
+    "id": "tori-47052657",
+    "source": "tori",
+    "title": "Kannettavan tietokoneen teline 11-13\" läppäreille",
+    "price": 15.0,
+    "url": "https://www.tori.fi/recommerce/forsale/item/47052657",
+    "image": "https://img.tori.net/dynamic/default/item/47052657/1b12ccc8-35b5-44b9-a3f1-8ee2cd334b4b"
+   },
+   {
     "id": "tori-46704929",
     "source": "tori",
     "title": "Lightweight Foldable Laptop Stand — Nexstand Style",
@@ -297,14 +313,6 @@
     "price": 20.0,
     "url": "https://www.tori.fi/recommerce/forsale/item/50444790",
     "image": "https://img.tori.net/dynamic/default/item/50444790/f5f0a590-ee46-4aee-9e7c-153050addb00"
-   },
-   {
-    "id": "tori-47052657",
-    "source": "tori",
-    "title": "Kannettavan tietokoneen teline 11-13\" läppäreille",
-    "price": 20.0,
-    "url": "https://www.tori.fi/recommerce/forsale/item/47052657",
-    "image": "https://img.tori.net/dynamic/default/item/47052657/1b12ccc8-35b5-44b9-a3f1-8ee2cd334b4b"
    },
    {
     "id": "tori-49903741",
@@ -540,14 +548,6 @@
    }
   ],
   "Näyttövarsi yhdelle näytölle": [
-   {
-    "id": "tori-50362118",
-    "source": "tori",
-    "title": "Arctic Z2 Pro Monitorivarsi 13-27\"",
-    "price": 10.0,
-    "url": "https://www.tori.fi/recommerce/forsale/item/50362118",
-    "image": "https://img.tori.net/dynamic/default/item/50362118/93f20fc8-a6bd-4dcd-9588-9c450f0bbad1"
-   },
    {
     "id": "tori-47823822",
     "source": "tori",
@@ -925,6 +925,14 @@
     "image": "https://img.tori.net/dynamic/default/item/49817135/2f9efc0b-7e4f-48aa-b3c5-e2090f5d7e11"
    },
    {
+    "id": "blocket-25651452",
+    "source": "blocket",
+    "title": "24\" vit datorskärm/monitor",
+    "price": 128.1,
+    "url": "https://www.blocket.se/recommerce/forsale/item/25651452",
+    "image": "https://images.blocketcdn.se/dynamic/default/item/25651452/fc5492fd-9aa7-4f60-abc2-f5339c8737e8"
+   },
+   {
     "id": "blocket-26849000",
     "source": "blocket",
     "title": "Ergotron hx desk monitor arm hd pivot",
@@ -960,7 +968,7 @@
     "id": "blocket-28504014",
     "source": "blocket",
     "title": "LG UltraWide datorskärm 40” med skärmarm",
-    "price": 1146.0,
+    "price": 1059.0,
     "url": "https://www.blocket.se/recommerce/forsale/item/28504014",
     "image": "https://images.blocketcdn.se/dynamic/default/item/28504014/6a931521-b625-48ea-9e09-a2b64fe000e3"
    }
