@@ -1,5 +1,5 @@
 {
- "generated": 1795960293,
+ "generated": 1795989998,
  "items": {
   "Läppäriteline MacBookille": [
    {
@@ -115,6 +115,14 @@
     "image": "https://img.tori.net/dynamic/default/item/41424605/04555925-4990-4b64-ad7d-5ebfe0b06394"
    },
    {
+    "id": "tori-50592743",
+    "source": "tori",
+    "title": "Ergonominen läppäriteline",
+    "price": 7.0,
+    "url": "https://www.tori.fi/recommerce/forsale/item/50592743",
+    "image": "https://img.tori.net/dynamic/default/item/50592743/55100be5-aac9-4e31-a2b4-a3a9197e94f8"
+   },
+   {
     "id": "tori-44276636",
     "source": "tori",
     "title": "Kannettavan teline",
@@ -171,22 +179,6 @@
     "image": "https://img.tori.net/dynamic/default/item/40673703/a1705c19-3ca2-457c-bfac-03122e68b0f8"
    },
    {
-    "id": "tori-50539014",
-    "source": "tori",
-    "title": "Kannettavan pöytäteline",
-    "price": 10.0,
-    "url": "https://www.tori.fi/recommerce/forsale/item/50539014",
-    "image": "https://img.tori.net/dynamic/default/item/50539014/d5b53b68-bbbd-42a2-87a5-9df9d476f40c"
-   },
-   {
-    "id": "tori-50082218",
-    "source": "tori",
-    "title": "Saadettava alumiini kannettavan/tabletin/kirjan teline",
-    "price": 10.0,
-    "url": "https://www.tori.fi/recommerce/forsale/item/50082218",
-    "image": "https://img.tori.net/dynamic/default/item/50082218/42ef2bc6-da96-4443-b51e-b9a0e20990e6"
-   },
-   {
     "id": "tori-50147808",
     "source": "tori",
     "title": "Läppäriteline vesa-kiinnityksellä",
@@ -209,6 +201,14 @@
     "price": 10.0,
     "url": "https://www.tori.fi/recommerce/forsale/item/50343621",
     "image": "https://img.tori.net/dynamic/default/item/50343621/eeee8a05-9efa-433b-aa14-a202874ab38a"
+   },
+   {
+    "id": "tori-50082218",
+    "source": "tori",
+    "title": "Saadettava alumiini kannettavan/tabletin/kirjan teline",
+    "price": 10.0,
+    "url": "https://www.tori.fi/recommerce/forsale/item/50082218",
+    "image": "https://img.tori.net/dynamic/default/item/50082218/42ef2bc6-da96-4443-b51e-b9a0e20990e6"
    },
    {
     "id": "tori-39550314",
@@ -565,6 +565,14 @@
     "image": "https://img.tori.net/dynamic/default/item/43714709/368f8800-39f0-4a88-9855-2da9fe7a336a"
    },
    {
+    "id": "tori-50591014",
+    "source": "tori",
+    "title": "Deltaco Gaming monitorivarsi",
+    "price": 15.0,
+    "url": "https://www.tori.fi/recommerce/forsale/item/50591014",
+    "image": "https://img.tori.net/dynamic/default/item/50591014/81eb5fbd-0298-4b13-afba-9f5654f14421"
+   },
+   {
     "id": "tori-46317082",
     "source": "tori",
     "title": "Ergotron MX näyttövarsi.",
@@ -621,6 +629,14 @@
     "image": "https://img.tori.net/dynamic/default/item/47044251/c60685c9-a9c2-4654-8737-90406e8365a3"
    },
    {
+    "id": "tori-50611844",
+    "source": "tori",
+    "title": "Nedis Duo monitorivarsi",
+    "price": 25.0,
+    "url": "https://www.tori.fi/recommerce/forsale/item/50611844",
+    "image": "https://img.tori.net/dynamic/default/item/50611844/52175c23-9bdf-419a-b03f-99f869bf4743"
+   },
+   {
     "id": "tori-47579506",
     "source": "tori",
     "title": "Multibrackets M Deskmount Basic Single näytönjalka / monitorivarsi",
@@ -651,6 +667,14 @@
     "price": 28.05,
     "url": "https://www.blocket.se/recommerce/forsale/item/28104620",
     "image": "https://images.blocketcdn.se/dynamic/default/item/28104620/779b5adf-d7f4-429f-98b4-ca404269bd7e"
+   },
+   {
+    "id": "tori-50602015",
+    "source": "tori",
+    "title": "Näyttövarsi BenQ as10",
+    "price": 30.0,
+    "url": "https://www.tori.fi/recommerce/forsale/item/50602015",
+    "image": "https://img.tori.net/dynamic/default/item/50602015/d1417586-5c39-44c8-8c5e-5628663ba392"
    },
    {
     "id": "tori-49444157",
@@ -717,20 +741,28 @@
     "image": "https://images.blocketcdn.se/dynamic/default/item/28095295/a36f8702-1ffe-47d0-ac5e-c29dd4b24935"
    },
    {
+    "id": "tori-50595727",
+    "source": "tori",
+    "title": "Kenson-näyttövarsi kaasujousella, VESA 75/100",
+    "price": 40.0,
+    "url": "https://www.tori.fi/recommerce/forsale/item/50595727",
+    "image": "https://img.tori.net/dynamic/default/item/50595727/cbf1c50e-5f7d-4b03-8032-21f33cc8144b"
+   },
+   {
+    "id": "tori-49335886",
+    "source": "tori",
+    "title": "Neomounts NM-D135DSilver näyttövarsi",
+    "price": 40.0,
+    "url": "https://www.tori.fi/recommerce/forsale/item/49335886",
+    "image": "https://img.tori.net/dynamic/default/item/49335886/dcb99d20-18bf-4165-ab1b-5cd365f2b3c9"
+   },
+   {
     "id": "blocket-28457299",
     "source": "blocket",
     "title": "Invision MX450 gasassisterat monitorarm 24–40 tum",
     "price": 43.27,
     "url": "https://www.blocket.se/recommerce/forsale/item/28457299",
     "image": "https://images.blocketcdn.se/dynamic/default/item/28457299/f4e0cd04-27cb-4659-b847-7c16a7a13890"
-   },
-   {
-    "id": "tori-49335886",
-    "source": "tori",
-    "title": "Neomounts NM-D135DSilver näyttövarsi",
-    "price": 45.0,
-    "url": "https://www.tori.fi/recommerce/forsale/item/49335886",
-    "image": "https://img.tori.net/dynamic/default/item/49335886/dcb99d20-18bf-4165-ab1b-5cd365f2b3c9"
    },
    {
     "id": "tori-50305273",
@@ -763,6 +795,14 @@
     "price": 45.45,
     "url": "https://www.blocket.se/recommerce/forsale/item/28123748",
     "image": "https://images.blocketcdn.se/dynamic/default/item/28123748/7c580902-50e4-4d1d-b308-d081ef516af0"
+   },
+   {
+    "id": "blocket-27834693",
+    "source": "blocket",
+    "title": "Digitus DA-90365 monitorarm med gasfjäder, grå, VESA",
+    "price": 45.45,
+    "url": "https://www.blocket.se/recommerce/forsale/item/27834693",
+    "image": "https://images.blocketcdn.se/dynamic/default/item/27834693/c515093d-ec60-418c-97bf-0d1e9f42a5aa"
    },
    {
     "id": "tori-46401494",
