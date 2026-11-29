@@ -1,5 +1,88 @@
 [
  {
+  "id": "doc9KPOZCy",
+  "brand": "The North Face",
+  "title": "The North Face Baseball-lakki",
+  "price": 14.0,
+  "value": 28,
+  "score": 2.0,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Hyväksyttävä",
+  "size": "ONE SIZE",
+  "link": "https://www.sellpy.fi/item/doc9KPOZCy",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-21-l-5/doc9KPOZCy-0bff-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 41 €",
+   "⚠️ kate ~-7 € (ROI -34%, myy vinted ~15 €; brändiarvio ~21 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1795965968,
+  "resale": 15,
+  "profit": -7,
+  "roi": -0.34,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~21 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~15 € → käteen ~13 € kulujen ja tinkimisen jälkeen",
+   "osto 14 € + toimitus = 20 €"
+  ],
+  "risk": {
+   "fake": 8,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
+  "id": "lgMSBf97s2",
+  "brand": "Acne Studios",
+  "title": "Acne Studios Lenkkarit Adrienne",
+  "price": 32.0,
+  "value": 78,
+  "score": 2.45,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "Hyväksyttävä",
+  "size": "SHOES-EU-43",
+  "link": "https://www.sellpy.fi/item/lgMSBf97s2",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-10/lgMSBf97s2-bfc7-0.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 70 €",
+   "⚠️ kate ~-1 € (ROI -3%, myy vinted ~41 €; brändiarvio ~58 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1795965968,
+  "resale": 41,
+  "profit": -1,
+  "roi": -0.03,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~58 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~41 € → käteen ~37 € kulujen ja tinkimisen jälkeen",
+   "osto 32 € + toimitus = 38 €"
+  ],
+  "risk": {
+   "fake": 23,
+   "fake_level": "keski",
+   "cond": "kulunut",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
+   ]
+  }
+ },
+ {
   "id": "emmy-8315726987386",
   "brand": "Marimekko · Emmy",
   "title": "Marimekko Olkalaukku, koko Mini",
@@ -52417,46 +52500,6 @@
   "image": "https://prod.images.sellpy.net/photoRobot-standard-4-l-5/K2AU7YLt9r-1663-0.jpg",
   "reasons": [
    "nahka ×1.1",
-   "Sellpyn mediaani tälle brändille 137 €"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794348606
- },
- {
-  "id": "JaiE41bmrP",
-  "brand": "Valentino",
-  "title": "Valentino Garavani Slip-ins",
-  "price": 27.0,
-  "value": 200,
-  "score": 7.39,
-  "label": "🚨 INSANE",
-  "category": "kengät",
-  "condition": "Hyväksyttävä",
-  "size": "SHOES-EU-40",
-  "link": "https://www.sellpy.fi/item/JaiE41bmrP",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-6-k-21/waslla4VNO-b70b-0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 135 €"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794348606
- },
- {
-  "id": "n632h40bn7",
-  "brand": "Burberry",
-  "title": "Burberry Sandaalit",
-  "price": 41.0,
-  "value": 120,
-  "score": 2.92,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Hyväksyttävä",
-  "size": "SHOES-EU-40",
-  "link": "https://www.sellpy.fi/item/n632h40bn7",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-6-k-21/y2ceOfGddP-cbcb-0.jpg",
-  "reasons": [
    "Sellpyn mediaani tälle brändille 137 €"
   ],
   "source": "brändi",

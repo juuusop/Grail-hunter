@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 29.11.2026 07:22 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 29.11.2026 15:26 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,8 @@ Päivitetty 29.11.2026 07:22 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/doc9KPOZCy"><img src="https://prod.images.sellpy.net/photoRobot-case-21-l-5/doc9KPOZCy-0bff-0.jpg" width="90"></a> | ✅ DIILI<br>**[The North Face](https://www.sellpy.fi/item/doc9KPOZCy)**<br>The North Face Baseball-lakki | **14 €**<br>arvio ~28 €<br>kate ~-7 €<br>🩹 kunto: kulunut | 2.0 | muu<br>ONE SIZE | 29.11. 15:26 |
+| <a href="https://www.sellpy.fi/item/lgMSBf97s2"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-10/lgMSBf97s2-bfc7-0.jpg" width="90"></a> | ✅ DIILI<br>**[Acne Studios](https://www.sellpy.fi/item/lgMSBf97s2)**<br>Acne Studios Lenkkarit Adrienne | **32 €**<br>arvio ~78 €<br>kate ~-1 €<br>🟡 feikkiriski 23 · 🩹 kunto: kulunut | 2.45 | kengät<br>SHOES-EU-43 | 29.11. 15:26 |
 | <a href="https://www.marktplaats.nl/v/kleding-dames/jassen-winter/m2470892627-prachtige-moncler-damesjas-parka-met-bontkraag"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c65640ec-bddc-4b88-a21a-4ed93807faee?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Moncler · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-dames/jassen-winter/m2470892627-prachtige-moncler-damesjas-parka-met-bontkraag)**<br>Prachtige Moncler Damesjas / Parka met Bontkraag | **170 €**<br>arvio ~352 €<br>kate ~-40 €<br>🟡 feikkiriski 40 | 2.07 | takki<br>- | 29.11. 07:22 |
 | <a href="https://emmy.fi/products/id3150263"><img src="https://cdn.shopify.com/s/files/1/0749/8199/files/3150263-14LJBN.jpg?v=1795915550" width="90"></a> | 🔥 KOVA DIILI<br>**[Marimekko · Emmy](https://emmy.fi/products/id3150263)**<br>Marimekko Olkalaukku, koko Mini | **20 €**<br>arvio ~57 €<br>kate ~1 € | 2.86 | laukku<br>- | 29.11. 07:22 |
 | <a href="https://www.blocket.se/recommerce/forsale/item/28575699"><img src="https://images.blocketcdn.se/dynamic/default/item/28575699/8c5ecfa5-556e-41a6-9c13-e7d75925ffa0" width="90"></a> | ✅ DIILI<br>**[Moncler · Blocket 🇸🇪](https://www.blocket.se/recommerce/forsale/item/28575699)**<br>Moncler Maglia Cardigan Zip Hoodie L | **95 €**<br>arvio ~209 €<br>kate ~-19 €<br>🟡 feikkiriski 28 | 2.19 | neule<br>- | 29.11. 07:22 |
@@ -109,5 +111,3 @@ Päivitetty 29.11.2026 07:22 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/JIz77jjTqm"><img src="https://prod.images.sellpy.net/photoRobot-hanging-9-k-10/yV1064ncbE-64af-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Patagonia](https://www.sellpy.fi/item/JIz77jjTqm)**<br>Patagonia Shortsit | **16 €**<br>arvio ~49 €<br>kate ~1 € | 3.04 | housut<br>MEN-INT-L | 28.11. 02:14 |
 | <a href="https://www.sellpy.fi/item/r2qUSwKz7i"><img src="https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/r2qUSwKz7i-6c42-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Canada Goose](https://www.sellpy.fi/item/r2qUSwKz7i)**<br>Canada Goose Kangaslaukku | **32 €**<br>arvio ~120 €<br>kate ~23 €<br>🟡 feikkiriski 36 | 3.75 | laukku<br>- | 28.11. 02:14 |
 | <a href="https://www.sellpy.fi/item/CHGdPAvaGg"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-9/CHGdPAvaGg-c8bb-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Oscar Jacobson](https://www.sellpy.fi/item/CHGdPAvaGg)**<br>Oscar Jacobson Bleiseri Foley | **17 €**<br>arvio ~86 €<br>kate ~18 € | 5.08 | takki<br>MEN-EU-54 | 28.11. 02:14 |
-| <a href="https://www.sellpy.fi/item/ZpgD8o5yCc"><img src="https://prod.images.sellpy.net/photoRobot-standard-4-k-1/fUCtBTq6Np-5b31-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Oscar Jacobson](https://www.sellpy.fi/item/ZpgD8o5yCc)**<br>Oscar Jacobson Bleiseri | **17 €**<br>arvio ~67 €<br>kate ~9 €<br>🩹 kunto: kulunut | 3.95 | takki<br>MEN-EU-52 | 28.11. 02:14 |
-| <a href="https://www.sellpy.fi/item/y6t0hraE7F"><img src="https://prod.images.sellpy.net/photoRobot-standard-17-k-4/HasFGMPmYF-8785-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Oscar Jacobson](https://www.sellpy.fi/item/y6t0hraE7F)**<br>Oscar Jacobson Bleiseri | **23 €**<br>arvio ~86 €<br>kate ~12 € | 3.76 | takki<br>MEN-EU-54 | 28.11. 02:14 |
