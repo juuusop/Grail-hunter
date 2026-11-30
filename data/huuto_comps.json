@@ -14,7 +14,7 @@
    "price": 15.0,
    "title": "Two undercover angels & Kiss me monster",
    "closed": "2026-11-08T21:08:00+0200",
-   "ts": 1795451019
+   "ts": 1796059203
   },
   "653080173": {
    "brand": "Dior",
@@ -191,9 +191,17 @@
    "title": "War Of Ages – Supreme Chaos",
    "closed": "2026-11-26T19:20:00+0200",
    "ts": 1795962570
+  },
+  "655063530": {
+   "brand": "Celine",
+   "cat": "muu",
+   "price": 0.5,
+   "title": "Celine Dion : Beautiful Boy cds promo",
+   "closed": "2026-11-29T20:05:00+0200",
+   "ts": 1796059241
   }
  },
- "i": 298,
+ "i": 67,
  "groups": {
   "Carpe Diem|muu": {
    "n": 1,
@@ -302,7 +310,13 @@
    "median": 2.0,
    "p25": 2.0,
    "p75": 2.0
+  },
+  "Celine|muu": {
+   "n": 1,
+   "median": 0.5,
+   "p25": 0.5,
+   "p75": 0.5
   }
  },
- "generated": 1795962648
+ "generated": 1796059267
 }
