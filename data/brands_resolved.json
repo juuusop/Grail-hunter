@@ -1,5 +1,5 @@
 {
- "generated": 1795444654,
+ "generated": 1796052384,
  "brands_hash": "4d89cd1352ca",
  "index": "prod_marketItem_fi_saleStartedAt_desc",
  "brand_attr": "metadata.brand",
@@ -9,7 +9,7 @@
    "values": [
     "CCP"
    ],
-   "count": 5,
+   "count": 6,
    "p25": 3.5,
    "median": 3.5
   },
@@ -18,16 +18,24 @@
     "Guidi"
    ],
    "count": 2,
-   "p25": 4.0,
-   "median": 4.5
+   "p25": 3.88,
+   "median": 4.25
   },
   "Boris Bidjan Saberi": {
    "values": [
     "by Boris Bidjan Saberi"
    ],
    "count": 7,
-   "p25": 61.88,
-   "median": 101.25
+   "p25": 57.0,
+   "median": 99.0
+  },
+  "Isaac Sellam": {
+   "values": [
+    "Isaac Sellam Experience"
+   ],
+   "count": 1,
+   "p25": null,
+   "median": null
   },
   "Rick Owens": {
    "values": [
@@ -36,9 +44,9 @@
     "Rick Owens Lilies",
     "Rickowenslilies"
    ],
-   "count": 125,
-   "p25": 125.5,
-   "median": 153.0
+   "count": 128,
+   "p25": 123.25,
+   "median": 152.5
   },
   "Maison Margiela": {
    "values": [
@@ -48,17 +56,17 @@
     "Maison Martin Margiela x H&M",
     "Martin Margiela"
    ],
-   "count": 284,
-   "p25": 89.0,
-   "median": 125.0
+   "count": 290,
+   "p25": 87.25,
+   "median": 123.75
   },
   "MM6 Maison Margiela": {
    "values": [
     "MM6 Maison Margiela x Salomon"
    ],
-   "count": 4,
-   "p25": 134.5,
-   "median": 170.75
+   "count": 2,
+   "p25": 144.62,
+   "median": 164.25
   },
   "Raf Simons": {
    "values": [
@@ -66,7 +74,7 @@
    ],
    "count": 25,
    "p25": 97.0,
-   "median": 116.5
+   "median": 114.0
   },
   "RAF by Raf Simons": {
    "values": [
@@ -78,11 +86,12 @@
   },
   "Helmut Lang": {
    "values": [
-    "Helmut Lang"
+    "Helmut Lang",
+    "Helmut Lang x Jeremy Deller"
    ],
-   "count": 542,
-   "p25": 50.0,
-   "median": 70.0
+   "count": 560,
+   "p25": 49.0,
+   "median": 73.25
   },
   "Number (N)ine": {
    "values": [
@@ -91,15 +100,15 @@
    ],
    "count": 10,
    "p25": 12.0,
-   "median": 12.0
+   "median": 13.0
   },
   "Undercover": {
    "values": [
     "Undercover"
    ],
-   "count": 41,
-   "p25": 14.5,
-   "median": 29.0
+   "count": 38,
+   "p25": 12.62,
+   "median": 28.5
   },
   "Yohji Yamamoto": {
    "values": [
@@ -107,9 +116,9 @@
     "Yohji Yamamoto Pour Homme",
     "Ys"
    ],
-   "count": 46,
-   "p25": 18.0,
-   "median": 78.0
+   "count": 41,
+   "p25": 19.0,
+   "median": 70.0
   },
   "Y-3": {
    "values": [
@@ -117,9 +126,9 @@
     "Y-3 Yohji Yamamoto",
     "Y-3 Yohji Yamamoto x Adidas"
    ],
-   "count": 315,
-   "p25": 35.0,
-   "median": 53.5
+   "count": 329,
+   "p25": 33.75,
+   "median": 52.75
   },
   "Comme des Garçons Homme Plus": {
    "values": [
@@ -135,9 +144,9 @@
     "Comme des Garçons Homme Deux",
     "Comme des Garçons Homme x Porter Yoshida"
    ],
-   "count": 17,
-   "p25": 79.12,
-   "median": 133.5
+   "count": 22,
+   "p25": 77.25,
+   "median": 132.0
   },
   "Comme des Garçons": {
    "values": [
@@ -150,20 +159,21 @@
     "Comme des Garçons x Dr. Martens",
     "Comme des Garçons x Good Design Shop",
     "Comme des Garçons x Nike",
-    "Comme des Garçons x Spalwart"
+    "Comme des Garçons x Spalwart",
+    "Tricot Comme Des Garcons"
    ],
-   "count": 195,
-   "p25": 46.0,
-   "median": 84.5
+   "count": 203,
+   "p25": 47.0,
+   "median": 83.0
   },
   "Comme des Garçons Play": {
    "values": [
     "Comme des Garçons PLAY",
     "Comme des Garçons PLAY x Converse"
    ],
-   "count": 708,
+   "count": 701,
    "p25": 40.0,
-   "median": 55.0
+   "median": 54.0
   },
   "Junya Watanabe": {
    "values": [
@@ -171,18 +181,18 @@
     "Junya Watanabe Man",
     "Junya Watanabe x Comme des Garçons"
    ],
-   "count": 20,
-   "p25": 106.0,
-   "median": 159.0
+   "count": 19,
+   "p25": 98.5,
+   "median": 156.0
   },
   "Issey Miyake": {
    "values": [
     "Issey Miyake",
     "Issey Miyake x UN"
    ],
-   "count": 93,
-   "p25": 43.0,
-   "median": 78.0
+   "count": 94,
+   "p25": 44.0,
+   "median": 85.0
   },
   "Homme Plissé Issey Miyake": {
    "values": [
@@ -197,50 +207,50 @@
     "Pleats Please",
     "Pleats Please Issey Miyake"
    ],
-   "count": 22,
-   "p25": 102.0,
-   "median": 121.0
+   "count": 20,
+   "p25": 94.5,
+   "median": 151.5
   },
   "Ann Demeulemeester": {
    "values": [
     "Ann Demeulemeester"
    ],
-   "count": 43,
-   "p25": 123.5,
-   "median": 155.75
+   "count": 50,
+   "p25": 122.62,
+   "median": 160.5
   },
   "Haider Ackermann": {
    "values": [
     "Haider Ackermann"
    ],
    "count": 16,
-   "p25": 90.75,
-   "median": 108.0
+   "p25": 88.75,
+   "median": 108.75
   },
   "A.F. Vandevorst": {
    "values": [
     "A.F Vandevorst"
    ],
-   "count": 25,
-   "p25": 54.5,
-   "median": 77.5
+   "count": 23,
+   "p25": 66.12,
+   "median": 75.75
   },
   "Walter Van Beirendonck": {
    "values": [
     "Walter Van Beirendonck"
    ],
    "count": 5,
-   "p25": 81.5,
-   "median": 93.0
+   "p25": 81.0,
+   "median": 85.0
   },
   "Dirk Bikkembergs": {
    "values": [
     "Bikkembergs",
     "Dirk Bikkembergs"
    ],
-   "count": 238,
-   "p25": 6.5,
-   "median": 16.0
+   "count": 247,
+   "p25": 6.75,
+   "median": 16.5
   },
   "Hussein Chalayan": {
    "values": [
@@ -248,7 +258,7 @@
     "Hussein Chalayan"
    ],
    "count": 5,
-   "p25": 45.5,
+   "p25": 45.25,
    "median": 59.5
   },
   "Jean Paul Gaultier": {
@@ -259,8 +269,8 @@
     "Jean Paul Gaultier x Y/Project",
     "Junior Gaultier"
    ],
-   "count": 364,
-   "p25": 49.5,
+   "count": 386,
+   "p25": 50.0,
    "median": 101.5
   },
   "Deepti": {
@@ -268,17 +278,17 @@
     "Deepti S.C.",
     "Deepti S.L."
    ],
-   "count": 71,
-   "p25": 7.5,
-   "median": 19.0
+   "count": 74,
+   "p25": 7.25,
+   "median": 17.5
   },
   "Cortana": {
    "values": [
     "cortana"
    ],
    "count": 4,
-   "p25": 28.5,
-   "median": 48.5
+   "p25": 37.5,
+   "median": 54.75
   },
   "Carpe Diem": {
    "values": [
@@ -292,74 +302,74 @@
    "values": [
     "Enfants Riches Déprimés"
    ],
-   "count": 12,
-   "p25": 429.62,
-   "median": 545.25
+   "count": 10,
+   "p25": 490.0,
+   "median": 540.0
   },
   "Chrome Hearts": {
    "values": [
     "Chrome Hearts"
    ],
-   "count": 17,
-   "p25": 480.5,
-   "median": 653.75
+   "count": 16,
+   "p25": 478.5,
+   "median": 597.0
   },
   "Kapital": {
    "values": [
     "Kapital"
    ],
-   "count": 13,
-   "p25": 88.0,
-   "median": 118.25
+   "count": 12,
+   "p25": 81.0,
+   "median": 111.5
   },
   "Visvim": {
    "values": [
     "Visvim"
    ],
-   "count": 4,
+   "count": 5,
    "p25": 76.0,
-   "median": 95.25
+   "median": 91.75
   },
   "Hysteric Glamour": {
    "values": [
     "Hysteric Glamour"
    ],
-   "count": 17,
-   "p25": 20.62,
-   "median": 65.75
+   "count": 16,
+   "p25": 50.0,
+   "median": 70.0
   },
   "45R": {
    "values": [
     "45 Rpm",
     "45R"
    ],
-   "count": 6,
-   "p25": 5.75,
-   "median": 7.0
+   "count": 9,
+   "p25": 6.0,
+   "median": 9.5
   },
   "Uma Wang": {
    "values": [
     "Uma Wang"
    ],
-   "count": 2,
-   "p25": 109.38,
-   "median": 121.25
+   "count": 3,
+   "p25": 118.75,
+   "median": 140.0
   },
   "Marsèll": {
    "values": [
     "Marsèll"
    ],
-   "count": 9,
-   "p25": 29.0,
-   "median": 55.0
+   "count": 12,
+   "p25": 27.0,
+   "median": 54.5
   },
   "Officine Creative": {
    "values": [
     "Officine Creative"
    ],
-   "count": 85,
-   "p25": 71.5,
-   "median": 113.0
+   "count": 87,
+   "p25": 65.88,
+   "median": 110.25
   },
   "Rundholz": {
    "values": [
@@ -367,26 +377,26 @@
     "Rundholz BLACK LABEL",
     "Rundholz Dip"
    ],
-   "count": 106,
-   "p25": 59.25,
-   "median": 96.75
+   "count": 105,
+   "p25": 56.75,
+   "median": 97.5
   },
   "Damir Doma": {
    "values": [
     "Damir Doma"
    ],
    "count": 7,
-   "p25": 35.12,
-   "median": 38.5
+   "p25": 37.75,
+   "median": 45.0
   },
   "Kris Van Assche": {
    "values": [
     "Kris Van Assche",
     "Krisvanassche"
    ],
-   "count": 7,
-   "p25": 25.5,
-   "median": 45.5
+   "count": 6,
+   "p25": 21.0,
+   "median": 33.5
   },
   "Bernhard Willhelm": {
    "values": [
@@ -401,17 +411,17 @@
     "Veronique Branquinho"
    ],
    "count": 12,
-   "p25": 25.0,
-   "median": 39.0
+   "p25": 25.75,
+   "median": 33.25
   },
   "Craig Green": {
    "values": [
     "Craig Green",
     "Craig Green x Björn Borg"
    ],
-   "count": 5,
-   "p25": 4.5,
-   "median": 23.0
+   "count": 4,
+   "p25": 3.88,
+   "median": 13.5
   },
   "Vivienne Westwood": {
    "values": [
@@ -421,94 +431,94 @@
     "Vivienne Westwood x Red Label",
     "Vivienne Westwood x Wolford"
    ],
-   "count": 254,
-   "p25": 78.0,
-   "median": 112.25
+   "count": 252,
+   "p25": 77.0,
+   "median": 110.75
   },
   "Hermès": {
    "values": [
     "Hermes Paris",
     "Hermès"
    ],
-   "count": 440,
-   "p25": 101.0,
+   "count": 463,
+   "p25": 99.0,
    "median": 139.5
   },
   "Louis Vuitton": {
    "values": [
     "Louis Vuitton"
    ],
-   "count": 815,
-   "p25": 148.5,
-   "median": 190.5
+   "count": 843,
+   "p25": 153.75,
+   "median": 196.0
   },
   "Bottega Veneta": {
    "values": [
     "Bottega Veneta"
    ],
-   "count": 318,
-   "p25": 113.5,
-   "median": 150.0
+   "count": 326,
+   "p25": 110.75,
+   "median": 152.5
   },
   "Celine": {
    "values": [
     "Celine"
    ],
-   "count": 684,
-   "p25": 115.0,
-   "median": 158.5
+   "count": 700,
+   "p25": 114.5,
+   "median": 159.0
   },
   "Dior Homme": {
    "values": [
     "Dior Homme"
    ],
-   "count": 33,
-   "p25": 80.0,
-   "median": 106.0
+   "count": 32,
+   "p25": 76.0,
+   "median": 103.0
   },
   "Dior": {
    "values": [
     "Christian Dior",
     "Dior"
    ],
-   "count": 1092,
-   "p25": 80.75,
-   "median": 145.0
+   "count": 1106,
+   "p25": 76.0,
+   "median": 148.5
   },
   "Saint Laurent": {
    "values": [
     "Saint Laurent",
     "YSL"
    ],
-   "count": 657,
-   "p25": 108.5,
-   "median": 153.0
+   "count": 667,
+   "p25": 113.5,
+   "median": 155.0
   },
   "Yves Saint Laurent": {
    "values": [
     "Yves Saint Laurent"
    ],
-   "count": 856,
-   "p25": 62.0,
-   "median": 98.5
+   "count": 903,
+   "p25": 61.0,
+   "median": 94.75
   },
   "Prada": {
    "values": [
     "Prada",
     "Prada Linea Rossa"
    ],
-   "count": 3255,
-   "p25": 125.0,
-   "median": 171.0
+   "count": 3317,
+   "p25": 120.0,
+   "median": 165.0
   },
   "Miu Miu": {
    "values": [
     "Miu Miu",
     "Miu Miu x New Balance"
    ],
-   "count": 840,
-   "p25": 106.0,
-   "median": 151.0
+   "count": 882,
+   "p25": 112.88,
+   "median": 156.0
   },
   "Fendi": {
    "values": [
@@ -519,9 +529,9 @@
     "Fendi x Versace",
     "Fendissime"
    ],
-   "count": 497,
-   "p25": 87.0,
-   "median": 141.25
+   "count": 519,
+   "p25": 92.25,
+   "median": 145.0
   },
   "Balenciaga": {
    "values": [
@@ -529,9 +539,9 @@
     "Balenciaga x Adidas",
     "Balenciaga x Crocs"
    ],
-   "count": 905,
-   "p25": 114.0,
-   "median": 159.0
+   "count": 939,
+   "p25": 102.0,
+   "median": 154.0
   },
   "Loewe": {
    "values": [
@@ -540,9 +550,9 @@
     "Loewe x Paula's Ibiza",
     "Loewe x Uniqlo"
    ],
-   "count": 200,
-   "p25": 116.0,
-   "median": 160.0
+   "count": 211,
+   "p25": 112.0,
+   "median": 157.5
   },
   "Gucci": {
    "values": [
@@ -550,59 +560,59 @@
     "Gucci x MLB",
     "Gucci x New York Yankees"
    ],
-   "count": 3016,
-   "p25": 98.5,
-   "median": 155.0
+   "count": 3094,
+   "p25": 116.0,
+   "median": 160.0
   },
   "Tom Ford": {
    "values": [
     "Tom Ford"
    ],
-   "count": 583,
-   "p25": 77.5,
-   "median": 121.75
+   "count": 586,
+   "p25": 76.0,
+   "median": 121.5
   },
   "Alexander McQueen": {
    "values": [
     "Alexander McQueen"
    ],
-   "count": 523,
-   "p25": 71.5,
-   "median": 123.0
+   "count": 537,
+   "p25": 71.88,
+   "median": 124.5
   },
   "Burberry Prorsum": {
    "values": [
     "Burberry Prorsum"
    ],
    "count": 5,
-   "p25": 14.0,
-   "median": 64.0
+   "p25": 13.0,
+   "median": 55.0
   },
   "Jil Sander": {
    "values": [
     "Jil Sander",
     "Jil Sander x Birkenstock"
    ],
-   "count": 1202,
-   "p25": 61.75,
-   "median": 108.0
+   "count": 1241,
+   "p25": 63.75,
+   "median": 105.0
   },
   "Lemaire": {
    "values": [
     "Christophe Lemaire",
     "Lemaire"
    ],
-   "count": 61,
-   "p25": 85.0,
-   "median": 123.0
+   "count": 58,
+   "p25": 86.62,
+   "median": 134.0
   },
   "Dries Van Noten": {
    "values": [
     "Dries van Noten"
    ],
-   "count": 428,
-   "p25": 83.0,
-   "median": 120.0
+   "count": 445,
+   "p25": 80.75,
+   "median": 117.25
   },
   "Marni": {
    "values": [
@@ -610,8 +620,8 @@
     "Marni x Bruno B Bonetto",
     "Marni x Uniqlo"
    ],
-   "count": 934,
-   "p25": 41.75,
+   "count": 937,
+   "p25": 42.0,
    "median": 68.75
   },
   "Lanvin": {
@@ -621,64 +631,64 @@
     "Lanvin x Gallery Dept",
     "Lanvin x H&M"
    ],
-   "count": 620,
-   "p25": 38.0,
-   "median": 81.0
+   "count": 634,
+   "p25": 36.0,
+   "median": 76.0
   },
   "The Row": {
    "values": [
     "The Row"
    ],
-   "count": 82,
-   "p25": 118.25,
+   "count": 91,
+   "p25": 115.62,
    "median": 159.0
   },
   "Khaite": {
    "values": [
     "Khaite"
    ],
-   "count": 87,
-   "p25": 133.62,
-   "median": 184.25
+   "count": 83,
+   "p25": 139.5,
+   "median": 186.5
   },
   "Totême": {
    "values": [
     "Totême"
    ],
-   "count": 2893,
-   "p25": 76.0,
-   "median": 135.0
+   "count": 3002,
+   "p25": 81.0,
+   "median": 138.0
   },
   "Chloé": {
    "values": [
     "Chloé"
    ],
-   "count": 1325,
-   "p25": 57.0,
-   "median": 117.0
+   "count": 1341,
+   "p25": 53.0,
+   "median": 103.5
   },
   "Loro Piana": {
    "values": [
     "Loro Piana"
    ],
-   "count": 222,
-   "p25": 107.75,
-   "median": 148.25
+   "count": 230,
+   "p25": 100.0,
+   "median": 148.0
   },
   "Brunello Cucinelli": {
    "values": [
     "Brunello Cucinelli"
    ],
-   "count": 532,
-   "p25": 82.5,
-   "median": 130.0
+   "count": 566,
+   "p25": 80.75,
+   "median": 134.75
   },
   "Kiton": {
    "values": [
     "Kiton"
    ],
-   "count": 79,
-   "p25": 79.5,
+   "count": 80,
+   "p25": 73.0,
    "median": 121.0
   },
   "Isaia": {
@@ -686,14 +696,14 @@
     "Isaia"
    ],
    "count": 19,
-   "p25": 24.0,
-   "median": 64.0
+   "p25": 21.5,
+   "median": 58.0
   },
   "Agnona": {
    "values": [
     "Agnona"
    ],
-   "count": 61,
+   "count": 58,
    "p25": 51.5,
    "median": 74.0
   },
@@ -704,64 +714,64 @@
     "Zegna Sport"
    ],
    "count": 616,
-   "p25": 43.0,
-   "median": 67.5
+   "p25": 48.0,
+   "median": 70.0
   },
   "Massimo Alba": {
    "values": [
     "Massimo Alba"
    ],
-   "count": 46,
-   "p25": 26.0,
-   "median": 47.0
+   "count": 48,
+   "p25": 25.0,
+   "median": 52.0
   },
   "Barena Venezia": {
    "values": [
     "Barena",
     "Barena Venezia"
    ],
-   "count": 225,
-   "p25": 35.0,
+   "count": 236,
+   "p25": 34.12,
    "median": 54.0
   },
   "Aspesi": {
    "values": [
     "Aspesi"
    ],
-   "count": 653,
-   "p25": 32.0,
-   "median": 63.5
+   "count": 683,
+   "p25": 36.0,
+   "median": 65.5
   },
   "Herno": {
    "values": [
     "Herno"
    ],
-   "count": 182,
-   "p25": 96.0,
-   "median": 132.5
+   "count": 190,
+   "p25": 94.0,
+   "median": 134.5
   },
   "Colombo": {
    "values": [
     "Colombo"
    ],
-   "count": 25,
-   "p25": 11.0,
-   "median": 26.0
+   "count": 22,
+   "p25": 10.25,
+   "median": 22.5
   },
   "Double RL": {
    "values": [
     "Double RL by Ralph Lauren"
    ],
    "count": 16,
-   "p25": 109.0,
-   "median": 135.0
+   "p25": 114.0,
+   "median": 135.5
   },
   "Geoffrey Beene": {
    "values": [
     "Geoffrey Beene",
     "Geoffrey Beene Sport"
    ],
-   "count": 38,
+   "count": 41,
    "p25": 3.5,
    "median": 5.5
   },
@@ -769,9 +779,9 @@
    "values": [
     "Gianfranco Ferré"
    ],
-   "count": 270,
-   "p25": 16.0,
-   "median": 29.5
+   "count": 292,
+   "p25": 16.75,
+   "median": 31.0
   },
   "Versace": {
    "values": [
@@ -779,9 +789,9 @@
     "Versace",
     "Versace Sport"
    ],
-   "count": 770,
-   "p25": 47.0,
-   "median": 86.0
+   "count": 753,
+   "p25": 47.5,
+   "median": 85.0
   },
   "Dolce & Gabbana": {
    "values": [
@@ -790,17 +800,17 @@
     "Dolce & Gabbana x Khaled Khaled",
     "Dolce & Gabbana x Skims"
    ],
-   "count": 3456,
-   "p25": 66.0,
-   "median": 113.0
+   "count": 3468,
+   "p25": 60.0,
+   "median": 102.0
   },
   "Moschino": {
    "values": [
     "Moschino"
    ],
-   "count": 442,
-   "p25": 30.38,
-   "median": 55.25
+   "count": 447,
+   "p25": 33.12,
+   "median": 58.0
   },
   "Dsquared2": {
    "values": [
@@ -808,9 +818,9 @@
     "Dsquared2",
     "Dsquared2 x Smiley"
    ],
-   "count": 3032,
-   "p25": 50.0,
-   "median": 82.0
+   "count": 3000,
+   "p25": 50.75,
+   "median": 84.5
   },
   "Kenzo": {
    "values": [
@@ -819,18 +829,18 @@
     "Kenzo x H&M",
     "Kenzo x Vans"
    ],
-   "count": 2871,
-   "p25": 29.0,
-   "median": 50.0
+   "count": 2885,
+   "p25": 29.5,
+   "median": 57.0
   },
   "Diesel": {
    "values": [
     "Diesel",
     "Diesel Black Gold"
    ],
-   "count": 11454,
-   "p25": 18.0,
-   "median": 29.5
+   "count": 11482,
+   "p25": 16.75,
+   "median": 28.5
   },
   "Sacai": {
    "values": [
@@ -838,17 +848,17 @@
     "Sacai",
     "Sacai x Carhartt WIP"
    ],
-   "count": 17,
-   "p25": 58.0,
-   "median": 119.0
+   "count": 19,
+   "p25": 71.75,
+   "median": 127.25
   },
   "Kolor": {
    "values": [
     "Kolor"
    ],
    "count": 10,
-   "p25": 6.88,
-   "median": 17.5
+   "p25": 6.0,
+   "median": 15.5
   },
   "Toga": {
    "values": [
@@ -856,9 +866,9 @@
     "Toga Pulla",
     "Toga Virilis"
    ],
-   "count": 42,
-   "p25": 26.75,
-   "median": 43.0
+   "count": 39,
+   "p25": 21.25,
+   "median": 42.5
   },
   "Doublet": {
    "values": [
@@ -866,71 +876,79 @@
    ],
    "count": 5,
    "p25": 3.5,
-   "median": 4.5
+   "median": 4.0
   },
   "MMY Maison Mihara Yasuhiro": {
    "values": [
     "MMY Maison Mihara Yasuhiro"
    ],
-   "count": 7,
-   "p25": 70.38,
-   "median": 101.25
+   "count": 6,
+   "p25": 77.38,
+   "median": 115.0
   },
   "Hender Scheme": {
    "values": [
     "Hender Scheme"
    ],
    "count": 2,
-   "p25": 26.75,
-   "median": 35.5
+   "p25": 26.0,
+   "median": 35.0
   },
   "Needles": {
    "values": [
     "Needles"
    ],
-   "count": 44,
-   "p25": 65.0,
-   "median": 93.0
+   "count": 41,
+   "p25": 71.88,
+   "median": 92.5
   },
   "Engineered Garments": {
    "values": [
     "Engineered Garments"
    ],
-   "count": 27,
-   "p25": 52.0,
-   "median": 70.0
+   "count": 28,
+   "p25": 46.0,
+   "median": 67.0
   },
   "Nanamica": {
    "values": [
     "Nanamica"
    ],
-   "count": 20,
-   "p25": 48.0,
-   "median": 76.5
+   "count": 18,
+   "p25": 52.0,
+   "median": 86.0
   },
   "Orslow": {
    "values": [
     "Orslow"
    ],
-   "count": 35,
-   "p25": 86.5,
-   "median": 134.5
+   "count": 39,
+   "p25": 80.25,
+   "median": 125.5
+  },
+  "Kaptain Sunshine": {
+   "values": [
+    "Kaptain Sunshine"
+   ],
+   "count": 1,
+   "p25": null,
+   "median": null
   },
   "Auralee": {
    "values": [
     "Auralee"
    ],
-   "count": 1,
-   "p25": 169.0,
-   "median": 169.0
+   "count": 2,
+   "p25": 120.38,
+   "median": 126.75
   },
   "Beams": {
    "values": [
     "Beams"
    ],
-   "count": 71,
-   "p25": 12.0,
-   "median": 26.5
+   "count": 79,
+   "p25": 10.62,
+   "median": 23.0
   },
   "Porter": {
    "values": [
@@ -938,50 +956,50 @@
     "Porter",
     "Porter-Yoshida & Co"
    ],
-   "count": 20,
-   "p25": 14.5,
-   "median": 63.25
+   "count": 24,
+   "p25": 10.0,
+   "median": 52.5
   },
   "Neighborhood": {
    "values": [
     "Neighborhood"
    ],
-   "count": 99,
+   "count": 98,
    "p25": 3.5,
-   "median": 6.0
+   "median": 6.5
   },
   "WTAPS": {
    "values": [
     "WTAPS"
    ],
    "count": 12,
-   "p25": 17.0,
+   "p25": 25.5,
    "median": 39.5
   },
   "Human Made": {
    "values": [
     "Human Made"
    ],
-   "count": 11,
+   "count": 8,
    "p25": 14.25,
-   "median": 23.0
+   "median": 40.5
   },
   "A Bathing Ape": {
    "values": [
     "A Bathing Ape",
     "Bape"
    ],
-   "count": 122,
-   "p25": 64.0,
-   "median": 91.0
+   "count": 121,
+   "p25": 62.5,
+   "median": 90.0
   },
   "Nonnative": {
    "values": [
     "Nonnative"
    ],
    "count": 2,
-   "p25": 35.25,
-   "median": 36.5
+   "p25": 30.25,
+   "median": 31.5
   },
   "Evisu": {
    "values": [
@@ -989,107 +1007,107 @@
     "Evisu Heritage",
     "Evisu x Puma"
    ],
-   "count": 142,
-   "p25": 60.25,
-   "median": 112.0
+   "count": 144,
+   "p25": 60.62,
+   "median": 111.75
   },
   "Goldwin": {
    "values": [
     "Goldwin"
    ],
-   "count": 41,
-   "p25": 35.5,
-   "median": 49.25
+   "count": 40,
+   "p25": 39.75,
+   "median": 52.0
   },
   "Descente": {
    "values": [
     "Descente"
    ],
-   "count": 75,
-   "p25": 6.88,
-   "median": 27.25
+   "count": 67,
+   "p25": 9.75,
+   "median": 28.0
   },
   "Snow Peak": {
    "values": [
     "Snow Peak"
    ],
-   "count": 45,
-   "p25": 22.75,
-   "median": 37.0
+   "count": 46,
+   "p25": 22.25,
+   "median": 35.5
   },
   "And Wander": {
    "values": [
     "And Wander"
    ],
-   "count": 1,
-   "p25": 47.5,
-   "median": 47.5
+   "count": 2,
+   "p25": 46.0,
+   "median": 46.0
   },
   "Acronym": {
    "values": [
     "Nike X Acronym"
    ],
    "count": 2,
-   "p25": 89.0,
-   "median": 89.0
+   "p25": 65.62,
+   "median": 73.25
   },
   "Arc'teryx Veilance": {
    "values": [
     "Arc'teryx Veilance"
    ],
-   "count": 7,
-   "p25": 100.5,
-   "median": 104.5
+   "count": 5,
+   "p25": 104.5,
+   "median": 109.5
   },
   "Arc'teryx": {
    "values": [
     "Arc'teryx",
     "Arcteryx"
    ],
-   "count": 705,
-   "p25": 60.25,
-   "median": 100.0
+   "count": 704,
+   "p25": 64.0,
+   "median": 108.0
   },
   "Klättermusen": {
    "values": [
     "Klättermusen"
    ],
-   "count": 186,
-   "p25": 58.25,
-   "median": 89.0
+   "count": 188,
+   "p25": 57.88,
+   "median": 86.0
   },
   "ROA": {
    "values": [
     "Roa"
    ],
-   "count": 19,
-   "p25": 15.75,
-   "median": 48.0
+   "count": 17,
+   "p25": 12.75,
+   "median": 34.0
   },
   "Post Archive Faction": {
    "values": [
     "Paf"
    ],
    "count": 2,
-   "p25": 4.25,
-   "median": 5.0
+   "p25": 4.12,
+   "median": 4.75
   },
   "Salomon": {
    "values": [
     "Salomon",
     "Salomon x KAR L'Art de L'Automobile"
    ],
-   "count": 3831,
-   "p25": 30.75,
-   "median": 57.0
+   "count": 3902,
+   "p25": 23.0,
+   "median": 46.0
   },
   "Patagonia": {
    "values": [
     "Patagonia"
    ],
-   "count": 5095,
-   "p25": 42.5,
-   "median": 66.0
+   "count": 5166,
+   "p25": 36.0,
+   "median": 61.0
   },
   "The North Face": {
    "values": [
@@ -1098,70 +1116,69 @@
     "The North Face x Skims",
     "The North Face x Supreme"
    ],
-   "count": 12166,
+   "count": 12213,
    "p25": 23.0,
-   "median": 41.0
+   "median": 38.0
   },
   "Oakley": {
    "values": [
     "Oakley"
    ],
-   "count": 752,
-   "p25": 15.0,
-   "median": 26.0
+   "count": 764,
+   "p25": 16.5,
+   "median": 30.0
   },
   "Canada Goose": {
    "values": [
     "Canada Goose"
    ],
-   "count": 255,
-   "p25": 142.75,
-   "median": 174.0
+   "count": 264,
+   "p25": 142.0,
+   "median": 172.5
   },
   "Moncler": {
    "values": [
     "Moncler",
     "Moncler Gamme Rouge",
     "Moncler Genius",
-    "Moncler Grenoble",
-    "Moncler x Marvel Spider-Man"
+    "Moncler Grenoble"
    ],
-   "count": 1664,
-   "p25": 82.0,
-   "median": 133.25
+   "count": 1698,
+   "p25": 83.5,
+   "median": 137.5
   },
   "Moose Knuckles": {
    "values": [
     "Moose Knuckles"
    ],
-   "count": 61,
-   "p25": 51.0,
+   "count": 63,
+   "p25": 56.0,
    "median": 115.0
   },
   "Parajumpers": {
    "values": [
     "Parajumpers"
    ],
-   "count": 776,
-   "p25": 70.75,
-   "median": 122.75
+   "count": 811,
+   "p25": 75.5,
+   "median": 126.0
   },
   "Mackage": {
    "values": [
     "Mackage"
    ],
-   "count": 58,
-   "p25": 76.0,
-   "median": 121.75
+   "count": 62,
+   "p25": 73.0,
+   "median": 111.75
   },
   "Stutterheim": {
    "values": [
     "Stutterheim",
     "Stutterheim x Novesta"
    ],
-   "count": 361,
-   "p25": 39.0,
-   "median": 58.0
+   "count": 384,
+   "p25": 38.0,
+   "median": 57.0
   },
   "Sunsea": {
    "values": [
@@ -1169,15 +1186,15 @@
    ],
    "count": 8,
    "p25": 3.5,
-   "median": 5.5
+   "median": 5.0
   },
   "Aton": {
    "values": [
     "Aton"
    ],
-   "count": 6,
-   "p25": 9.12,
-   "median": 9.75
+   "count": 5,
+   "p25": 8.0,
+   "median": 9.0
   },
   "Stone Island": {
    "values": [
@@ -1185,88 +1202,84 @@
     "Stone Island Denims",
     "Supreme x Stone Island"
    ],
-   "count": 1628,
-   "p25": 73.5,
-   "median": 115.0
+   "count": 1645,
+   "p25": 76.0,
+   "median": 114.5
   },
   "C.P. Company": {
    "values": [
     "C.P. Company",
     "CP Company"
    ],
-   "count": 486,
-   "p25": 44.88,
-   "median": 76.0
+   "count": 491,
+   "p25": 50.88,
+   "median": 78.5
   },
   "Nemen": {
    "values": [
     "Nemen"
    ],
-   "count": 2,
-   "p25": 3.5,
-   "median": 3.5
+   "count": 4,
+   "p25": 27.5,
+   "median": 33.0
   },
   "Iceberg": {
    "values": [
     "Iceberg"
    ],
-   "count": 254,
-   "p25": 7.12,
+   "count": 258,
+   "p25": 7.5,
    "median": 16.0
   },
   "Supreme": {
    "values": [
     "Supreme",
     "Supreme x Comme des Garçons SHIRT",
-    "Supreme x Gucci",
     "Supreme x Hanes",
-    "Supreme x Louis Vuitton",
     "Supreme x New Era",
     "Supreme x Sasquatchfabrix",
-    "Supreme x Undercover",
-    "Supreme x Yohji Yamamoto"
+    "Supreme x Undercover"
    ],
-   "count": 515,
-   "p25": 43.5,
-   "median": 71.0
+   "count": 544,
+   "p25": 46.5,
+   "median": 73.0
   },
   "1017 Alyx 9SM": {
    "values": [
     "1017 Alyx 9SM",
     "Alyx"
    ],
-   "count": 36,
-   "p25": 9.12,
-   "median": 27.0
+   "count": 37,
+   "p25": 10.0,
+   "median": 26.5
   },
   "Vetements": {
    "values": [
     "Vetements",
     "Vetements X Levi's",
-    "Vetements X Tommy Hilfiger",
     "Vetements x Champion",
     "Vetements x Commes des Garçons",
     "Vetements x Reebok"
    ],
-   "count": 47,
-   "p25": 116.5,
-   "median": 150.5
+   "count": 48,
+   "p25": 121.75,
+   "median": 155.0
   },
   "Martine Rose": {
    "values": [
     "Martine Rose"
    ],
-   "count": 3,
-   "p25": 99.0,
-   "median": 99.0
+   "count": 5,
+   "p25": 105.25,
+   "median": 111.5
   },
   "Kiko Kostadinov": {
    "values": [
     "Kiko Kostadinov"
    ],
    "count": 2,
-   "p25": 135.0,
-   "median": 135.0
+   "p25": 151.0,
+   "median": 167.0
   },
   "OAMC": {
    "values": [
@@ -1275,65 +1288,65 @@
     "Oamc"
    ],
    "count": 16,
-   "p25": 6.5,
-   "median": 14.0
+   "p25": 5.5,
+   "median": 13.0
   },
   "A-Cold-Wall*": {
    "values": [
     "A-Cold-Wall*",
     "ACW"
    ],
-   "count": 46,
-   "p25": 17.25,
-   "median": 34.5
+   "count": 48,
+   "p25": 19.75,
+   "median": 34.0
   },
   "Off-White": {
    "values": [
     "Off-White"
    ],
-   "count": 545,
-   "p25": 71.75,
-   "median": 113.25
+   "count": 557,
+   "p25": 68.38,
+   "median": 107.75
   },
   "Fear of God": {
    "values": [
     "Fear of God"
    ],
-   "count": 33,
-   "p25": 25.12,
-   "median": 63.25
+   "count": 31,
+   "p25": 28.38,
+   "median": 56.5
   },
   "Rhude": {
    "values": [
     "Rhude"
    ],
-   "count": 30,
-   "p25": 29.0,
-   "median": 45.0
+   "count": 31,
+   "p25": 33.0,
+   "median": 43.5
   },
   "Entire Studios": {
    "values": [
     "Entire Studios"
    ],
-   "count": 41,
-   "p25": 41.0,
-   "median": 79.0
+   "count": 47,
+   "p25": 40.0,
+   "median": 78.0
   },
   "Gosha Rubchinskiy": {
    "values": [
     "Gosha Rubchinskiy"
    ],
    "count": 54,
-   "p25": 39.0,
-   "median": 61.0
+   "p25": 40.62,
+   "median": 66.25
   },
   "Heron Preston": {
    "values": [
     "Heron Preston",
     "Heron Preston x H&M"
    ],
-   "count": 117,
-   "p25": 38.0,
+   "count": 118,
+   "p25": 39.0,
    "median": 59.0
   },
   "Palm Angels": {
@@ -1343,17 +1356,17 @@
     "Palm Angels x Moncler",
     "Palm Angels x Smiley Collection"
    ],
-   "count": 347,
-   "p25": 54.25,
-   "median": 92.0
+   "count": 352,
+   "p25": 54.5,
+   "median": 89.0
   },
   "Stüssy": {
    "values": [
     "Stüssy"
    ],
-   "count": 1556,
-   "p25": 41.0,
-   "median": 61.0
+   "count": 1573,
+   "p25": 44.5,
+   "median": 64.0
   },
   "Acne Studios": {
    "values": [
@@ -1361,50 +1374,50 @@
     "Acne Studios x Fjällräven",
     "Acne Studios x Monster in My Pocket"
    ],
-   "count": 10577,
-   "p25": 34.0,
-   "median": 70.5
+   "count": 10876,
+   "p25": 44.25,
+   "median": 85.0
   },
   "Our Legacy": {
    "values": [
     "Our Legacy",
     "Our Legacy x Emporio Armani"
    ],
-   "count": 1167,
-   "p25": 46.0,
-   "median": 70.5
+   "count": 1174,
+   "p25": 45.0,
+   "median": 68.0
   },
   "Studio Nicholson": {
    "values": [
     "Studio Nicholson"
    ],
    "count": 14,
-   "p25": 41.38,
-   "median": 66.0
+   "p25": 54.38,
+   "median": 69.5
   },
   "Mfpen": {
    "values": [
     "Mfpen"
    ],
    "count": 33,
-   "p25": 62.0,
+   "p25": 67.0,
    "median": 90.0
   },
   "Séfr": {
    "values": [
     "Séfr"
    ],
-   "count": 210,
-   "p25": 31.0,
-   "median": 56.0
+   "count": 215,
+   "p25": 34.25,
+   "median": 60.0
   },
   "Bode": {
    "values": [
     "Bode"
    ],
-   "count": 85,
-   "p25": 4.25,
-   "median": 15.5
+   "count": 88,
+   "p25": 4.75,
+   "median": 17.5
   },
   "A.P.C.": {
    "values": [
@@ -1412,92 +1425,93 @@
     "A.P.C x Carhartt",
     "A.P.C x Lacoste",
     "A.P.C.",
+    "A.P.C. JJJJound",
     "A.P.C. x Carhartt WIP",
     "APC"
    ],
-   "count": 1072,
-   "p25": 23.0,
-   "median": 45.5
+   "count": 1080,
+   "p25": 26.5,
+   "median": 43.0
   },
   "Paraboot": {
    "values": [
     "Paraboot"
    ],
-   "count": 25,
-   "p25": 89.0,
-   "median": 123.0
+   "count": 20,
+   "p25": 62.0,
+   "median": 107.0
   },
   "Alden": {
    "values": [
     "Alden"
    ],
-   "count": 15,
-   "p25": 112.0,
+   "count": 12,
+   "p25": 109.5,
    "median": 160.0
   },
   "John Lobb": {
    "values": [
     "John Lobb"
    ],
-   "count": 4,
-   "p25": 178.0,
-   "median": 181.0
+   "count": 5,
+   "p25": 165.75,
+   "median": 175.5
   },
   "J.M. Weston": {
    "values": [
     "J.M Weston"
    ],
-   "count": 6,
-   "p25": 100.25,
-   "median": 115.0
+   "count": 5,
+   "p25": 98.0,
+   "median": 100.0
   },
   "Crockett & Jones": {
    "values": [
     "Crockett & Jones"
    ],
    "count": 66,
-   "p25": 122.75,
-   "median": 145.25
+   "p25": 119.0,
+   "median": 140.0
   },
   "Church's": {
    "values": [
     "Church's"
    ],
-   "count": 130,
-   "p25": 67.0,
-   "median": 122.5
+   "count": 129,
+   "p25": 68.5,
+   "median": 118.5
   },
   "Kansai Yamamoto": {
    "values": [
     "Kansai Yamamoto"
    ],
    "count": 2,
-   "p25": 84.5,
-   "median": 84.5
+   "p25": 83.5,
+   "median": 83.5
   },
   "Matsuda": {
    "values": [
     "Matsuda"
    ],
    "count": 3,
-   "p25": 53.0,
+   "p25": 52.5,
    "median": 82.0
   },
   "Masnada": {
    "values": [
     "Masnada"
    ],
-   "count": 5,
-   "p25": 7.5,
-   "median": 31.0
+   "count": 6,
+   "p25": 11.25,
+   "median": 42.75
   },
   "Pal Offner": {
    "values": [
     "Pal Offner"
    ],
    "count": 4,
-   "p25": 13.0,
-   "median": 13.0
+   "p25": 48.0,
+   "median": 77.5
   },
   "Lost & Found Ria Dunn": {
    "values": [
@@ -1505,103 +1519,103 @@
    ],
    "count": 34,
    "p25": 3.5,
-   "median": 3.75
+   "median": 3.5
   },
   "Poème Bohémien": {
    "values": [
     "Poème Bohémien"
    ],
-   "count": 9,
-   "p25": 86.0,
-   "median": 91.0
+   "count": 8,
+   "p25": 66.0,
+   "median": 83.5
   },
   "Nostra Santissima": {
    "values": [
     "Nostra Santissima"
    ],
    "count": 2,
-   "p25": 8.12,
-   "median": 12.75
+   "p25": 6.88,
+   "median": 10.25
   },
   "Andrea Ya'aqov": {
    "values": [
     "Andrea Ya'aqov"
    ],
    "count": 3,
-   "p25": 8.5,
-   "median": 10.5
+   "p25": 7.25,
+   "median": 9.5
   },
   "Isabel Benenato": {
    "values": [
     "Isabel Benenato"
    ],
    "count": 5,
-   "p25": 48.0,
-   "median": 64.0
+   "p25": 62.0,
+   "median": 72.0
   },
   "Barbara I Gongini": {
    "values": [
     "Barbara i Gongini"
    ],
-   "count": 4,
-   "p25": 33.75,
-   "median": 36.0
+   "count": 3,
+   "p25": 30.38,
+   "median": 31.25
   },
   "Album di Famiglia": {
    "values": [
     "Album di Famiglia"
    ],
-   "count": 6,
-   "p25": 36.25,
-   "median": 50.0
+   "count": 5,
+   "p25": 32.5,
+   "median": 43.0
   },
   "Avant Toi": {
    "values": [
     "Avant Toi"
    ],
-   "count": 37,
-   "p25": 61.0,
-   "median": 88.75
+   "count": 39,
+   "p25": 59.5,
+   "median": 85.5
   },
   "Hannes Roether": {
    "values": [
     "Hannes Roether",
     "Hannes Roether x NA-KD"
    ],
-   "count": 210,
-   "p25": 39.88,
-   "median": 62.0
+   "count": 213,
+   "p25": 39.0,
+   "median": 64.5
   },
   "Annette Görtz": {
    "values": [
     "Annette Görtz"
    ],
-   "count": 357,
-   "p25": 34.0,
-   "median": 49.0
+   "count": 369,
+   "p25": 36.0,
+   "median": 54.0
   },
   "Thom Krom": {
    "values": [
     "Thom Krom"
    ],
-   "count": 90,
-   "p25": 32.25,
-   "median": 46.0
+   "count": 89,
+   "p25": 29.0,
+   "median": 44.0
   },
   "Transit Par-Such": {
    "values": [
     "Transit",
     "Transit Par Such"
    ],
-   "count": 183,
-   "p25": 11.0,
-   "median": 22.0
+   "count": 178,
+   "p25": 11.25,
+   "median": 21.75
   },
   "Bless": {
    "values": [
     "Bless"
    ],
-   "count": 44,
+   "count": 46,
    "p25": 3.5,
    "median": 4.0
   },
@@ -1611,22 +1625,22 @@
     "Theyskens’ Theory"
    ],
    "count": 23,
-   "p25": 10.5,
-   "median": 21.0
+   "p25": 10.62,
+   "median": 19.75
   },
   "Ground Y": {
    "values": [
     "Ground Y"
    ],
    "count": 1,
-   "p25": 13.0,
-   "median": 13.0
+   "p25": 11.0,
+   "median": 11.0
   },
   "Tao Comme des Garçons": {
    "values": [
     "Tao"
    ],
-   "count": 77,
+   "count": 72,
    "p25": 3.5,
    "median": 3.5
   },
@@ -1635,9 +1649,9 @@
     "Martine Sitbon",
     "Rue du Mail"
    ],
-   "count": 3,
-   "p25": 7.75,
-   "median": 12.0
+   "count": 4,
+   "p25": 7.25,
+   "median": 11.0
   },
   "Thierry Mugler": {
    "values": [
@@ -1646,25 +1660,25 @@
     "Thierry Mugler",
     "Thierry Mugler x H&M"
    ],
-   "count": 319,
-   "p25": 50.5,
-   "median": 90.0
+   "count": 323,
+   "p25": 50.0,
+   "median": 92.5
   },
   "Claude Montana": {
    "values": [
     "Claude Montana"
    ],
    "count": 30,
-   "p25": 14.5,
-   "median": 21.5
+   "p25": 14.38,
+   "median": 20.0
   },
   "Romeo Gigli": {
    "values": [
     "Romeo Gigli"
    ],
    "count": 45,
-   "p25": 13.5,
-   "median": 21.0
+   "p25": 15.0,
+   "median": 22.0
   },
   "Jean Colonna": {
    "values": [
@@ -1680,18 +1694,18 @@
     "Alaïa Paris",
     "Alaïa x Superga"
    ],
-   "count": 73,
-   "p25": 128.12,
-   "median": 220.5
+   "count": 82,
+   "p25": 135.88,
+   "median": 223.25
   },
   "Cecilie Bahnsen": {
    "values": [
     "Cecilie Bahnsen",
     "Cecilie Bahnsen x Uniqlo"
    ],
-   "count": 82,
-   "p25": 39.0,
-   "median": 94.0
+   "count": 86,
+   "p25": 39.25,
+   "median": 100.0
   },
   "Simone Rocha": {
    "values": [
@@ -1699,25 +1713,25 @@
     "Simone Rocha x H&M",
     "Simone Rocha x HM"
    ],
-   "count": 99,
-   "p25": 28.5,
-   "median": 53.0
+   "count": 95,
+   "p25": 30.5,
+   "median": 53.5
   },
   "Molly Goddard": {
    "values": [
     "Molly Goddard"
    ],
    "count": 2,
-   "p25": 37.25,
-   "median": 44.5
+   "p25": 33.75,
+   "median": 39.5
   },
   "Wales Bonner": {
    "values": [
     "Wales Bonner"
    ],
-   "count": 3,
-   "p25": 93.5,
-   "median": 103.0
+   "count": 8,
+   "p25": 68.5,
+   "median": 114.0
   },
   "Arela": {
    "values": [
@@ -1731,15 +1745,15 @@
    "values": [
     "Chanel"
    ],
-   "count": 961,
-   "p25": 85.25,
-   "median": 132.0
+   "count": 993,
+   "p25": 82.75,
+   "median": 131.75
   },
   "Goyard": {
    "values": [
     "Goyard"
    ],
-   "count": 11,
+   "count": 12,
    "p25": 195.12,
    "median": 246.75
   },
@@ -1747,9 +1761,9 @@
    "values": [
     "Givenchy"
    ],
-   "count": 731,
-   "p25": 52.0,
-   "median": 90.0
+   "count": 748,
+   "p25": 59.25,
+   "median": 95.0
   },
   "Valentino": {
    "values": [
@@ -1758,36 +1772,37 @@
     "Valentino Sport",
     "Valentino Studio"
    ],
-   "count": 972,
-   "p25": 83.25,
-   "median": 135.5
+   "count": 1006,
+   "p25": 76.0,
+   "median": 137.0
   },
   "Balmain": {
    "values": [
     "Balmain",
     "Balmain x H&M"
    ],
-   "count": 589,
-   "p25": 54.5,
-   "median": 98.75
+   "count": 582,
+   "p25": 54.0,
+   "median": 97.5
   },
   "Courrèges": {
    "values": [
     "Courrèges"
    ],
    "count": 101,
-   "p25": 43.12,
+   "p25": 39.5,
    "median": 70.5
   },
   "Paco Rabanne": {
    "values": [
     "Paco Rabanne",
+    "Paco Rabanne X Kimura Tsunehisa",
     "Rabanne",
     "Rabanne x H&M"
    ],
    "count": 286,
-   "p25": 30.0,
-   "median": 57.0
+   "p25": 29.0,
+   "median": 55.0
   },
   "Missoni": {
    "values": [
@@ -1796,215 +1811,215 @@
     "Missoni X Brics",
     "Missoni x Jean Machine"
    ],
-   "count": 1738,
-   "p25": 76.0,
-   "median": 128.0
+   "count": 1748,
+   "p25": 76.88,
+   "median": 117.0
   },
   "Etro": {
    "values": [
     "Etro"
    ],
-   "count": 1083,
-   "p25": 45.75,
-   "median": 76.0
+   "count": 1100,
+   "p25": 42.0,
+   "median": 75.75
   },
   "Emilio Pucci": {
    "values": [
     "Emilio Pucci",
     "Pucci"
    ],
-   "count": 204,
-   "p25": 58.0,
-   "median": 89.5
+   "count": 202,
+   "p25": 56.25,
+   "median": 92.0
   },
   "Max Mara": {
    "values": [
     "MaxMara",
     "MaxMara Studio"
    ],
-   "count": 2762,
-   "p25": 53.0,
-   "median": 99.0
+   "count": 2806,
+   "p25": 55.0,
+   "median": 107.0
   },
   "Sportmax": {
    "values": [
     "Sportmax"
    ],
-   "count": 489,
-   "p25": 30.0,
-   "median": 59.0
+   "count": 502,
+   "p25": 28.75,
+   "median": 58.75
   },
   "Brioni": {
    "values": [
     "Brioni"
    ],
-   "count": 108,
-   "p25": 57.62,
-   "median": 81.25
+   "count": 111,
+   "p25": 56.0,
+   "median": 82.0
   },
   "Cesare Attolini": {
    "values": [
     "Cesare Attolini"
    ],
-   "count": 4,
-   "p25": 112.5,
-   "median": 143.5
+   "count": 5,
+   "p25": 98.75,
+   "median": 124.0
   },
   "Boglioli": {
    "values": [
     "Boglioli"
    ],
-   "count": 125,
-   "p25": 54.5,
-   "median": 99.0
+   "count": 127,
+   "p25": 54.0,
+   "median": 94.0
   },
   "Lardini": {
    "values": [
     "Lardini"
    ],
-   "count": 88,
+   "count": 98,
    "p25": 40.0,
-   "median": 64.0
+   "median": 67.0
   },
   "Caruso": {
    "values": [
     "Caruso"
    ],
-   "count": 47,
-   "p25": 60.75,
-   "median": 123.25
+   "count": 51,
+   "p25": 59.0,
+   "median": 117.5
   },
   "Tagliatore": {
    "values": [
     "Tagliatore"
    ],
    "count": 135,
-   "p25": 59.0,
-   "median": 102.0
+   "p25": 61.5,
+   "median": 101.5
   },
   "Canali": {
    "values": [
     "Canali"
    ],
-   "count": 224,
-   "p25": 38.75,
-   "median": 66.0
+   "count": 222,
+   "p25": 40.25,
+   "median": 69.0
   },
   "Corneliani": {
    "values": [
     "Corneliani"
    ],
-   "count": 387,
+   "count": 402,
    "p25": 34.0,
-   "median": 62.5
+   "median": 61.0
   },
   "Eleventy": {
    "values": [
     "Eleventy"
    ],
-   "count": 92,
-   "p25": 18.5,
-   "median": 35.5
+   "count": 85,
+   "p25": 18.0,
+   "median": 34.75
   },
   "Malo": {
    "values": [
     "Malo"
    ],
-   "count": 105,
-   "p25": 21.5,
-   "median": 46.5
+   "count": 109,
+   "p25": 20.0,
+   "median": 44.0
   },
   "Ralph Lauren Purple Label": {
    "values": [
     "Ralph Lauren Purple Label"
    ],
-   "count": 52,
-   "p25": 67.38,
-   "median": 106.0
+   "count": 53,
+   "p25": 68.0,
+   "median": 106.75
   },
   "Berluti": {
    "values": [
     "Berluti"
    ],
-   "count": 6,
-   "p25": 78.62,
-   "median": 83.5
+   "count": 7,
+   "p25": 82.0,
+   "median": 85.0
   },
   "Mulberry": {
    "values": [
     "Mulberry"
    ],
-   "count": 563,
-   "p25": 65.0,
-   "median": 120.0
+   "count": 549,
+   "p25": 65.12,
+   "median": 119.5
   },
   "Johnstons of Elgin": {
    "values": [
     "Johnstons",
     "Johnstons of Elgin"
    ],
-   "count": 100,
+   "count": 86,
    "p25": 54.0,
-   "median": 69.0
+   "median": 71.0
   },
   "Drumohr": {
    "values": [
     "Drumohr"
    ],
-   "count": 30,
-   "p25": 26.0,
-   "median": 35.0
+   "count": 31,
+   "p25": 19.88,
+   "median": 33.0
   },
   "William Lockie": {
    "values": [
     "William Lockie"
    ],
-   "count": 29,
-   "p25": 43.5,
-   "median": 59.75
+   "count": 33,
+   "p25": 42.0,
+   "median": 60.0
   },
   "Inverallan": {
    "values": [
     "Inverallan"
    ],
-   "count": 2,
-   "p25": 112.38,
-   "median": 118.25
+   "count": 1,
+   "p25": 123.5,
+   "median": 123.5
   },
   "John Smedley": {
    "values": [
     "John Smedley"
    ],
-   "count": 188,
+   "count": 179,
    "p25": 30.0,
    "median": 45.0
   },
   "Pringle of Scotland": {
    "values": [
     "Pringle",
-    "Pringle of Scotland",
-    "Pringle of Scotland x H&M"
+    "Pringle Of Scotland x H&M",
+    "Pringle of Scotland"
    ],
-   "count": 446,
-   "p25": 7.0,
-   "median": 14.0
+   "count": 452,
+   "p25": 7.5,
+   "median": 13.5
   },
   "Sunspel": {
    "values": [
     "Sunspel"
    ],
-   "count": 234,
+   "count": 256,
    "p25": 29.0,
-   "median": 45.0
+   "median": 45.5
   },
   "Margaret Howell": {
    "values": [
     "MHL",
     "Margaret Howell"
    ],
-   "count": 52,
-   "p25": 39.0,
-   "median": 50.5
+   "count": 50,
+   "p25": 37.0,
+   "median": 49.0
   },
   "Barbour": {
    "values": [
@@ -2013,41 +2028,41 @@
     "Barbour x Ganni",
     "Barbour x Levi’s"
    ],
-   "count": 3807,
-   "p25": 56.75,
-   "median": 98.0
+   "count": 3937,
+   "p25": 53.5,
+   "median": 94.5
   },
   "Grenfell": {
    "values": [
     "Grenfell"
    ],
-   "count": 3,
-   "p25": 37.25,
-   "median": 69.0
+   "count": 4,
+   "p25": 53.12,
+   "median": 80.5
   },
   "Private White V.C.": {
    "values": [
     "Private White"
    ],
-   "count": 10,
-   "p25": 111.0,
-   "median": 128.0
+   "count": 12,
+   "p25": 109.5,
+   "median": 125.5
   },
   "Mackintosh": {
    "values": [
     "Mackintosh"
    ],
-   "count": 18,
-   "p25": 99.0,
-   "median": 122.0
+   "count": 21,
+   "p25": 95.0,
+   "median": 130.0
   },
   "Aquascutum": {
    "values": [
     "Aquascutum"
    ],
-   "count": 118,
-   "p25": 22.0,
-   "median": 46.0
+   "count": 120,
+   "p25": 21.0,
+   "median": 52.0
   },
   "Burberry": {
    "values": [
@@ -2056,84 +2071,92 @@
     "Burberry Sport",
     "Burberrys"
    ],
-   "count": 3578,
-   "p25": 72.0,
-   "median": 135.0
+   "count": 3654,
+   "p25": 55.75,
+   "median": 127.0
   },
   "Nigel Cabourn": {
    "values": [
     "Nigel Cabourn"
    ],
    "count": 17,
-   "p25": 49.0,
-   "median": 109.0
+   "p25": 45.75,
+   "median": 97.0
   },
   "YMC": {
    "values": [
     "YMC",
     "You Must Create"
    ],
-   "count": 56,
-   "p25": 6.5,
-   "median": 12.0
+   "count": 57,
+   "p25": 7.0,
+   "median": 15.5
   },
   "Universal Works": {
    "values": [
     "Universal Works"
    ],
-   "count": 118,
-   "p25": 36.62,
-   "median": 56.0
+   "count": 124,
+   "p25": 34.5,
+   "median": 54.0
   },
   "Norse Projects": {
    "values": [
     "Norse Projects"
    ],
-   "count": 452,
+   "count": 463,
    "p25": 15.88,
-   "median": 28.5
+   "median": 28.0
   },
   "Wood Wood": {
    "values": [
     "Wood Wood"
    ],
-   "count": 2352,
-   "p25": 11.0,
-   "median": 19.0
+   "count": 2382,
+   "p25": 13.38,
+   "median": 23.0
   },
   "Han Kjøbenhavn": {
    "values": [
     "Han Kjøbenhavn"
    ],
-   "count": 908,
-   "p25": 12.0,
-   "median": 21.0
+   "count": 923,
+   "p25": 13.0,
+   "median": 22.0
   },
   "A Kind of Guise": {
    "values": [
     "A Kind of Guise"
    ],
-   "count": 58,
-   "p25": 38.5,
-   "median": 63.0
+   "count": 66,
+   "p25": 36.88,
+   "median": 64.5
+  },
+  "Casey Casey": {
+   "values": [
+    "Casey-Casey"
+   ],
+   "count": 1,
+   "p25": null,
+   "median": null
   },
   "Ann-Sofie Back": {
    "values": [
     "Ann-Sofie Back",
     "Back"
    ],
-   "count": 428,
+   "count": 432,
    "p25": 3.5,
-   "median": 6.0
+   "median": 7.0
   },
   "Hope": {
    "values": [
     "HOPE Stockholm",
     "Hope"
    ],
-   "count": 8013,
-   "p25": 19.0,
-   "median": 36.0
+   "count": 8176,
+   "p25": 21.75,
+   "median": 38.5
   },
   "Filippa K": {
    "values": [
@@ -2142,42 +2165,42 @@
     "Filippa K x Monobi",
     "Filippa K x Rörstrand"
    ],
-   "count": 30283,
-   "p25": 15.0,
-   "median": 29.0
+   "count": 30806,
+   "p25": 12.0,
+   "median": 23.5
   },
   "Tiger of Sweden": {
    "values": [
     "Tiger of Sweden"
    ],
-   "count": 17920,
+   "count": 18142,
    "p25": 15.0,
-   "median": 24.0
+   "median": 30.0
   },
   "Whyred": {
    "values": [
     "WHYRED",
     "Whyred x Pierre Robert"
    ],
-   "count": 4825,
-   "p25": 8.0,
+   "count": 4814,
+   "p25": 7.5,
    "median": 15.0
   },
   "House of Dagmar": {
    "values": [
     "Dagmar"
    ],
-   "count": 4718,
-   "p25": 23.0,
-   "median": 46.5
+   "count": 4827,
+   "p25": 25.75,
+   "median": 51.0
   },
   "Stine Goya": {
    "values": [
     "Stine Goya"
    ],
-   "count": 2699,
-   "p25": 63.0,
-   "median": 108.0
+   "count": 2730,
+   "p25": 65.75,
+   "median": 105.25
   },
   "Ganni": {
    "values": [
@@ -2185,68 +2208,76 @@
     "Ganni",
     "Ganni x Juicy Couture"
    ],
-   "count": 11968,
-   "p25": 55.75,
-   "median": 86.0
+   "count": 12156,
+   "p25": 51.75,
+   "median": 89.0
   },
   "Samuji": {
    "values": [
     "Samuji"
    ],
    "count": 20,
-   "p25": 14.5,
-   "median": 36.0
+   "p25": 13.75,
+   "median": 25.0
   },
   "Ivana Helsinki": {
    "values": [
     "Ivana Helsinki"
    ],
-   "count": 63,
-   "p25": 9.12,
-   "median": 16.5
+   "count": 64,
+   "p25": 9.75,
+   "median": 17.0
   },
   "Marimekko": {
    "values": [
     "Marimekko",
     "Marimekko x Uniqlo"
    ],
-   "count": 4350,
-   "p25": 38.0,
-   "median": 67.0
+   "count": 4427,
+   "p25": 43.0,
+   "median": 71.0
   },
   "Paul Smith": {
    "values": [
     "Paul Smith",
     "Paul Smith Black"
    ],
-   "count": 1754,
+   "count": 1795,
    "p25": 19.0,
-   "median": 32.0
+   "median": 34.0
   },
   "Momotaro": {
    "values": [
     "Momotaro"
    ],
    "count": 3,
-   "p25": 140.75,
-   "median": 142.0
+   "p25": 134.25,
+   "median": 134.5
   },
   "Iron Heart": {
    "values": [
     "Iron Heart"
    ],
-   "count": 7,
-   "p25": 169.62,
-   "median": 203.75
+   "count": 5,
+   "p25": 193.5,
+   "median": 203.0
   },
   "Samurai Jeans": {
    "values": [
     "Samurai",
     "Samurai Jeans"
    ],
-   "count": 9,
-   "p25": 4.5,
-   "median": 9.0
+   "count": 12,
+   "p25": 4.0,
+   "median": 7.5
+  },
+  "Studio D'Artisan": {
+   "values": [
+    "Studio Dartisan"
+   ],
+   "count": 1,
+   "p25": null,
+   "median": null
   },
   "Warehouse & Co": {
    "values": [
@@ -2281,172 +2312,173 @@
     "Levi's x Stranger Things",
     "Levis"
    ],
-   "count": 99,
+   "count": 97,
    "p25": 6.5,
-   "median": 10.5
+   "median": 10.25
   },
   "Red Wing": {
    "values": [
     "Red Wing",
     "Red Wing Shoes"
    ],
-   "count": 48,
-   "p25": 132.0,
-   "median": 146.0
+   "count": 51,
+   "p25": 126.5,
+   "median": 144.5
   },
   "Common Projects": {
    "values": [
     "Common Projects"
    ],
-   "count": 111,
-   "p25": 48.0,
-   "median": 90.0
+   "count": 117,
+   "p25": 54.5,
+   "median": 95.0
   },
   "Diemme": {
    "values": [
     "Diemme",
     "Diemme x GANT"
    ],
-   "count": 68,
-   "p25": 30.5,
-   "median": 60.0
+   "count": 71,
+   "p25": 27.75,
+   "median": 63.5
   },
   "Buttero": {
    "values": [
     "Buttero"
    ],
-   "count": 50,
-   "p25": 35.0,
-   "median": 51.0
+   "count": 51,
+   "p25": 35.75,
+   "median": 47.5
   },
   "Santoni": {
    "values": [
     "Santoni"
    ],
-   "count": 251,
-   "p25": 67.5,
-   "median": 105.5
+   "count": 258,
+   "p25": 68.25,
+   "median": 108.0
   },
   "Del Carlo": {
    "values": [
     "Del Carlo"
    ],
    "count": 3,
-   "p25": 4.25,
-   "median": 5.0
+   "p25": 4.0,
+   "median": 4.5
   },
   "Premiata": {
    "values": [
     "Premiata"
    ],
-   "count": 57,
-   "p25": 25.88,
-   "median": 38.5
+   "count": 61,
+   "p25": 25.0,
+   "median": 39.0
   },
   "Moma": {
    "values": [
     "Moma"
    ],
-   "count": 103,
-   "p25": 19.75,
-   "median": 46.5
+   "count": 102,
+   "p25": 17.5,
+   "median": 44.0
   },
   "Grenson": {
    "values": [
     "Grenson"
    ],
-   "count": 34,
-   "p25": 26.62,
-   "median": 47.75
+   "count": 39,
+   "p25": 29.0,
+   "median": 61.0
   },
   "Norrøna": {
    "values": [
     "Norrøna"
    ],
-   "count": 577,
-   "p25": 43.0,
-   "median": 70.25
+   "count": 603,
+   "p25": 43.38,
+   "median": 75.0
   },
   "Haglöfs": {
    "values": [
     "Haglöfs"
    ],
-   "count": 4430,
-   "p25": 40.5,
-   "median": 66.0
+   "count": 4605,
+   "p25": 36.0,
+   "median": 61.0
   },
   "Houdini": {
    "values": [
     "Houdini"
    ],
-   "count": 2300,
-   "p25": 31.75,
-   "median": 64.5
+   "count": 2351,
+   "p25": 36.0,
+   "median": 66.0
   },
   "Mammut": {
    "values": [
     "Mammut"
    ],
-   "count": 1266,
-   "p25": 30.75,
-   "median": 53.5
+   "count": 1294,
+   "p25": 30.38,
+   "median": 51.0
   },
   "Montbell": {
    "values": [
     "Mont-Bell"
    ],
-   "count": 24,
+   "count": 25,
    "p25": 24.5,
-   "median": 34.0
+   "median": 31.0
   },
   "Satisfy": {
    "values": [
     "Satisfy"
    ],
-   "count": 13,
-   "p25": 55.12,
-   "median": 84.0
+   "count": 12,
+   "p25": 61.62,
+   "median": 77.0
   },
   "District Vision": {
    "values": [
     "District Vision"
    ],
    "count": 9,
-   "p25": 37.12,
-   "median": 69.75
+   "p25": 38.0,
+   "median": 85.0
   },
   "Gramicci": {
    "values": [
     "Gramicci"
    ],
-   "count": 148,
-   "p25": 43.0,
-   "median": 60.0
+   "count": 150,
+   "p25": 44.5,
+   "median": 59.0
   },
   "Aimé Leon Dore": {
    "values": [
     "Aime Leon Dore"
    ],
-   "count": 129,
-   "p25": 38.12,
+   "count": 140,
+   "p25": 41.0,
    "median": 61.0
   },
   "Noah": {
    "values": [
     "Noah"
    ],
-   "count": 64,
-   "p25": 13.5,
-   "median": 20.0
+   "count": 59,
+   "p25": 12.75,
+   "median": 21.75
   },
   "Kith": {
    "values": [
     "KITH",
     "KITH x New Balance",
-    "Kith x Calvin Klein"
+    "Kith x Calvin Klein",
+    "Kith x Versace"
    ],
-   "count": 111,
-   "p25": 14.5,
+   "count": 114,
+   "p25": 14.25,
    "median": 27.0
   },
   "Palace": {
@@ -2456,28 +2488,29 @@
     "Palace x Adidas",
     "Palace x Barbour",
     "Palace x Calvin Klein",
+    "Palace x McDonald's",
     "Palace x Stella Artois",
     "Palace x Umbro"
    ],
-   "count": 196,
-   "p25": 29.5,
-   "median": 52.0
+   "count": 204,
+   "p25": 30.75,
+   "median": 51.75
   },
   "Brain Dead": {
    "values": [
     "Brain Dead"
    ],
-   "count": 19,
-   "p25": 28.25,
-   "median": 37.5
+   "count": 22,
+   "p25": 28.12,
+   "median": 36.5
   },
   "Cav Empt": {
    "values": [
     "Cav Empt"
    ],
    "count": 4,
-   "p25": 91.75,
-   "median": 114.5
+   "p25": 89.62,
+   "median": 110.25
   },
   "Carhartt WIP": {
    "values": [
@@ -2496,51 +2529,50 @@
     "Carhartt WIP x Suicoke",
     "Carhartt WIP x Toogood"
    ],
-   "count": 7212,
-   "p25": 22.75,
-   "median": 36.0
+   "count": 7346,
+   "p25": 26.0,
+   "median": 40.0
   },
   "Corteiz": {
    "values": [
     "Corteiz"
    ],
-   "count": 99,
-   "p25": 28.0,
-   "median": 42.0
+   "count": 95,
+   "p25": 27.0,
+   "median": 42.75
   },
   "Cole Buxton": {
    "values": [
     "Cole Buxton"
    ],
-   "count": 35,
-   "p25": 30.25,
-   "median": 42.0
+   "count": 38,
+   "p25": 30.5,
+   "median": 43.75
   },
   "Tod's": {
    "values": [
     "Tod's",
     "Tods"
    ],
-   "count": 1702,
-   "p25": 62.0,
-   "median": 107.0
+   "count": 1721,
+   "p25": 66.75,
+   "median": 106.5
   },
   "Giorgio Armani": {
    "values": [
-    "Giorgio Armani",
-    "Giorgio Armani x Eva Air"
+    "Giorgio Armani"
    ],
-   "count": 1184,
-   "p25": 37.38,
-   "median": 57.25
+   "count": 1217,
+   "p25": 37.0,
+   "median": 61.25
   },
   "Bally": {
    "values": [
     "Bally"
    ],
    "count": 983,
-   "p25": 47.5,
-   "median": 83.0
+   "p25": 46.25,
+   "median": 88.5
   },
   "Roberto Cavalli": {
    "values": [
@@ -2548,164 +2580,164 @@
     "Roberto Cavalli Sport",
     "Roberto Cavalli x Devils"
    ],
-   "count": 629,
-   "p25": 38.5,
-   "median": 72.5
+   "count": 626,
+   "p25": 40.38,
+   "median": 76.0
   },
   "Casablanca": {
    "values": [
     "Casablanca"
    ],
-   "count": 169,
-   "p25": 4.12,
-   "median": 14.25
+   "count": 175,
+   "p25": 4.5,
+   "median": 16.0
   },
   "Isabel Marant": {
    "values": [
     "Isabel Marant",
     "Isabel Marant pour H&M"
    ],
-   "count": 1629,
-   "p25": 68.0,
-   "median": 122.75
+   "count": 1669,
+   "p25": 71.75,
+   "median": 119.0
   },
   "Eytys": {
    "values": [
     "EYTYS x H&M",
     "Eytys",
+    "Eytys x Michiko Koshino",
     "Eytys x Michiko Koshino London"
    ],
-   "count": 2205,
-   "p25": 37.75,
-   "median": 68.0
+   "count": 2248,
+   "p25": 33.0,
+   "median": 66.0
   },
   "Jacob Cohen": {
    "values": [
     "Jacob Cohen"
    ],
-   "count": 1090,
-   "p25": 54.0,
-   "median": 101.0
+   "count": 1143,
+   "p25": 65.88,
+   "median": 106.0
   },
   "Gran Sasso": {
    "values": [
     "Gran Sasso"
    ],
-   "count": 370,
-   "p25": 31.0,
-   "median": 47.0
+   "count": 373,
+   "p25": 33.0,
+   "median": 49.25
   },
   "Alan Paine": {
    "values": [
     "Alan Paine"
    ],
-   "count": 295,
+   "count": 298,
    "p25": 25.0,
-   "median": 40.25
+   "median": 40.0
   },
   "R.M. Williams": {
    "values": [
     "R.M. Williams"
    ],
-   "count": 231,
-   "p25": 69.5,
-   "median": 115.0
+   "count": 235,
+   "p25": 69.0,
+   "median": 114.0
   },
   "Allen Edmonds": {
    "values": [
     "Allen Edmonds"
    ],
-   "count": 49,
-   "p25": 86.88,
-   "median": 119.0
+   "count": 56,
+   "p25": 97.75,
+   "median": 122.0
   },
   "Loake": {
    "values": [
     "Loake"
    ],
-   "count": 122,
-   "p25": 77.25,
-   "median": 102.5
+   "count": 125,
+   "p25": 80.25,
+   "median": 102.0
   },
   "Pertti Palmroth": {
    "values": [
     "Pertti Palmroth"
    ],
-   "count": 90,
-   "p25": 5.5,
-   "median": 11.5
+   "count": 94,
+   "p25": 6.38,
+   "median": 13.0
   },
   "Stenströms": {
    "values": [
     "Stenströms"
    ],
-   "count": 4575,
+   "count": 4666,
    "p25": 15.0,
-   "median": 31.0
+   "median": 28.5
   },
   "Eton": {
    "values": [
-    "Eton",
-    "Eton X Tretorn"
+    "Eton"
    ],
-   "count": 4634,
-   "p25": 16.75,
-   "median": 32.5
+   "count": 4750,
+   "p25": 15.0,
+   "median": 28.0
   },
   "Oscar Jacobson": {
    "values": [
     "Oscar Jacobson"
    ],
-   "count": 5112,
-   "p25": 19.0,
-   "median": 43.0
+   "count": 5186,
+   "p25": 23.0,
+   "median": 40.0
   },
   "Asket": {
    "values": [
     "Asket"
    ],
-   "count": 1071,
-   "p25": 32.0,
-   "median": 54.0
+   "count": 1451,
+   "p25": 75.0,
+   "median": 103.0
   },
   "66 North": {
    "values": [
     "66 North",
     "66 North Iceland"
    ],
-   "count": 313,
-   "p25": 29.0,
-   "median": 45.75
+   "count": 324,
+   "p25": 26.0,
+   "median": 44.0
   },
   "Lundhags": {
    "values": [
     "Lundhags"
    ],
-   "count": 1589,
-   "p25": 44.0,
-   "median": 64.5
+   "count": 1652,
+   "p25": 43.75,
+   "median": 66.0
   },
   "Woolpower": {
    "values": [
     "Woolpower"
    ],
-   "count": 135,
+   "count": 127,
    "p25": 35.0,
-   "median": 51.5
+   "median": 60.0
   },
   "Ulvang": {
    "values": [
     "Ulvang"
    ],
-   "count": 201,
+   "count": 196,
    "p25": 14.0,
-   "median": 22.0
+   "median": 21.0
   },
   "Devold": {
    "values": [
     "Devold"
    ],
-   "count": 245,
+   "count": 247,
    "p25": 21.0,
    "median": 37.0
   },
@@ -2713,17 +2745,17 @@
    "values": [
     "Hestra"
    ],
-   "count": 536,
+   "count": 519,
    "p25": 25.0,
-   "median": 34.0
+   "median": 36.0
   },
   "Edwin": {
    "values": [
     "Edwin"
    ],
-   "count": 430,
-   "p25": 14.0,
-   "median": 24.5
+   "count": 445,
+   "p25": 13.88,
+   "median": 24.0
   },
   "Carhartt": {
    "values": [
@@ -2731,15 +2763,15 @@
     "Carhartt x Adam Kimmel",
     "Carhartt x Starter"
    ],
-   "count": 2482,
-   "p25": 26.0,
-   "median": 42.0
+   "count": 2534,
+   "p25": 27.0,
+   "median": 45.0
   },
   "Lyle & Scott Vintage": {
    "values": [
     "Lyle & Scott Vintage"
    ],
-   "count": 397,
+   "count": 379,
    "p25": 4.0,
    "median": 7.0
   },
@@ -2747,16 +2779,16 @@
    "values": [
     "Fred Perry",
     "Fred Perry x Amy Winehouse",
-    "Fred Perry x Raf Simons"
+    "Fred Perry x Raf Simons",
+    "Fred Perry x Thames"
    ],
-   "count": 2629,
-   "p25": 25.0,
-   "median": 41.0
+   "count": 2689,
+   "p25": 26.0,
+   "median": 41.5
   }
  },
  "not_found": [
   "Paul Harnden",
-  "Isaac Sellam",
   "Julius_7",
   "Takahiromiyashita The Soloist",
   "Noir Kei Ninomiya",
@@ -2777,7 +2809,6 @@
   "Sulvam",
   "Ganryu",
   "Facetasm",
-  "Kaptain Sunshine",
   "Wacko Maria",
   "White Mountaineering",
   "Blue Blue Japan",
@@ -2800,95 +2831,93 @@
   "Arts & Science",
   "Evan Kinori",
   "Yaeca",
-  "Casey Casey",
   "Lemaire x Uniqlo",
   "Pure Blue Japan",
-  "Studio D'Artisan",
   "The Flat Head",
   "Levi's Vintage Clothing",
   "Viberg",
   "Yuketen"
  ],
  "similar_unlisted": {
-  "Levi Strauss & Co": 76265,
-  "Levi's Premium": 16139,
-  "Boden": 8967,
-  "Tiger of Sweden Jeans": 4548,
-  "Weekend MaxMara": 2992,
-  "Mini Boden": 2955,
-  "Isabel Marant Étoile": 2291,
-  "See by Chloé": 1642,
-  "Love Moschino": 1420,
-  "Soft Sport Filippa K": 1320,
+  "Levi Strauss & Co": 76993,
+  "Levi's Premium": 16384,
+  "Boden": 9071,
+  "Tiger of Sweden Jeans": 4603,
+  "Mini Boden": 3099,
+  "Weekend MaxMara": 3038,
+  "Isabel Marant Étoile": 2328,
+  "See by Chloé": 1680,
+  "Love Moschino": 1426,
+  "Soft Sport Filippa K": 1321,
   "Diesel Industry": 1122,
   "Acne Studios Blå Konst": 947,
-  "Kenzo Kids": 856,
-  "Marville Road": 829,
-  "Versace Jeans Couture": 809,
-  "Maloja": 809,
+  "Kenzo Kids": 881,
+  "Marville Road": 865,
+  "Versace Jeans Couture": 823,
+  "Maloja": 823,
+  "Burberry Brit": 802,
   "Valentino by Mario Valentino": 796,
-  "Burberry Brit": 785,
-  "'S MaxMara": 619,
-  "Red Valentino": 614,
-  "Stone Island Junior": 589,
-  "Prêt à Porter": 543,
-  "HOPE by Ringstrand Söderberg": 507,
-  "Freeman T. Porter": 506,
-  "Double a by Wood Wood": 478,
-  "Mario Valentino": 429,
-  "Moschino Cheap and Chic": 414,
-  "The North Face Summit Series": 363,
-  "Bally Basic": 361,
-  "LVCILIA": 348,
-  "Versace Jeans": 346,
-  "Baby Boden": 342,
-  "Buddy and Hope": 335,
-  "Fear of God Essentials": 333,
-  "Puccini": 315,
-  "Versace Collection": 311,
-  "Moschino Jeans": 287,
-  "Backstage": 285,
+  "'S MaxMara": 626,
+  "Red Valentino": 617,
+  "Stone Island Junior": 601,
+  "Prêt à Porter": 547,
+  "Freeman T. Porter": 521,
+  "HOPE by Ringstrand Söderberg": 506,
+  "Double a by Wood Wood": 489,
+  "Mario Valentino": 445,
+  "Moschino Cheap and Chic": 412,
+  "The North Face Summit Series": 375,
+  "Bally Basic": 353,
+  "Baby Boden": 346,
+  "Buddy and Hope": 345,
+  "Versace Jeans": 334,
+  "LVCILIA": 333,
+  "Fear of God Essentials": 323,
+  "Puccini": 314,
+  "Versace Collection": 308,
+  "Moschino Jeans": 293,
+  "Backstage": 287,
   "Grüne Erde": 283,
-  "MM6 by Maison Margiela": 273,
-  "Levi's Made & Crafted": 250,
-  "Kenzo Jungle": 245,
-  "Pins and Needles": 243,
-  "Sportmax Code": 242,
-  "Levi's Red Tab": 239,
-  "Emma & Noah": 235,
-  "Emily & Noah": 231,
-  "Versace for H&M": 216,
-  "Chloé B x NA-KD": 215,
-  "Warehouse": 213,
-  "Country Road": 210,
-  "Marni at H&M": 202,
-  "Moschino Couture!": 194,
-  "Z Zegna": 190,
+  "MM6 by Maison Margiela": 271,
+  "Levi's Made & Crafted": 260,
+  "Kenzo Jungle": 250,
+  "Sportmax Code": 249,
+  "Levi's Red Tab": 247,
+  "Emily & Noah": 239,
+  "Emma & Noah": 239,
+  "Pins and Needles": 236,
+  "Versace for H&M": 222,
+  "Chloé B x NA-KD": 211,
+  "Warehouse": 210,
+  "Marni at H&M": 205,
+  "Country Road": 204,
+  "Z Zegna": 199,
+  "Moschino Couture!": 197,
+  "Missoni Lindex": 185,
   "Roadsign Australia": 182,
-  "Missoni Lindex": 181,
-  "Filippa K Jeans": 180,
-  "Versus Versace": 177,
-  "Christian Dior Parfums": 174,
-  "Fred Perry Sportswear": 168,
-  "Pierre Balmain": 166,
-  "Adidas x Marimekko": 165,
-  "LEVI'S Engineered Jeans": 157,
-  "McQ by Alexander McQueen": 152,
-  "Paul Smith Jeans": 152,
-  "Dolce & Gabbana Underwear": 149,
-  "Kenzo Jeans": 142,
-  "Yves Saint Laurent Beauté": 140,
-  "Mika Piirainen Marimekko": 138,
-  "Levi's Line 8": 138,
+  "Filippa K Jeans": 181,
+  "Fred Perry Sportswear": 176,
+  "Pierre Balmain": 174,
+  "Versus Versace": 169,
+  "LEVI'S Engineered Jeans": 164,
+  "Christian Dior Parfums": 158,
+  "Adidas x Marimekko": 156,
+  "Dolce & Gabbana Underwear": 154,
+  "Kenzo Jeans": 154,
+  "McQ by Alexander McQueen": 153,
+  "Paul Smith Jeans": 153,
+  "MaxMara Leisure": 139,
+  "Levi's Line 8": 139,
   "Burberry Children": 137,
-  "MaxMara Leisure": 136,
-  "Max Mara Leisure": 135,
+  "Yves Saint Laurent Beauté": 134,
+  "Max Mara Leisure": 134,
+  "H&M x Moschino": 133,
+  "Class Roberto Cavalli": 127,
+  "Mika Piirainen Marimekko": 126,
   "Jo Malone": 125,
-  "Class Roberto Cavalli": 124,
   "Tao & Friends": 123,
-  "H&M x Moschino": 119,
-  "Boutique Moschino": 118,
-  "Kings Road": 118,
-  "Erdem x H&M": 116
+  "Boden Denim": 121,
+  "Erdem x H&M": 119,
+  "Thomas Burberry": 117
  }
 }
