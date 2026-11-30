@@ -1,5 +1,40 @@
 [
  {
+  "id": "7uhqelP2MK",
+  "brand": "New Balance (haku: made in usa new balance)",
+  "title": "New Balance Lenkkitossut M990",
+  "price": 40.0,
+  "value": 100,
+  "score": 2.5,
+  "label": "📉 ✅ DIILI",
+  "category": "kengät",
+  "condition": "Hyväksyttävä",
+  "size": "SHOES-EU-44",
+  "link": "https://www.sellpy.fi/item/7uhqelP2MK",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-9/7uhqelP2MK-abe1-0.jpg",
+  "reasons": [
+   "hinta laski 41 → 40 €",
+   "tiedoissa 'made in usa', brändiksi listattu 'New Balance'",
+   "harvinainen: verkko"
+  ],
+  "source": "haku",
+  "old_price": 41.0,
+  "ts": 1796009528,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
+   ]
+  }
+ },
+ {
   "id": "izH3xLSigS",
   "brand": "Yves Saint Laurent",
   "title": "Yves Saint Laurent Lyhythihainen pusero Vintage",
@@ -52601,26 +52636,5 @@
   "source": "haku",
   "old_price": 85.0,
   "ts": 1794360632
- },
- {
-  "id": "PRUYHIEeFS",
-  "brand": "Prada",
-  "title": "Prada Korkosandaalit",
-  "price": 100.0,
-  "value": 234,
-  "score": 2.34,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "Hyväksyttävä",
-  "size": "SHOES-EU-36.5",
-  "link": "https://www.sellpy.fi/item/PRUYHIEeFS",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-6-k-21/PRUYHIEeFS-1376-0.jpg",
-  "reasons": [
-   "nahka ×1.1",
-   "Sellpyn mediaani tälle brändille 165 €"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794348605
  }
 ]
