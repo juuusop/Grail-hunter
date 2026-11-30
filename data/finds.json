@@ -1,5 +1,134 @@
 [
  {
+  "id": "tori-21427522",
+  "brand": "Louis Vuitton · Tori",
+  "title": "Louis vuitton espadrille kengät",
+  "price": 150.0,
+  "value": 399,
+  "score": 2.66,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/21427522",
+  "image": "https://img.tori.net/dynamic/default/d3/d3997184-16d3-4dd8-af12-f0d5c0c79ddf",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 190 €",
+   "Japanissa myyty mediaani 48 € (n=63)",
+   "⚠️ kate ~-11 € (ROI -7%, myy grailed ~209 €; brändiarvio ~299 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796012330,
+  "resale": 209,
+  "profit": -11,
+  "roi": -0.07,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~299 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~209 € → käteen ~146 € kulujen ja tinkimisen jälkeen",
+   "osto 150 € + toimitus = 157 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50546137",
+  "brand": "Yohji Yamamoto · Tori",
+  "title": "Yohji Yamamoto neule VARATTU",
+  "price": 15.0,
+  "value": 266,
+  "score": 17.73,
+  "label": "🚨 INSANE",
+  "category": "neule",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50546137",
+  "image": "https://img.tori.net/dynamic/default/item/50546137/857ab73d-e46c-40c6-8025-27623286a226",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 78 €",
+   "Japanissa myyty mediaani 90 € (n=41)",
+   "💰 kate ~117 € (ROI 533%, myy grailed ~200 €; brändiarvio ~200 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796012330,
+  "resale": 200,
+  "profit": 117,
+  "roi": 5.33,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~200 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~200 € → käteen ~139 € kulujen ja tinkimisen jälkeen",
+   "osto 15 € + toimitus = 22 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "?",
+   "why": [
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2470701401",
+  "brand": "Arc'teryx · Marktplaats 🇳🇱",
+  "title": "Arc'teryx Delta LT jacket fleece mest m groen",
+  "price": 99.0,
+  "value": 243,
+  "score": 2.46,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/jassen-zomer/m2470701401-arc-teryx-delta-lt-jacket-fleece-mest-m-groen",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fde3762e-cb59-4533-b283-77f3b84124d5?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 100 €",
+   "Japanissa myyty (takki) mediaani 271 € (n=22)",
+   "kate ~28 € (ROI 28%, myy grailed ~182 €; Yahoo JP toteutuneet (takki): mediaani 271 €, p25 205 € (n=22) → geneerinen ~238 € × 1.15 EU-taso)",
+   "79 EUR + ~20 € posti = 99 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1796012330,
+  "resale": 182,
+  "profit": 28,
+  "roi": 0.28,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 271 €, p25 205 € (n=22) → geneerinen ~238 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~182 € → käteen ~127 € kulujen ja tinkimisen jälkeen",
+   "osto 99 € + toimitus = 99 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "7uhqelP2MK",
   "brand": "New Balance (haku: made in usa new balance)",
   "title": "New Balance Lenkkitossut M990",
@@ -52575,66 +52704,5 @@
   "source": "brändi",
   "old_price": null,
   "ts": 1794360631
- },
- {
-  "id": "zKOY1GHZxl",
-  "brand": "Eton",
-  "title": "Eton Kauluspaita",
-  "price": 13.0,
-  "value": 30,
-  "score": 2.34,
-  "label": "✅ DIILI",
-  "category": "kauluspaita",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-EU_COLLAR-43",
-  "link": "https://www.sellpy.fi/item/zKOY1GHZxl",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-2/zKOY1GHZxl-ba20-0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 24 €"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794360631
- },
- {
-  "id": "FKRR9JPPy2",
-  "brand": "Eton",
-  "title": "Eton Paita Contemporary",
-  "price": 15.0,
-  "value": 30,
-  "score": 2.03,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-EU_COLLAR-41",
-  "link": "https://www.sellpy.fi/item/FKRR9JPPy2",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-14/FKRR9JPPy2-9b03-0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 24 €"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794360632
- },
- {
-  "id": "cPa25w05gR",
-  "brand": "New Balance (haku: junya)",
-  "title": "New Balance Lenkkarit RC42",
-  "price": 74.0,
-  "value": 214,
-  "score": 2.89,
-  "label": "📉 🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Erittäin hyvä",
-  "size": "SHOES-EU-44",
-  "link": "https://www.sellpy.fi/item/cPa25w05gR",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-13/cPa25w05gR-35b5-0.jpg",
-  "reasons": [
-   "hinta laski 85 → 74 €",
-   "tiedoissa 'junya watanabe', brändiksi listattu 'New Balance'"
-  ],
-  "source": "haku",
-  "old_price": 85.0,
-  "ts": 1794360632
  }
 ]
