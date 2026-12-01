@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 01.12.2026 04:52 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 01.12.2026 06:14 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 01.12.2026 04:52 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.marktplaats.nl/v/kleding-heren/jassen-zomer/m2471618093-adidas-x-gosha-rubchinskiy-woven-jacket"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a43bcca3-43ec-4e88-937a-bc1f4726e07e?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Gosha Rubchinskiy · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/jassen-zomer/m2471618093-adidas-x-gosha-rubchinskiy-woven-jacket)**<br>Adidas x Gosha Rubchinskiy Woven Jacket | **70 €**<br>arvio ~192 €<br>kate ~-35 € | 2.74 | takki<br>- | 01.12. 06:14 |
 | <a href="https://www.sellpy.fi/item/DlJcfOUgBC"><img src="https://prod.images.sellpy.net/photoRobot-standard-13-l-3/DlJcfOUgBC-2dbf-0.jpg" width="90"></a> | ✅ DIILI<br>**[The North Face](https://www.sellpy.fi/item/DlJcfOUgBC)**<br>The North Face Collegepaita | **16 €**<br>arvio ~34 €<br>kate ~-6 € | 2.11 | huppari<br>MEN-INT-L | 01.12. 04:52 |
 | <a href="https://www.sellpy.fi/item/y0zLWKPl4b"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-k-8/y0zLWKPl4b-009e-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[A.P.C.](https://www.sellpy.fi/item/y0zLWKPl4b)**<br>A.P.C. JJJJound Huppari Hotel Souvenir | **11 €**<br>arvio ~42 €<br>kate ~3 €<br>🩹 kunto: kulunut | 3.82 | huppari<br>MEN-INT-XL | 01.12. 04:52 |
 | <a href="https://www.sellpy.fi/item/pS27AQNnsW"><img src="https://prod.images.sellpy.net/photoRobot-standard-4-k-9/pS27AQNnsW-bdc0-0.jpg" width="90"></a> | ✅ DIILI<br>**[Eleventy](https://www.sellpy.fi/item/pS27AQNnsW)**<br>Eleventy Paita | **18 €**<br>arvio ~45 €<br>kate ~-3 €<br>🩹 kunto: kulunut | 2.49 | muu<br>WMN-EU-46 | 01.12. 04:52 |
@@ -110,4 +111,3 @@ Päivitetty 01.12.2026 04:52 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.tori.fi/recommerce/forsale/item/50349270"><img src="https://img.tori.net/dynamic/default/item/50349270/3aa30330-12ad-4703-ae43-fe9a2cd89780" width="90"></a> | ✅ DIILI<br>**[Arc'teryx · Tori](https://www.tori.fi/recommerce/forsale/item/50349270)**<br>Arcteryx takki | **120 €**<br>arvio ~243 €<br>kate ~15 €<br>🟡 feikkiriski 40 | 2.03 | takki<br>- | 29.11. 00:08 |
 | <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2471012172-saint-laurent-sl-01-sneakers-bordeauxrood"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/636bf30e-159a-4c95-b78a-371401c592df?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Saint Laurent · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2471012172-saint-laurent-sl-01-sneakers-bordeauxrood)**<br>Saint Laurent SL/01 sneakers bordeauxrood | **120 €**<br>arvio ~308 €<br>kate ~-7 €<br>⚠️ feikkiriski 52 | 2.57 | kengät<br>- | 29.11. 00:08 |
 | <a href="https://www.sellpy.fi/item/gGR9dXDnXC"><img src="https://prod.images.sellpy.net/photoRobot-case-14-l-1/gGR9dXDnXC-0e7f-0.jpg" width="90"></a> | 📉 💎 HARVINAINEN<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/gGR9dXDnXC)**<br>New Balance Urheilukengät 993 | **74 €** (oli 82)<br>arvio ~129 € | 1.74 | kengät<br>SHOES-EU-44 | 28.11. 23:55 |
-| <a href="https://www.sellpy.fi/item/Iqvu3fDskk"><img src="https://prod.images.sellpy.net/photoRobot-manual-23-l-2/Iqvu3fDskk-ff71-single.jpg" width="90"></a> | 📉 💎 HARVINAINEN<br>**[Raf Simons](https://www.sellpy.fi/item/Iqvu3fDskk)**<br>Raf Simons Solmio | **77 €** (oli 88)<br>arvio ~147 € | 1.91 | asuste<br>- | 28.11. 23:55 |
