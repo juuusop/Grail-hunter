@@ -30,7 +30,7 @@
    "price": 6.0,
    "title": "Tuoksunäytteitä 8 kpl YSL, Chloe, Miu Miu ym.",
    "closed": "2026-10-02T17:39:20+0300",
-   "ts": 1795536880
+   "ts": 1796170395
   },
   "653191355": {
    "brand": "Gucci",
@@ -38,7 +38,7 @@
    "price": 1.4,
    "title": "Hajuvesinäyte  Gucci Flora Gorgeous Gardenia",
    "closed": "2026-10-08T20:14:50+0300",
-   "ts": 1795622265
+   "ts": 1796170397
   },
   "650885709": {
    "brand": "Gucci",
@@ -199,9 +199,17 @@
    "title": "Celine Dion : Beautiful Boy cds promo",
    "closed": "2026-11-29T20:05:00+0200",
    "ts": 1796059241
+  },
+  "654710249": {
+   "brand": "Dior",
+   "cat": "muu",
+   "price": 1.5,
+   "title": "Hajuvesinäyte Dior Miss Dior Blooming Bouquet",
+   "closed": "2026-12-01T20:30:20+0200",
+   "ts": 1796170342
   }
  },
- "i": 67,
+ "i": 107,
  "groups": {
   "Carpe Diem|muu": {
    "n": 1,
@@ -216,10 +224,10 @@
    "p75": 15.0
   },
   "Dior|muu": {
-   "n": 1,
+   "n": 2,
    "median": 1.4,
    "p25": 1.4,
-   "p75": 1.4
+   "p75": 1.5
   },
   "Miu Miu|muu": {
    "n": 1,
@@ -318,5 +326,5 @@
    "p75": 0.5
   }
  },
- "generated": 1796059267
+ "generated": 1796170413
 }
