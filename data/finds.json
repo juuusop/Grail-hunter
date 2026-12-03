@@ -1,5 +1,284 @@
 [
  {
+  "id": "emmy-8316326346874",
+  "brand": "Dolce & Gabbana · Emmy",
+  "title": "Dolce&Gabbana Pikkutakki, koko L",
+  "price": 49.9,
+  "value": 137,
+  "score": 2.74,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Käyttökuntoinen",
+  "size": "-",
+  "link": "https://emmy.fi/products/id3153782",
+  "image": "https://cdn.shopify.com/s/files/1/0749/8199/files/3018026-V4RBNL_792dc494-6d98-4bf2-851d-3689f7038c42.jpg?v=1796251275",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 102 €",
+   "kate ~16 € (ROI 28%, myy grailed ~103 €; brändiarvio ~103 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "emmy",
+  "old_price": null,
+  "ts": 1796257812,
+  "resale": 103,
+  "profit": 16,
+  "roi": 0.28,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~103 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~103 € → käteen ~71 € kulujen ja tinkimisen jälkeen",
+   "osto 50 € + toimitus = 56 €"
+  ],
+  "risk": {
+   "fake": 20,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Emmy tarkastaa tuotteet itse"
+   ]
+  }
+ },
+ {
+  "id": "emmy-8316303048826",
+  "brand": "Marimekko · Emmy",
+  "title": "Marimekko Trikoopaita, koko 42",
+  "price": 17.9,
+  "value": 38,
+  "score": 2.12,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Käyttökuntoinen",
+  "size": "WMN-INT-XL",
+  "link": "https://emmy.fi/products/id3150559",
+  "image": "https://cdn.shopify.com/s/files/1/0749/8199/files/3150559-222SQS.jpg?v=1796248452",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 71 €",
+   "⚠️ kate ~-6 € (ROI -25%, myy vinted ~20 €; brändiarvio ~28 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "emmy",
+  "old_price": null,
+  "ts": 1796257812,
+  "resale": 20,
+  "profit": -6,
+  "roi": -0.25,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~28 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~20 € → käteen ~18 € kulujen ja tinkimisen jälkeen",
+   "osto 18 € + toimitus = 24 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "tori-50734447",
+  "brand": "Arc'teryx · Tori",
+  "title": "Arc'teryx takki XL musta",
+  "price": 100.0,
+  "value": 243,
+  "score": 2.43,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "MEN-INT-XL",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50734447",
+  "image": "https://img.tori.net/dynamic/default/item/50734447/2723fe73-35eb-4f40-945b-a366f7eeba5a",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 108 €",
+   "Japanissa myyty (takki) mediaani 271 € (n=22)",
+   "kate ~20 € (ROI 19%, myy grailed ~182 €; Yahoo JP toteutuneet (takki): mediaani 271 €, p25 205 € (n=22) → geneerinen ~238 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796257812,
+  "resale": 182,
+  "profit": 20,
+  "roi": 0.19,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 271 €, p25 205 € (n=22) → geneerinen ~238 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~182 € → käteen ~127 € kulujen ja tinkimisen jälkeen",
+   "osto 100 € + toimitus = 107 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50564761",
+  "brand": "Arc'teryx · Tori",
+  "title": "Arcteryx miesten takki s-koko",
+  "price": 100.0,
+  "value": 243,
+  "score": 2.43,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50564761",
+  "image": "https://img.tori.net/dynamic/default/item/50564761/faad7f4a-6773-4e7d-a449-17bd89122430",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 108 €",
+   "Japanissa myyty (takki) mediaani 271 € (n=22)",
+   "kate ~20 € (ROI 19%, myy grailed ~182 €; Yahoo JP toteutuneet (takki): mediaani 271 €, p25 205 € (n=22) → geneerinen ~238 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796257812,
+  "resale": 182,
+  "profit": 20,
+  "roi": 0.19,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 271 €, p25 205 € (n=22) → geneerinen ~238 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~182 € → käteen ~127 € kulujen ja tinkimisen jälkeen",
+   "osto 100 € + toimitus = 107 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-32059472",
+  "brand": "Helmut Lang · Tori",
+  "title": "Helmut Lang college",
+  "price": 40.0,
+  "value": 107,
+  "score": 2.67,
+  "label": "🔥 KOVA DIILI",
+  "category": "huppari",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/32059472",
+  "image": "https://img.tori.net/dynamic/default/item/32059472/7fff0f75-4b9e-4c25-b9e4-14a20f62a9f1",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 73 €",
+   "Japanissa myyty mediaani 82 € (n=87)",
+   "kate ~9 € (ROI 18%, myy grailed ~80 €; brändiarvio ~80 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796257812,
+  "resale": 80,
+  "profit": 9,
+  "roi": 0.18,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~80 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~80 € → käteen ~56 € kulujen ja tinkimisen jälkeen",
+   "osto 40 € + toimitus = 47 €"
+  ],
+  "risk": {
+   "fake": 4,
+   "fake_level": "matala",
+   "cond": "?",
+   "why": [
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50645077",
+  "brand": "A.F. Vandevorst · Tori",
+  "title": "A.F. Vandevorst Leather Boots",
+  "price": 85.0,
+  "value": 219,
+  "score": 2.58,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50645077",
+  "image": "https://img.tori.net/dynamic/default/item/50645077/c956e2c1-a376-45b6-9937-69bdbda64ad2",
+  "reasons": [
+   "taso B",
+   "leather ×1.1",
+   "Japanissa myyty mediaani 193 € (n=9)",
+   "kate ~22 € (ROI 24%, myy grailed ~164 €; brändiarvio ~164 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796257812,
+  "resale": 164,
+  "profit": 22,
+  "roi": 0.24,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~164 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~164 € → käteen ~114 € kulujen ja tinkimisen jälkeen",
+   "osto 85 € + toimitus = 92 €"
+  ],
+  "risk": {
+   "fake": 4,
+   "fake_level": "matala",
+   "cond": "?",
+   "why": [
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "2dehands-m2472269308",
+  "brand": "Thierry Mugler · 2dehands 🇧🇪",
+  "title": "Miniaturen Thierry mugler",
+  "price": 45.0,
+  "value": 294,
+  "score": 6.53,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.2dehands.be/v/handtassen-en-accessoires/uiterlijk-parfum/m2472269308-miniaturen-thierry-mugler",
+  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/28db6f21-42c4-412f-8fdc-83e0d6f3e040?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "thierry ×1.4",
+   "Sellpyn mediaani tälle brändille 92 €",
+   "Japanissa myyty (muu) mediaani 112 € (n=53)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
+   "25 EUR + ~20 € posti = 45 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "2dehands",
+  "old_price": null,
+  "ts": 1796257812,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "WIdqvWACOr",
   "brand": "Enfants Riches Déprimés",
   "title": "Enfants Riches Déprimés Baseball-lakki",
@@ -54673,146 +54952,5 @@
   "source": "tori",
   "old_price": null,
   "ts": 1794430835
- },
- {
-  "id": "tori-23456616",
-  "brand": "Undercover · Tori",
-  "title": "Eagle Creek Undercover Money Belt DLX / rahavyö vyölaukku",
-  "price": 10.0,
-  "value": 95,
-  "score": 9.5,
-  "label": "🚨 INSANE",
-  "category": "asuste",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/23456616",
-  "image": "https://img.tori.net/dynamic/default/item/23456616/6bf662ac-8383-4d60-b0b3-d834e8f8094f",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 31 €"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1794430835
- },
- {
-  "id": "tori-45392760",
-  "brand": "Undercover · Tori",
-  "title": "Nike React Presto x Undercover Jun Takahashi kengät",
-  "price": 35.0,
-  "value": 266,
-  "score": 7.6,
-  "label": "🚨 INSANE",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/45392760",
-  "image": "https://img.tori.net/dynamic/default/item/45392760/521befd9-0665-4eba-84f4-b1860119a060",
-  "reasons": [
-   "nike ×0.8",
-   "Sellpyn mediaani tälle brändille 31 €"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1794430836
- },
- {
-  "id": "tori-44613014",
-  "brand": "Ann Demeulemeester · Tori",
-  "title": "Ann Demeulemeester sandaalit",
-  "price": 90.0,
-  "value": 190,
-  "score": 2.11,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/44613014",
-  "image": "https://img.tori.net/dynamic/default/item/44613014/bb217323-f72a-4e47-8786-8f4e794bb60e",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 158 €"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1794430836
- },
- {
-  "id": "tori-47108707",
-  "brand": "Bottega Veneta · Tori",
-  "title": "Bottega Veneta nahkainen olkalaukku naisille",
-  "price": 120.0,
-  "value": 285,
-  "score": 2.38,
-  "label": "✅ DIILI",
-  "category": "laukku",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/47108707",
-  "image": "https://img.tori.net/dynamic/default/item/47108707/75cb2bf2-590b-4c62-b440-e0bd7c0182ab",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 159 €"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1794430836
- },
- {
-  "id": "tori-45537712",
-  "brand": "Bottega Veneta · Tori",
-  "title": "Bottega Veneta laukku",
-  "price": 140.0,
-  "value": 285,
-  "score": 2.04,
-  "label": "✅ DIILI",
-  "category": "laukku",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/45537712",
-  "image": "https://img.tori.net/dynamic/default/item/45537712/99179bae-3b49-494b-8948-0cfdfe26b78f",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 159 €"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1794430836
- },
- {
-  "id": "tori-19889591",
-  "brand": "Brunello Cucinelli · Tori",
-  "title": "brunello cucinelli farkut",
-  "price": 50.0,
-  "value": 214,
-  "score": 4.28,
-  "label": "🚨 INSANE",
-  "category": "housut",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/19889591",
-  "image": "https://img.tori.net/dynamic/default/2025/2/vertical-0/02/1/198/895/91_5d8a518a-7ab5-490c-9109-13f750e5dadf.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 122 €"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1794430837
- },
- {
-  "id": "tori-13576125",
-  "brand": "Brunello Cucinelli · Tori",
-  "title": "Brunello cucinelli takki",
-  "price": 135.0,
-  "value": 380,
-  "score": 2.81,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/13576125",
-  "image": "https://img.tori.net/dynamic/default/2024/9/vertical-0/15/5/135/761/25_7670a0e0-f3cb-40aa-82c5-49a249d824cf.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 122 €"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1794430837
  }
 ]
