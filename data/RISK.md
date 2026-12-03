@@ -1,76 +1,75 @@
 # Feikki- ja kuntoriski löydöissä
 
-1442 löytöä (data/finds.json). Heuristiikka: risk.py.
+1443 löytöä (data/finds.json). Heuristiikka: risk.py.
 
-- korkea feikkiriski: **13%**, keskitaso: 26%
-- kulunut/huono kunto: **15%**, kunto ei tiedossa: 29%
+- korkea feikkiriski: **12%**, keskitaso: 27%
+- kulunut/huono kunto: **15%**, kunto ei tiedossa: 28%
 
 ## Alustoittain
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 777 | 0% | 17% | 25% | 0% |
+| sellpy.fi | 798 | 0% | 17% | 25% | 0% |
 | marktplaats.nl | 185 | 42% | 39% | 6% | 6% |
 | tradera.com | 168 | 5% | 37% | 0% | 100% |
-| tori.fi | 150 | 37% | 37% | 0% | 100% |
-| 2dehands.be | 85 | 24% | 33% | 7% | 16% |
+| tori.fi | 132 | 37% | 40% | 0% | 100% |
+| 2dehands.be | 81 | 20% | 33% | 7% | 17% |
 | blocket.se | 33 | 45% | 55% | 0% | 100% |
 | dba.dk | 24 | 50% | 33% | 0% | 100% |
 | finn.no | 17 | 12% | 24% | 0% | 100% |
-| emmy.fi | 3 | 0% | 33% | 0% | 0% |
+| emmy.fi | 5 | 0% | 40% | 0% | 0% |
 
 ## Kategorioittain
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 427 | 34% | 13% |
-| takki | 310 | 39% | 20% |
-| kengät | 241 | 65% | 12% |
-| neule | 142 | 19% | 12% |
-| laukku | 80 | 59% | 8% |
-| housut | 73 | 10% | 11% |
-| asuste | 57 | 74% | 7% |
-| huppari | 40 | 28% | 30% |
-| t-paita | 34 | 26% | 29% |
+| muu | 432 | 34% | 13% |
+| takki | 311 | 40% | 20% |
+| kengät | 236 | 65% | 13% |
+| neule | 142 | 18% | 12% |
+| laukku | 77 | 57% | 8% |
+| housut | 76 | 8% | 12% |
+| asuste | 59 | 73% | 8% |
+| huppari | 41 | 27% | 29% |
 | kauluspaita | 34 | 0% | 26% |
-| korut | 3 | 67% | 0% |
+| t-paita | 32 | 25% | 31% |
+| korut | 2 | 100% | 0% |
 | nahkatakki | 1 | 100% | 0% |
 
 ## Brändit, joissa eniten feikkiriskiä (n ≥ 3)
 
 | brändi | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| Loro Piana | 39 | 100% | 3% |
-| Maison Margiela | 27 | 100% | 0% |
-| Bottega Veneta | 10 | 100% | 10% |
-| Rick Owens | 4 | 100% | 0% |
+| Balenciaga | 25 | 100% | 8% |
+| Loewe | 11 | 100% | 0% |
+| Loro Piana | 35 | 100% | 3% |
+| Maison Margiela | 23 | 100% | 0% |
+| Bottega Veneta | 8 | 100% | 12% |
+| Rick Owens | 3 | 100% | 0% |
 | Chanel | 12 | 100% | 17% |
-| Loewe | 10 | 100% | 0% |
-| Goyard | 19 | 100% | 0% |
-| Balenciaga | 24 | 100% | 8% |
+| Goyard | 18 | 100% | 0% |
 | Givenchy | 7 | 100% | 14% |
 | Hermès | 6 | 100% | 17% |
 | Miu Miu | 10 | 100% | 10% |
-| Canada Goose | 75 | 95% | 3% |
-| Valentino | 37 | 95% | 3% |
-| Arc'teryx | 60 | 92% | 0% |
-| Saint Laurent | 11 | 91% | 0% |
+| Canada Goose | 76 | 95% | 4% |
+| Valentino | 39 | 92% | 3% |
+| Arc'teryx | 63 | 92% | 0% |
+| Saint Laurent | 12 | 92% | 0% |
 | Supreme | 8 | 88% | 38% |
 | Moncler | 63 | 87% | 8% |
 | Alexander McQueen | 15 | 87% | 0% |
-| Dior | 42 | 86% | 7% |
+| Dior | 44 | 86% | 7% |
 | Celine | 15 | 80% | 13% |
 | Issey Miyake | 5 | 80% | 0% |
-| Undercover | 5 | 80% | 0% |
 | Prada | 12 | 75% | 25% |
-| Brunello Cucinelli | 15 | 73% | 20% |
 | Louis Vuitton | 24 | 71% | 17% |
+| Dolce & Gabbana | 6 | 67% | 33% |
+| Enfants Riches Déprimés | 3 | 67% | 0% |
 
 ## Riskisimmät löydöt
 
 - 100 · [Dior saddle bag](https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-schoudertassen/m2469294128-dior-saddle-bag) 100 € (arvio 1575 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; hinta vain 6% arvosta; yksityismyyjä, ei tarkastusta
 - 100 · [Valentino tekonahkainen käsilaukku / olkalaukku musta naisten](https://www.tori.fi/recommerce/forsale/item/48860220) 85 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; tekonahkaa ('tekonahka'): aidot ovat nahkaa/pinnoitettua canvasia; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
-- 100 · [Goyard tekonahkainen laukku vihreä unisex](https://www.tori.fi/recommerce/forsale/item/46805357) 59 € (arvio 342 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; tekonahkaa ('tekonahka'): aidot ovat nahkaa/pinnoitettua canvasia; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Valentino olkalaukku](https://www.tori.fi/recommerce/forsale/item/50390553) 47 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Käyttämätön Valentino tum.sininen medium laukku käsilaukku](https://www.tori.fi/recommerce/forsale/item/50134394) 50 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Valentino olkalaukku, vaaleanpunainen](https://www.tori.fi/recommerce/forsale/item/49431846) 50 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
@@ -88,3 +87,4 @@
 - 65 · [Givenchy tennarit koko 45 TARJOA](https://www.tori.fi/recommerce/forsale/item/50246258) 50 € (arvio 200 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Miu Miu kengät](https://www.tori.fi/recommerce/forsale/item/50207634) 60 € (arvio 213 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Dior B22 Miesten Kengät](https://www.tori.fi/recommerce/forsale/item/50196240) 70 € (arvio 266 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
+- 65 · [Loro Piana Loafers](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2467456763-loro-piana-loafers) 125 € (arvio 514 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
