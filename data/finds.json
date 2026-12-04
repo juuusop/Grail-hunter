@@ -1,5 +1,305 @@
 [
  {
+  "id": "emmy-8316567224442",
+  "brand": "Canada Goose · Emmy",
+  "title": "Canada Goose Talvipipo, koko 52 - 54 cm",
+  "price": 89.9,
+  "value": 190,
+  "score": 2.11,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Uudenveroinen",
+  "size": "-",
+  "link": "https://emmy.fi/products/id3152632",
+  "image": "https://cdn.shopify.com/s/files/1/0749/8199/files/3152632-JLLM4E.jpg?v=1796349099",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 172 €",
+   "Japanissa myyty (muu) mediaani 248 € (n=34)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "emmy",
+  "old_price": null,
+  "ts": 1796391994,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 20,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Emmy tarkastaa tuotteet itse"
+   ]
+  }
+ },
+ {
+  "id": "tori-50605694",
+  "brand": "Givenchy · Tori",
+  "title": "Givenchy Kengät (41)",
+  "price": 99.0,
+  "value": 200,
+  "score": 2.02,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50605694",
+  "image": "https://img.tori.net/dynamic/default/item/50605694/96475177-8002-4dbd-a19f-17e3917aa5b7",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 95 €",
+   "Japanissa myyty mediaani 15 € (n=69)",
+   "⚠️ kate ~-33 € (ROI -31%, myy grailed ~105 €; brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796391994,
+  "resale": 105,
+  "profit": -33,
+  "roi": -0.31,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~105 € → käteen ~73 € kulujen ja tinkimisen jälkeen",
+   "osto 99 € + toimitus = 106 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50806013",
+  "brand": "Valentino · Tori",
+  "title": "Valentino uusi laukku",
+  "price": 85.0,
+  "value": 171,
+  "score": 2.01,
+  "label": "✅ DIILI",
+  "category": "laukku",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50806013",
+  "image": "https://img.tori.net/dynamic/default/item/50806013/10940dbd-943a-49d4-88c4-a826431752e2",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 137 €",
+   "Japanissa myyty mediaani 29 € (n=45)",
+   "⚠️ kate ~-31 € (ROI -34%, myy vestiaire ~90 €; brändiarvio ~128 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796391994,
+  "resale": 90,
+  "profit": -31,
+  "roi": -0.34,
+  "exit": "vestiaire",
+  "resale_why": [
+   "brändiarvio ~128 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti vestiaire ~90 € → käteen ~61 € kulujen ja tinkimisen jälkeen",
+   "osto 85 € + toimitus = 92 €"
+  ],
+  "risk": {
+   "fake": 64,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50696302",
+  "brand": "Valentino · Tori",
+  "title": "Käyttämätön Valentino tum.sininen medium laukku käsilaukku",
+  "price": 50.0,
+  "value": 171,
+  "score": 3.42,
+  "label": "🔥 KOVA DIILI",
+  "category": "laukku",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50696302",
+  "image": "https://img.tori.net/dynamic/default/item/50696302/ad6070ad-5eff-4726-84d1-4674c1e9faa8",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 137 €",
+   "Japanissa myyty mediaani 29 € (n=45)",
+   "kate ~4 € (ROI 7%, myy vestiaire ~90 €; brändiarvio ~128 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796391994,
+  "resale": 90,
+  "profit": 4,
+  "roi": 0.07,
+  "exit": "vestiaire",
+  "resale_why": [
+   "brändiarvio ~128 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti vestiaire ~90 € → käteen ~61 € kulujen ja tinkimisen jälkeen",
+   "osto 50 € + toimitus = 57 €"
+  ],
+  "risk": {
+   "fake": 80,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50671808",
+  "brand": "Valentino · Tori",
+  "title": "Valentino musta hobo-olkalaukku kultaisilla yksityiskohdilla",
+  "price": 49.0,
+  "value": 171,
+  "score": 3.49,
+  "label": "🔥 KOVA DIILI",
+  "category": "laukku",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50671808",
+  "image": "https://img.tori.net/dynamic/default/item/50671808/9f451cd8-999f-4998-a08e-483fb048440a",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 137 €",
+   "Japanissa myyty mediaani 29 € (n=45)",
+   "kate ~5 € (ROI 9%, myy vestiaire ~90 €; brändiarvio ~128 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796391994,
+  "resale": 90,
+  "profit": 5,
+  "roi": 0.09,
+  "exit": "vestiaire",
+  "resale_why": [
+   "brändiarvio ~128 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti vestiaire ~90 € → käteen ~61 € kulujen ja tinkimisen jälkeen",
+   "osto 49 € + toimitus = 56 €"
+  ],
+  "risk": {
+   "fake": 80,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50662089",
+  "brand": "Valentino · Tori",
+  "title": "Valentino laukku",
+  "price": 60.0,
+  "value": 171,
+  "score": 2.85,
+  "label": "🔥 KOVA DIILI",
+  "category": "laukku",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50662089",
+  "image": "https://img.tori.net/dynamic/default/item/50662089/8b796476-4f34-449c-a52d-efa6f58c58a1",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 137 €",
+   "Japanissa myyty mediaani 29 € (n=45)",
+   "⚠️ kate ~-6 € (ROI -9%, myy vestiaire ~90 €; brändiarvio ~128 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796391994,
+  "resale": 90,
+  "profit": -6,
+  "roi": -0.09,
+  "exit": "vestiaire",
+  "resale_why": [
+   "brändiarvio ~128 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti vestiaire ~90 € → käteen ~61 € kulujen ja tinkimisen jälkeen",
+   "osto 60 € + toimitus = 67 €"
+  ],
+  "risk": {
+   "fake": 64,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50776875",
+  "brand": "Valentino · Tori",
+  "title": "Red Valentino paita/ Uusi",
+  "price": 45.0,
+  "value": 114,
+  "score": 2.53,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50776875",
+  "image": "https://img.tori.net/dynamic/default/item/50776875/3d23a468-5b57-46c9-9049-89f214c642b1",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 137 €",
+   "Japanissa myyty (muu) mediaani 35 € (n=32)",
+   "⚠️ kate ~-39 € (ROI -76%, myy grailed ~19 €; Yahoo JP toteutuneet (muu): mediaani 35 €, p25 14 € (n=32) → geneerinen ~24 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796391994,
+  "resale": 19,
+  "profit": -39,
+  "roi": -0.76,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 35 €, p25 14 € (n=32) → geneerinen ~24 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~19 € → käteen ~13 € kulujen ja tinkimisen jälkeen",
+   "osto 45 € + toimitus = 52 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "grcoXpWDGJ",
   "brand": "Dior",
   "title": "Christian Dior Nylonsukkahousut Diorella Ultra Vintage",
@@ -56029,152 +56329,5 @@
   "source": "tradera",
   "old_price": null,
   "ts": 1794440543
- },
- {
-  "id": "tradera-751570514",
-  "brand": "Canada Goose · Tradera 🇸🇪",
-  "title": "Canada Goose blå väst",
-  "price": 87.0,
-  "value": 190,
-  "score": 2.18,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/344184/751570514/canada-goose-bla-vast",
-  "image": "https://img.tradera.net/images/426/660880426_c0acfad2-5e29-48d4-9047-420eee79703c.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 164 €",
-   "1000 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794440543
- },
- {
-  "id": "tradera-759094950",
-  "brand": "Canada Goose · Tradera 🇸🇪",
-  "title": "Canada Goose rosa jacka",
-  "price": 174.0,
-  "value": 380,
-  "score": 2.18,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1000733/759094950/canada-goose-rosa-jacka",
-  "image": "https://img.tradera.net/images/422/666751422_c97d3843-1ef1-4a3c-ab54-9dec09639a7f.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 164 €",
-   "2000 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794440543
- },
- {
-  "id": "tradera-759596639",
-  "brand": "Canada Goose · Tradera 🇸🇪",
-  "title": "Canada Goose svart jacka, storlek S",
-  "price": 130.5,
-  "value": 380,
-  "score": 2.91,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1000733/759596639/canada-goose-svart-jacka-storlek-s",
-  "image": "https://img.tradera.net/images/117/667143117_845ee868-b0cd-455e-b93f-7db9cfd21e89.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 164 €",
-   "1500 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794440543
- },
- {
-  "id": "tradera-758508526",
-  "brand": "Canada Goose · Tradera 🇸🇪",
-  "title": "Canada Goose Camp Jacka",
-  "price": 139.2,
-  "value": 380,
-  "score": 2.73,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1000736/758508526/canada-goose-camp-jacka",
-  "image": "https://img.tradera.net/images/973/662502973_4e30d798-0741-4f46-a2a8-2da465cb13f0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 164 €",
-   "1600 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794440543
- },
- {
-  "id": "tradera-752387383",
-  "brand": "Canada Goose · Tradera 🇸🇪",
-  "title": "Canada Goose svart jacka, storlek 2XS",
-  "price": 173.91,
-  "value": 380,
-  "score": 2.19,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1000733/752387383/canada-goose-svart-jacka-storlek-2xs",
-  "image": "https://img.tradera.net/images/375/661510375_42118210-b3d5-4d7f-91d4-16b40f82d5f1.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 164 €",
-   "1999 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794440544
- },
- {
-  "id": "tradera-759726311",
-  "brand": "Canada Goose · Tradera 🇸🇪",
-  "title": "Canada Goose svart jacka, storlek S/P",
-  "price": 174.0,
-  "value": 380,
-  "score": 2.18,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1000695/759726311/canada-goose-svart-jacka-storlek-s-p",
-  "image": "https://img.tradera.net/images/672/667245672_b91e5daf-3590-4d4a-913b-c62e62c124f4.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 164 €",
-   "2000 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794440544
- },
- {
-  "id": "tradera-752598161",
-  "brand": "Canada Goose · Tradera 🇸🇪",
-  "title": "Canada Goose svart jacka stl M",
-  "price": 174.0,
-  "value": 380,
-  "score": 2.18,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1000695/752598161/canada-goose-svart-jacka-stl-m",
-  "image": "https://img.tradera.net/images/283/661674283_621844e0-4392-4cf2-84d7-eae9b8e87828.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 164 €",
-   "2000 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794440544
  }
 ]
