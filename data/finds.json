@@ -1,5 +1,44 @@
 [
  {
+  "id": "marktplaats-m2472344895",
+  "brand": "Matsuda · Marktplaats 🇳🇱",
+  "title": "Seiko Matsuda “Candy” gatefold uit Japan",
+  "price": 25.0,
+  "value": 160,
+  "score": 6.4,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/cd-s-en-dvd-s/vinyl-pop/m2472344895-seiko-matsuda-candy-gatefold-uit-japan",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0030ce8c-77b5-4efb-913b-c8e6b5f96b1e?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "harvinainen brändi",
+   "taso B",
+   "Japanissa myyty (muu) mediaani 28 € (n=53)",
+   "⚠️ kate ~-8 € (ROI -31%, myy grailed ~25 €; Yahoo JP toteutuneet (muu): mediaani 28 €, p25 16 € (n=53) → geneerinen ~22 € × 1.15 EU-taso)",
+   "5 EUR + ~20 € posti = 25 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1796420875,
+  "resale": 25,
+  "profit": -8,
+  "roi": -0.31,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 28 €, p25 16 € (n=53) → geneerinen ~22 € × 1.15 EU-taso",
+   "myynti grailed ~25 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
+   "osto 25 € + toimitus = 25 €"
+  ],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "ULKH0djrbY",
   "brand": "Maison Margiela",
   "title": "Maison Margiela Rantakassi",
@@ -56700,28 +56739,6 @@
   "reasons": [
    "Sellpyn mediaani tälle brändille 158 €",
    "25 EUR + ~20 € posti = 45 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794441513
- },
- {
-  "id": "2dehands-m2464214927",
-  "brand": "Ann Demeulemeester · 2dehands 🇧🇪",
-  "title": "Ann Demeulemeester topje off-white cotton/rayon M40",
-  "price": 42.5,
-  "value": 190,
-  "score": 4.47,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-dames/topjes/m2464214927-ann-demeulemeester-topje-off-white-cotton-rayon-m40",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/e99b74de-d16a-401e-aa64-576844466160?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 158 €",
-   "22 EUR + ~20 € posti = 42 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
    "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
   ],
   "source": "2dehands",
