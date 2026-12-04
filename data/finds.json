@@ -1,5 +1,226 @@
 [
  {
+  "id": "blocket-24240042",
+  "brand": "Celine · Blocket 🇸🇪",
+  "title": "Celine vintage väska",
+  "price": 104.11,
+  "value": 301,
+  "score": 2.89,
+  "label": "🔥 KOVA DIILI",
+  "category": "laukku",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.blocket.se/recommerce/forsale/item/24240042",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/24240042/e6163aad-1dcf-4b5a-bd1d-4acc68839676",
+  "reasons": [
+   "taso A",
+   "céline ×1.2",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty (laukku) mediaani 86 € (n=37)",
+   "⚠️ kate ~-67 € (ROI -65%, myy vestiaire ~54 €; Yahoo JP toteutuneet (laukku): mediaani 86 €, p25 55 € (n=37) → geneerinen ~70 € × 1.15 EU-taso)",
+   "1000 SEK + ~15 € posti = 104 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1796348209,
+  "resale": 54,
+  "profit": -67,
+  "roi": -0.65,
+  "exit": "vestiaire",
+  "resale_why": [
+   "Yahoo JP toteutuneet (laukku): mediaani 86 €, p25 55 € (n=37) → geneerinen ~70 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti vestiaire ~54 € → käteen ~37 € kulujen ja tinkimisen jälkeen",
+   "osto 104 € + toimitus = 104 €"
+  ],
+  "risk": {
+   "fake": 64,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "blocket-28651350",
+  "brand": "Moncler · Blocket 🇸🇪",
+  "title": "Moncler exklusiv dunjacka – mörkbrun",
+  "price": 121.93,
+  "value": 334,
+  "score": 2.74,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.blocket.se/recommerce/forsale/item/28651350",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/28651350/1acf8514-a02a-4204-bb68-3ebe4a5c0cba",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 138 €",
+   "Japanissa myyty (takki) mediaani 320 € (n=59)",
+   "kate ~21 € (ROI 17%, myy grailed ~205 €; Yahoo JP toteutuneet (takki): mediaani 320 €, p25 217 € (n=59) → geneerinen ~268 € × 1.15 EU-taso)",
+   "1200 SEK + ~15 € posti = 122 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1796348209,
+  "resale": 205,
+  "profit": 21,
+  "roi": 0.17,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 320 €, p25 217 € (n=59) → geneerinen ~268 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~205 € → käteen ~143 € kulujen ja tinkimisen jälkeen",
+   "osto 122 € + toimitus = 122 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "dba-27300658",
+  "brand": "Moncler · DBA 🇩🇰",
+  "title": "Moncler cardigan",
+  "price": 98.29,
+  "value": 209,
+  "score": 2.13,
+  "label": "✅ DIILI",
+  "category": "neule",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.dba.dk/recommerce/forsale/item/27300658",
+  "image": "https://images.dbastatic.dk/dynamic/default/item/27300658/b15e585a-90b0-44a1-8de2-41d0bfd3b384",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 138 €",
+   "Japanissa myyty mediaani 249 € (n=86)",
+   "⚠️ kate ~-22 € (ROI -22%, myy grailed ~110 €; brändiarvio ~157 € (ei mallivertailua eikä Yahoo-dataa))",
+   "600 DKK + ~18 € posti = 98 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "dba",
+  "old_price": null,
+  "ts": 1796348209,
+  "resale": 110,
+  "profit": -22,
+  "roi": -0.22,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~157 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~110 € → käteen ~76 € kulujen ja tinkimisen jälkeen",
+   "osto 98 € + toimitus = 98 €"
+  ],
+  "risk": {
+   "fake": 28,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2473052216",
+  "brand": "Balenciaga · Marktplaats 🇳🇱",
+  "title": "balenciaga sok sneakers",
+  "price": 110.0,
+  "value": 308,
+  "score": 2.8,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-dames/schoenen/m2473052216-balenciaga-sok-sneakers",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f12560e6-a615-4f7d-97f8-266603ffcbfc?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 154 €",
+   "Japanissa myyty mediaani 102 € (n=80)",
+   "kate ~3 € (ROI 2%, myy grailed ~162 €; brändiarvio ~231 € (ei mallivertailua eikä Yahoo-dataa))",
+   "90 EUR + ~20 € posti = 110 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1796348209,
+  "resale": 162,
+  "profit": 3,
+  "roi": 0.02,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~231 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~162 € → käteen ~113 € kulujen ja tinkimisen jälkeen",
+   "osto 110 € + toimitus = 110 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2473165497",
+  "brand": "Balenciaga · Marktplaats 🇳🇱",
+  "title": "BALENCIAGA – BLACK PUFFER JACKET",
+  "price": 140.0,
+  "value": 370,
+  "score": 2.64,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2473165497-balenciaga-black-puffer-jacket",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e71cbefc-5f79-4364-8958-59d2965ef708?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 154 €",
+   "Japanissa myyty mediaani 102 € (n=80)",
+   "⚠️ kate ~-5 € (ROI -3%, myy grailed ~194 €; brändiarvio ~278 € (ei mallivertailua eikä Yahoo-dataa))",
+   "120 EUR + ~20 € posti = 140 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1796348209,
+  "resale": 194,
+  "profit": -5,
+  "roi": -0.03,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~278 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~194 € → käteen ~135 € kulujen ja tinkimisen jälkeen",
+   "osto 140 € + toimitus = 140 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "yEUj3YyNdl",
   "brand": "Y-3",
   "title": "Y-3 Yohji Yamamoto Urheilutoppi",
@@ -55301,113 +55522,6 @@
    "Sellpyn mediaani tälle brändille 153 €",
    "60 EUR + ~20 € posti = 80 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
    "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794440568
- },
- {
-  "id": "2dehands-m2457926721",
-  "brand": "Loro Piana · 2dehands 🇧🇪",
-  "title": "Loro piana pet",
-  "price": 85.0,
-  "value": 266,
-  "score": 3.13,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-heren/hoeden-en-petten/m2457926721-loro-piana-pet",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/7565979c-3a7a-4caf-8e00-c12571db2633?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 153 €",
-   "65 EUR + ~20 € posti = 85 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794440568
- },
- {
-  "id": "2dehands-m2454645556",
-  "brand": "Loro Piana · 2dehands 🇧🇪",
-  "title": "Loro piana petten",
-  "price": 65.0,
-  "value": 266,
-  "score": 4.09,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-heren/hoeden-en-petten/m2454645556-loro-piana-petten",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/d82b53cb-e79e-4576-9873-6eff877675eb?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 153 €",
-   "45 EUR + ~20 € posti = 65 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794440568
- },
- {
-  "id": "2dehands-m2453329992",
-  "brand": "Loro Piana · 2dehands 🇧🇪",
-  "title": "Loro piana pet",
-  "price": 90.0,
-  "value": 266,
-  "score": 2.96,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-heren/hoeden-en-petten/m2453329992-loro-piana-pet",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/5569f9c6-3d19-44c8-8f05-890e7de5af19?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 153 €",
-   "70 EUR + ~20 € posti = 90 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794440568
- },
- {
-  "id": "2dehands-m2451068923",
-  "brand": "Loro Piana · 2dehands 🇧🇪",
-  "title": "Loro Piana Baseball Cap",
-  "price": 40.0,
-  "value": 133,
-  "score": 3.33,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-heren/hoeden-en-petten/m2451068923-loro-piana-baseball-cap",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/46e0c561-724c-4889-be18-640e910cf0ec?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 153 €",
-   "20 EUR + ~20 € posti = 40 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794440568
- },
- {
-  "id": "2dehands-m2448893538",
-  "brand": "Loro Piana · 2dehands 🇧🇪",
-  "title": "Loro Piana Blazer",
-  "price": 80.0,
-  "value": 532,
-  "score": 6.65,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-heren/kostuums-en-vesten/m2448893538-loro-piana-blazer",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/2f3915ab-6a2f-4b10-86ea-9a7116ce5673?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 153 €",
-   "60 EUR + ~20 € posti = 80 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
   ],
   "source": "2dehands",
   "old_price": null,
