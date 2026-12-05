@@ -1,5 +1,117 @@
 [
  {
+  "id": "aqnSvIzhrw",
+  "brand": "Vivienne Westwood",
+  "title": "Vivienne Westwood x Red Label Bleiseri",
+  "price": 105.0,
+  "value": 211,
+  "score": 2.01,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "Erittäin hyvä",
+  "size": "WMN-EU-44",
+  "link": "https://www.sellpy.fi/item/aqnSvIzhrw",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-9/Q9oCmTaNmo-1e7f-0.jpg",
+  "reasons": [
+   "taso B",
+   "red label ×1.1",
+   "Sellpyn mediaani tälle brändille 111 €",
+   "⚠️ kate ~-1 € (ROI -1%, myy grailed ~158 €; brändiarvio ~158 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1796435127,
+  "resale": 158,
+  "profit": -1,
+  "roi": -0.01,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~158 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~158 € → käteen ~110 € kulujen ja tinkimisen jälkeen",
+   "osto 105 € + toimitus = 111 €"
+  ],
+  "risk": {
+   "fake": 18,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "PKfY599TRA",
+  "brand": "Jean Paul Gaultier",
+  "title": "Jean Paul Gaultier Käsilaukku",
+  "price": 50.0,
+  "value": 162,
+  "score": 3.24,
+  "label": "📉 🔥 KOVA DIILI",
+  "category": "laukku",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/PKfY599TRA",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-l-2/E7GeOlSMW8-a3a1-0.jpg",
+  "reasons": [
+   "hinta laski 52 → 50 €",
+   "taso A",
+   "Sellpyn mediaani tälle brändille 102 €",
+   "Japanissa myyty (laukku) mediaani 56 € (n=11)",
+   "⚠️ kate ~-28 € (ROI -50%, myy vestiaire ~41 €; Yahoo JP toteutuneet (laukku): mediaani 56 €, p25 23 € (n=11) → geneerinen ~40 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": 52.5,
+  "ts": 1796435127,
+  "resale": 41,
+  "profit": -28,
+  "roi": -0.5,
+  "exit": "vestiaire",
+  "resale_why": [
+   "Yahoo JP toteutuneet (laukku): mediaani 56 €, p25 23 € (n=11) → geneerinen ~40 € × 1.15 EU-taso",
+   "myynti vestiaire ~41 € → käteen ~28 € kulujen ja tinkimisen jälkeen",
+   "osto 50 € + toimitus = 56 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "Jq2IfqmSLK",
+  "brand": "Tuntematon (haku: virgil abloh)",
+  "title": "Huppari",
+  "price": 16.0,
+  "value": 96,
+  "score": 5.98,
+  "label": "📉 🚨 INSANE",
+  "category": "huppari",
+  "condition": "Erittäin hyvä",
+  "size": "MEN-INT-XL",
+  "link": "https://www.sellpy.fi/item/Jq2IfqmSLK",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-16/Jq2IfqmSLK-eea6-0.jpg",
+  "reasons": [
+   "hinta laski 19 → 16 €",
+   "tiedoissa 'virgil abloh', brändiksi listattu '-'"
+  ],
+  "source": "haku",
+  "old_price": 19.0,
+  "ts": 1796435128,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "marktplaats-m2472344895",
   "brand": "Matsuda · Marktplaats 🇳🇱",
   "title": "Seiko Matsuda “Candy” gatefold uit Japan",
@@ -56673,72 +56785,6 @@
    "cashmere ×1.15",
    "Sellpyn mediaani tälle brändille 158 €",
    "20 EUR + ~20 € posti = 40 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794441513
- },
- {
-  "id": "2dehands-m2464235649",
-  "brand": "Ann Demeulemeester · 2dehands 🇧🇪",
-  "title": "Ann Demeulemeester designer tank top met iconische print L",
-  "price": 45.0,
-  "value": 190,
-  "score": 4.22,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-dames/topjes/m2464235649-ann-demeulemeester-designer-tank-top-met-iconische-print-l",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/72adaff5-615a-4390-b0de-96208bd1580f?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 158 €",
-   "25 EUR + ~20 € posti = 45 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794441513
- },
- {
-  "id": "2dehands-m2464220892",
-  "brand": "Ann Demeulemeester · 2dehands 🇧🇪",
-  "title": "Ann Demeulemeester off-white top silk/rayon M40",
-  "price": 45.0,
-  "value": 190,
-  "score": 4.22,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-dames/topjes/m2464220892-ann-demeulemeester-off-white-top-silk-rayon-m40",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/4ea23038-3fcf-4f75-b40d-ad874884543d?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 158 €",
-   "25 EUR + ~20 € posti = 45 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794441513
- },
- {
-  "id": "2dehands-m2464218944",
-  "brand": "Ann Demeulemeester · 2dehands 🇧🇪",
-  "title": "Ann Demeulemeester designer coral top silk/rayon M40",
-  "price": 45.0,
-  "value": 190,
-  "score": 4.22,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-dames/topjes/m2464218944-ann-demeulemeester-designer-coral-top-silk-rayon-m40",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/1b3c8959-e450-414b-8b09-8f67e34e585f?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 158 €",
-   "25 EUR + ~20 € posti = 45 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
    "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
   ],
   "source": "2dehands",
