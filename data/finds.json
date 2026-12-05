@@ -1,5 +1,533 @@
 [
  {
+  "id": "tori-50665112",
+  "brand": "Celine · Tori",
+  "title": "Vintage Celine Macadam Triomphe -olkalaukku, crossbody-tasku",
+  "price": 149.0,
+  "value": 1235,
+  "score": 8.29,
+  "label": "🚨 INSANE",
+  "category": "laukku",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50665112",
+  "image": "https://img.tori.net/dynamic/default/item/50665112/2fd2ccf2-0fa2-4d0f-b83e-c0043dcd0374",
+  "reasons": [
+   "taso A",
+   "céline ×1.2",
+   "triomphe ×1.2",
+   "malli 'triomphe' ~1300 €",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty (laukku) mediaani 86 € (n=37)",
+   "💰 kate ~432 € (ROI 277%, myy vestiaire ~864 €; malli 'triomphe' ~1300 € (taulukko: Phoebe Philo -ajan Luggage/Box/Belt ovat kysyttyjä))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796471843,
+  "resale": 864,
+  "profit": 432,
+  "roi": 2.77,
+  "exit": "vestiaire",
+  "resale_why": [
+   "malli 'triomphe' ~1300 € (taulukko: Phoebe Philo -ajan Luggage/Box/Belt ovat kysyttyjä)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti vestiaire ~864 € → käteen ~588 € kulujen ja tinkimisen jälkeen",
+   "osto 149 € + toimitus = 156 €"
+  ],
+  "risk": {
+   "fake": 100,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "hinta vain 12% arvosta",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50813364",
+  "brand": "Celine · Tori",
+  "title": "Celine huppari",
+  "price": 80.0,
+  "value": 188,
+  "score": 2.35,
+  "label": "✅ DIILI",
+  "category": "huppari",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50813364",
+  "image": "https://img.tori.net/dynamic/default/item/50813364/192ea106-5afb-442d-9729-e430c7d17783",
+  "reasons": [
+   "taso A",
+   "céline ×1.2",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty mediaani 45 € (n=85)",
+   "⚠️ kate ~-18 € (ROI -21%, myy grailed ~99 €; brändiarvio ~141 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796471843,
+  "resale": 99,
+  "profit": -18,
+  "roi": -0.21,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~141 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~99 € → käteen ~69 € kulujen ja tinkimisen jälkeen",
+   "osto 80 € + toimitus = 87 €"
+  ],
+  "risk": {
+   "fake": 48,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50849796",
+  "brand": "Balenciaga · Tori",
+  "title": "Balenciaga Strike Boots",
+  "price": 120.0,
+  "value": 293,
+  "score": 2.44,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50849796",
+  "image": "https://img.tori.net/dynamic/default/item/50849796/73b3394c-1bec-4cb1-a2f7-e4c3c403c3a1",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 154 €",
+   "Japanissa myyty mediaani 102 € (n=80)",
+   "⚠️ kate ~-20 € (ROI -16%, myy grailed ~154 €; brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796471843,
+  "resale": 154,
+  "profit": -20,
+  "roi": -0.16,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~154 € → käteen ~107 € kulujen ja tinkimisen jälkeen",
+   "osto 120 € + toimitus = 127 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50834658",
+  "brand": "Moncler · Tori",
+  "title": "Moncler Maya 70 takki",
+  "price": 150.0,
+  "value": 435,
+  "score": 2.9,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50834658",
+  "image": "https://img.tori.net/dynamic/default/item/50834658/8cac7101-b397-42e1-bc70-c936cb0b7f8e",
+  "reasons": [
+   "taso A",
+   "maya ×1.3",
+   "Sellpyn mediaani tälle brändille 138 €",
+   "Japanissa myyty (takki) mediaani 320 € (n=59)",
+   "⚠️ kate ~-14 € (ROI -9%, myy grailed ~205 €; Yahoo JP toteutuneet (takki): mediaani 320 €, p25 217 € (n=59) → geneerinen ~268 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796471843,
+  "resale": 205,
+  "profit": -14,
+  "roi": -0.09,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 320 €, p25 217 € (n=59) → geneerinen ~268 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~205 € → käteen ~143 € kulujen ja tinkimisen jälkeen",
+   "osto 150 € + toimitus = 157 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50770495",
+  "brand": "Moncler · Tori",
+  "title": "Aidot Moncler Compassor Sneakers – Full Set",
+  "price": 100.0,
+  "value": 293,
+  "score": 2.93,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50770495",
+  "image": "https://img.tori.net/dynamic/default/item/50770495/689ac942-d7c0-4beb-a7d5-cd33903a9f63",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 138 €",
+   "Japanissa myyty mediaani 249 € (n=86)",
+   "kate ~0 € (ROI 0%, myy grailed ~154 €; brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796471843,
+  "resale": 154,
+  "profit": 0,
+  "roi": 0.0,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~154 € → käteen ~107 € kulujen ja tinkimisen jälkeen",
+   "osto 100 € + toimitus = 107 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50761501",
+  "brand": "Moncler · Tori",
+  "title": "Vintage Moncler untuvatakki XL violetti",
+  "price": 160.0,
+  "value": 334,
+  "score": 2.09,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "MEN-INT-XL",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50761501",
+  "image": "https://img.tori.net/dynamic/default/item/50761501/3db186bf-5579-41a4-b2ab-f33a70694eab",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 138 €",
+   "Japanissa myyty (takki) mediaani 320 € (n=59)",
+   "⚠️ kate ~-24 € (ROI -14%, myy grailed ~205 €; Yahoo JP toteutuneet (takki): mediaani 320 €, p25 217 € (n=59) → geneerinen ~268 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796471843,
+  "resale": 205,
+  "profit": -24,
+  "roi": -0.14,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 320 €, p25 217 € (n=59) → geneerinen ~268 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~205 € → käteen ~143 € kulujen ja tinkimisen jälkeen",
+   "osto 160 € + toimitus = 167 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50756797",
+  "brand": "Moncler · Tori",
+  "title": "Moncler untuvatakki hupulla, musta kiiltävä",
+  "price": 150.0,
+  "value": 334,
+  "score": 2.23,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50756797",
+  "image": "https://img.tori.net/dynamic/default/item/50756797/c8ab4181-2681-44d2-aea8-262a85d252df",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 138 €",
+   "Japanissa myyty (takki) mediaani 320 € (n=59)",
+   "⚠️ kate ~-14 € (ROI -9%, myy grailed ~205 €; Yahoo JP toteutuneet (takki): mediaani 320 €, p25 217 € (n=59) → geneerinen ~268 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796471843,
+  "resale": 205,
+  "profit": -14,
+  "roi": -0.09,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 320 €, p25 217 € (n=59) → geneerinen ~268 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~205 € → käteen ~143 € kulujen ja tinkimisen jälkeen",
+   "osto 150 € + toimitus = 157 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50726043",
+  "brand": "Moncler · Tori",
+  "title": "Moncler villapaita S musta",
+  "price": 70.0,
+  "value": 209,
+  "score": 2.99,
+  "label": "🔥 KOVA DIILI",
+  "category": "neule",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50726043",
+  "image": "https://img.tori.net/dynamic/default/item/50726043/53f55a2f-a2d1-4263-b666-db238507d4a6",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 138 €",
+   "Japanissa myyty mediaani 249 € (n=86)",
+   "⚠️ kate ~-1 € (ROI -1%, myy grailed ~110 €; brändiarvio ~157 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796471843,
+  "resale": 110,
+  "profit": -1,
+  "roi": -0.01,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~157 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~110 € → käteen ~76 € kulujen ja tinkimisen jälkeen",
+   "osto 70 € + toimitus = 77 €"
+  ],
+  "risk": {
+   "fake": 28,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50690508",
+  "brand": "Moncler · Tori",
+  "title": "Moncler liivi",
+  "price": 80.0,
+  "value": 167,
+  "score": 2.09,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50690508",
+  "image": "https://img.tori.net/dynamic/default/item/50690508/404c7e9f-e4bd-4ac1-8049-cbad2f024102",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 138 €",
+   "Japanissa myyty (muu) mediaani 86 € (n=23)",
+   "⚠️ kate ~-56 € (ROI -65%, myy grailed ~45 €; Yahoo JP toteutuneet (muu): mediaani 86 €, p25 31 € (n=23) → geneerinen ~58 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796471843,
+  "resale": 45,
+  "profit": -56,
+  "roi": -0.65,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 86 €, p25 31 € (n=23) → geneerinen ~58 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~45 € → käteen ~31 € kulujen ja tinkimisen jälkeen",
+   "osto 80 € + toimitus = 87 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "blocket-28763678",
+  "brand": "Visvim · Blocket 🇸🇪",
+  "title": "Visvim Christo – svarta mesh-sandaler med cremefärgad sula",
+  "price": 210.71,
+  "value": 380,
+  "score": 1.8,
+  "label": "💎 HARVINAINEN",
+  "category": "muu",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.blocket.se/recommerce/forsale/item/28763678",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/28763678/b6009c15-efb3-4685-9b2c-0054b94eac9f",
+  "reasons": [
+   "harvinainen brändi",
+   "taso S",
+   "christo ×1.2",
+   "harvinainen: mesh",
+   "malli 'christo' ~400 €",
+   "Japanissa myyty (muu) mediaani 184 € (n=16)",
+   "kate ~55 € (ROI 26%, myy grailed ~380 €; malli 'christo' ~400 € (taulukko: Visvimin kenkämallit pitävät arvonsa))",
+   "2199 SEK + ~15 € posti = 211 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1796471843,
+  "resale": 380,
+  "profit": 55,
+  "roi": 0.26,
+  "exit": "grailed",
+  "resale_why": [
+   "malli 'christo' ~400 € (taulukko: Visvimin kenkämallit pitävät arvonsa)",
+   "myynti grailed ~380 € → käteen ~266 € kulujen ja tinkimisen jälkeen",
+   "osto 211 € + toimitus = 211 €"
+  ],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "?",
+   "why": [
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2473132424",
+  "brand": "Hermès · Marktplaats 🇳🇱",
+  "title": "Hermès Zwarte Sneakers - Nieuw 1 op 1",
+  "price": 145.0,
+  "value": 588,
+  "score": 4.06,
+  "label": "🚨 INSANE",
+  "category": "kengät",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-dames/schoenen/m2473132424-hermes-zwarte-sneakers-nieuw-1-op-1",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d1a4f189-886f-4b86-a0f1-aab27e41dd98?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso S",
+   "Sellpyn mediaani tälle brändille 140 €",
+   "Japanissa myyty (kengät) mediaani 130 € (n=6)",
+   "⚠️ kate ~-97 € (ROI -67%, myy grailed ~69 €; Yahoo JP toteutuneet (kengät): mediaani 130 €, p25 34 € (n=6) → geneerinen ~82 € × 1.15 EU-taso)",
+   "125 EUR + ~20 € posti = 145 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1796471843,
+  "resale": 69,
+  "profit": -97,
+  "roi": -0.67,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 130 €, p25 34 € (n=6) → geneerinen ~82 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~69 € → käteen ~48 € kulujen ja tinkimisen jälkeen",
+   "osto 145 € + toimitus = 145 €"
+  ],
+  "risk": {
+   "fake": 65,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2473724807",
+  "brand": "Raf Simons · Marktplaats 🇳🇱",
+  "title": "obi riem van oude stropdassen Burberry Raf Simons deadstock",
+  "price": 145.0,
+  "value": 280,
+  "score": 1.93,
+  "label": "💎 HARVINAINEN",
+  "category": "muu",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-dames/riemen-en-ceinturen/m2473724807-obi-riem-van-oude-stropdassen-burberry-raf-simons-deadstock",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/45716c9d-c814-4844-89c0-57713600b175?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "harvinainen brändi",
+   "taso S",
+   "Japanissa myyty (muu) mediaani 113 € (n=13)",
+   "⚠️ kate ~-77 € (ROI -53%, myy grailed ~98 €; Yahoo JP toteutuneet (muu): mediaani 113 €, p25 57 € (n=13) → geneerinen ~85 € × 1.15 EU-taso)",
+   "125 EUR + ~20 € posti = 145 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1796471843,
+  "resale": 98,
+  "profit": -77,
+  "roi": -0.53,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 113 €, p25 57 € (n=13) → geneerinen ~85 € × 1.15 EU-taso",
+   "myynti grailed ~98 € → käteen ~68 € kulujen ja tinkimisen jälkeen",
+   "osto 145 € + toimitus = 145 €"
+  ],
+  "risk": {
+   "fake": 18,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "HYUMCKYvMv",
   "brand": "The North Face",
   "title": "The North Face Baseball-lakki",
@@ -56721,258 +57249,5 @@
   "source": "finn",
   "old_price": null,
   "ts": 1794441494
- },
- {
-  "id": "finn-466813085",
-  "brand": "Yohji Yamamoto · Finn 🇳🇴",
-  "title": "Svart Y3 Yohji Yamamoto sling-bag",
-  "price": 130.2,
-  "value": 319,
-  "score": 2.45,
-  "label": "✅ DIILI",
-  "category": "laukku",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.finn.no/recommerce/forsale/item/466813085",
-  "image": "https://images.finncdn.no/dynamic/default/item/466813085/1afb9ee1-4c23-48d8-9a4d-03ce08da9891",
-  "reasons": [
-   "800 NOK + ~22 € posti + ALV 25.5 % + 8 € tullaus (Norja ei EU) = 130 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "finn",
-  "old_price": null,
-  "ts": 1794441494
- },
- {
-  "id": "finn-425906891",
-  "brand": "Yohji Yamamoto · Finn 🇳🇴",
-  "title": "Y3 Shorts Yohji Yamamoto Adidas",
-  "price": 94.73,
-  "value": 239,
-  "score": 2.53,
-  "label": "🔥 KOVA DIILI",
-  "category": "housut",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.finn.no/recommerce/forsale/item/425906891",
-  "image": "https://images.finncdn.no/dynamic/default/f9/f926346e-57c5-45b0-a123-2d08a15769a9",
-  "reasons": [
-   "500 NOK + ~22 € posti + ALV 25.5 % + 8 € tullaus (Norja ei EU) = 95 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "finn",
-  "old_price": null,
-  "ts": 1794441494
- },
- {
-  "id": "finn-413386273",
-  "brand": "Kiton · Finn 🇳🇴",
-  "title": "Kiton jeans",
-  "price": 71.08,
-  "value": 214,
-  "score": 3.01,
-  "label": "🔥 KOVA DIILI",
-  "category": "housut",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.finn.no/recommerce/forsale/item/413386273",
-  "image": "https://images.finncdn.no/dynamic/default/6e/6e3f0c4a-5354-4f1a-844b-63c5ba0a05cc",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 144 €",
-   "300 NOK + ~22 € posti + ALV 25.5 % + 8 € tullaus (Norja ei EU) = 71 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "finn",
-  "old_price": null,
-  "ts": 1794441498
- },
- {
-  "id": "blocket-27676875",
-  "brand": "Maison Margiela · Blocket 🇸🇪",
-  "title": "Maison Margiela sneakers läder vit stl 43",
-  "price": 114.45,
-  "value": 332,
-  "score": 2.91,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "SHOES-EU-43",
-  "link": "https://www.blocket.se/recommerce/forsale/item/27676875",
-  "image": "https://images.blocketcdn.se/dynamic/default/item/27676875/52aecad8-a68b-479e-8347-6b5ca899c340",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 120 €",
-   "1099 SEK + ~15 € posti = 114 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "blocket",
-  "old_price": null,
-  "ts": 1794441500
- },
- {
-  "id": "blocket-27166285",
-  "brand": "Maison Margiela · Blocket 🇸🇪",
-  "title": "Reps Maison Margiela sneakers stl 43 svart läder",
-  "price": 123.59,
-  "value": 332,
-  "score": 2.69,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "SHOES-EU-43",
-  "link": "https://www.blocket.se/recommerce/forsale/item/27166285",
-  "image": "https://images.blocketcdn.se/dynamic/default/item/27166285/b9060b31-8a54-45a0-90b8-eb07d7ec7a6a",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 120 €",
-   "1200 SEK + ~15 € posti = 124 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "blocket",
-  "old_price": null,
-  "ts": 1794441500
- },
- {
-  "id": "dba-25360511",
-  "brand": "Yohji Yamamoto · DBA 🇩🇰",
-  "title": "Sjældne Adidas Y-3 Suberou x Yohji Yamamoto – Slip-on luksus Sneakers!",
-  "price": 64.82,
-  "value": 186,
-  "score": 2.87,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.dba.dk/recommerce/forsale/item/25360511",
-  "image": "https://images.dbastatic.dk/dynamic/default/item/25360511/1193661c-93dd-4499-8cda-60b794adf970",
-  "reasons": [
-   "y-3 ×0.5",
-   "350 DKK + ~18 € posti = 65 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "dba",
-  "old_price": null,
-  "ts": 1794441502
- },
- {
-  "id": "dba-25960078",
-  "brand": "Maison Margiela · DBA 🇩🇰",
-  "title": "Maison Margiela Replica sneakers ruskind str 45 beige/gul",
-  "price": 118.33,
-  "value": 332,
-  "score": 2.81,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "SHOES-EU-45",
-  "link": "https://www.dba.dk/recommerce/forsale/item/25960078",
-  "image": "https://images.dbastatic.dk/dynamic/default/item/25960078/41d7fa1b-ddef-429b-9567-342388c32439",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 120 €",
-   "750 DKK + ~18 € posti = 118 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "dba",
-  "old_price": null,
-  "ts": 1794441503
- },
- {
-  "id": "dba-25553796",
-  "brand": "Maison Margiela · DBA 🇩🇰",
-  "title": "Maison Margiela sneakers str 44,5 sort læder",
-  "price": 125.02,
-  "value": 332,
-  "score": 2.66,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "SHOES-EU-44",
-  "link": "https://www.dba.dk/recommerce/forsale/item/25553796",
-  "image": "https://images.dbastatic.dk/dynamic/default/item/25553796/781ac4c4-ee0b-4f9a-920f-38e6b7efa879",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 120 €",
-   "800 DKK + ~18 € posti = 125 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "dba",
-  "old_price": null,
-  "ts": 1794441503
- },
- {
-  "id": "marktplaats-m2462236432",
-  "brand": "Yohji Yamamoto · Marktplaats 🇳🇱",
-  "title": "Adidas Y-3 Yohji Yamamoto sneakers",
-  "price": 90.0,
-  "value": 186,
-  "score": 2.07,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "Gedragen",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2462236432-adidas-y-3-yohji-yamamoto-sneakers",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/61ea0cc0-e7c0-47bb-88cf-b29a1c687f28?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "y-3 ×0.5",
-   "70 EUR + ~20 € posti = 90 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794441505
- },
- {
-  "id": "marktplaats-m2445916437",
-  "brand": "Yohji Yamamoto · Marktplaats 🇳🇱",
-  "title": "Y-3 Yohji Yamamoto, Pure Boost Sneakers, 44 2/3 Adidas",
-  "price": 60.0,
-  "value": 186,
-  "score": 3.1,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2445916437-y-3-yohji-yamamoto-pure-boost-sneakers-44-2-3-adidas",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8203d0d6-c497-40a6-b005-34508669fafe?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "y-3 ×0.5",
-   "40 EUR + ~20 € posti = 60 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794441506
- },
- {
-  "id": "marktplaats-m2462618446",
-  "brand": "Maison Margiela · Marktplaats 🇳🇱",
-  "title": "Maison margiela schoenen",
-  "price": 105.0,
-  "value": 332,
-  "score": 3.17,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2462618446-maison-margiela-schoenen",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/30d2a34f-96f2-4bf4-aa89-8a35b1ebad2f?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 120 €",
-   "85 EUR + ~20 € posti = 105 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794441506
- },
- {
-  "id": "marktplaats-m2463901096",
-  "brand": "Bottega Veneta · Marktplaats 🇳🇱",
-  "title": "Bottega veneta orbit",
-  "price": 159.99,
-  "value": 332,
-  "score": 2.08,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2463901096-bottega-veneta-orbit",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5d8507fe-9e77-4844-8c18-59511bd15f0f?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 159 €",
-   "140 EUR + ~20 € posti = 160 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794441508
  }
 ]
