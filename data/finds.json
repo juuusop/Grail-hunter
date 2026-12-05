@@ -1,5 +1,196 @@
 [
  {
+  "id": "HYUMCKYvMv",
+  "brand": "The North Face",
+  "title": "The North Face Baseball-lakki",
+  "price": 15.0,
+  "value": 36,
+  "score": 2.4,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "HATS-CM-44",
+  "link": "https://www.sellpy.fi/item/HYUMCKYvMv",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-24-l-4/HYUMCKYvMv-b813-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 38 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1796464316,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 8,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "t66Y5NftD4",
+  "brand": "Arc'teryx",
+  "title": "Arc'teryx Lenkkarit",
+  "price": 159.0,
+  "value": 202,
+  "score": 1.27,
+  "label": "💎 HARVINAINEN",
+  "category": "kengät",
+  "condition": "Hyvä",
+  "size": "SHOES-EU-44.67",
+  "link": "https://www.sellpy.fi/item/t66Y5NftD4",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-3/t66Y5NftD4-05a0-0.jpg",
+  "reasons": [
+   "taso B",
+   "harvinainen: verkko",
+   "Sellpyn mediaani tälle brändille 108 €",
+   "Japanissa myyty mediaani 114 € (n=65)",
+   "⚠️ kate ~-59 € (ROI -36%, myy grailed ~152 €; brändiarvio ~152 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1796464316,
+  "resale": 152,
+  "profit": -59,
+  "roi": -0.36,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~152 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~152 € → käteen ~106 € kulujen ja tinkimisen jälkeen",
+   "osto 159 € + toimitus = 165 €"
+  ],
+  "risk": {
+   "fake": 23,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "49eEh8QfV9",
+  "brand": "Oscar Jacobson",
+  "title": "Oscar Jacobson Bleiseri",
+  "price": 22.0,
+  "value": 86,
+  "score": 3.93,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "MEN-EU-54",
+  "link": "https://www.sellpy.fi/item/49eEh8QfV9",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-9/49eEh8QfV9-70a0-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 40 €",
+   "kate ~13 € (ROI 46%, myy vinted ~45 €; brändiarvio ~64 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1796464316,
+  "resale": 45,
+  "profit": 13,
+  "roi": 0.46,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~64 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~45 € → käteen ~41 € kulujen ja tinkimisen jälkeen",
+   "osto 22 € + toimitus = 28 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "PQHclccwjK",
+  "brand": "Y-3",
+  "title": "Y-3 T-paita",
+  "price": 27.0,
+  "value": 44,
+  "score": 1.63,
+  "label": "📉 💎 HARVINAINEN",
+  "category": "t-paita",
+  "condition": "Hyvä",
+  "size": "MEN-INT-L",
+  "link": "https://www.sellpy.fi/item/PQHclccwjK",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-2/UOwk4F1cFh-0b82-0.jpg",
+  "reasons": [
+   "hinta laski 28 → 27 €",
+   "taso C",
+   "runway ×1.4",
+   "harvinainen: runway",
+   "Sellpyn mediaani tälle brändille 53 €",
+   "⚠️ kate ~-12 € (ROI -37%, myy vinted ~23 €; brändiarvio ~33 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": 28.0,
+  "ts": 1796464316,
+  "resale": 23,
+  "profit": -12,
+  "roi": -0.37,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~33 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~23 € → käteen ~21 € kulujen ja tinkimisen jälkeen",
+   "osto 27 € + toimitus = 33 €",
+   "t-paita: matala kate-kategoria, paljon tarjontaa"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "CBxYhGxLbM",
+  "brand": "Nike (haku: sacai)",
+  "title": "Nike Lenkkarit Nike sacai",
+  "price": 66.0,
+  "value": 210,
+  "score": 3.18,
+  "label": "📉 🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Hyvä",
+  "size": "SHOES-EU-44",
+  "link": "https://www.sellpy.fi/item/CBxYhGxLbM",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-5/CBxYhGxLbM-b2d4-0.jpg",
+  "reasons": [
+   "hinta laski 73 → 66 €",
+   "tiedoissa 'sacai', brändiksi listattu 'Nike'",
+   "runway ×1.4",
+   "harvinainen: runway"
+  ],
+  "source": "haku",
+  "old_price": 73.0,
+  "ts": 1796464319,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "tori-50830678",
   "brand": "Louis Vuitton · Tori",
   "title": "Louis Vuitton RunAway tennarit",
@@ -56783,113 +56974,5 @@
   "source": "marktplaats",
   "old_price": null,
   "ts": 1794441508
- },
- {
-  "id": "marktplaats-m2462248149",
-  "brand": "Bottega Veneta · Marktplaats 🇳🇱",
-  "title": "Bottega Veneta Orbit Sneakers Zilver/Wit",
-  "price": 160.0,
-  "value": 332,
-  "score": 2.08,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-dames/schoenen/m2462248149-bottega-veneta-orbit-sneakers-zilver-wit",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/313baf81-749f-4cea-9201-aa33cac3410c?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 159 €",
-   "140 EUR + ~20 € posti = 160 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794441508
- },
- {
-  "id": "marktplaats-m2464547233",
-  "brand": "Tom Ford · Marktplaats 🇳🇱",
-  "title": "Stijlvolle Zonnebril in Tom Ford Look",
-  "price": 39.99,
-  "value": 190,
-  "score": 4.75,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/zonnebrillen-en-brillen-dames/m2464547233-stijlvolle-zonnebril-in-tom-ford-look",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1e0ae499-5bae-4fca-a38e-69b2592703b6?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 125 €",
-   "20 EUR + ~20 € posti = 40 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794441509
- },
- {
-  "id": "marktplaats-m2443658175",
-  "brand": "Brunello Cucinelli · Marktplaats 🇳🇱",
-  "title": "Brunello Cucinelli colbert new",
-  "price": 105.0,
-  "value": 380,
-  "score": 3.62,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/kostuums-en-colberts/m2443658175-brunello-cucinelli-colbert-new",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/288eea43-c2ee-4d18-ade2-4319421aa691?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 122 €",
-   "85 EUR + ~20 € posti = 105 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794441510
- },
- {
-  "id": "marktplaats-m2463275422",
-  "brand": "Isaia · Marktplaats 🇳🇱",
-  "title": "Twee Isaia Kostuum hangers",
-  "price": 50.0,
-  "value": 114,
-  "score": 2.28,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/overige-herenkleding/m2463275422-twee-isaia-kostuum-hangers",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8ea27fde-3681-4cac-94cb-086fc9be0667?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "30 EUR + ~20 € posti = 50 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794441510
- },
- {
-  "id": "marktplaats-m2443361799",
-  "brand": "Arc'teryx Veilance · Marktplaats 🇳🇱",
-  "title": "Arc'teryx Veilance Frame Polo Shirt M Zwart",
-  "price": 79.0,
-  "value": 190,
-  "score": 2.41,
-  "label": "✅ DIILI",
-  "category": "kauluspaita",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/t-shirts/m2443361799-arc-teryx-veilance-frame-polo-shirt-m-zwart",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a2f6d44b-a565-4bab-90a0-afa9018a0b8d?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "59 EUR + ~20 € posti = 79 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794441512
  }
 ]
