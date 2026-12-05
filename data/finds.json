@@ -1,5 +1,217 @@
 [
  {
+  "id": "tori-50830678",
+  "brand": "Louis Vuitton · Tori",
+  "title": "Louis Vuitton RunAway tennarit",
+  "price": 180.0,
+  "value": 399,
+  "score": 2.22,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50830678",
+  "image": "https://img.tori.net/dynamic/default/item/50830678/b8ed2d60-745d-46ef-a503-6d26401622fe",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 196 €",
+   "Japanissa myyty mediaani 48 € (n=63)",
+   "⚠️ kate ~-41 € (ROI -22%, myy grailed ~209 €; brändiarvio ~299 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796440395,
+  "resale": 209,
+  "profit": -41,
+  "roi": -0.22,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~299 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~209 € → käteen ~146 € kulujen ja tinkimisen jälkeen",
+   "osto 180 € + toimitus = 187 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50748842",
+  "brand": "Maison Margiela · Tori",
+  "title": "⚡️Maison Margiela Gats⚡️ kengät tennarit koko 43",
+  "price": 129.0,
+  "value": 332,
+  "score": 2.58,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "SHOES-EU-43",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50748842",
+  "image": "https://img.tori.net/dynamic/default/item/50748842/f2fcc182-a7cd-4d4d-8e1e-4b5a002837b7",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 124 €",
+   "Japanissa myyty (kengät) mediaani 318 € (n=5)",
+   "kate ~30 € (ROI 22%, myy grailed ~237 €; Yahoo JP toteutuneet (kengät): mediaani 318 €, p25 303 € (n=5) → geneerinen ~310 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796440396,
+  "resale": 237,
+  "profit": 30,
+  "roi": 0.22,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 318 €, p25 303 € (n=5) → geneerinen ~310 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~237 € → käteen ~166 € kulujen ja tinkimisen jälkeen",
+   "osto 129 € + toimitus = 136 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50814036",
+  "brand": "Canada Goose · Tori",
+  "title": "Canada Goose Expedition Parka",
+  "price": 110.0,
+  "value": 380,
+  "score": 3.45,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50814036",
+  "image": "https://img.tori.net/dynamic/default/item/50814036/63d8db9a-b8c7-4140-a1c2-b3ee100a134e",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 172 €",
+   "Japanissa myyty (takki) mediaani 251 € (n=36)",
+   "⚠️ kate ~-4 € (ROI -4%, myy grailed ~162 €; Yahoo JP toteutuneet (takki): mediaani 251 €, p25 172 € (n=36) → geneerinen ~212 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796440396,
+  "resale": 162,
+  "profit": -4,
+  "roi": -0.04,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 251 €, p25 172 € (n=36) → geneerinen ~212 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~162 € → käteen ~113 € kulujen ja tinkimisen jälkeen",
+   "osto 110 € + toimitus = 117 €"
+  ],
+  "risk": {
+   "fake": 50,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50752234",
+  "brand": "Canada Goose · Tori",
+  "title": "Canada goose takki",
+  "price": 140.0,
+  "value": 380,
+  "score": 2.71,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50752234",
+  "image": "https://img.tori.net/dynamic/default/item/50752234/3a99cc9a-c8b9-4726-992a-ff1c1759d4f6",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 172 €",
+   "Japanissa myyty (takki) mediaani 251 € (n=36)",
+   "⚠️ kate ~-34 € (ROI -23%, myy grailed ~162 €; Yahoo JP toteutuneet (takki): mediaani 251 €, p25 172 € (n=36) → geneerinen ~212 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796440396,
+  "resale": 162,
+  "profit": -34,
+  "roi": -0.23,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 251 €, p25 172 € (n=36) → geneerinen ~212 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~162 € → käteen ~113 € kulujen ja tinkimisen jälkeen",
+   "osto 140 € + toimitus = 147 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2472877898",
+  "brand": "Chrome Hearts · Marktplaats 🇳🇱",
+  "title": "Set van 3 chrome hearts longsleeves",
+  "price": 140.0,
+  "value": 336,
+  "score": 2.4,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/t-shirts/m2472877898-set-van-3-chrome-hearts-longsleeves",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bc12e91e-6d8e-43b0-9aab-cc6feb23b279?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso S",
+   "Japanissa myyty (muu) mediaani 169 € (n=27)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
+   "120 EUR + ~20 € posti = 140 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1796440396,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "aqnSvIzhrw",
   "brand": "Vivienne Westwood",
   "title": "Vivienne Westwood x Red Label Bleiseri",
@@ -56679,116 +56891,5 @@
   "source": "marktplaats",
   "old_price": null,
   "ts": 1794441512
- },
- {
-  "id": "2dehands-m2464266712",
-  "brand": "Ann Demeulemeester · 2dehands 🇧🇪",
-  "title": "Ann Demeulemeester designer kleedje met iconische print M40",
-  "price": 55.0,
-  "value": 190,
-  "score": 3.45,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-dames/jurken/m2464266712-ann-demeulemeester-designer-kleedje-met-iconische-print-m40",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/501eb2bd-4ba8-4025-a6a9-684ccf83c651?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 158 €",
-   "35 EUR + ~20 € posti = 55 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794441513
- },
- {
-  "id": "2dehands-m2464260336",
-  "brand": "Ann Demeulemeester · 2dehands 🇧🇪",
-  "title": "Ann Demeulemeester designer legging 100% cotton M40",
-  "price": 55.0,
-  "value": 190,
-  "score": 3.45,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-dames/leggings-maillots-en-panty-s/m2464260336-ann-demeulemeester-designer-legging-100-cotton-m40",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/669e82b6-33a3-438b-88f1-15461070e403?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 158 €",
-   "35 EUR + ~20 € posti = 55 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794441513
- },
- {
-  "id": "2dehands-m2464254793",
-  "brand": "Ann Demeulemeester · 2dehands 🇧🇪",
-  "title": "Ann Demeulemeester designer broek 100% cotton M42",
-  "price": 70.0,
-  "value": 190,
-  "score": 2.71,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-dames/broeken-en-pantalons/m2464254793-ann-demeulemeester-designer-broek-100-cotton-m42",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/b467203f-d298-4969-8f12-48f40181fdd3?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 158 €",
-   "50 EUR + ~20 € posti = 70 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794441513
- },
- {
-  "id": "2dehands-m2464246653",
-  "brand": "Ann Demeulemeester · 2dehands 🇧🇪",
-  "title": "Ann Demeulemeester designer top met print cotton/lyocell M42",
-  "price": 55.0,
-  "value": 190,
-  "score": 3.45,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-dames/topjes/m2464246653-ann-demeulemeester-designer-top-met-print-cotton-lyocell-m42",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/9ef990be-3c5e-4d50-ad78-7390d4b1cb25?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 158 €",
-   "35 EUR + ~20 € posti = 55 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794441513
- },
- {
-  "id": "2dehands-m2464242930",
-  "brand": "Ann Demeulemeester · 2dehands 🇧🇪",
-  "title": "Ann Demeulemeester designer top met print 20% cashmere M40",
-  "price": 40.0,
-  "value": 218,
-  "score": 5.46,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-dames/topjes/m2464242930-ann-demeulemeester-designer-top-met-print-20-cashmere-m40",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/ad91b9a7-1054-4532-afdc-45d7609c2a94?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "cashmere ×1.15",
-   "Sellpyn mediaani tälle brändille 158 €",
-   "20 EUR + ~20 € posti = 40 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794441513
  }
 ]
