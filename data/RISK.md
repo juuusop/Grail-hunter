@@ -23,10 +23,10 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 418 | 32% | 15% |
-| takki | 320 | 36% | 21% |
+| muu | 416 | 32% | 15% |
+| takki | 321 | 36% | 21% |
 | kengät | 226 | 66% | 14% |
-| neule | 145 | 17% | 12% |
+| neule | 146 | 16% | 12% |
 | housut | 82 | 6% | 15% |
 | laukku | 70 | 59% | 9% |
 | asuste | 59 | 73% | 10% |
