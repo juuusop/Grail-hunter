@@ -1,5 +1,300 @@
 [
  {
+  "id": "tori-50825128",
+  "brand": "Stone Island · Tori",
+  "title": "Stone Island Shadow Project -housut",
+  "price": 120.0,
+  "value": 192,
+  "score": 1.6,
+  "label": "💎 HARVINAINEN",
+  "category": "housut",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50825128",
+  "image": "https://img.tori.net/dynamic/default/item/50825128/21f92c68-44f0-405f-831c-95f3de047bfd",
+  "reasons": [
+   "taso B",
+   "shadow project ×1.6",
+   "harvinainen: shadow project",
+   "Sellpyn mediaani tälle brändille 114 €",
+   "⚠️ kate ~-57 € (ROI -45%, myy grailed ~101 €; brändiarvio ~144 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796552712,
+  "resale": 101,
+  "profit": -57,
+  "roi": -0.45,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~144 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~101 € → käteen ~70 € kulujen ja tinkimisen jälkeen",
+   "osto 120 € + toimitus = 127 €"
+  ],
+  "risk": {
+   "fake": 28,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "blocket-27717011",
+  "brand": "Arc'teryx · Blocket 🇸🇪",
+  "title": "Arc'teryx jacka M brun herr",
+  "price": 72.85,
+  "value": 243,
+  "score": 3.34,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.blocket.se/recommerce/forsale/item/27717011",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/27717011/73b4bbdf-5d2a-49c8-bc8f-e4cc050c3d6b",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 108 €",
+   "Japanissa myyty (takki) mediaani 271 € (n=22)",
+   "kate ~54 € (ROI 74%, myy grailed ~182 €; Yahoo JP toteutuneet (takki): mediaani 271 €, p25 205 € (n=22) → geneerinen ~238 € × 1.15 EU-taso)",
+   "650 SEK + ~15 € posti = 73 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1796552713,
+  "resale": 182,
+  "profit": 54,
+  "roi": 0.74,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 271 €, p25 205 € (n=22) → geneerinen ~238 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~182 € → käteen ~127 € kulujen ja tinkimisen jälkeen",
+   "osto 73 € + toimitus = 73 €"
+  ],
+  "risk": {
+   "fake": 50,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "dba-27326728",
+  "brand": "Canada Goose · DBA 🇩🇰",
+  "title": "Canada Goose Snow mantra parka",
+  "price": 111.67,
+  "value": 380,
+  "score": 3.4,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.dba.dk/recommerce/forsale/item/27326728",
+  "image": "https://images.dbastatic.dk/dynamic/default/item/27326728/87cf98ba-a1c4-4cf3-8605-e5cf8cb13979",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 172 €",
+   "Japanissa myyty (takki) mediaani 251 € (n=36)",
+   "kate ~1 € (ROI 1%, myy grailed ~162 €; Yahoo JP toteutuneet (takki): mediaani 251 €, p25 172 € (n=36) → geneerinen ~212 € × 1.15 EU-taso)",
+   "700 DKK + ~18 € posti = 112 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "dba",
+  "old_price": null,
+  "ts": 1796552713,
+  "resale": 162,
+  "profit": 1,
+  "roi": 0.01,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 251 €, p25 172 € (n=36) → geneerinen ~212 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~162 € → käteen ~113 € kulujen ja tinkimisen jälkeen",
+   "osto 112 € + toimitus = 112 €"
+  ],
+  "risk": {
+   "fake": 50,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2473823665",
+  "brand": "Thierry Mugler · Marktplaats 🇳🇱",
+  "title": "Documenten tas Thierry mugler Leder zwart",
+  "price": 32.5,
+  "value": 280,
+  "score": 8.62,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-schoudertassen/m2473823665-documenten-tas-thierry-mugler-leder-zwart",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/76bb3d1b-38e8-4bcb-85f0-d1fccd361c9b?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "thierry ×1.4",
+   "Sellpyn mediaani tälle brändille 92 €",
+   "Japanissa myyty (muu) mediaani 112 € (n=53)",
+   "kate ~29 € (ROI 89%, myy grailed ~89 €; Yahoo JP toteutuneet (muu): mediaani 112 €, p25 42 € (n=53) → geneerinen ~77 € × 1.15 EU-taso)",
+   "12 EUR + ~20 € posti = 32 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1796552713,
+  "resale": 89,
+  "profit": 29,
+  "roi": 0.89,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 112 €, p25 42 € (n=53) → geneerinen ~77 € × 1.15 EU-taso",
+   "myynti grailed ~89 € → käteen ~61 € kulujen ja tinkimisen jälkeen",
+   "osto 32 € + toimitus = 32 €"
+  ],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "marktplaats-m2473614877",
+  "brand": "Thierry Mugler · Marktplaats 🇳🇱",
+  "title": "Nieuwe lipgloss van Thierry Mugler.",
+  "price": 32.5,
+  "value": 294,
+  "score": 9.05,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/uiterlijk-cosmetica-en-make-up/m2473614877-nieuwe-lipgloss-van-thierry-mugler",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6bd51dc1-a340-45dc-842d-62e13f732c8a?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "thierry ×1.4",
+   "Sellpyn mediaani tälle brändille 92 €",
+   "Japanissa myyty (muu) mediaani 112 € (n=53)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
+   "12 EUR + ~20 € posti = 32 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1796552713,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "marktplaats-m2473378920",
+  "brand": "Thierry Mugler · Marktplaats 🇳🇱",
+  "title": "Zwarte Leren Aktetas van Thierry Mugler",
+  "price": 45.0,
+  "value": 266,
+  "score": 5.91,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-schooltassen/m2473378920-zwarte-leren-aktetas-van-thierry-mugler",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f90f978f-7b28-4ac8-9eea-1d0e68db19a2?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "thierry ×1.4",
+   "Sellpyn mediaani tälle brändille 92 €",
+   "Japanissa myyty (muu) mediaani 112 € (n=53)",
+   "kate ~13 € (ROI 30%, myy grailed ~84 €; Yahoo JP toteutuneet (muu): mediaani 112 €, p25 42 € (n=53) → geneerinen ~77 € × 1.15 EU-taso)",
+   "25 EUR + ~20 € posti = 45 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1796552713,
+  "resale": 84,
+  "profit": 13,
+  "roi": 0.3,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 112 €, p25 42 € (n=53) → geneerinen ~77 € × 1.15 EU-taso",
+   "myynti grailed ~84 € → käteen ~58 € kulujen ja tinkimisen jälkeen",
+   "osto 45 € + toimitus = 45 €"
+  ],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "?",
+   "why": [
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "2dehands-m2473215664",
+  "brand": "Canada Goose · 2dehands 🇧🇪",
+  "title": "Canada goose jas",
+  "price": 100.0,
+  "value": 200,
+  "score": 2.0,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.2dehands.be/v/kleding-heren/jassen-winter/m2473215664-canada-goose-jas",
+  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/bf7e03b8-ea09-4548-a47f-f26235ec9042?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 172 €",
+   "Japanissa myyty (muu) mediaani 248 € (n=34)",
+   "kate ~16 € (ROI 16%, myy grailed ~166 €; Yahoo JP toteutuneet (muu): mediaani 248 €, p25 164 € (n=34) → geneerinen ~206 € × 1.15 EU-taso)",
+   "80 EUR + ~20 € posti = 100 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "2dehands",
+  "old_price": null,
+  "ts": 1796552713,
+  "resale": 166,
+  "profit": 16,
+  "roi": 0.16,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 248 €, p25 164 € (n=34) → geneerinen ~206 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~166 € → käteen ~116 € kulujen ja tinkimisen jälkeen",
+   "osto 100 € + toimitus = 100 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "fVmI8LFXHl",
   "brand": "Tiger of Sweden",
   "title": "Tiger of Sweden Bleiseri",
@@ -57686,145 +57981,5 @@
   "source": "tori",
   "old_price": null,
   "ts": 1794448779
- },
- {
-  "id": "tori-48247668",
-  "brand": "Valentino · Tori",
-  "title": "Valentino beige olkalaukku / shopper",
-  "price": 60.0,
-  "value": 171,
-  "score": 2.85,
-  "label": "🔥 KOVA DIILI",
-  "category": "laukku",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/48247668",
-  "image": "https://img.tori.net/dynamic/default/item/48247668/f659fd17-6d55-4b2e-bfbc-d270ca7d36d4",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 135 €"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1794448779
- },
- {
-  "id": "tori-391721",
-  "brand": "Nigel Cabourn · Tori",
-  "title": "Nigel Cabourn Utility raidallinen villapaita S",
-  "price": 50.0,
-  "value": 142,
-  "score": 2.85,
-  "label": "🔥 KOVA DIILI",
-  "category": "neule",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/391721",
-  "image": "https://img.tori.net/dynamic/default/2024/2/vertical-0/01/1/391/721_942259935.jpg",
-  "reasons": [],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1794448779
- },
- {
-  "id": "tradera-756161458",
-  "brand": "Mackintosh · Tradera 🇸🇪",
-  "title": "Mackintosh Väst Herr Storlek Medium Ull Brun Grå Rutigt Mönster Skottland",
-  "price": 39.93,
-  "value": 152,
-  "score": 3.81,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1637/756161458/mackintosh-vast-herr-storlek-medium-ull-brun-gra-rutigt-monster-skottland",
-  "image": "https://img.tradera.net/images/990/664451990_495bdcca-3b05-4de7-8245-2e2898c8302b.jpg",
-  "reasons": [
-   "459 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794448794
- },
- {
-  "id": "tradera-748859055",
-  "brand": "Mackintosh · Tradera 🇸🇪",
-  "title": "MILLIE MACKINTOSH Klänning Beige XS Mini Shift Ärmlös Konstläder Fransar",
-  "price": 26.88,
-  "value": 152,
-  "score": 5.65,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/342778/748859055/millie-mackintosh-klanning-beige-xs-mini-shift-armlos-konstlader-fransar",
-  "image": "https://img.tradera.net/images/912/658752912_d992ca75-4398-4e56-8095-80b601a1307f.jpg",
-  "reasons": [
-   "309 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794448794
- },
- {
-  "id": "tradera-748853360",
-  "brand": "Mackintosh · Tradera 🇸🇪",
-  "title": "MILLIE MACKINTOSH Klänning Röd 36 Jacquard Cocktail Öppen Rygg Bröllop 38",
-  "price": 25.4,
-  "value": 152,
-  "score": 5.98,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1000723/748853360/millie-mackintosh-klanning-rod-36-jacquard-cocktail-oppen-rygg-brollop-38",
-  "image": "https://img.tradera.net/images/401/658748401_23dad0ce-fe55-4050-b9ad-2042ebc9572d.jpg",
-  "reasons": [
-   "292 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794448794
- },
- {
-  "id": "tradera-758653808",
-  "brand": "Issey Miyake · Tradera 🇸🇪",
-  "title": "Issey Miyake x Iittala väska, svart, polyester",
-  "price": 43.41,
-  "value": 205,
-  "score": 4.73,
-  "label": "🚨 INSANE",
-  "category": "laukku",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340746/758653808/issey-miyake-x-iittala-vaska-svart-polyester",
-  "image": "https://img.tradera.net/images/705/666427705_100330c7-d997-49e7-aa2f-956b7b271437.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 71 €",
-   "499 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794448796
- },
- {
-  "id": "tradera-759966147",
-  "brand": "Issey Miyake · Tradera 🇸🇪",
-  "title": "Ny Issey Miyake x Iittala väska i storlek 42*43 cm",
-  "price": 52.11,
-  "value": 205,
-  "score": 3.94,
-  "label": "🔥 KOVA DIILI",
-  "category": "laukku",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/302077/759966147/ny-issey-miyake-x-iittala-vaska-i-storlek-42-43-cm",
-  "image": "https://img.tradera.net/images/651/667433651_33858409-a561-49cb-82a1-e69cea99a72d.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 71 €",
-   "599 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794448796
  }
 ]
