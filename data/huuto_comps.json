@@ -134,7 +134,7 @@
    "price": 31.0,
    "title": "Rabanne 1M Royal sekä Pherostrong Devil, miesten.",
    "closed": "2026-09-22T20:30:00+0300",
-   "ts": 1795876129
+   "ts": 1796567919
   },
   "652795696": {
    "brand": "Caruso",
@@ -166,7 +166,7 @@
    "price": 39.0,
    "title": "PREMIATA FORNERIA MARCONI: Photos of Ghosts * UK 1974",
    "closed": "2026-11-18T21:15:24+0200",
-   "ts": 1795876134
+   "ts": 1796567924
   },
   "649015556": {
    "brand": "Louis Vuitton",
@@ -190,7 +190,7 @@
    "price": 2.05,
    "title": "War Of Ages – Supreme Chaos",
    "closed": "2026-11-26T19:20:00+0200",
-   "ts": 1795962570
+   "ts": 1796567957
   },
   "655063530": {
    "brand": "Celine",
@@ -207,9 +207,33 @@
    "title": "Hajuvesinäyte Dior Miss Dior Blooming Bouquet",
    "closed": "2026-12-01T20:30:20+0200",
    "ts": 1796170342
+  },
+  "655376750": {
+   "brand": "Premiata",
+   "cat": "muu",
+   "price": 10.0,
+   "title": "Premiata Forneria Marconi:Per Un Amico CD(Italia Proge)",
+   "closed": "2026-12-03T22:29:54+0200",
+   "ts": 1796567924
+  },
+  "655202783": {
+   "brand": "Aton",
+   "cat": "muu",
+   "price": 5.0,
+   "title": "OKK Ukrainalainen sijoitussertifikaatti ATON Group",
+   "closed": "2026-11-29T16:50:46+0200",
+   "ts": 1796567955
+  },
+  "654525144": {
+   "brand": "Supreme",
+   "cat": "muu",
+   "price": 0.45,
+   "title": "03-04 Pacific Supreme #88 Vincent Lecavalier",
+   "closed": "2026-12-03T17:07:18+0200",
+   "ts": 1796567957
   }
  },
- "i": 227,
+ "i": 267,
  "groups": {
   "Carpe Diem|muu": {
    "n": 1,
@@ -296,9 +320,9 @@
    "p75": 1.5
   },
   "Premiata|muu": {
-   "n": 1,
-   "median": 39.0,
-   "p25": 39.0,
+   "n": 2,
+   "median": 24.5,
+   "p25": 10.0,
    "p75": 39.0
   },
   "Louis Vuitton|asuste": {
@@ -314,9 +338,9 @@
    "p75": 16.0
   },
   "Supreme|muu": {
-   "n": 1,
-   "median": 2.0,
-   "p25": 2.0,
+   "n": 2,
+   "median": 1.2,
+   "p25": 0.5,
    "p75": 2.0
   },
   "Celine|muu": {
@@ -324,7 +348,13 @@
    "median": 0.5,
    "p25": 0.5,
    "p75": 0.5
+  },
+  "Aton|muu": {
+   "n": 1,
+   "median": 5.0,
+   "p25": 5.0,
+   "p75": 5.0
   }
  },
- "generated": 1796481593
+ "generated": 1796567973
 }
