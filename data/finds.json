@@ -1,5 +1,125 @@
 [
  {
+  "id": "GfExp1ChVI",
+  "brand": "Supreme",
+  "title": "Supreme Vyölaukku Waist Bag",
+  "price": 159.0,
+  "value": 194,
+  "score": 1.22,
+  "label": "💎 HARVINAINEN",
+  "category": "laukku",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/GfExp1ChVI",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/GfExp1ChVI-519a-0-timed-sequence.jpg",
+  "reasons": [
+   "taso B",
+   "box logo ×1.8",
+   "harvinainen: box logo",
+   "Sellpyn mediaani tälle brändille 73 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1796517275,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 29,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "qrXmqyVpPH",
+  "brand": "Corneliani",
+  "title": "Corneliani Paita",
+  "price": 11.0,
+  "value": 34,
+  "score": 3.05,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-EU_COLLAR-42",
+  "link": "https://www.sellpy.fi/item/qrXmqyVpPH",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-2/qrXmqyVpPH-015b-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 61 €",
+   "⚠️ kate ~-1 € (ROI -5%, myy vinted ~18 €; brändiarvio ~26 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1796517275,
+  "resale": 18,
+  "profit": -1,
+  "roi": -0.05,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~26 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~18 € → käteen ~16 € kulujen ja tinkimisen jälkeen",
+   "osto 11 € + toimitus = 17 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
+  "id": "CmDkOiCqsJ",
+  "brand": "Valentino",
+  "title": "Valentino Olkalaukku Divina",
+  "price": 68.0,
+  "value": 180,
+  "score": 2.65,
+  "label": "🔥 KOVA DIILI",
+  "category": "laukku",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/CmDkOiCqsJ",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-21-l-2/CmDkOiCqsJ-8d4e-0-timed-sequence.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 137 €",
+   "Japanissa myyty mediaani 29 € (n=45)",
+   "kate ~18 € (ROI 24%, myy vestiaire ~135 €; brändiarvio ~135 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1796517275,
+  "resale": 135,
+  "profit": 18,
+  "roi": 0.24,
+  "exit": "vestiaire",
+  "resale_why": [
+   "brändiarvio ~135 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vestiaire ~135 € → käteen ~92 € kulujen ja tinkimisen jälkeen",
+   "osto 68 € + toimitus = 74 €"
+  ],
+  "risk": {
+   "fake": 29,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "SCYC1kagHR",
   "brand": "Brunello Cucinelli",
   "title": "Brunello Cucinelli Bleiseri",
@@ -57474,63 +57594,5 @@
   "source": "tori",
   "old_price": null,
   "ts": 1794441446
- },
- {
-  "id": "tori-48716083",
-  "brand": "Arc'teryx · Tori",
-  "title": "Arc'teryx Laina Cardigan fleecetakki S harmaa naisten",
-  "price": 60.0,
-  "value": 152,
-  "score": 2.53,
-  "label": "🔥 KOVA DIILI",
-  "category": "neule",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/48716083",
-  "image": "https://img.tori.net/dynamic/default/item/48716083/8e458c78-fd3b-48a0-8d1c-ee2a92270930",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 96 €"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1794441446
- },
- {
-  "id": "tori-48640867",
-  "brand": "Arc'teryx · Tori",
-  "title": "Arc'teryx untuvatakki naisten",
-  "price": 115.0,
-  "value": 243,
-  "score": 2.11,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/48640867",
-  "image": "https://img.tori.net/dynamic/default/item/48640867/6acccecf-839e-43a5-9d26-3e0d9ab4bdc6",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 96 €"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1794441446
- },
- {
-  "id": "tori-35326628",
-  "brand": "OAMC · Tori",
-  "title": "OAMC 2pac T-shirt S",
-  "price": 40.0,
-  "value": 122,
-  "score": 3.04,
-  "label": "🔥 KOVA DIILI",
-  "category": "kauluspaita",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/35326628",
-  "image": "https://img.tori.net/dynamic/default/item/35326628/31f6c6ba-4bf2-42fc-8282-447f6b29bfce",
-  "reasons": [],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1794441449
  }
 ]

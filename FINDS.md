@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 05.12.2026 18:39 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 06.12.2026 00:34 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,9 @@ Päivitetty 05.12.2026 18:39 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/GfExp1ChVI"><img src="https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/GfExp1ChVI-519a-0-timed-sequence.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Supreme](https://www.sellpy.fi/item/GfExp1ChVI)**<br>Supreme Vyölaukku Waist Bag | **159 €**<br>arvio ~194 €<br>🟡 feikkiriski 29 | 1.22 | laukku<br>- | 06.12. 00:34 |
+| <a href="https://www.sellpy.fi/item/qrXmqyVpPH"><img src="https://prod.images.sellpy.net/photoRobot-standard-4-k-2/qrXmqyVpPH-015b-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Corneliani](https://www.sellpy.fi/item/qrXmqyVpPH)**<br>Corneliani Paita | **11 €**<br>arvio ~34 €<br>kate ~-1 €<br>🩹 kunto: kulunut | 3.05 | muu<br>MEN-EU_COLLAR-42 | 06.12. 00:34 |
+| <a href="https://www.sellpy.fi/item/CmDkOiCqsJ"><img src="https://prod.images.sellpy.net/photoRobot-fixed-21-l-2/CmDkOiCqsJ-8d4e-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Valentino](https://www.sellpy.fi/item/CmDkOiCqsJ)**<br>Valentino Olkalaukku Divina | **68 €**<br>arvio ~180 €<br>kate ~18 €<br>🟡 feikkiriski 29 | 2.65 | laukku<br>- | 06.12. 00:34 |
 | <a href="https://www.sellpy.fi/item/BRyNxIGJHP"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-10/BRyNxIGJHP-40d2-0.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Adidas (haku: raf simons)](https://www.sellpy.fi/item/BRyNxIGJHP)**<br>Adidas Lenkkarit Raf Simons Stan Smith | **33 €** (oli 37)<br>arvio ~295 € | 8.93 | kengät<br>SHOES-EU-44.67 | 05.12. 18:39 |
 | <a href="https://www.sellpy.fi/item/E3J5v8lZZ8"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-1/E3J5v8lZZ8-856d-0.jpg" width="90"></a> | ✅ DIILI<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/E3J5v8lZZ8)**<br>New Balance Urheilukengät 990v3 | **47 €**<br>arvio ~100 €<br>🩹 kunto: kulunut | 2.13 | kengät<br>SHOES-EU-43 | 05.12. 18:39 |
 | <a href="https://www.sellpy.fi/item/3ai2no3lIZ"><img src="https://prod.images.sellpy.net/photoRobot-standard-15-k-11/3ai2no3lIZ-ddff-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/3ai2no3lIZ)**<br>New Balance Huppari | **15 €** (oli 16)<br>arvio ~54 €<br>🩹 kunto: kulunut | 3.57 | huppari<br>MEN-INT-XXL | 05.12. 18:39 |
@@ -108,6 +111,3 @@ Päivitetty 05.12.2026 18:39 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/3eIOo9wym0"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-21/3eIOo9wym0-0242-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Supreme](https://www.sellpy.fi/item/3eIOo9wym0)**<br>Supreme x Hanes T-paita Comfort Soft | **14 €**<br>arvio ~57 €<br>🟡 feikkiriski 27 · 🩹 kunto: kulunut | 4.05 | t-paita<br>MEN-INT-L | 04.12. 19:01 |
 | <a href="https://www.sellpy.fi/item/QGBai2gxIT"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-14/JRPRjU8s2z-89a8-0.jpg" width="90"></a> | ✅ DIILI<br>**[Max Mara](https://www.sellpy.fi/item/QGBai2gxIT)**<br>MaxMara Studio Naisten takki | **71 €**<br>arvio ~144 €<br>kate ~-2 € | 2.03 | takki<br>WMN-INT-L/XL | 04.12. 19:01 |
 | <a href="https://www.sellpy.fi/item/HzQ9CAgZMt"><img src="https://prod.images.sellpy.net/photoRobot-standard-17-k-4/HzQ9CAgZMt-daff-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Barbour](https://www.sellpy.fi/item/HzQ9CAgZMt)**<br>Barbour international Pikeepaita | **19 €**<br>arvio ~151 €<br>kate ~46 € | 7.96 | nahkatakki<br>MEN-INT-L | 04.12. 19:01 |
-| <a href="https://www.sellpy.fi/item/4O9nfXbtR6"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-k-4/4O9nfXbtR6-f5ec-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Tiger of Sweden](https://www.sellpy.fi/item/4O9nfXbtR6)**<br>Tiger of Sweden Bleiseri | **17 €**<br>arvio ~65 €<br>kate ~8 € | 3.81 | takki<br>MEN-EU-52 | 04.12. 19:01 |
-| <a href="https://www.sellpy.fi/item/E06TuMd6KZ"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-15/E06TuMd6KZ-6267-0-timed-sequence.jpg" width="90"></a> | ✅ DIILI<br>**[The North Face](https://www.sellpy.fi/item/E06TuMd6KZ)**<br>The North Face Otsapanta | **16 €**<br>arvio ~36 €<br>kate ~-5 € | 2.25 | muu<br>- | 04.12. 19:01 |
-| <a href="https://www.sellpy.fi/item/3gxrMlFysX"><img src="https://prod.images.sellpy.net/photoRobot-hanging-15-k-12/AEIE2He519-0571-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Oscar Jacobson](https://www.sellpy.fi/item/3gxrMlFysX)**<br>Oscar Jacobson Puvunhousut | **10 €**<br>arvio ~49 €<br>kate ~7 € | 4.86 | housut<br>WMN-EU-46 | 04.12. 19:01 |
