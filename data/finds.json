@@ -1,5 +1,94 @@
 [
  {
+  "id": "blocket-28803473",
+  "brand": "Dior · Blocket 🇸🇪",
+  "title": "Dior jacka S röd herr",
+  "price": 86.2,
+  "value": 304,
+  "score": 3.53,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.blocket.se/recommerce/forsale/item/28803473",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/28803473/a8b52bcf-08db-46cd-9723-ca12a647b919",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 148 €",
+   "Japanissa myyty (takki) mediaani 157 € (n=6)",
+   "⚠️ kate ~-28 € (ROI -33%, myy grailed ~84 €; Yahoo JP toteutuneet (takki): mediaani 157 €, p25 62 € (n=6) → geneerinen ~110 € × 1.15 EU-taso)",
+   "800 SEK + ~15 € posti = 86 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1796637303,
+  "resale": 84,
+  "profit": -28,
+  "roi": -0.33,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 157 €, p25 62 € (n=6) → geneerinen ~110 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~84 € → käteen ~58 € kulujen ja tinkimisen jälkeen",
+   "osto 86 € + toimitus = 86 €"
+  ],
+  "risk": {
+   "fake": 50,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2474376477",
+  "brand": "Louis Vuitton · Marktplaats 🇳🇱",
+  "title": "Louis vuitton, travis scott , balenciaga tracks, dior b30",
+  "price": 145.0,
+  "value": 420,
+  "score": 2.9,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2474376477-louis-vuitton-travis-scott-balenciaga-tracks-dior-b30",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/54b0417f-5db3-43d3-9554-79edb54ec3dc?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 196 €",
+   "Japanissa myyty mediaani 52 € (n=66)",
+   "kate ~9 € (ROI 6%, myy grailed ~220 €; brändiarvio ~315 € (ei mallivertailua eikä Yahoo-dataa))",
+   "125 EUR + ~20 € posti = 145 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1796637303,
+  "resale": 220,
+  "profit": 9,
+  "roi": 0.06,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~315 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~220 € → käteen ~154 € kulujen ja tinkimisen jälkeen",
+   "osto 145 € + toimitus = 145 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "gGR9dXDnXC",
   "brand": "New Balance (haku: made in usa new balance)",
   "title": "New Balance Urheilukengät 993",
@@ -58276,68 +58365,6 @@
    "brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa)",
    "myynti vinted ~38 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
    "osto 21 € + toimitus = 27 €"
-  ]
- },
- {
-  "id": "q6NcfWJEVH",
-  "brand": "Annette Görtz",
-  "title": "Annette Görtz Pitkähihainen T-paita",
-  "price": 35.0,
-  "value": 50,
-  "score": 1.43,
-  "label": "💎 HARVINAINEN",
-  "category": "t-paita",
-  "condition": "Erittäin hyvä",
-  "size": "WMN-INT-2XL",
-  "link": "https://www.sellpy.fi/item/q6NcfWJEVH",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-l-4/q6NcfWJEVH-7ff5-0.jpg",
-  "reasons": [
-   "harvinainen: artisanal",
-   "Sellpyn mediaani tälle brändille 53 €",
-   "⚠️ kate ~-15 € (ROI -37%, myy grailed ~38 €; brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794469635,
-  "resale": 38,
-  "profit": -15,
-  "roi": -0.37,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~38 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
-   "osto 35 € + toimitus = 41 €",
-   "t-paita: matala kate-kategoria, paljon tarjontaa"
-  ]
- },
- {
-  "id": "Tcj82VqMcf",
-  "brand": "Tiger of Sweden",
-  "title": "Tiger of Sweden Olkalaukku",
-  "price": 18.0,
-  "value": 51,
-  "score": 2.85,
-  "label": "🔥 KOVA DIILI",
-  "category": "laukku",
-  "condition": "Hyväksyttävä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/Tcj82VqMcf",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-11/xO5Fz8Cbre-3c54-0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 27 €",
-   "kate ~0 € (ROI 1%, myy vinted ~27 €; brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794469635,
-  "resale": 27,
-  "profit": 0,
-  "roi": 0.01,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~27 € → käteen ~24 € kulujen ja tinkimisen jälkeen",
-   "osto 18 € + toimitus = 24 €"
   ]
  }
 ]
