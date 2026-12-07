@@ -1,416 +1,415 @@
 # Brändiraportti
 
-Luotu 30.11.2026 15:26 UTC, indeksi `prod_marketItem_fi_saleStartedAt_desc`.
+Luotu 07.12.2026 15:18 UTC, indeksi `prod_marketItem_fi_saleStartedAt_desc`.
 
 **Diiliraja** = hinta, jonka alle peruskappale (kerroin 1.0) hälyttää. Jos Sellpyn mediaani on jo diilirajan alla, brändin `value` on luultavasti liian korkea, ja se kannattaa laskea, ettei tule spämmiä.
 
 | Brändi | Sellpyssä nyt | Mediaani € | Halvin 25 % € | Diiliraja € | Huom | Sellpyn kirjoitusasut |
 |---|---|---|---|---|---|---|
-| Filippa K | 30806 | 23.5 | 12.0 | 25 | ⚠️ value liian korkea? | Filippa K, Filippa K Man, Filippa K x Monobi, Filippa K x Rörstrand |
-| Tiger of Sweden | 18142 | 30.0 | 15.0 | 22 |  | Tiger of Sweden |
-| The North Face | 12213 | 38.0 | 23.0 | 25 |  | The North Face, The North Face x Gucci, The North Face x Skims, The North Face x Supreme |
-| Ganni | 12156 | 89.0 | 51.75 | 25 |  | GANNI x 66°North, Ganni, Ganni x Juicy Couture |
-| Diesel | 11482 | 28.5 | 16.75 | 15 |  | Diesel, Diesel Black Gold |
-| Acne Studios | 10876 | 85.0 | 44.25 | 40 |  | Acne Studios, Acne Studios x Fjällräven, Acne Studios x Monster in My Pocket |
-| Hope | 8176 | 38.5 | 21.75 | 30 |  | HOPE Stockholm, Hope |
-| Carhartt WIP | 7346 | 40.0 | 26.0 | 18 |  | Carhartt WIP, Carhartt WIP X Fela Kuti, Carhartt WIP X Isle Skateboards, Carhartt WIP X Stüssy, Carhartt WIP x Awake NY, Carhartt WIP x Highsnobiety |
-| Oscar Jacobson | 5186 | 40.0 | 23.0 | 30 |  | Oscar Jacobson |
-| Patagonia | 5166 | 61.0 | 36.0 | 30 |  | Patagonia |
-| House of Dagmar | 4827 | 51.0 | 25.75 | 35 |  | Dagmar |
-| Whyred | 4814 | 15.0 | 7.5 | 25 | ⚠️ value liian korkea? | WHYRED, Whyred x Pierre Robert |
-| Eton | 4750 | 28.0 | 15.0 | 20 |  | Eton |
-| Stenströms | 4666 | 28.5 | 15.0 | 25 |  | Stenströms |
-| Haglöfs | 4605 | 61.0 | 36.0 | 25 |  | Haglöfs |
-| Marimekko | 4427 | 71.0 | 43.0 | 25 |  | Marimekko, Marimekko x Uniqlo |
-| Barbour | 3937 | 94.5 | 53.5 | 35 |  | Barbour, Barbour international, Barbour x Ganni, Barbour x Levi’s |
-| Salomon | 3902 | 46.0 | 23.0 | 25 |  | Salomon, Salomon x KAR L'Art de L'Automobile |
-| Burberry | 3654 | 127.0 | 55.75 | 45 |  | Burberry, Burberry London, Burberry Sport, Burberrys |
-| Dolce & Gabbana | 3468 | 102.0 | 60.0 | 45 |  | Dolce & Gabbana, Dolce & Gabbana x Havaianas, Dolce & Gabbana x Khaled Khaled, Dolce & Gabbana x Skims |
-| Prada | 3317 | 165.0 | 120.0 | 80 |  | Prada, Prada Linea Rossa |
-| Gucci | 3094 | 160.0 | 116.0 | 80 |  | Gucci, Gucci x MLB, Gucci x New York Yankees |
-| Totême | 3002 | 138.0 | 81.0 | 55 |  | Totême |
-| Dsquared2 | 3000 | 84.5 | 50.75 | 30 |  | Dsquared, Dsquared2, Dsquared2 x Smiley |
-| Kenzo | 2885 | 57.0 | 29.5 | 25 |  | Kenzo, Kenzo Homme, Kenzo x H&M, Kenzo x Vans |
-| Max Mara | 2806 | 107.0 | 55.0 | 65 |  | MaxMara, MaxMara Studio |
-| Stine Goya | 2730 | 105.25 | 65.75 | 30 |  | Stine Goya |
-| Fred Perry | 2689 | 41.5 | 26.0 | 18 |  | Fred Perry, Fred Perry x Amy Winehouse, Fred Perry x Raf Simons, Fred Perry x Thames |
-| Carhartt | 2534 | 45.0 | 27.0 | 18 |  | Carhartt, Carhartt x Adam Kimmel, Carhartt x Starter |
-| Wood Wood | 2382 | 23.0 | 13.38 | 25 | ⚠️ value liian korkea? | Wood Wood |
-| Houdini | 2351 | 66.0 | 36.0 | 30 |  | Houdini |
-| Eytys | 2248 | 66.0 | 33.0 | 35 |  | EYTYS x H&M, Eytys, Eytys x Michiko Koshino, Eytys x Michiko Koshino London |
-| Paul Smith | 1795 | 34.0 | 19.0 | 35 | ⚠️ value liian korkea? | Paul Smith, Paul Smith Black |
-| Missoni | 1748 | 117.0 | 76.88 | 45 |  | Missoni, Missoni Sport, Missoni X Brics, Missoni x Jean Machine |
-| Tod's | 1721 | 106.5 | 66.75 | 60 |  | Tod's, Tods |
-| Moncler | 1698 | 137.5 | 83.5 | 110 |  | Moncler, Moncler Gamme Rouge, Moncler Genius, Moncler Grenoble |
-| Isabel Marant | 1669 | 119.0 | 71.75 | 55 |  | Isabel Marant, Isabel Marant pour H&M |
-| Lundhags | 1652 | 66.0 | 43.75 | 30 |  | Lundhags |
-| Stone Island | 1645 | 114.5 | 76.0 | 70 |  | Stone Island, Stone Island Denims, Supreme x Stone Island |
-| Stüssy | 1573 | 64.0 | 44.5 | 25 |  | Stüssy |
-| Asket | 1451 | 103.0 | 75.0 | 20 |  | Asket |
-| Chloé | 1341 | 103.5 | 53.0 | 55 |  | Chloé |
-| Mammut | 1294 | 51.0 | 30.38 | 25 |  | Mammut |
-| Jil Sander | 1241 | 105.0 | 63.75 | 80 |  | Jil Sander, Jil Sander x Birkenstock |
-| Giorgio Armani | 1217 | 61.25 | 37.0 | 60 |  | Giorgio Armani |
-| Our Legacy | 1174 | 68.0 | 45.0 | 55 |  | Our Legacy, Our Legacy x Emporio Armani |
-| Jacob Cohen | 1143 | 106.0 | 65.88 | 35 |  | Jacob Cohen |
-| Dior | 1106 | 148.5 | 76.0 | 100 |  | Christian Dior, Dior |
-| Etro | 1100 | 75.75 | 42.0 | 40 |  | Etro |
-| A.P.C. | 1080 | 43.0 | 26.5 | 25 |  | A.P.C, A.P.C x Carhartt, A.P.C x Lacoste, A.P.C., A.P.C. JJJJound, A.P.C. x Carhartt WIP |
-| Valentino | 1006 | 137.0 | 76.0 | 75 |  | Valentino, Valentino Garavani, Valentino Sport, Valentino Studio |
-| Chanel | 993 | 131.75 | 82.75 | 200 | ⚠️ value liian korkea? | Chanel |
-| Bally | 983 | 88.5 | 46.25 | 50 |  | Bally |
-| Balenciaga | 939 | 154.0 | 102.0 | 110 |  | Balenciaga, Balenciaga x Adidas, Balenciaga x Crocs |
-| Marni | 937 | 68.75 | 42.0 | 55 |  | Marni, Marni x Bruno B Bonetto, Marni x Uniqlo |
-| Han Kjøbenhavn | 923 | 22.0 | 13.0 | 30 | ⚠️ value liian korkea? | Han Kjøbenhavn |
-| Yves Saint Laurent | 903 | 94.75 | 61.0 | 60 |  | Yves Saint Laurent |
-| Miu Miu | 882 | 156.0 | 112.88 | 80 |  | Miu Miu, Miu Miu x New Balance |
-| Louis Vuitton | 843 | 196.0 | 153.75 | 150 |  | Louis Vuitton |
-| Parajumpers | 811 | 126.0 | 75.5 | 45 |  | Parajumpers |
-| Oakley | 764 | 30.0 | 16.5 | 20 |  | Oakley |
-| Versace | 753 | 85.0 | 47.5 | 50 |  | Gianni Versace, Versace, Versace Sport |
-| Givenchy | 748 | 95.0 | 59.25 | 75 |  | Givenchy |
-| Arc'teryx | 704 | 108.0 | 64.0 | 80 |  | Arc'teryx, Arcteryx |
-| Comme des Garçons Play | 701 | 54.0 | 40.0 | 18 |  | Comme des Garçons PLAY, Comme des Garçons PLAY x Converse |
-| Celine | 700 | 159.0 | 114.5 | 110 |  | Celine |
-| Aspesi | 683 | 65.5 | 36.0 | 45 |  | Aspesi |
-| Saint Laurent | 667 | 155.0 | 113.5 | 110 |  | Saint Laurent, YSL |
-| Lanvin | 634 | 76.0 | 36.0 | 50 |  | Lanvin, Lanvin x Acne, Lanvin x Gallery Dept, Lanvin x H&M |
-| Roberto Cavalli | 626 | 76.0 | 40.38 | 50 |  | Roberto Cavalli, Roberto Cavalli Sport, Roberto Cavalli x Devils |
-| Ermenegildo Zegna | 616 | 70.0 | 48.0 | 45 |  | Ermenegildo Zegna, Zegna, Zegna Sport |
-| Norrøna | 603 | 75.0 | 43.38 | 45 |  | Norrøna |
-| Tom Ford | 586 | 121.5 | 76.0 | 125 | ⚠️ value liian korkea? | Tom Ford |
-| Balmain | 582 | 97.5 | 54.0 | 60 |  | Balmain, Balmain x H&M |
-| Brunello Cucinelli | 566 | 134.75 | 80.75 | 125 |  | Brunello Cucinelli |
-| Helmut Lang | 560 | 73.25 | 49.0 | 75 | ⚠️ value liian korkea? | Helmut Lang, Helmut Lang x Jeremy Deller |
-| Off-White | 557 | 107.75 | 68.38 | 45 |  | Off-White |
-| Mulberry | 549 | 119.5 | 65.12 | 60 |  | Mulberry |
-| Supreme | 544 | 73.0 | 46.5 | 45 |  | Supreme, Supreme x Comme des Garçons SHIRT, Supreme x Hanes, Supreme x New Era, Supreme x Sasquatchfabrix, Supreme x Undercover |
-| Alexander McQueen | 537 | 124.5 | 71.88 | 75 |  | Alexander McQueen |
-| Fendi | 519 | 145.0 | 92.25 | 90 |  | Fendi, Fendi x Karl Lagerfeld, Fendi x Marc Jacobs, Fendi x Skims, Fendi x Versace, Fendissime |
-| Hestra | 519 | 36.0 | 25.0 | 20 |  | Hestra |
-| Sportmax | 502 | 58.75 | 28.75 | 35 |  | Sportmax |
-| C.P. Company | 491 | 78.5 | 50.88 | 55 |  | C.P. Company, CP Company |
-| Hermès | 463 | 139.5 | 99.0 | 200 | ⚠️ value liian korkea? | Hermes Paris, Hermès |
-| Norse Projects | 463 | 28.0 | 15.88 | 30 | ⚠️ value liian korkea? | Norse Projects |
-| Pringle of Scotland | 452 | 13.5 | 7.5 | 25 | ⚠️ value liian korkea? | Pringle, Pringle Of Scotland x H&M, Pringle of Scotland |
-| Moschino | 447 | 58.0 | 33.12 | 30 |  | Moschino |
-| Dries Van Noten | 445 | 117.25 | 80.75 | 75 |  | Dries van Noten |
-| Edwin | 445 | 24.0 | 13.88 | 20 |  | Edwin |
-| Ann-Sofie Back | 432 | 7.0 | 3.5 | 40 | ⚠️ value liian korkea? | Ann-Sofie Back, Back |
-| Corneliani | 402 | 61.0 | 34.0 | 30 |  | Corneliani |
-| Jean Paul Gaultier | 386 | 101.5 | 50.0 | 75 |  | Gaultier Jeans, Jean Paul Gaultier, Jean Paul Gaultier x Lindex, Jean Paul Gaultier x Y/Project, Junior Gaultier |
-| Stutterheim | 384 | 57.0 | 38.0 | 35 |  | Stutterheim, Stutterheim x Novesta |
-| Lyle & Scott Vintage | 379 | 7.0 | 4.0 | 20 | ⚠️ value liian korkea? | Lyle & Scott Vintage |
-| Gran Sasso | 373 | 49.25 | 33.0 | 30 |  | Gran Sasso |
-| Annette Görtz | 369 | 54.0 | 36.0 | 50 |  | Annette Görtz |
-| Palm Angels | 352 | 89.0 | 54.5 | 40 |  | Palm Angels, Palm Angels x Missoni, Palm Angels x Moncler, Palm Angels x Smiley Collection |
-| Y-3 | 329 | 52.75 | 33.75 | 35 |  | Y-3, Y-3 Yohji Yamamoto, Y-3 Yohji Yamamoto x Adidas |
-| Bottega Veneta | 326 | 152.5 | 110.75 | 125 |  | Bottega Veneta |
-| 66 North | 324 | 44.0 | 26.0 | 60 | ⚠️ value liian korkea? | 66 North, 66 North Iceland |
-| Thierry Mugler | 323 | 92.5 | 50.0 | 125 | ⚠️ value liian korkea? | Mugler, Mugler x H&M, Thierry Mugler, Thierry Mugler x H&M |
-| Alan Paine | 298 | 40.0 | 25.0 | 25 |  | Alan Paine |
-| Gianfranco Ferré | 292 | 31.0 | 16.75 | 35 | ⚠️ value liian korkea? | Gianfranco Ferré |
-| Maison Margiela | 290 | 123.75 | 87.25 | 125 | ⚠️ value liian korkea? | Maison Margiela, Maison Margiela x Gentle Monster, Maison Martin Margiela, Maison Martin Margiela x H&M, Martin Margiela |
-| Paco Rabanne | 286 | 55.0 | 29.0 | 50 |  | Paco Rabanne, Paco Rabanne X Kimura Tsunehisa, Rabanne, Rabanne x H&M |
-| Canada Goose | 264 | 172.5 | 142.0 | 125 |  | Canada Goose |
-| Iceberg | 258 | 16.0 | 7.5 | 35 | ⚠️ value liian korkea? | Iceberg |
-| Santoni | 258 | 108.0 | 68.25 | 60 |  | Santoni |
-| Sunspel | 256 | 45.5 | 29.0 | 20 |  | Sunspel |
-| Vivienne Westwood | 252 | 110.75 | 77.0 | 60 |  | Vivienne Westwood, Vivienne Westwood x Lee, Vivienne Westwood x Melissa, Vivienne Westwood x Red Label, Vivienne Westwood x Wolford |
-| Dirk Bikkembergs | 247 | 16.5 | 6.75 | 30 | ⚠️ value liian korkea? | Bikkembergs, Dirk Bikkembergs |
-| Devold | 247 | 37.0 | 21.0 | 25 |  | Devold |
-| Barena Venezia | 236 | 54.0 | 34.12 | 60 | ⚠️ value liian korkea? | Barena, Barena Venezia |
-| R.M. Williams | 235 | 114.0 | 69.0 | 75 |  | R.M. Williams |
-| Loro Piana | 230 | 148.0 | 100.0 | 175 | ⚠️ value liian korkea? | Loro Piana |
-| Canali | 222 | 69.0 | 40.25 | 35 |  | Canali |
-| Séfr | 215 | 60.0 | 34.25 | 40 |  | Séfr |
-| Hannes Roether | 213 | 64.5 | 39.0 | 50 |  | Hannes Roether, Hannes Roether x NA-KD |
-| Loewe | 211 | 157.5 | 112.0 | 110 |  | Loewe, Loewe x On, Loewe x Paula's Ibiza, Loewe x Uniqlo |
-| Palace | 204 | 51.75 | 30.75 | 35 |  | Palace, Palace Skateboards, Palace x Adidas, Palace x Barbour, Palace x Calvin Klein, Palace x McDonald's |
-| Comme des Garçons | 203 | 83.0 | 47.0 | 80 |  | CDG, Comme des Garcons x Molinel, Comme des Garcons x Trenton, Comme des Garçons, Comme des Garçons BLACK, Comme des Garçons SHIRT |
-| Emilio Pucci | 202 | 92.0 | 56.25 | 60 |  | Emilio Pucci, Pucci |
-| Ulvang | 196 | 21.0 | 14.0 | 20 |  | Ulvang |
-| Herno | 190 | 134.5 | 94.0 | 60 |  | Herno |
-| Klättermusen | 188 | 86.0 | 57.88 | 60 |  | Klättermusen |
-| John Smedley | 179 | 45.0 | 30.0 | 30 |  | John Smedley |
-| Transit Par-Such | 178 | 21.75 | 11.25 | 35 | ⚠️ value liian korkea? | Transit, Transit Par Such |
-| Casablanca | 175 | 16.0 | 4.5 | 75 | ⚠️ value liian korkea? | Casablanca |
-| Gramicci | 150 | 59.0 | 44.5 | 20 |  | Gramicci |
-| Evisu | 144 | 111.75 | 60.62 | 45 |  | Evisu, Evisu Heritage, Evisu x Puma |
-| Aimé Leon Dore | 140 | 61.0 | 41.0 | 45 |  | Aime Leon Dore |
-| Tagliatore | 135 | 101.5 | 61.5 | 40 |  | Tagliatore |
-| Church's | 129 | 118.5 | 68.5 | 60 |  | Church's |
-| Rick Owens | 128 | 152.5 | 123.25 | 160 | ⚠️ value liian korkea? | Rick Owens, Rick Owens DRKSHDW, Rick Owens Lilies, Rickowenslilies |
-| Boglioli | 127 | 94.0 | 54.0 | 60 |  | Boglioli |
-| Woolpower | 127 | 60.0 | 35.0 | 20 |  | Woolpower |
-| Loake | 125 | 102.0 | 80.25 | 35 |  | Loake |
-| Universal Works | 124 | 54.0 | 34.5 | 30 |  | Universal Works |
-| A Bathing Ape | 121 | 90.0 | 62.5 | 50 |  | A Bathing Ape, Bape |
-| Aquascutum | 120 | 52.0 | 21.0 | 40 |  | Aquascutum |
-| Heron Preston | 118 | 59.0 | 39.0 | 30 |  | Heron Preston, Heron Preston x H&M |
-| Common Projects | 117 | 95.0 | 54.5 | 40 |  | Common Projects |
-| Kith | 114 | 27.0 | 14.25 | 30 | ⚠️ value liian korkea? | KITH, KITH x New Balance, Kith x Calvin Klein, Kith x Versace |
-| Brioni | 111 | 82.0 | 56.0 | 100 | ⚠️ value liian korkea? | Brioni |
-| Malo | 109 | 44.0 | 20.0 | 60 | ⚠️ value liian korkea? | Malo |
-| Rundholz | 105 | 97.5 | 56.75 | 35 |  | Rundholz, Rundholz BLACK LABEL, Rundholz Dip |
-| Moma | 102 | 44.0 | 17.5 | 50 | ⚠️ value liian korkea? | Moma |
-| Courrèges | 101 | 70.5 | 39.5 | 50 |  | Courrèges |
-| Neighborhood | 98 | 6.5 | 3.5 | 50 | ⚠️ value liian korkea? | Neighborhood |
-| Lardini | 98 | 67.0 | 40.0 | 45 |  | Lardini |
-| Levi's | 97 | 10.25 | 6.5 | 12 | ⚠️ value liian korkea? | LEVI'S X VALENTINO, Levi's, Levi's Gold Tab, Levi's x Canada Goose, Levi's x Deepika Padukone, Levi's x Disney Mickey Mouse |
-| Simone Rocha | 95 | 53.5 | 30.5 | 125 | ⚠️ value liian korkea? | Simone Rocha, Simone Rocha x H&M, Simone Rocha x HM |
-| Corteiz | 95 | 42.75 | 27.0 | 35 |  | Corteiz |
-| Issey Miyake | 94 | 85.0 | 44.0 | 90 | ⚠️ value liian korkea? | Issey Miyake, Issey Miyake x UN |
-| Pertti Palmroth | 94 | 13.0 | 6.38 | 45 | ⚠️ value liian korkea? | Pertti Palmroth |
-| The Row | 91 | 159.0 | 115.62 | 150 |  | The Row |
-| Thom Krom | 89 | 44.0 | 29.0 | 30 |  | Thom Krom |
-| Bode | 88 | 17.5 | 4.75 | 100 | ⚠️ value liian korkea? | Bode |
-| Officine Creative | 87 | 110.25 | 65.88 | 50 |  | Officine Creative |
-| Cecilie Bahnsen | 86 | 100.0 | 39.25 | 125 | ⚠️ value liian korkea? | Cecilie Bahnsen, Cecilie Bahnsen x Uniqlo |
-| Johnstons of Elgin | 86 | 71.0 | 54.0 | 40 |  | Johnstons, Johnstons of Elgin |
-| Eleventy | 85 | 34.75 | 18.0 | 40 | ⚠️ value liian korkea? | Eleventy |
-| Khaite | 83 | 186.5 | 139.5 | 100 |  | Khaite |
-| Azzedine Alaïa | 82 | 223.25 | 135.88 | 125 |  | Alaïa, Alaïa Paris, Alaïa x Superga |
-| Kiton | 80 | 121.0 | 73.0 | 125 | ⚠️ value liian korkea? | Kiton |
-| Beams | 79 | 23.0 | 10.62 | 25 | ⚠️ value liian korkea? | Beams |
-| Deepti | 74 | 17.5 | 7.25 | 75 | ⚠️ value liian korkea? | Deepti S.C., Deepti S.L. |
-| Tao Comme des Garçons | 72 | 3.5 | 3.5 | 75 | ⚠️ value liian korkea? | Tao |
-| Diemme | 71 | 63.5 | 27.75 | 30 |  | Diemme, Diemme x GANT |
-| Descente | 67 | 28.0 | 9.75 | 40 | ⚠️ value liian korkea? | Descente |
-| Crockett & Jones | 66 | 140.0 | 119.0 | 75 |  | Crockett & Jones |
-| A Kind of Guise | 66 | 64.5 | 36.88 | 40 |  | A Kind of Guise |
-| Ivana Helsinki | 64 | 17.0 | 9.75 | 30 | ⚠️ value liian korkea? | Ivana Helsinki |
-| Moose Knuckles | 63 | 115.0 | 56.0 | 60 |  | Moose Knuckles |
-| Mackage | 62 | 111.75 | 73.0 | 60 |  | Mackage |
-| Premiata | 61 | 39.0 | 25.0 | 50 | ⚠️ value liian korkea? | Premiata |
-| Noah | 59 | 21.75 | 12.75 | 40 | ⚠️ value liian korkea? | Noah |
-| Lemaire | 58 | 134.0 | 86.62 | 80 |  | Christophe Lemaire, Lemaire |
-| Agnona | 58 | 74.0 | 51.5 | 75 | ⚠️ value liian korkea? | Agnona |
-| YMC | 57 | 15.5 | 7.0 | 30 | ⚠️ value liian korkea? | YMC, You Must Create |
-| Allen Edmonds | 56 | 122.0 | 97.75 | 60 |  | Allen Edmonds |
-| Gosha Rubchinskiy | 54 | 66.25 | 40.62 | 60 |  | Gosha Rubchinskiy |
-| Ralph Lauren Purple Label | 53 | 106.75 | 68.0 | 60 |  | Ralph Lauren Purple Label |
-| Caruso | 51 | 117.5 | 59.0 | 50 |  | Caruso |
-| Red Wing | 51 | 144.5 | 126.5 | 45 |  | Red Wing, Red Wing Shoes |
-| Buttero | 51 | 47.5 | 35.75 | 40 |  | Buttero |
-| Ann Demeulemeester | 50 | 160.5 | 122.62 | 125 |  | Ann Demeulemeester |
-| Margaret Howell | 50 | 49.0 | 37.0 | 60 | ⚠️ value liian korkea? | MHL, Margaret Howell |
-| Massimo Alba | 48 | 52.0 | 25.0 | 70 | ⚠️ value liian korkea? | Massimo Alba |
-| Vetements | 48 | 155.0 | 121.75 | 90 |  | Vetements, Vetements X Levi's, Vetements x Champion, Vetements x Commes des Garçons, Vetements x Reebok |
-| A-Cold-Wall* | 48 | 34.0 | 19.75 | 40 | ⚠️ value liian korkea? | A-Cold-Wall*, ACW |
-| Entire Studios | 47 | 78.0 | 40.0 | 45 |  | Entire Studios |
-| Snow Peak | 46 | 35.5 | 22.25 | 45 | ⚠️ value liian korkea? | Snow Peak |
-| Bless | 46 | 4.0 | 3.5 | 75 | ⚠️ value liian korkea? | Bless |
-| Romeo Gigli | 45 | 22.0 | 15.0 | 75 | ⚠️ value liian korkea? | Romeo Gigli |
-| Yohji Yamamoto | 41 | 70.0 | 19.0 | 140 | ⚠️ value liian korkea? | Yohji Yamamoto, Yohji Yamamoto Pour Homme, Ys |
-| Geoffrey Beene | 41 | 5.5 | 3.5 | 25 | ⚠️ value liian korkea? | Geoffrey Beene, Geoffrey Beene Sport |
-| Needles | 41 | 92.5 | 71.88 | 65 |  | Needles |
-| Goldwin | 40 | 52.0 | 39.75 | 50 |  | Goldwin |
-| Toga | 39 | 42.5 | 21.25 | 60 | ⚠️ value liian korkea? | Toga, Toga Pulla, Toga Virilis |
-| Orslow | 39 | 125.5 | 80.25 | 45 |  | Orslow |
-| Avant Toi | 39 | 85.5 | 59.5 | 60 |  | Avant Toi |
-| Grenson | 39 | 61.0 | 29.0 | 35 |  | Grenson |
-| Undercover | 38 | 28.5 | 12.62 | 125 | ⚠️ value liian korkea? | Undercover |
-| Cole Buxton | 38 | 43.75 | 30.5 | 40 |  | Cole Buxton |
-| 1017 Alyx 9SM | 37 | 26.5 | 10.0 | 75 | ⚠️ value liian korkea? | 1017 Alyx 9SM, Alyx |
-| Lost & Found Ria Dunn | 34 | 3.5 | 3.5 | 100 | ⚠️ value liian korkea? | Lost & Found |
-| Mfpen | 33 | 90.0 | 67.0 | 45 |  | Mfpen |
-| William Lockie | 33 | 60.0 | 42.0 | 30 |  | William Lockie |
-| Dior Homme | 32 | 103.0 | 76.0 | 110 | ⚠️ value liian korkea? | Dior Homme |
-| Fear of God | 31 | 56.5 | 28.38 | 75 | ⚠️ value liian korkea? | Fear of God |
-| Rhude | 31 | 43.5 | 33.0 | 45 | ⚠️ value liian korkea? | Rhude |
-| Drumohr | 31 | 33.0 | 19.88 | 45 | ⚠️ value liian korkea? | Drumohr |
-| Claude Montana | 30 | 20.0 | 14.38 | 100 | ⚠️ value liian korkea? | Claude Montana |
-| Engineered Garments | 28 | 67.0 | 46.0 | 55 |  | Engineered Garments |
-| Raf Simons | 25 | 114.0 | 97.0 | 175 | ⚠️ value liian korkea? | Raf Simons |
-| Montbell | 25 | 31.0 | 24.5 | 30 |  | Mont-Bell |
-| Porter | 24 | 52.5 | 10.0 | 35 |  | Head Porter Plus, Porter, Porter-Yoshida & Co |
-| A.F. Vandevorst | 23 | 75.75 | 66.12 | 75 |  | A.F Vandevorst |
-| Olivier Theyskens | 23 | 19.75 | 10.62 | 100 | ⚠️ value liian korkea? | Theyskens Theory, Theyskens’ Theory |
-| Comme des Garçons Homme | 22 | 132.0 | 77.25 | 75 |  | Comme des Garçons Homme, Comme des Garçons Homme Deux, Comme des Garçons Homme x Porter Yoshida |
-| Colombo | 22 | 22.5 | 10.25 | 75 | ⚠️ value liian korkea? | Colombo |
-| Brain Dead | 22 | 36.5 | 28.12 | 35 |  | Brain Dead |
-| Carpe Diem | 21 | 5.0 | 3.5 | 150 | ⚠️ value liian korkea? | Carpe Diem |
-| Mackintosh | 21 | 130.0 | 95.0 | 100 |  | Mackintosh |
-| Pleats Please | 20 | 151.5 | 94.5 | 65 |  | Pleats Please, Pleats Please Issey Miyake |
-| Paraboot | 20 | 107.0 | 62.0 | 65 |  | Paraboot |
-| Samuji | 20 | 25.0 | 13.75 | 35 | ⚠️ value liian korkea? | Samuji |
-| Junya Watanabe | 19 | 156.0 | 98.5 | 110 |  | Junya Watanabe Comme des Garçons Man x Mackintosh, Junya Watanabe Man, Junya Watanabe x Comme des Garçons |
-| Isaia | 19 | 58.0 | 21.5 | 75 | ⚠️ value liian korkea? | Isaia |
-| Sacai | 19 | 127.25 | 71.75 | 90 |  | A.P.C. Sacai, Sacai, Sacai x Carhartt WIP |
-| Nanamica | 18 | 86.0 | 52.0 | 50 |  | Nanamica |
-| ROA | 17 | 34.0 | 12.75 | 60 | ⚠️ value liian korkea? | Roa |
-| Nigel Cabourn | 17 | 97.0 | 45.75 | 75 |  | Nigel Cabourn |
-| Haider Ackermann | 16 | 108.75 | 88.75 | 100 |  | Haider Ackermann |
-| Chrome Hearts | 16 | 597.0 | 478.5 | 200 |  | Chrome Hearts |
-| Hysteric Glamour | 16 | 70.0 | 50.0 | 60 |  | Hysteric Glamour |
-| Double RL | 16 | 135.5 | 114.0 | 70 |  | Double RL by Ralph Lauren |
-| OAMC | 16 | 13.0 | 5.5 | 80 | ⚠️ value liian korkea? | Carhartt WIP x OAMC, OAMC x Adidas, Oamc |
-| Studio Nicholson | 14 | 69.5 | 54.38 | 50 |  | Studio Nicholson |
-| Kapital | 12 | 111.5 | 81.0 | 110 |  | Kapital |
-| Marsèll | 12 | 54.5 | 27.0 | 75 | ⚠️ value liian korkea? | Marsèll |
-| Veronique Branquinho | 12 | 33.25 | 25.75 | 60 | ⚠️ value liian korkea? | Veronique Branquinho |
-| WTAPS | 12 | 39.5 | 25.5 | 50 | ⚠️ value liian korkea? | WTAPS |
-| Alden | 12 | 160.0 | 109.5 | 110 |  | Alden |
-| Goyard | 12 | 246.75 | 195.12 | 150 |  | Goyard |
-| Private White V.C. | 12 | 125.5 | 109.5 | 100 |  | Private White |
-| Samurai Jeans | 12 | 7.5 | 4.0 | 75 | ⚠️ value liian korkea? | Samurai, Samurai Jeans |
-| Satisfy | 12 | 77.0 | 61.62 | 60 |  | Satisfy |
-| Number (N)ine | 10 | 13.0 | 12.0 | 175 | ⚠️ value liian korkea? | Number (N)ine, Number Nine |
-| Enfants Riches Déprimés | 10 | 540.0 | 490.0 | 175 |  | Enfants Riches Déprimés |
-| Kolor | 10 | 15.5 | 6.0 | 80 | ⚠️ value liian korkea? | Kolor |
+| Filippa K | 30657 | 24.0 | 14.0 | 25 | ⚠️ value liian korkea? | Filippa K, Filippa K Man, Filippa K x Rörstrand |
+| Tiger of Sweden | 18254 | 24.5 | 11.75 | 22 |  | Tiger of Sweden |
+| The North Face | 12379 | 38.0 | 21.0 | 25 |  | The North Face, The North Face x Gucci, The North Face x Skims, The North Face x Supreme |
+| Ganni | 12324 | 93.5 | 50.0 | 25 |  | GANNI x 66°North, Ganni, Ganni x Juicy Couture |
+| Diesel | 11540 | 34.0 | 19.0 | 15 |  | Diesel, Diesel Black Gold |
+| Acne Studios | 10983 | 73.0 | 35.75 | 40 |  | Acne Studios, Acne Studios x Fjällräven, Acne Studios x Monster in My Pocket |
+| Hope | 8270 | 38.0 | 21.0 | 30 |  | HOPE Stockholm, Hope |
+| Carhartt WIP | 7513 | 38.0 | 24.0 | 18 |  | Carhartt WIP, Carhartt WIP X Fela Kuti, Carhartt WIP X Isle Skateboards, Carhartt WIP X Stüssy, Carhartt WIP x Awake NY, Carhartt WIP x Highsnobiety |
+| Oscar Jacobson | 5221 | 33.0 | 19.0 | 30 |  | Oscar Jacobson |
+| Patagonia | 5205 | 71.0 | 42.75 | 30 |  | Patagonia |
+| Eton | 4905 | 26.0 | 15.0 | 20 |  | Eton |
+| House of Dagmar | 4885 | 43.0 | 20.0 | 35 |  | Dagmar |
+| Stenströms | 4744 | 38.0 | 17.0 | 25 |  | Stenströms |
+| Haglöfs | 4735 | 66.0 | 40.0 | 25 |  | Haglöfs |
+| Whyred | 4717 | 15.0 | 8.5 | 25 | ⚠️ value liian korkea? | WHYRED |
+| Marimekko | 4526 | 66.0 | 38.0 | 25 |  | Marimekko, Marimekko x Jaana Parkkila, Marimekko x Uniqlo |
+| Barbour | 4092 | 94.0 | 58.75 | 35 |  | Barbour, Barbour international, Barbour x Ganni, Barbour x Levi’s |
+| Salomon | 4040 | 57.5 | 36.0 | 25 |  | Salomon, Salomon x KAR L'Art de L'Automobile |
+| Burberry | 3707 | 129.5 | 62.5 | 45 |  | Burberry, Burberry London, Burberry Sport, Burberrys |
+| Dolce & Gabbana | 3447 | 108.0 | 61.0 | 45 |  | Dolce & Gabbana, Dolce & Gabbana x Havaianas, Dolce & Gabbana x Skims |
+| Prada | 3291 | 152.0 | 106.75 | 80 |  | Prada, Prada Linea Rossa |
+| Gucci | 3085 | 163.0 | 120.5 | 80 |  | Gucci, Gucci x MLB, Gucci x New York Yankees |
+| Dsquared2 | 3028 | 83.0 | 47.75 | 30 |  | Dsquared, Dsquared2, Dsquared2 x Smiley |
+| Totême | 2999 | 142.0 | 93.5 | 55 |  | Totême |
+| Kenzo | 2883 | 56.0 | 31.0 | 25 |  | Kenzo, Kenzo Homme, Kenzo x H&M, Kenzo x Vans |
+| Max Mara | 2846 | 113.5 | 50.5 | 65 |  | MaxMara, MaxMara Studio |
+| Stine Goya | 2747 | 104.0 | 67.0 | 30 |  | Stine Goya |
+| Fred Perry | 2690 | 43.0 | 29.0 | 18 |  | Fred Perry, Fred Perry x Amy Winehouse, Fred Perry x Comme des Garçons, Fred Perry x Raf Simons, Fred Perry x Thames |
+| Carhartt | 2579 | 46.0 | 30.0 | 18 |  | Carhartt, Carhartt x Adam Kimmel |
+| Wood Wood | 2398 | 22.0 | 12.5 | 25 | ⚠️ value liian korkea? | Wood Wood |
+| Houdini | 2388 | 71.0 | 40.0 | 30 |  | Houdini |
+| Eytys | 2241 | 66.0 | 39.5 | 35 |  | EYTYS x H&M, Eytys, Eytys x Michiko Koshino, Eytys x Michiko Koshino London |
+| Paul Smith | 1784 | 32.5 | 19.0 | 35 | ⚠️ value liian korkea? | Paul Smith, Paul Smith Black |
+| Missoni | 1774 | 116.0 | 71.0 | 45 |  | Missoni, Missoni Sport, Missoni X Brics, Missoni x Jean Machine |
+| Tod's | 1763 | 113.25 | 67.0 | 60 |  | Tod's, Tods |
+| Moncler | 1702 | 146.5 | 85.0 | 110 |  | Moncler, Moncler Gamme Rouge, Moncler Genius, Moncler Genius x Poldo Dog Couture, Moncler Grenoble |
+| Lundhags | 1693 | 68.5 | 47.0 | 30 |  | Lundhags |
+| Stone Island | 1687 | 119.0 | 76.0 | 70 |  | Stone Island, Stone Island Denims, Supreme x Stone Island |
+| Isabel Marant | 1643 | 117.5 | 72.0 | 55 |  | Isabel Marant, Isabel Marant pour H&M |
+| Stüssy | 1580 | 64.5 | 46.0 | 25 |  | Stüssy |
+| Asket | 1448 | 94.0 | 60.75 | 20 |  | Asket |
+| Chloé | 1371 | 106.0 | 52.0 | 55 |  | Chloé |
+| Mammut | 1314 | 49.5 | 30.38 | 25 |  | Mammut |
+| Jil Sander | 1260 | 105.0 | 63.0 | 80 |  | Jil Sander, Jil Sander x Birkenstock |
+| Giorgio Armani | 1224 | 59.0 | 36.5 | 60 | ⚠️ value liian korkea? | Giorgio Armani |
+| Our Legacy | 1208 | 71.0 | 47.0 | 55 |  | Our Legacy, Our Legacy x Emporio Armani |
+| Jacob Cohen | 1155 | 98.5 | 57.0 | 35 |  | Jacob Cohen |
+| A.P.C. | 1110 | 45.0 | 26.75 | 25 |  | A.P.C, A.P.C x Carhartt, A.P.C x Lacoste, A.P.C., A.P.C. JJJJound, A.P.C. x Carhartt WIP |
+| Etro | 1089 | 72.5 | 42.0 | 40 |  | Etro |
+| Dior | 1065 | 143.5 | 78.0 | 100 |  | Christian Dior, Dior |
+| Chanel | 1005 | 119.5 | 76.75 | 200 | ⚠️ value liian korkea? | Chanel |
+| Valentino | 993 | 138.5 | 72.0 | 75 |  | Valentino, Valentino Garavani, Valentino Sport, Valentino Studio |
+| Bally | 980 | 96.0 | 46.25 | 50 |  | Bally |
+| Marni | 948 | 66.0 | 40.0 | 55 |  | Marni, Marni x Bruno B Bonetto, Marni x Uniqlo |
+| Balenciaga | 942 | 159.0 | 116.0 | 110 |  | Balenciaga, Balenciaga x Adidas, Balenciaga x Crocs |
+| Han Kjøbenhavn | 942 | 22.0 | 14.0 | 30 | ⚠️ value liian korkea? | Han Kjøbenhavn |
+| Miu Miu | 887 | 152.0 | 111.0 | 80 |  | Miu Miu, Miu Miu x New Balance |
+| Yves Saint Laurent | 881 | 98.0 | 62.0 | 60 |  | Yves Saint Laurent |
+| Louis Vuitton | 832 | 197.0 | 155.0 | 150 |  | Louis Vuitton, Louis Vuitton x Nike |
+| Parajumpers | 822 | 128.0 | 83.0 | 45 |  | Parajumpers |
+| Oakley | 787 | 31.0 | 17.0 | 20 |  | Oakley |
+| Givenchy | 763 | 98.0 | 61.5 | 75 |  | Givenchy |
+| Versace | 752 | 85.5 | 49.0 | 50 |  | Gianni Versace, Versace, Versace Sport |
+| Comme des Garçons Play | 711 | 52.0 | 40.0 | 18 |  | Comme des Garçons PLAY, Comme des Garçons PLAY x Converse |
+| Arc'teryx | 710 | 102.0 | 63.0 | 80 |  | Arc'teryx, Arcteryx |
+| Celine | 703 | 160.0 | 115.88 | 110 |  | Celine |
+| Saint Laurent | 693 | 150.0 | 115.38 | 110 |  | Saint Laurent, Saint Laurent Paris, YSL |
+| Aspesi | 665 | 65.0 | 35.38 | 45 |  | Aspesi |
+| Roberto Cavalli | 642 | 71.0 | 36.0 | 50 |  | Roberto Cavalli, Roberto Cavalli Sport, Roberto Cavalli x Devils |
+| Lanvin | 639 | 75.5 | 36.75 | 50 |  | Lanvin, Lanvin x Acne, Lanvin x Gallery Dept, Lanvin x H&M |
+| Norrøna | 608 | 75.0 | 43.0 | 45 |  | Norrøna |
+| Ermenegildo Zegna | 607 | 72.0 | 48.5 | 45 |  | Ermenegildo Zegna, Zegna, Zegna Sport |
+| Balmain | 605 | 94.5 | 52.0 | 60 |  | Balmain, Balmain x H&M |
+| Hestra | 595 | 33.0 | 24.0 | 20 |  | Hestra |
+| Tom Ford | 590 | 122.0 | 78.5 | 125 | ⚠️ value liian korkea? | Tom Ford |
+| Helmut Lang | 578 | 73.75 | 50.75 | 75 | ⚠️ value liian korkea? | Helmut Lang, Helmut Lang x Jeremy Deller |
+| Off-White | 577 | 107.0 | 68.75 | 45 |  | Off-White |
+| Supreme | 565 | 76.0 | 45.0 | 45 |  | Supreme, Supreme x Comme des Garçons SHIRT, Supreme x Hanes, Supreme x Louis Vuitton, Supreme x New Era, Supreme x Sasquatchfabrix |
+| Brunello Cucinelli | 560 | 137.0 | 84.0 | 125 |  | Brunello Cucinelli |
+| Alexander McQueen | 551 | 129.5 | 81.5 | 75 |  | Alexander McQueen |
+| Mulberry | 542 | 118.5 | 64.75 | 60 |  | Mulberry |
+| Fendi | 531 | 145.75 | 90.0 | 90 |  | Fendi, Fendi x Karl Lagerfeld, Fendi x Skims, Fendi x Versace, Fendissime |
+| C.P. Company | 506 | 76.0 | 51.88 | 55 |  | C.P. Company, CP Company |
+| Sportmax | 496 | 58.0 | 27.75 | 35 |  | Sportmax |
+| Norse Projects | 483 | 26.0 | 15.0 | 30 | ⚠️ value liian korkea? | Norse Projects |
+| Pringle of Scotland | 467 | 13.5 | 7.5 | 25 | ⚠️ value liian korkea? | Pringle, Pringle Of Scotland x H&M, Pringle of Scotland, Pringle of Scotland x H&M |
+| Hermès | 461 | 144.0 | 100.75 | 200 | ⚠️ value liian korkea? | Hermes Paris, Hermès |
+| Edwin | 456 | 24.0 | 13.0 | 20 |  | Edwin |
+| Moschino | 454 | 56.5 | 33.12 | 30 |  | Moschino |
+| Dries Van Noten | 440 | 116.5 | 81.0 | 75 |  | Dries van Noten |
+| Ann-Sofie Back | 427 | 7.0 | 3.88 | 40 | ⚠️ value liian korkea? | Ann-Sofie Back, Back |
+| Corneliani | 414 | 64.75 | 34.0 | 30 |  | Corneliani |
+| Stutterheim | 393 | 57.0 | 36.5 | 35 |  | Stutterheim, Stutterheim x Novesta |
+| Annette Görtz | 390 | 52.0 | 35.5 | 50 |  | Annette Görtz |
+| Lyle & Scott Vintage | 388 | 6.5 | 4.0 | 20 | ⚠️ value liian korkea? | Lyle & Scott Vintage |
+| Gran Sasso | 379 | 48.25 | 34.0 | 30 |  | Gran Sasso |
+| Jean Paul Gaultier | 374 | 100.0 | 55.0 | 75 |  | Gaultier Jeans, Jean Paul Gaultier, Jean Paul Gaultier x Lindex, Jean Paul Gaultier x Y/Project, Junior Gaultier |
+| Palm Angels | 353 | 90.0 | 54.0 | 40 |  | Palm Angels, Palm Angels x Missoni, Palm Angels x Moncler, Palm Angels x Smiley Collection |
+| Y-3 | 343 | 52.75 | 34.38 | 35 |  | Y-3, Y-3 Yohji Yamamoto, Y-3 Yohji Yamamoto x Adidas |
+| 66 North | 339 | 41.5 | 24.0 | 60 | ⚠️ value liian korkea? | 66 North, 66 North Iceland |
+| Bottega Veneta | 324 | 154.75 | 110.88 | 125 |  | Bottega Veneta |
+| Thierry Mugler | 315 | 96.5 | 53.0 | 125 | ⚠️ value liian korkea? | Mugler, Mugler x H&M, Thierry Mugler, Thierry Mugler x H&M |
+| Alan Paine | 310 | 39.0 | 26.0 | 25 |  | Alan Paine |
+| Maison Margiela | 295 | 125.0 | 87.0 | 125 |  | Maison Margiela, Maison Margiela x Gentle Monster, Maison Martin Margiela, Maison Martin Margiela x H&M, Martin Margiela |
+| Gianfranco Ferré | 295 | 31.0 | 16.0 | 35 | ⚠️ value liian korkea? | Gianfranco Ferré |
+| Paco Rabanne | 287 | 54.0 | 30.0 | 50 |  | Paco Rabanne, Paco Rabanne X Kimura Tsunehisa, Rabanne, Rabanne x H&M |
+| Canada Goose | 269 | 165.5 | 136.0 | 125 |  | Canada Goose |
+| Iceberg | 262 | 16.5 | 7.5 | 35 | ⚠️ value liian korkea? | Iceberg |
+| Santoni | 261 | 108.0 | 69.0 | 60 |  | Santoni |
+| Devold | 260 | 37.0 | 20.0 | 25 |  | Devold |
+| Vivienne Westwood | 251 | 109.5 | 75.0 | 60 |  | Vivienne Westwood, Vivienne Westwood x Lee, Vivienne Westwood x Melissa, Vivienne Westwood x Red Label, Vivienne Westwood x Wolford |
+| Sunspel | 246 | 44.5 | 29.0 | 20 |  | Sunspel |
+| R.M. Williams | 241 | 113.0 | 64.0 | 75 |  | R.M. Williams |
+| Dirk Bikkembergs | 238 | 17.0 | 7.5 | 30 | ⚠️ value liian korkea? | Bikkembergs, Dirk Bikkembergs |
+| Barena Venezia | 228 | 55.25 | 32.62 | 60 | ⚠️ value liian korkea? | Barena, Barena Venezia |
+| Canali | 226 | 69.5 | 39.0 | 35 |  | Canali |
+| Loro Piana | 220 | 146.0 | 101.0 | 175 | ⚠️ value liian korkea? | Loro Piana |
+| Ulvang | 218 | 21.0 | 14.0 | 20 |  | Ulvang |
+| Séfr | 216 | 60.0 | 35.0 | 40 |  | Séfr |
+| Hannes Roether | 214 | 64.5 | 37.5 | 50 |  | Hannes Roether, Hannes Roether x NA-KD |
+| Loewe | 211 | 157.25 | 112.75 | 110 |  | Loewe, Loewe x On, Loewe x Paula's Ibiza, Loewe x Uniqlo |
+| Comme des Garçons | 206 | 83.0 | 47.0 | 80 |  | CDG, Comme des Garcons x Molinel, Comme des Garcons x Trenton, Comme des Garçons, Comme des Garçons BLACK, Comme des Garçons SHIRT |
+| Palace | 206 | 51.5 | 31.0 | 35 |  | Palace, Palace Skateboards, Palace x Adidas, Palace x Barbour, Palace x McDonald's, Palace x Stella Artois |
+| Herno | 196 | 136.5 | 92.5 | 60 |  | Herno |
+| Emilio Pucci | 194 | 92.0 | 52.5 | 60 |  | Emilio Pucci, Pucci |
+| Klättermusen | 190 | 83.5 | 57.0 | 60 |  | Klättermusen |
+| John Smedley | 178 | 45.0 | 32.0 | 30 |  | John Smedley |
+| Transit Par-Such | 177 | 22.0 | 13.0 | 35 | ⚠️ value liian korkea? | Transit, Transit Par Such |
+| Casablanca | 177 | 14.5 | 4.5 | 75 | ⚠️ value liian korkea? | Casablanca |
+| Gramicci | 158 | 58.0 | 45.0 | 20 |  | Gramicci |
+| Aimé Leon Dore | 153 | 61.5 | 43.12 | 45 |  | Aime Leon Dore |
+| Evisu | 144 | 110.5 | 52.0 | 45 |  | Evisu, Evisu Heritage, Evisu x Puma |
+| Tagliatore | 140 | 97.5 | 56.0 | 40 |  | Tagliatore |
+| Woolpower | 140 | 59.0 | 38.0 | 20 |  | Woolpower |
+| Church's | 133 | 118.0 | 69.0 | 60 |  | Church's |
+| Boglioli | 131 | 97.0 | 51.5 | 60 |  | Boglioli |
+| A Bathing Ape | 129 | 90.0 | 62.5 | 50 |  | A Bathing Ape, Bape |
+| Loake | 128 | 100.5 | 77.75 | 35 |  | Loake |
+| Rick Owens | 127 | 149.5 | 122.12 | 160 | ⚠️ value liian korkea? | Rick Owens, Rick Owens DRKSHDW, Rick Owens Lilies, Rick Owens x Dr Martens, Rickowenslilies |
+| Universal Works | 124 | 53.0 | 38.0 | 30 |  | Universal Works |
+| Brioni | 123 | 90.0 | 56.0 | 100 | ⚠️ value liian korkea? | Brioni |
+| Common Projects | 123 | 94.0 | 64.0 | 40 |  | Common Projects |
+| Aquascutum | 120 | 49.0 | 21.0 | 40 |  | Aquascutum |
+| Heron Preston | 117 | 56.75 | 34.38 | 30 |  | Heron Preston, Heron Preston x H&M |
+| Kith | 115 | 26.0 | 13.88 | 30 | ⚠️ value liian korkea? | KITH, KITH x New Balance, Kith x Calvin Klein |
+| Malo | 108 | 43.0 | 20.0 | 60 | ⚠️ value liian korkea? | Malo |
+| Issey Miyake | 105 | 72.5 | 36.5 | 90 | ⚠️ value liian korkea? | Issey Miyake, Issey Miyake x Littala, Issey Miyake x UN |
+| Rundholz | 104 | 95.0 | 58.75 | 35 |  | Rundholz, Rundholz BLACK LABEL, Rundholz Dip |
+| Lardini | 103 | 66.5 | 36.0 | 45 |  | Lardini |
+| Levi's | 102 | 8.5 | 6.25 | 12 | ⚠️ value liian korkea? | LEVI'S X VALENTINO, Levi's, Levi's Gold Tab, Levi's x Canada Goose, Levi's x Deepika Padukone, Levi's x Disney Mickey Mouse |
+| Courrèges | 101 | 71.5 | 43.25 | 50 |  | Courrèges |
+| Moma | 101 | 43.0 | 17.75 | 50 | ⚠️ value liian korkea? | Moma |
+| Pertti Palmroth | 101 | 13.0 | 6.5 | 45 | ⚠️ value liian korkea? | Pertti Palmroth |
+| Corteiz | 99 | 42.0 | 26.0 | 35 |  | Corteiz |
+| Neighborhood | 96 | 7.75 | 3.5 | 50 | ⚠️ value liian korkea? | Neighborhood |
+| Simone Rocha | 96 | 51.0 | 32.0 | 125 | ⚠️ value liian korkea? | Simone Rocha, Simone Rocha x H&M, Simone Rocha x HM |
+| The Row | 95 | 165.75 | 123.5 | 150 |  | The Row |
+| Bode | 94 | 17.5 | 4.12 | 100 | ⚠️ value liian korkea? | Bode |
+| Thom Krom | 93 | 43.0 | 29.5 | 30 |  | Thom Krom |
+| Officine Creative | 91 | 109.0 | 72.88 | 50 |  | Officine Creative |
+| Eleventy | 89 | 33.5 | 18.5 | 40 | ⚠️ value liian korkea? | Eleventy |
+| Khaite | 83 | 182.0 | 135.0 | 100 |  | Khaite |
+| Kiton | 83 | 115.0 | 68.25 | 125 | ⚠️ value liian korkea? | Kiton |
+| Azzedine Alaïa | 83 | 234.0 | 162.0 | 125 |  | Alaïa, Alaïa Paris, Alaïa x Superga |
+| Cecilie Bahnsen | 80 | 88.5 | 36.62 | 125 | ⚠️ value liian korkea? | Cecilie Bahnsen, Cecilie Bahnsen x Uniqlo |
+| Beams | 77 | 23.0 | 8.5 | 25 | ⚠️ value liian korkea? | Beams |
+| Deepti | 73 | 17.0 | 8.0 | 75 | ⚠️ value liian korkea? | Deepti S.C., Deepti S.L. |
+| Johnstons of Elgin | 73 | 75.5 | 61.0 | 40 |  | Johnstons, Johnstons of Elgin |
+| Crockett & Jones | 71 | 140.0 | 113.0 | 75 |  | Crockett & Jones |
+| Tao Comme des Garçons | 69 | 3.5 | 3.5 | 75 | ⚠️ value liian korkea? | Tao |
+| Diemme | 67 | 63.0 | 21.75 | 30 |  | Diemme, Diemme x GANT |
+| Descente | 66 | 30.5 | 8.88 | 40 | ⚠️ value liian korkea? | Descente |
+| Ivana Helsinki | 63 | 17.0 | 10.0 | 30 | ⚠️ value liian korkea? | Ivana Helsinki |
+| Mackage | 62 | 115.5 | 74.5 | 60 |  | Mackage |
+| A Kind of Guise | 62 | 61.0 | 35.0 | 40 |  | A Kind of Guise |
+| Red Wing | 62 | 144.0 | 119.25 | 45 |  | Red Wing, Red Wing Shoes |
+| Noah | 60 | 22.0 | 12.0 | 40 | ⚠️ value liian korkea? | Noah |
+| Allen Edmonds | 60 | 117.0 | 92.5 | 60 |  | Allen Edmonds |
+| Premiata | 59 | 38.0 | 25.0 | 50 | ⚠️ value liian korkea? | Premiata |
+| YMC | 57 | 15.0 | 7.0 | 30 | ⚠️ value liian korkea? | YMC, You Must Create |
+| Agnona | 56 | 72.0 | 48.5 | 75 | ⚠️ value liian korkea? | Agnona |
+| Moose Knuckles | 56 | 106.0 | 53.5 | 60 |  | Moose Knuckles |
+| Lemaire | 55 | 131.5 | 86.0 | 80 |  | Christophe Lemaire, Lemaire |
+| Ann Demeulemeester | 51 | 164.0 | 126.62 | 125 |  | Ann Demeulemeester |
+| Vetements | 51 | 155.0 | 116.0 | 90 |  | Vetements, Vetements X Levi's, Vetements x Champion, Vetements x Commes des Garçons, Vetements x Reebok |
+| Gosha Rubchinskiy | 51 | 63.0 | 43.0 | 60 |  | Gosha Rubchinskiy |
+| Margaret Howell | 51 | 53.0 | 38.0 | 60 | ⚠️ value liian korkea? | MHL, Margaret Howell |
+| Entire Studios | 50 | 75.0 | 37.5 | 45 |  | Entire Studios |
+| Ralph Lauren Purple Label | 50 | 107.5 | 68.0 | 60 |  | Ralph Lauren Purple Label |
+| Buttero | 50 | 45.75 | 33.25 | 40 |  | Buttero |
+| Caruso | 48 | 122.75 | 59.75 | 50 |  | Caruso |
+| Snow Peak | 47 | 35.0 | 22.25 | 45 | ⚠️ value liian korkea? | Snow Peak |
+| A-Cold-Wall* | 45 | 36.0 | 19.0 | 40 | ⚠️ value liian korkea? | A-Cold-Wall*, ACW |
+| Yohji Yamamoto | 44 | 72.0 | 20.5 | 140 | ⚠️ value liian korkea? | Y's for Men, Yohji Yamamoto, Yohji Yamamoto Pour Homme, Ys |
+| Toga | 44 | 45.0 | 30.0 | 60 | ⚠️ value liian korkea? | Toga, Toga Pulla, Toga Virilis |
+| Romeo Gigli | 43 | 22.5 | 15.0 | 75 | ⚠️ value liian korkea? | Romeo Gigli |
+| Needles | 42 | 95.25 | 71.75 | 65 |  | Needles |
+| Bless | 42 | 4.5 | 3.5 | 75 | ⚠️ value liian korkea? | Bless |
+| Massimo Alba | 41 | 54.0 | 26.25 | 70 | ⚠️ value liian korkea? | Massimo Alba |
+| Orslow | 40 | 132.0 | 82.0 | 45 |  | Orslow |
+| Goldwin | 40 | 54.0 | 39.0 | 50 |  | Goldwin |
+| Avant Toi | 40 | 82.0 | 59.0 | 60 |  | Avant Toi |
+| Cole Buxton | 40 | 41.5 | 28.75 | 40 |  | Cole Buxton |
+| Geoffrey Beene | 39 | 5.5 | 3.75 | 25 | ⚠️ value liian korkea? | Geoffrey Beene, Geoffrey Beene Sport |
+| Grenson | 39 | 66.0 | 34.0 | 35 |  | Grenson |
+| Undercover | 38 | 33.5 | 14.62 | 125 | ⚠️ value liian korkea? | Undercover |
+| 1017 Alyx 9SM | 38 | 23.5 | 11.12 | 75 | ⚠️ value liian korkea? | 1017 Alyx 9SM, Alyx |
+| Fear of God | 36 | 55.5 | 42.5 | 75 | ⚠️ value liian korkea? | Fear of God |
+| Dior Homme | 35 | 107.25 | 92.0 | 110 | ⚠️ value liian korkea? | Dior Homme |
+| Mfpen | 34 | 91.0 | 63.0 | 45 |  | Mfpen |
+| Drumohr | 34 | 35.0 | 23.0 | 45 | ⚠️ value liian korkea? | Drumohr |
+| Lost & Found Ria Dunn | 32 | 3.5 | 3.5 | 100 | ⚠️ value liian korkea? | Lost & Found |
+| William Lockie | 32 | 61.75 | 45.75 | 30 |  | William Lockie |
+| Rhude | 31 | 43.5 | 31.0 | 45 | ⚠️ value liian korkea? | Rhude |
+| Claude Montana | 31 | 20.5 | 13.5 | 100 | ⚠️ value liian korkea? | Claude Montana |
+| Engineered Garments | 28 | 70.5 | 49.25 | 55 |  | Engineered Garments |
+| Raf Simons | 26 | 113.0 | 95.12 | 175 | ⚠️ value liian korkea? | Raf Simons |
+| Porter | 26 | 65.5 | 25.25 | 35 |  | Head Porter Plus, Porter, Porter-Yoshida & Co |
+| Paraboot | 25 | 107.0 | 68.5 | 65 |  | Paraboot |
+| Montbell | 25 | 29.5 | 20.25 | 30 | ⚠️ value liian korkea? | Mont-Bell |
+| Isaia | 24 | 60.5 | 21.75 | 75 | ⚠️ value liian korkea? | Isaia |
+| Junya Watanabe | 23 | 158.5 | 98.0 | 110 |  | Junya Watanabe Comme des Garçons Man x Mackintosh, Junya Watanabe Man, Junya Watanabe x Comme des Garçons |
+| Pleats Please | 23 | 110.0 | 92.0 | 65 |  | Pleats Please, Pleats Please Issey Miyake |
+| Olivier Theyskens | 23 | 20.0 | 8.25 | 100 | ⚠️ value liian korkea? | Theyskens Theory, Theyskens’ Theory |
+| Mackintosh | 23 | 128.0 | 84.5 | 100 |  | Mackintosh |
+| Nigel Cabourn | 23 | 68.0 | 52.0 | 75 | ⚠️ value liian korkea? | Nigel Cabourn |
+| Brain Dead | 23 | 37.0 | 28.0 | 35 |  | Brain Dead |
+| Comme des Garçons Homme | 22 | 132.5 | 78.25 | 75 |  | Comme des Garçons Homme, Comme des Garçons Homme Deux, Comme des Garçons Homme x Porter Yoshida |
+| Colombo | 22 | 27.0 | 10.0 | 75 | ⚠️ value liian korkea? | Colombo |
+| Samuji | 22 | 29.25 | 15.75 | 35 | ⚠️ value liian korkea? | Samuji |
+| Carpe Diem | 21 | 6.25 | 3.75 | 150 | ⚠️ value liian korkea? | Carpe Diem |
+| A.F. Vandevorst | 20 | 75.0 | 70.0 | 75 |  | A.F Vandevorst |
+| Nanamica | 19 | 84.5 | 48.75 | 50 |  | Nanamica |
+| Haider Ackermann | 18 | 113.5 | 90.5 | 100 |  | Haider Ackermann |
+| Hysteric Glamour | 18 | 59.25 | 41.25 | 60 | ⚠️ value liian korkea? | Hysteric Glamour |
+| Double RL | 18 | 135.5 | 115.0 | 70 |  | Double RL by Ralph Lauren |
+| Sacai | 17 | 117.75 | 65.25 | 90 |  | A.P.C. Sacai, Sacai, Sacai x Carhartt WIP |
+| ROA | 17 | 32.25 | 11.5 | 60 | ⚠️ value liian korkea? | Roa |
+| Studio Nicholson | 16 | 70.0 | 54.5 | 50 |  | Studio Nicholson |
+| Chrome Hearts | 14 | 678.0 | 597.0 | 200 |  | Chrome Hearts |
+| Kapital | 14 | 113.0 | 87.5 | 110 |  | Kapital |
+| Marsèll | 14 | 71.75 | 45.5 | 75 | ⚠️ value liian korkea? | Marsèll |
+| OAMC | 14 | 9.0 | 5.0 | 80 | ⚠️ value liian korkea? | Carhartt WIP x OAMC, OAMC x Adidas, Oamc |
+| Alden | 13 | 154.0 | 132.75 | 110 |  | Alden |
+| WTAPS | 12 | 37.0 | 25.5 | 50 | ⚠️ value liian korkea? | WTAPS |
+| Private White V.C. | 12 | 125.0 | 99.0 | 100 |  | Private White |
+| Samurai Jeans | 12 | 15.25 | 6.5 | 75 | ⚠️ value liian korkea? | Samurai, Samurai Jeans |
+| Goyard | 11 | 1263.0 | 703.0 | 150 |  | Goyard |
+| Enfants Riches Déprimés | 10 | 498.0 | 487.0 | 175 |  | Enfants Riches Déprimés |
+| Veronique Branquinho | 10 | 29.0 | 22.25 | 60 | ⚠️ value liian korkea? | Veronique Branquinho |
+| Kolor | 10 | 15.0 | 6.0 | 80 | ⚠️ value liian korkea? | Kolor |
+| Wales Bonner | 10 | 102.0 | 66.0 | 90 |  | Wales Bonner |
+| Satisfy | 10 | 79.0 | 71.62 | 60 |  | Satisfy |
+| District Vision | 10 | 80.0 | 39.25 | 50 |  | District Vision |
 | 45R | 9 | 9.5 | 6.0 | 75 | ⚠️ value liian korkea? | 45 Rpm, 45R |
-| District Vision | 9 | 85.0 | 38.0 | 50 |  | District Vision |
-| Human Made | 8 | 40.5 | 14.25 | 45 | ⚠️ value liian korkea? | Human Made |
-| Sunsea | 8 | 5.0 | 3.5 | 75 | ⚠️ value liian korkea? | Sunsea |
-| Poème Bohémien | 8 | 83.5 | 66.0 | 75 |  | Poème Bohémien |
-| Wales Bonner | 8 | 114.0 | 68.5 | 90 |  | Wales Bonner |
-| Boris Bidjan Saberi | 7 | 99.0 | 57.0 | 200 | ⚠️ value liian korkea? | by Boris Bidjan Saberi |
-| Damir Doma | 7 | 45.0 | 37.75 | 60 | ⚠️ value liian korkea? | Damir Doma |
-| Berluti | 7 | 85.0 | 82.0 | 150 | ⚠️ value liian korkea? | Berluti |
-| Carol Christian Poell | 6 | 3.5 | 3.5 | 300 | ⚠️ value liian korkea? | CCP |
-| Kris Van Assche | 6 | 33.5 | 21.0 | 50 | ⚠️ value liian korkea? | Kris Van Assche, Krisvanassche |
-| MMY Maison Mihara Yasuhiro | 6 | 115.0 | 77.38 | 50 |  | MMY Maison Mihara Yasuhiro |
-| Masnada | 6 | 42.75 | 11.25 | 125 | ⚠️ value liian korkea? | Masnada |
-| Walter Van Beirendonck | 5 | 85.0 | 81.0 | 90 | ⚠️ value liian korkea? | Walter Van Beirendonck |
-| Hussein Chalayan | 5 | 59.5 | 45.25 | 80 | ⚠️ value liian korkea? | Chalayan, Hussein Chalayan |
-| Visvim | 5 | 91.75 | 76.0 | 175 | ⚠️ value liian korkea? | Visvim |
-| Burberry Prorsum | 5 | 55.0 | 13.0 | 80 | ⚠️ value liian korkea? | Burberry Prorsum |
-| Doublet | 5 | 4.0 | 3.5 | 60 | ⚠️ value liian korkea? | Doublet |
-| Arc'teryx Veilance | 5 | 109.5 | 104.5 | 125 | ⚠️ value liian korkea? | Arc'teryx Veilance |
-| Aton | 5 | 9.0 | 8.0 | 45 | ⚠️ value liian korkea? | Aton |
-| Martine Rose | 5 | 111.5 | 105.25 | 90 |  | Martine Rose |
-| John Lobb | 5 | 175.5 | 165.75 | 150 |  | John Lobb |
-| J.M. Weston | 5 | 100.0 | 98.0 | 110 | ⚠️ value liian korkea? | J.M Weston |
-| Isabel Benenato | 5 | 72.0 | 62.0 | 90 | ⚠️ value liian korkea? | Isabel Benenato |
-| Album di Famiglia | 5 | 43.0 | 32.5 | 75 | ⚠️ value liian korkea? | Album di Famiglia |
-| Arela | 5 | 3.5 | 3.5 | 60 | ⚠️ value liian korkea? | Arela |
-| Cesare Attolini | 5 | 124.0 | 98.75 | 125 | ⚠️ value liian korkea? | Cesare Attolini |
-| Iron Heart | 5 | 203.0 | 193.5 | 75 |  | Iron Heart |
-| RAF by Raf Simons | 4 | 61.0 | 53.75 | 45 |  | RAF by Raf Simons |
-| Homme Plissé Issey Miyake | 4 | 126.5 | 117.75 | 80 |  | Homme Plisse Issey Miyake |
-| Cortana | 4 | 54.75 | 37.5 | 60 | ⚠️ value liian korkea? | cortana |
-| Craig Green | 4 | 13.5 | 3.88 | 100 | ⚠️ value liian korkea? | Craig Green, Craig Green x Björn Borg |
+| Sunsea | 9 | 4.75 | 3.5 | 75 | ⚠️ value liian korkea? | Sunsea |
+| Number (N)ine | 8 | 12.5 | 12.0 | 175 | ⚠️ value liian korkea? | Number (N)ine, Number Nine |
+| Damir Doma | 8 | 42.25 | 35.62 | 60 | ⚠️ value liian korkea? | Damir Doma |
+| Human Made | 8 | 39.0 | 13.62 | 45 | ⚠️ value liian korkea? | Human Made |
+| Poème Bohémien | 8 | 83.5 | 61.88 | 75 |  | Poème Bohémien |
+| Boris Bidjan Saberi | 7 | 97.0 | 52.0 | 200 | ⚠️ value liian korkea? | by Boris Bidjan Saberi |
+| Isabel Benenato | 7 | 72.0 | 59.0 | 90 | ⚠️ value liian korkea? | Isabel Benenato |
+| Arela | 7 | 3.5 | 3.5 | 60 | ⚠️ value liian korkea? | Arela |
+| Berluti | 7 | 100.0 | 75.0 | 150 | ⚠️ value liian korkea? | Berluti |
+| RAF by Raf Simons | 6 | 61.0 | 53.75 | 45 |  | RAF by Raf Simons |
+| MMY Maison Mihara Yasuhiro | 6 | 90.0 | 67.88 | 50 |  | MMY Maison Mihara Yasuhiro |
+| Martine Rose | 6 | 89.0 | 84.5 | 90 | ⚠️ value liian korkea? | Martine Rose |
+| John Lobb | 6 | 170.0 | 162.5 | 150 |  | John Lobb |
+| Masnada | 6 | 78.25 | 16.88 | 125 | ⚠️ value liian korkea? | Masnada |
+| Carol Christian Poell | 5 | 3.5 | 3.5 | 300 | ⚠️ value liian korkea? | CCP |
+| Walter Van Beirendonck | 5 | 101.0 | 79.38 | 90 |  | Walter Van Beirendonck |
+| Visvim | 5 | 100.5 | 75.0 | 175 | ⚠️ value liian korkea? | Visvim |
+| Kris Van Assche | 5 | 19.0 | 19.0 | 50 | ⚠️ value liian korkea? | Kris Van Assche, Krisvanassche |
+| Burberry Prorsum | 5 | 38.0 | 11.0 | 80 | ⚠️ value liian korkea? | Burberry Prorsum |
+| Arc'teryx Veilance | 5 | 161.0 | 103.5 | 125 |  | Arc'teryx Veilance |
+| Aton | 5 | 8.0 | 7.0 | 45 | ⚠️ value liian korkea? | Aton |
+| Pal Offner | 5 | 60.0 | 59.0 | 125 | ⚠️ value liian korkea? | Pal Offner |
+| Album di Famiglia | 5 | 40.5 | 32.38 | 75 | ⚠️ value liian korkea? | Album di Famiglia |
+| Martine Sitbon | 5 | 21.0 | 8.5 | 60 | ⚠️ value liian korkea? | Martine Sitbon, Rue du Mail |
+| Grenfell | 5 | 90.0 | 69.0 | 60 |  | Grenfell |
+| Momotaro | 5 | 165.5 | 147.75 | 75 |  | Momotaro |
+| Iron Heart | 5 | 193.5 | 193.0 | 75 |  | Iron Heart |
+| Hussein Chalayan | 4 | 61.0 | 39.0 | 80 | ⚠️ value liian korkea? | Hussein Chalayan |
+| Cortana | 4 | 53.5 | 36.25 | 60 | ⚠️ value liian korkea? | cortana |
+| Craig Green | 4 | 12.5 | 3.88 | 100 | ⚠️ value liian korkea? | Craig Green, Craig Green x Björn Borg |
+| Doublet | 4 | 4.25 | 3.75 | 60 | ⚠️ value liian korkea? | Doublet |
 | Nemen | 4 | 33.0 | 27.5 | 60 | ⚠️ value liian korkea? | Nemen |
-| Pal Offner | 4 | 77.5 | 48.0 | 125 | ⚠️ value liian korkea? | Pal Offner |
-| Martine Sitbon | 4 | 11.0 | 7.25 | 60 | ⚠️ value liian korkea? | Martine Sitbon, Rue du Mail |
-| Grenfell | 4 | 80.5 | 53.12 | 60 |  | Grenfell |
-| Cav Empt | 4 | 110.25 | 89.62 | 60 |  | Cav Empt |
-| Uma Wang | 3 | 140.0 | 118.75 | 100 |  | Uma Wang |
-| Matsuda | 3 | 82.0 | 52.5 | 100 | ⚠️ value liian korkea? | Matsuda |
-| Andrea Ya'aqov | 3 | 9.5 | 7.25 | 75 | ⚠️ value liian korkea? | Andrea Ya'aqov |
-| Barbara I Gongini | 3 | 31.25 | 30.38 | 75 | ⚠️ value liian korkea? | Barbara i Gongini |
-| Momotaro | 3 | 134.5 | 134.25 | 75 |  | Momotaro |
-| Del Carlo | 3 | 4.5 | 4.0 | 60 | ⚠️ value liian korkea? | Del Carlo |
+| J.M. Weston | 4 | 119.0 | 93.75 | 110 |  | J.M Weston |
+| Barbara I Gongini | 4 | 30.75 | 30.12 | 75 | ⚠️ value liian korkea? | Barbara i Gongini |
+| Cesare Attolini | 4 | 105.5 | 92.38 | 125 | ⚠️ value liian korkea? | Cesare Attolini |
+| Cav Empt | 4 | 106.75 | 84.38 | 60 |  | Cav Empt |
+| Homme Plissé Issey Miyake | 3 | 125.75 | 116.88 | 80 |  | Homme Plisse Issey Miyake |
+| Uma Wang | 3 | 140.0 | 117.75 | 100 |  | Uma Wang |
+| Matsuda | 3 | 76.0 | 49.25 | 100 | ⚠️ value liian korkea? | Matsuda |
+| Andrea Ya'aqov | 3 | 8.5 | 6.75 | 75 | ⚠️ value liian korkea? | Andrea Ya'aqov |
+| Sugar Cane | 3 | 119.0 | 61.0 | 40 |  | Sugar Cane |
+| Del Carlo | 3 | 4.25 | 3.88 | 60 | ⚠️ value liian korkea? | Del Carlo |
 | Guidi | 2 | 4.25 | 3.88 | 225 | ⚠️ value liian korkea? | Guidi |
-| MM6 Maison Margiela | 2 | 164.25 | 144.62 | 45 |  | MM6 Maison Margiela x Salomon |
-| Hender Scheme | 2 | 35.0 | 26.0 | 75 | ⚠️ value liian korkea? | Hender Scheme |
-| Auralee | 2 | 126.75 | 120.38 | 65 |  | Auralee |
-| Nonnative | 2 | 31.5 | 30.25 | 45 | ⚠️ value liian korkea? | Nonnative |
-| And Wander | 2 | 46.0 | 46.0 | 55 | ⚠️ value liian korkea? | And Wander |
+| Auralee | 2 | 77.0 | 61.5 | 65 |  | Auralee |
+| Nonnative | 2 | 26.0 | 25.0 | 45 | ⚠️ value liian korkea? | Nonnative |
+| And Wander | 2 | 43.5 | 43.25 | 55 | ⚠️ value liian korkea? | And Wander |
 | Acronym | 2 | 73.25 | 65.62 | 300 | ⚠️ value liian korkea? | Nike X Acronym |
-| Post Archive Faction | 2 | 4.75 | 4.12 | 75 | ⚠️ value liian korkea? | Paf |
-| Kiko Kostadinov | 2 | 167.0 | 151.0 | 100 |  | Kiko Kostadinov |
+| Post Archive Faction | 2 | 4.25 | 3.62 | 75 | ⚠️ value liian korkea? | Paf |
 | Kansai Yamamoto | 2 | 83.5 | 83.5 | 125 | ⚠️ value liian korkea? | Kansai Yamamoto |
-| Nostra Santissima | 2 | 10.25 | 6.88 | 100 | ⚠️ value liian korkea? | Nostra Santissima |
+| Nostra Santissima | 2 | 9.25 | 6.38 | 100 | ⚠️ value liian korkea? | Nostra Santissima |
 | Molly Goddard | 2 | 39.5 | 33.75 | 100 | ⚠️ value liian korkea? | Molly Goddard |
-| Sugar Cane | 2 | 65.75 | 34.62 | 40 |  | Sugar Cane |
+| Warehouse & Co | 2 | 61.0 | 61.0 | 60 |  | Warehouse & Co |
 | Isaac Sellam | 1 | - | - | 175 |  | Isaac Sellam Experience |
+| MM6 Maison Margiela | 1 | - | - | 45 |  | MM6 Maison Margiela x Salomon |
 | Comme des Garçons Homme Plus | 1 | 63.0 | 63.0 | 150 | ⚠️ value liian korkea? | Comme des Garcons Homme Plus |
 | Bernhard Willhelm | 1 | - | - | 75 |  | Bernhard Willhelm |
-| Kaptain Sunshine | 1 | - | - | 50 |  | Kaptain Sunshine |
-| Ground Y | 1 | 11.0 | 11.0 | 50 | ⚠️ value liian korkea? | Ground Y |
+| Hender Scheme | 1 | 16.0 | 16.0 | 75 | ⚠️ value liian korkea? | Hender Scheme |
+| Kiko Kostadinov | 1 | 113.0 | 113.0 | 100 |  | Kiko Kostadinov |
+| Edward Green | 1 | - | - | 150 |  | Edward Green |
+| Boboutic | 1 | 26.0 | 26.0 | 75 | ⚠️ value liian korkea? | Boboutic |
+| Ground Y | 1 | 9.5 | 9.5 | 50 | ⚠️ value liian korkea? | Ground Y |
 | Jean Colonna | 1 | - | - | 75 |  | Jean Colonna |
 | Inverallan | 1 | 123.5 | 123.5 | 40 |  | Inverallan |
-| Casey Casey | 1 | - | - | 75 |  | Casey-Casey |
-| Studio D'Artisan | 1 | - | - | 60 |  | Studio Dartisan |
-| Warehouse & Co | 1 | - | - | 60 |  | Warehouse & Co |
 
 ## Ei löytynyt Sellpystä nyt
 
-Paul Harnden, Julius_7, Takahiromiyashita The Soloist, Noir Kei Ninomiya, The Viridi-anne, Ziggy Chen, Individual Sentiments, Leon Emanuel Blanck, Layer-0, m.a+, Taichi Murakami, Label Under Construction, Forme d'Expression, Daniel Andresen, Lumen et Umbra, Christopher Nemeth, Sasquatchfabrix, Children of the Discordance, Sulvam, Ganryu, Facetasm, Wacko Maria, White Mountaineering, Blue Blue Japan, Ten C, Saint Michael, Thug Club, Tricker's, Edward Green, A Diciannoveventitre, Jurgi Persoons, Aleksandr Manamïs, Boboutic, Dirk Schönberger, Limi Feu, Grace Wales Bonner, Kiko Kostadinov x Asics, Comoli, Graphpaper, Porter Classic, Arts & Science, Evan Kinori, Yaeca, Lemaire x Uniqlo, Pure Blue Japan, The Flat Head, Levi's Vintage Clothing, Viberg, Yuketen
+Paul Harnden, Julius_7, Takahiromiyashita The Soloist, Noir Kei Ninomiya, The Viridi-anne, Ziggy Chen, Individual Sentiments, Leon Emanuel Blanck, Layer-0, m.a+, Taichi Murakami, Label Under Construction, Forme d'Expression, Daniel Andresen, Lumen et Umbra, Christopher Nemeth, Sasquatchfabrix, Children of the Discordance, Sulvam, Ganryu, Facetasm, Kaptain Sunshine, Wacko Maria, White Mountaineering, Blue Blue Japan, Ten C, Saint Michael, Thug Club, Tricker's, A Diciannoveventitre, Jurgi Persoons, Aleksandr Manamïs, Dirk Schönberger, Limi Feu, Grace Wales Bonner, Kiko Kostadinov x Asics, Comoli, Graphpaper, Porter Classic, Arts & Science, Evan Kinori, Yaeca, Casey Casey, Lemaire x Uniqlo, Pure Blue Japan, Studio D'Artisan, The Flat Head, Levi's Vintage Clothing, Viberg, Yuketen
 
 ## Samankaltaisia brändejä, joita ei ole listalla
 
 Näitä löytyi hakujen sivutuotteena. Lisää `brands.yaml`iin, jos kiinnostaa.
 
-- Levi Strauss & Co (76993)
-- Levi's Premium (16384)
-- Boden (9071)
+- Levi Strauss & Co (77079)
+- Levi's Premium (16467)
+- Boden (9069)
 - Tiger of Sweden Jeans (4603)
-- Mini Boden (3099)
-- Weekend MaxMara (3038)
-- Isabel Marant Étoile (2328)
-- See by Chloé (1680)
-- Love Moschino (1426)
-- Soft Sport Filippa K (1321)
-- Diesel Industry (1122)
-- Acne Studios Blå Konst (947)
-- Kenzo Kids (881)
-- Marville Road (865)
-- Versace Jeans Couture (823)
-- Maloja (823)
-- Burberry Brit (802)
-- Valentino by Mario Valentino (796)
-- 'S MaxMara (626)
-- Red Valentino (617)
-- Stone Island Junior (601)
-- Prêt à Porter (547)
-- Freeman T. Porter (521)
-- HOPE by Ringstrand Söderberg (506)
-- Double a by Wood Wood (489)
-- Mario Valentino (445)
+- Mini Boden (3126)
+- Weekend MaxMara (3081)
+- Isabel Marant Étoile (2339)
+- See by Chloé (1662)
+- Love Moschino (1416)
+- Soft Sport Filippa K (1325)
+- Diesel Industry (1132)
+- Acne Studios Blå Konst (955)
+- Kenzo Kids (893)
+- Marville Road (884)
+- Versace Jeans Couture (829)
+- Maloja (822)
+- Burberry Brit (794)
+- Valentino by Mario Valentino (788)
+- 'S MaxMara (631)
+- Red Valentino (625)
+- Stone Island Junior (614)
+- Prêt à Porter (550)
+- Freeman T. Porter (530)
+- HOPE by Ringstrand Söderberg (504)
+- Double a by Wood Wood (487)
+- Mario Valentino (449)
 - Moschino Cheap and Chic (412)
-- The North Face Summit Series (375)
-- Bally Basic (353)
-- Baby Boden (346)
-- Buddy and Hope (345)
-- Versace Jeans (334)
-- LVCILIA (333)
-- Fear of God Essentials (323)
-- Puccini (314)
-- Versace Collection (308)
-- Moschino Jeans (293)
-- Backstage (287)
-- Grüne Erde (283)
-- MM6 by Maison Margiela (271)
-- Levi's Made & Crafted (260)
-- Kenzo Jungle (250)
-- Sportmax Code (249)
-- Levi's Red Tab (247)
-- Emily & Noah (239)
-- Emma & Noah (239)
-- Pins and Needles (236)
-- Versace for H&M (222)
-- Chloé B x NA-KD (211)
-- Warehouse (210)
-- Marni at H&M (205)
-- Country Road (204)
-- Z Zegna (199)
-- Moschino Couture! (197)
-- Missoni Lindex (185)
-- Roadsign Australia (182)
-- Filippa K Jeans (181)
-- Fred Perry Sportswear (176)
-- Pierre Balmain (174)
-- Versus Versace (169)
-- LEVI'S Engineered Jeans (164)
-- Christian Dior Parfums (158)
-- Adidas x Marimekko (156)
-- Dolce & Gabbana Underwear (154)
-- Kenzo Jeans (154)
-- McQ by Alexander McQueen (153)
-- Paul Smith Jeans (153)
-- MaxMara Leisure (139)
-- Levi's Line 8 (139)
-- Burberry Children (137)
-- Yves Saint Laurent Beauté (134)
+- The North Face Summit Series (380)
+- Buddy and Hope (358)
+- Baby Boden (350)
+- Bally Basic (347)
+- Versace Jeans (338)
+- Puccini (326)
+- Fear of God Essentials (325)
+- LVCILIA (318)
+- Versace Collection (310)
+- Moschino Jeans (297)
+- Grüne Erde (293)
+- MM6 by Maison Margiela (290)
+- Backstage (275)
+- Emma & Noah (269)
+- Levi's Red Tab (254)
+- Sportmax Code (253)
+- Kenzo Jungle (251)
+- Levi's Made & Crafted (249)
+- Emily & Noah (246)
+- Pins and Needles (227)
+- Country Road (215)
+- Versace for H&M (214)
+- Chloé B x NA-KD (212)
+- Marni at H&M (208)
+- Z Zegna (198)
+- Warehouse (198)
+- Roadsign Australia (196)
+- Filippa K Jeans (196)
+- Moschino Couture! (195)
+- Missoni Lindex (193)
+- Fred Perry Sportswear (179)
+- Pierre Balmain (176)
+- Versus Versace (166)
+- Christian Dior Parfums (165)
+- Adidas x Marimekko (162)
+- LEVI'S Engineered Jeans (160)
+- Paul Smith Jeans (154)
+- Kenzo Jeans (153)
+- McQ by Alexander McQueen (152)
+- Dolce & Gabbana Underwear (150)
+- Burberry Children (139)
+- Mika Piirainen Marimekko (137)
+- H&M x Moschino (135)
 - Max Mara Leisure (134)
-- H&M x Moschino (133)
-- Class Roberto Cavalli (127)
-- Mika Piirainen Marimekko (126)
-- Jo Malone (125)
-- Tao & Friends (123)
-- Boden Denim (121)
-- Erdem x H&M (119)
-- Thomas Burberry (117)
+- MaxMara Leisure (134)
+- Levi's Line 8 (130)
+- Yves Saint Laurent Beauté (129)
+- Tao & Friends (122)
+- Class Roberto Cavalli (122)
+- Boden Denim (119)
+- Erdem x H&M (117)
+- Jo Malone (117)
+- Thomas Burberry (116)
