@@ -1,5 +1,38 @@
 [
  {
+  "id": "gGR9dXDnXC",
+  "brand": "New Balance (haku: made in usa new balance)",
+  "title": "New Balance Urheilukengät 993",
+  "price": 67.0,
+  "value": 129,
+  "score": 1.92,
+  "label": "📉 💎 HARVINAINEN",
+  "category": "kengät",
+  "condition": "Hyvä",
+  "size": "SHOES-EU-44",
+  "link": "https://www.sellpy.fi/item/gGR9dXDnXC",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-l-1/gGR9dXDnXC-0e7f-0.jpg",
+  "reasons": [
+   "hinta laski 74 → 67 €",
+   "tiedoissa 'made in usa', brändiksi listattu 'New Balance'",
+   "harvinainen: verkko"
+  ],
+  "source": "haku",
+  "old_price": 74.0,
+  "ts": 1796617311,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "finn-480731446",
   "brand": "Moncler · Finn 🇳🇴",
   "title": "Moncler Kenya Field Jacket – Str. 6 (XXL)",
@@ -58305,36 +58338,6 @@
    "brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa)",
    "myynti vinted ~27 € → käteen ~24 € kulujen ja tinkimisen jälkeen",
    "osto 18 € + toimitus = 24 €"
-  ]
- },
- {
-  "id": "zwWb9RuIzg",
-  "brand": "Eton",
-  "title": "Eton Paita",
-  "price": 11.0,
-  "value": 30,
-  "score": 2.76,
-  "label": "🔥 KOVA DIILI",
-  "category": "kauluspaita",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-EU_COLLAR-41",
-  "link": "https://www.sellpy.fi/item/zwWb9RuIzg",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-14/zwWb9RuIzg-d23f-0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 24 €",
-   "⚠️ kate ~-3 € (ROI -16%, myy vinted ~16 €; brändiarvio ~22 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794469635,
-  "resale": 16,
-  "profit": -3,
-  "roi": -0.16,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~22 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~16 € → käteen ~14 € kulujen ja tinkimisen jälkeen",
-   "osto 11 € + toimitus = 17 €"
   ]
  }
 ]
