@@ -1,5 +1,266 @@
 [
  {
+  "id": "tori-50926131",
+  "brand": "Saint Laurent · Tori",
+  "title": "Saint Laurent neulepaita S musta",
+  "price": 80.0,
+  "value": 167,
+  "score": 2.09,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50926131",
+  "image": "https://img.tori.net/dynamic/default/item/50926131/a4058559-101b-45d2-b44f-a60eab887aa9",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 150 €",
+   "Japanissa myyty (muu) mediaani 25 € (n=51)",
+   "⚠️ kate ~-79 € (ROI -91%, myy grailed ~12 €; Yahoo JP toteutuneet (muu): mediaani 25 €, p25 6 € (n=51) → geneerinen ~16 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796727608,
+  "resale": 12,
+  "profit": -79,
+  "roi": -0.91,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 25 €, p25 6 € (n=51) → geneerinen ~16 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~12 € → käteen ~8 € kulujen ja tinkimisen jälkeen",
+   "osto 80 € + toimitus = 87 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50943602",
+  "brand": "Balenciaga · Tori",
+  "title": "Balenciaga tennarit koko 45, mustat",
+  "price": 80.0,
+  "value": 293,
+  "score": 3.66,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "SHOES-EU-45",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50943602",
+  "image": "https://img.tori.net/dynamic/default/item/50943602/ab2ac402-7d3d-4b19-af57-4bf2e549b16d",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty (kengät) mediaani 155 € (n=5)",
+   "⚠️ kate ~-22 € (ROI -25%, myy grailed ~94 €; Yahoo JP toteutuneet (kengät): mediaani 155 €, p25 91 € (n=5) → geneerinen ~123 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796727608,
+  "resale": 94,
+  "profit": -22,
+  "roi": -0.25,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 155 €, p25 91 € (n=5) → geneerinen ~123 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~94 € → käteen ~65 € kulujen ja tinkimisen jälkeen",
+   "osto 80 € + toimitus = 87 €"
+  ],
+  "risk": {
+   "fake": 65,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50952659",
+  "brand": "Moncler · Tori",
+  "title": "Moncler untuvatakki, huppu, koko 4, oliivinvihreä",
+  "price": 150.0,
+  "value": 334,
+  "score": 2.23,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50952659",
+  "image": "https://img.tori.net/dynamic/default/item/50952659/325460c2-46a1-4ceb-ab51-370fbf70bb83",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty (takki) mediaani 356 € (n=64)",
+   "⚠️ kate ~-6 € (ROI -4%, myy grailed ~217 €; Yahoo JP toteutuneet (takki): mediaani 356 €, p25 211 € (n=64) → geneerinen ~284 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796727608,
+  "resale": 217,
+  "profit": -6,
+  "roi": -0.04,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 356 €, p25 211 € (n=64) → geneerinen ~284 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~217 € → käteen ~151 € kulujen ja tinkimisen jälkeen",
+   "osto 150 € + toimitus = 157 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-3190610",
+  "brand": "Moncler · Tori",
+  "title": "Moncler takki",
+  "price": 150.0,
+  "value": 334,
+  "score": 2.23,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/3190610",
+  "image": "https://img.tori.net/dynamic/default/2024/1/vertical-0/10/0/319/061/0_1842496508.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty (takki) mediaani 356 € (n=64)",
+   "⚠️ kate ~-6 € (ROI -4%, myy grailed ~217 €; Yahoo JP toteutuneet (takki): mediaani 356 €, p25 211 € (n=64) → geneerinen ~284 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796727608,
+  "resale": 217,
+  "profit": -6,
+  "roi": -0.04,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 356 €, p25 211 € (n=64) → geneerinen ~284 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~217 € → käteen ~151 € kulujen ja tinkimisen jälkeen",
+   "osto 150 € + toimitus = 157 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50708527",
+  "brand": "Moncler · Tori",
+  "title": "Moncler takki",
+  "price": 80.0,
+  "value": 334,
+  "score": 4.18,
+  "label": "🚨 INSANE",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50708527",
+  "image": "https://img.tori.net/dynamic/default/item/50708527/56be155a-1669-4cc2-a598-b3560586ffaf",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty (takki) mediaani 356 € (n=64)",
+   "💰 kate ~64 € (ROI 74%, myy grailed ~217 €; Yahoo JP toteutuneet (takki): mediaani 356 €, p25 211 € (n=64) → geneerinen ~284 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796727608,
+  "resale": 217,
+  "profit": 64,
+  "roi": 0.74,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 356 €, p25 211 € (n=64) → geneerinen ~284 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~217 € → käteen ~151 € kulujen ja tinkimisen jälkeen",
+   "osto 80 € + toimitus = 87 €"
+  ],
+  "risk": {
+   "fake": 50,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "blocket-28550773",
+  "brand": "Hermès · Blocket 🇸🇪",
+  "title": "Hermes skor stl 44",
+  "price": 157.67,
+  "value": 532,
+  "score": 3.37,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "SHOES-EU-44",
+  "link": "https://www.blocket.se/recommerce/forsale/item/28550773",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/28550773/72243aa8-a7c5-493b-b96b-2a2dbb34141a",
+  "reasons": [
+   "taso S",
+   "Sellpyn mediaani tälle brändille 144 €",
+   "Japanissa myyty (kengät) mediaani 289 € (n=6)",
+   "⚠️ kate ~-31 € (ROI -20%, myy grailed ~181 €; Yahoo JP toteutuneet (kengät): mediaani 289 €, p25 185 € (n=6) → geneerinen ~237 € × 1.15 EU-taso)",
+   "1600 SEK + ~15 € posti = 158 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1796727608,
+  "resale": 181,
+  "profit": -31,
+  "roi": -0.2,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 289 €, p25 185 € (n=6) → geneerinen ~237 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~181 € → käteen ~126 € kulujen ja tinkimisen jälkeen",
+   "osto 158 € + toimitus = 158 €"
+  ],
+  "risk": {
+   "fake": 65,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "YHT37UZCgS",
   "brand": "Marsèll",
   "title": "Marsèll Aavikkokengät",
@@ -58399,199 +58660,6 @@
    "massakollaboraatio/diffuusio 'adidas' ×0.35",
    "myynti grailed ~29 € → käteen ~20 € kulujen ja tinkimisen jälkeen",
    "osto 26 € + toimitus = 42 €"
-  ]
- },
- {
-  "id": "tradera-537384578",
-  "brand": "Hussein Chalayan · Tradera 🇸🇪",
-  "title": "Puma Hussein Chalayan tunn jacka storlek XS 34",
-  "price": 13.05,
-  "value": 243,
-  "score": 18.64,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1000736/537384578/puma-hussein-chalayan-tunn-jacka-storlek-xs-34",
-  "image": "https://img.tradera.net/images/819/480286819_4856cd94-4d12-4ccd-9e22-13afe57513dc.jpg",
-  "reasons": [
-   "Japanissa myyty mediaani 71 € (n=45)",
-   "kate ~15 € (ROI 52%, myy grailed ~64 €; brändiarvio ~64 € (ei mallivertailua eikä Yahoo-dataa))",
-   "150 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794470112,
-  "resale": 64,
-  "profit": 15,
-  "roi": 0.52,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~64 € (ei mallivertailua eikä Yahoo-dataa)",
-   "massakollaboraatio/diffuusio 'puma' ×0.35",
-   "myynti grailed ~64 € → käteen ~44 € kulujen ja tinkimisen jälkeen",
-   "osto 13 € + toimitus = 29 €"
-  ]
- },
- {
-  "id": "tradera-760324555",
-  "brand": "Prada · Tradera 🇸🇪",
-  "title": "Prada mörkblå jacka",
-  "price": 104.4,
-  "value": 243,
-  "score": 2.33,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1000695/760324555/prada-morkbla-jacka",
-  "image": "https://img.tradera.net/images/720/667708720_7edea7eb-09a3-4678-92aa-a5e4f0812e86.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 165 €",
-   "Japanissa myyty mediaani 92 € (n=88)",
-   "⚠️ kate ~-32 € (ROI -26%, myy grailed ~128 €; brändiarvio ~182 € (ei mallivertailua eikä Yahoo-dataa))",
-   "1200 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794470118,
-  "resale": 128,
-  "profit": -32,
-  "roi": -0.26,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~182 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~128 € → käteen ~89 € kulujen ja tinkimisen jälkeen",
-   "osto 104 € + toimitus = 120 €"
-  ]
- },
- {
-  "id": "tradera-758894903",
-  "brand": "Miu Miu · Tradera 🇸🇪",
-  "title": "Miu Miu-sneakers med glitter och nitar, silverfärgade",
-  "price": 89.35,
-  "value": 213,
-  "score": 2.38,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340303/758894903/miu-miu-sneakers-med-glitter-och-nitar-silverfargade",
-  "image": "https://img.tradera.net/images/026/666600026_ef573ef0-91a7-467b-b9b9-083c80a71f2f.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 150 €",
-   "Japanissa myyty (kengät) mediaani 74 € (n=10)",
-   "⚠️ kate ~-68 € (ROI -64%, myy grailed ~55 €; Yahoo JP toteutuneet (kengät): mediaani 74 €, p25 26 € (n=10) → geneerinen ~50 € × 1.15 EU-taso)",
-   "1027 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794470118,
-  "resale": 55,
-  "profit": -68,
-  "roi": -0.64,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 74 €, p25 26 € (n=10) → geneerinen ~50 € × 1.15 EU-taso",
-   "myynti grailed ~55 € → käteen ~38 € kulujen ja tinkimisen jälkeen",
-   "osto 89 € + toimitus = 105 €"
-  ]
- },
- {
-  "id": "tradera-756890539",
-  "brand": "Miu Miu · Tradera 🇸🇪",
-  "title": "Miu Miu Sneakers, vinröd, EUR 35.5",
-  "price": 35.67,
-  "value": 213,
-  "score": 5.97,
-  "label": "🚨 INSANE",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340303/756890539/miu-miu-sneakers-vinrod-eur-35-5",
-  "image": "https://img.tradera.net/images/491/665029491_ec6ce1e9-7638-40c7-a8c8-ac37c6e4f62e.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 150 €",
-   "Japanissa myyty (kengät) mediaani 74 € (n=10)",
-   "⚠️ kate ~-14 € (ROI -27%, myy grailed ~55 €; Yahoo JP toteutuneet (kengät): mediaani 74 €, p25 26 € (n=10) → geneerinen ~50 € × 1.15 EU-taso)",
-   "410 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794470119,
-  "resale": 55,
-  "profit": -14,
-  "roi": -0.27,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 74 €, p25 26 € (n=10) → geneerinen ~50 € × 1.15 EU-taso",
-   "myynti grailed ~55 € → käteen ~38 € kulujen ja tinkimisen jälkeen",
-   "osto 36 € + toimitus = 52 €"
-  ]
- },
- {
-  "id": "tradera-753149097",
-  "brand": "Miu Miu · Tradera 🇸🇪",
-  "title": "Miu Miu-skor, bruna, storlek 41",
-  "price": 52.11,
-  "value": 213,
-  "score": 4.08,
-  "label": "🚨 INSANE",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340304/753149097/miu-miu-skor-bruna-storlek-41",
-  "image": "https://img.tradera.net/images/073/662104073_3aaf2671-2b26-4287-8269-569208de6706.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 150 €",
-   "Japanissa myyty (kengät) mediaani 74 € (n=10)",
-   "⚠️ kate ~-30 € (ROI -45%, myy grailed ~55 €; Yahoo JP toteutuneet (kengät): mediaani 74 €, p25 26 € (n=10) → geneerinen ~50 € × 1.15 EU-taso)",
-   "599 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794470120,
-  "resale": 55,
-  "profit": -30,
-  "roi": -0.45,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 74 €, p25 26 € (n=10) → geneerinen ~50 € × 1.15 EU-taso",
-   "myynti grailed ~55 € → käteen ~38 € kulujen ja tinkimisen jälkeen",
-   "osto 52 € + toimitus = 68 €"
-  ]
- },
- {
-  "id": "tradera-760319315",
-  "brand": "Miu Miu · Tradera 🇸🇪",
-  "title": "Miu Miu Sneakers, Svarta, Storlek 37.5",
-  "price": 76.91,
-  "value": 213,
-  "score": 2.77,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340303/760319315/miu-miu-sneakers-svarta-storlek-37-5",
-  "image": "https://img.tradera.net/images/192/667704192_32199cbe-594c-4b7c-b3a1-73263ef522ca.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 150 €",
-   "Japanissa myyty (kengät) mediaani 74 € (n=10)",
-   "⚠️ kate ~-55 € (ROI -59%, myy grailed ~55 €; Yahoo JP toteutuneet (kengät): mediaani 74 €, p25 26 € (n=10) → geneerinen ~50 € × 1.15 EU-taso)",
-   "884 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794470120,
-  "resale": 55,
-  "profit": -55,
-  "roi": -0.59,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 74 €, p25 26 € (n=10) → geneerinen ~50 € × 1.15 EU-taso",
-   "myynti grailed ~55 € → käteen ~38 € kulujen ja tinkimisen jälkeen",
-   "osto 77 € + toimitus = 93 €"
   ]
  }
 ]
