@@ -1,75 +1,75 @@
 # 🛒 Toivelista: nykyiset osumat
 
-Päivitetty 2026-12-08 15:58 UTC. Lisää asioita kommentoimalla issueen "🛒 Toivelista". Hinnat perillä Suomessa (Ruotsi + ~15 € posti).
+Päivitetty 2026-12-09 02:13 UTC. Lisää asioita kommentoimalla issueen "🛒 Toivelista". Hinnat perillä Suomessa (Ruotsi + ~15 € posti).
 
 ## Läppäriteline MacBookille
 
-78 osumaa · mediaani 15 € · hälytysraja 70 € · uutena 98 €
+78 osumaa · mediaani 17 € · hälytysraja 70 € · uutena 98 €
 
-- ⭐ **17 €** [Mozi AR-2 kannettavan teline kääntyvällä alustalla](https://www.tori.fi/recommerce/forsale/item/47929282) · Tori · −83 % uushinnasta 98 €; 13 % yli käytettyjen mediaanin 15 €
-- ⭐ **20 €** [Twelve South pöytäteline MacBookille](https://www.tori.fi/recommerce/forsale/item/50444790) · Tori · −80 % uushinnasta 98 €; 33 % yli käytettyjen mediaanin 15 €
-- ⭐ **20 €** [Mozi läppäriteline alumiinia](https://www.tori.fi/recommerce/forsale/item/49903741) · Tori · −80 % uushinnasta 98 €; 33 % yli käytettyjen mediaanin 15 €
-- ⭐ **20 €** [K&M Läppäriteline Spider Pro 18868](https://www.tori.fi/recommerce/forsale/item/44732137) · Tori · −80 % uushinnasta 98 €; 33 % yli käytettyjen mediaanin 15 €
-- ⭐ **25 €** [Apple BookArc teline MacBook prolle](https://www.tori.fi/recommerce/forsale/item/47643969) · Tori · −74 % uushinnasta 98 €; 67 % yli käytettyjen mediaanin 15 €
-- ⭐ **25 €** [Kannettavan tietokoneen teline Rain Design mStand](https://www.tori.fi/recommerce/forsale/item/50997461) · Tori · −74 % uushinnasta 98 €; 67 % yli käytettyjen mediaanin 15 €
-- ⭐ **28 €** [Twelve South Curve Riser](https://www.blocket.se/recommerce/forsale/item/27431471) · Blocket 🇸🇪 · −71 % uushinnasta 98 €; 87 % yli käytettyjen mediaanin 15 €; 13 € + ~15 € posti, kysy lähettääkö Suomeen
-- ⭐ **30 €** [Twelve South Curve läppäriteline](https://www.tori.fi/recommerce/forsale/item/50403113) · Tori · −69 % uushinnasta 98 €; 100 % yli käytettyjen mediaanin 15 €
-- ⭐ **30 €** [Satechi Aluminum Laptop Stand](https://www.tori.fi/recommerce/forsale/item/50956713) · Tori · −69 % uushinnasta 98 €; 100 % yli käytettyjen mediaanin 15 €
-- ⭐ **39 €** [K&M 12185 - kannettavan tietokoneen teline](https://www.tori.fi/recommerce/forsale/item/44187870) · Tori · −60 % uushinnasta 98 €; 160 % yli käytettyjen mediaanin 15 €
-- ⭐ **49 €** [Twelve South Curve-stativ till Laptops](https://www.blocket.se/recommerce/forsale/item/28236011) · Blocket 🇸🇪 · −50 % uushinnasta 98 €; 226 % yli käytettyjen mediaanin 15 €; 34 € + ~15 € posti, kysy lähettääkö Suomeen
-- ⭐ **54 €** [Twelve South HiRise laptopställ](https://www.blocket.se/recommerce/forsale/item/25917452) · Blocket 🇸🇪 · −45 % uushinnasta 98 €; 261 % yli käytettyjen mediaanin 15 €; 39 € + ~15 € posti, kysy lähettääkö Suomeen
-- ⭐ **57 €** [Bakker Elkhuizen- laptop stand](https://www.blocket.se/recommerce/forsale/item/20645160) · Blocket 🇸🇪 · −42 % uushinnasta 98 €; 281 % yli käytettyjen mediaanin 15 €; 42 € + ~15 € posti, kysy lähettääkö Suomeen
-- ⭐ **63 €** [Twelve South HiRise laptopställ aluminium silver](https://www.blocket.se/recommerce/forsale/item/22528144) · Blocket 🇸🇪 · −36 % uushinnasta 98 €; 319 % yli käytettyjen mediaanin 15 €; 48 € + ~15 € posti, kysy lähettääkö Suomeen
-- ⭐ **129 €** [UUSI K&M 12150 Laptop Stand](https://www.tori.fi/recommerce/forsale/item/23048733) · Tori · −-32 % uushinnasta 98 €; 760 % yli käytettyjen mediaanin 15 €
+- ⭐ **17 €** [Mozi AR-2 kannettavan teline kääntyvällä alustalla](https://www.tori.fi/recommerce/forsale/item/47929282) · Tori · −83 % uushinnasta 98 €; 0 % alle käytettyjen mediaanin 17 €
+- ⭐ **20 €** [Twelve South ParcSlope kannettavan tietokoneen teline, harmaa](https://www.tori.fi/recommerce/forsale/item/51004067) · Tori · −80 % uushinnasta 98 €; 18 % yli käytettyjen mediaanin 17 €
+- ⭐ **20 €** [Twelve South pöytäteline MacBookille](https://www.tori.fi/recommerce/forsale/item/50444790) · Tori · −80 % uushinnasta 98 €; 18 % yli käytettyjen mediaanin 17 €
+- ⭐ **20 €** [Mozi läppäriteline alumiinia](https://www.tori.fi/recommerce/forsale/item/49903741) · Tori · −80 % uushinnasta 98 €; 18 % yli käytettyjen mediaanin 17 €
+- ⭐ **20 €** [K&M Läppäriteline Spider Pro 18868](https://www.tori.fi/recommerce/forsale/item/44732137) · Tori · −80 % uushinnasta 98 €; 18 % yli käytettyjen mediaanin 17 €
+- ⭐ **25 €** [Apple BookArc teline MacBook prolle](https://www.tori.fi/recommerce/forsale/item/47643969) · Tori · −74 % uushinnasta 98 €; 47 % yli käytettyjen mediaanin 17 €
+- ⭐ **25 €** [Kannettavan tietokoneen teline Rain Design mStand](https://www.tori.fi/recommerce/forsale/item/50997461) · Tori · −74 % uushinnasta 98 €; 47 % yli käytettyjen mediaanin 17 €
+- ⭐ **28 €** [Twelve South Curve Riser](https://www.blocket.se/recommerce/forsale/item/27431471) · Blocket 🇸🇪 · −71 % uushinnasta 98 €; 65 % yli käytettyjen mediaanin 17 €; 13 € + ~15 € posti, kysy lähettääkö Suomeen
+- ⭐ **30 €** [Twelve South Curve läppäriteline](https://www.tori.fi/recommerce/forsale/item/50403113) · Tori · −69 % uushinnasta 98 €; 76 % yli käytettyjen mediaanin 17 €
+- ⭐ **30 €** [Satechi Aluminum Laptop Stand](https://www.tori.fi/recommerce/forsale/item/50956713) · Tori · −69 % uushinnasta 98 €; 76 % yli käytettyjen mediaanin 17 €
+- ⭐ **39 €** [K&M 12185 - kannettavan tietokoneen teline](https://www.tori.fi/recommerce/forsale/item/44187870) · Tori · −60 % uushinnasta 98 €; 129 % yli käytettyjen mediaanin 17 €
+- ⭐ **49 €** [Twelve South Curve-stativ till Laptops](https://www.blocket.se/recommerce/forsale/item/28236011) · Blocket 🇸🇪 · −50 % uushinnasta 98 €; 188 % yli käytettyjen mediaanin 17 €; 34 € + ~15 € posti, kysy lähettääkö Suomeen
+- ⭐ **54 €** [Twelve South HiRise laptopställ](https://www.blocket.se/recommerce/forsale/item/25917452) · Blocket 🇸🇪 · −45 % uushinnasta 98 €; 219 % yli käytettyjen mediaanin 17 €; 39 € + ~15 € posti, kysy lähettääkö Suomeen
+- ⭐ **57 €** [Bakker Elkhuizen- laptop stand](https://www.blocket.se/recommerce/forsale/item/20645160) · Blocket 🇸🇪 · −42 % uushinnasta 98 €; 236 % yli käytettyjen mediaanin 17 €; 42 € + ~15 € posti, kysy lähettääkö Suomeen
+- ⭐ **63 €** [Twelve South HiRise laptopställ aluminium silver](https://www.blocket.se/recommerce/forsale/item/22528144) · Blocket 🇸🇪 · −36 % uushinnasta 98 €; 270 % yli käytettyjen mediaanin 17 €; 48 € + ~15 € posti, kysy lähettääkö Suomeen
+- ⭐ **129 €** [UUSI K&M 12150 Laptop Stand](https://www.tori.fi/recommerce/forsale/item/23048733) · Tori · −-32 % uushinnasta 98 €; 659 % yli käytettyjen mediaanin 17 €
 - **0 €** [Kannettavan tietokoneen teline](https://www.tori.fi/recommerce/forsale/item/32382607) · Tori · ilmainen
-- **2 €** [Valkoinen metallinen läppäriteline](https://www.tori.fi/recommerce/forsale/item/48932917) · Tori · −98 % uushinnasta 98 €; 87 % alle käytettyjen mediaanin 15 €
-- **3 €** [Ikean musta läppäriteline/-alusta](https://www.tori.fi/recommerce/forsale/item/29008307) · Tori · −97 % uushinnasta 98 €; 80 % alle käytettyjen mediaanin 15 €
-- **3 €** [Pinkki läppäriteline](https://www.tori.fi/recommerce/forsale/item/38820161) · Tori · −97 % uushinnasta 98 €; 80 % alle käytettyjen mediaanin 15 €
-- **3 €** [Läppäriteline](https://www.tori.fi/recommerce/forsale/item/38182211) · Tori · −97 % uushinnasta 98 €; 80 % alle käytettyjen mediaanin 15 €
-- **4 €** [Kokoontaitettava kannettava tietokoneteli,laptop stand](https://www.tori.fi/recommerce/forsale/item/50785677) · Tori · −96 % uushinnasta 98 €; 73 % alle käytettyjen mediaanin 15 €
-- **4 €** [Fellowes läppäriteline](https://www.tori.fi/recommerce/forsale/item/49689657) · Tori · −96 % uushinnasta 98 €; 73 % alle käytettyjen mediaanin 15 €
-- **4 €** [Ergowork Xwork Foldable Stand kannettavan teline](https://www.tori.fi/recommerce/forsale/item/43521366) · Tori · −96 % uushinnasta 98 €; 73 % alle käytettyjen mediaanin 15 €
-- **5 €** [Säädettävä alumiininen tietokoneteline / Kannettavan teline](https://www.tori.fi/recommerce/forsale/item/50924110) · Tori · −95 % uushinnasta 98 €; 67 % alle käytettyjen mediaanin 15 €
-- **5 €** [Kannettavan teline](https://www.tori.fi/recommerce/forsale/item/44510358) · Tori · −95 % uushinnasta 98 €; 67 % alle käytettyjen mediaanin 15 €
-- **5 €** [Kannettavan pöytäteline](https://www.tori.fi/recommerce/forsale/item/50679151) · Tori · −95 % uushinnasta 98 €; 67 % alle käytettyjen mediaanin 15 €
-- **5 €** [Adjustable folding laptop stand / kannettavan tietokoneen teline](https://www.tori.fi/recommerce/forsale/item/50303222) · Tori · −95 % uushinnasta 98 €; 67 % alle käytettyjen mediaanin 15 €
-- **5 €** [Kannettavan teline](https://www.tori.fi/recommerce/forsale/item/23631612) · Tori · −95 % uushinnasta 98 €; 67 % alle käytettyjen mediaanin 15 €
-- **5 €** [Kannettavan tietokoneen teline](https://www.tori.fi/recommerce/forsale/item/45195456) · Tori · −95 % uushinnasta 98 €; 67 % alle käytettyjen mediaanin 15 €
-- **5 €** [Ikea Läppäriteline](https://www.tori.fi/recommerce/forsale/item/48600229) · Tori · −95 % uushinnasta 98 €; 67 % alle käytettyjen mediaanin 15 €
-- **5 €** [IKEA läppäriteline](https://www.tori.fi/recommerce/forsale/item/42510902) · Tori · −95 % uushinnasta 98 €; 67 % alle käytettyjen mediaanin 15 €
-- **6 €** [Metallinen, kevyt kannettavan  teline](https://www.tori.fi/recommerce/forsale/item/23631809) · Tori · −94 % uushinnasta 98 €; 60 % alle käytettyjen mediaanin 15 €
-- **6 €** [Läppäriteline - notebook stand](https://www.tori.fi/recommerce/forsale/item/41424605) · Tori · −94 % uushinnasta 98 €; 60 % alle käytettyjen mediaanin 15 €
-- **7 €** [Ergonominen läppäriteline](https://www.tori.fi/recommerce/forsale/item/50592743) · Tori · −93 % uushinnasta 98 €; 53 % alle käytettyjen mediaanin 15 €
-- **7 €** [Kannettavan teline](https://www.tori.fi/recommerce/forsale/item/44276636) · Tori · −93 % uushinnasta 98 €; 53 % alle käytettyjen mediaanin 15 €
-- **8 €** [Kannettavan tietokoneen korotusteline, musta metalli](https://www.tori.fi/recommerce/forsale/item/50874030) · Tori · −92 % uushinnasta 98 €; 47 % alle käytettyjen mediaanin 15 €
-- **8 €** [Kokoontaitettava laptop-teline/kannettavan teline/laptop stand](https://www.tori.fi/recommerce/forsale/item/49730771) · Tori · −92 % uushinnasta 98 €; 47 % alle käytettyjen mediaanin 15 €
-- **8 €** [Kokoontaitettava laptop-teline/kannettavan teline/laptop stand](https://www.tori.fi/recommerce/forsale/item/49730945) · Tori · −92 % uushinnasta 98 €; 47 % alle käytettyjen mediaanin 15 €
-- **8 €** [Uusi taitettava alumiininen kannettavan tietokoneen teline / Laptop Stand](https://www.tori.fi/recommerce/forsale/item/48151642) · Tori · −92 % uushinnasta 98 €; 47 % alle käytettyjen mediaanin 15 €
-- **8 €** [Kannettavan tietokoneen teline – taitettava ja säädettävä, valkoinen](https://www.tori.fi/recommerce/forsale/item/49004290) · Tori · −92 % uushinnasta 98 €; 47 % alle käytettyjen mediaanin 15 €
-- **8 €** [Deltaco kannettavan/tabletin teline](https://www.tori.fi/recommerce/forsale/item/38429025) · Tori · −92 % uushinnasta 98 €; 47 % alle käytettyjen mediaanin 15 €
-- **10 €** [ErgoWork Nomad Laptop Stand - Laptop Stand](https://www.tori.fi/recommerce/forsale/item/50739901) · Tori · −90 % uushinnasta 98 €; 33 % alle käytettyjen mediaanin 15 €
-- **10 €** [Saadettava alumiini kannettavan/tabletin/kirjan teline](https://www.tori.fi/recommerce/forsale/item/50082218) · Tori · −90 % uushinnasta 98 €; 33 % alle käytettyjen mediaanin 15 €
-- **10 €** [Ergowork kannettavan tietokoneen teline](https://www.tori.fi/recommerce/forsale/item/39550314) · Tori · −90 % uushinnasta 98 €; 33 % alle käytettyjen mediaanin 15 €
-- **10 €** [Läppäriteline vesa-kiinnityksellä](https://www.tori.fi/recommerce/forsale/item/50147808) · Tori · −90 % uushinnasta 98 €; 33 % alle käytettyjen mediaanin 15 €
-- **10 €** [targus kannettavan tietokoneen teline](https://www.tori.fi/recommerce/forsale/item/48923937) · Tori · −90 % uushinnasta 98 €; 33 % alle käytettyjen mediaanin 15 €
-- **10 €** [kannettavan tietokoneen teline kahdella tuulettimella](https://www.tori.fi/recommerce/forsale/item/50760095) · Tori · −90 % uushinnasta 98 €; 33 % alle käytettyjen mediaanin 15 €
-- **10 €** [Stand for a laptop. Connects to office chair](https://www.tori.fi/recommerce/forsale/item/40673703) · Tori · −90 % uushinnasta 98 €; 33 % alle käytettyjen mediaanin 15 €
-- **10 €** [Kannettavan tietokoneen teline](https://www.huuto.net/kohteet/kannettavan-tietokoneen-teline/655090769) · Huuto · −90 % uushinnasta 98 €; 33 % alle käytettyjen mediaanin 15 €; huutokauppa, hinta voi nousta
-- **12 €** [Amazon Basics säädettävä läppäriteline (metalliverkko, musta)](https://www.tori.fi/recommerce/forsale/item/45221497) · Tori · −88 % uushinnasta 98 €; 20 % alle käytettyjen mediaanin 15 €
-- **13 €** [Säädettävä alumiininen läppäriteline 8-16 tuumalle](https://www.tori.fi/recommerce/forsale/item/47693491) · Tori · −87 % uushinnasta 98 €; 13 % alle käytettyjen mediaanin 15 €
-- **15 €** [Lightweight Foldable Laptop Stand — Nexstand Style](https://www.tori.fi/recommerce/forsale/item/46704929) · Tori · −85 % uushinnasta 98 €; 0 % alle käytettyjen mediaanin 15 €
-- **15 €** [Kannettavan tietokoneen teline 11-13" läppäreille](https://www.tori.fi/recommerce/forsale/item/47052657) · Tori · −85 % uushinnasta 98 €; 0 % alle käytettyjen mediaanin 15 €
-- **15 €** [Griffin Elevated Aluminium Laptop Stand](https://www.tori.fi/recommerce/forsale/item/35638678) · Tori · −85 % uushinnasta 98 €; 0 % alle käytettyjen mediaanin 15 €
-- **15 €** [Jysk läppäriteline](https://www.tori.fi/recommerce/forsale/item/46640714) · Tori · −85 % uushinnasta 98 €; 0 % alle käytettyjen mediaanin 15 €
-- **18 €** [Läppäriteline pähkinäpuuta, pysty](https://www.tori.fi/recommerce/forsale/item/50245110) · Tori · −82 % uushinnasta 98 €; 20 % yli käytettyjen mediaanin 15 €
-- **19 €** [SAMDI:n puinen kannettavan tietokoneen teline](https://www.tori.fi/recommerce/forsale/item/46611958) · Tori · −81 % uushinnasta 98 €; 27 % yli käytettyjen mediaanin 15 €
-- **20 €** [MacBook pöytäteline](https://www.tori.fi/recommerce/forsale/item/37164926) · Tori · −80 % uushinnasta 98 €; 33 % yli käytettyjen mediaanin 15 €
-- **20 €** [Griffin Laptop Stand](https://www.tori.fi/recommerce/forsale/item/50700129) · Tori · −80 % uushinnasta 98 €; 33 % yli käytettyjen mediaanin 15 €
-- **24 €** [2-i-1 laptopställ – 3D-printat](https://www.blocket.se/recommerce/forsale/item/25689995) · Blocket 🇸🇪 · −76 % uushinnasta 98 €; 57 % yli käytettyjen mediaanin 15 €; 9 € + ~15 € posti, kysy lähettääkö Suomeen
+- **2 €** [Valkoinen metallinen läppäriteline](https://www.tori.fi/recommerce/forsale/item/48932917) · Tori · −98 % uushinnasta 98 €; 88 % alle käytettyjen mediaanin 17 €
+- **3 €** [Ikean musta läppäriteline/-alusta](https://www.tori.fi/recommerce/forsale/item/29008307) · Tori · −97 % uushinnasta 98 €; 82 % alle käytettyjen mediaanin 17 €
+- **3 €** [Pinkki läppäriteline](https://www.tori.fi/recommerce/forsale/item/38820161) · Tori · −97 % uushinnasta 98 €; 82 % alle käytettyjen mediaanin 17 €
+- **3 €** [Läppäriteline](https://www.tori.fi/recommerce/forsale/item/38182211) · Tori · −97 % uushinnasta 98 €; 82 % alle käytettyjen mediaanin 17 €
+- **4 €** [Kokoontaitettava kannettava tietokoneteli,laptop stand](https://www.tori.fi/recommerce/forsale/item/50785677) · Tori · −96 % uushinnasta 98 €; 76 % alle käytettyjen mediaanin 17 €
+- **4 €** [Fellowes läppäriteline](https://www.tori.fi/recommerce/forsale/item/49689657) · Tori · −96 % uushinnasta 98 €; 76 % alle käytettyjen mediaanin 17 €
+- **4 €** [Ergowork Xwork Foldable Stand kannettavan teline](https://www.tori.fi/recommerce/forsale/item/43521366) · Tori · −96 % uushinnasta 98 €; 76 % alle käytettyjen mediaanin 17 €
+- **5 €** [Säädettävä alumiininen tietokoneteline / Kannettavan teline](https://www.tori.fi/recommerce/forsale/item/50924110) · Tori · −95 % uushinnasta 98 €; 71 % alle käytettyjen mediaanin 17 €
+- **5 €** [Kannettavan teline](https://www.tori.fi/recommerce/forsale/item/44510358) · Tori · −95 % uushinnasta 98 €; 71 % alle käytettyjen mediaanin 17 €
+- **5 €** [Kannettavan pöytäteline](https://www.tori.fi/recommerce/forsale/item/50679151) · Tori · −95 % uushinnasta 98 €; 71 % alle käytettyjen mediaanin 17 €
+- **5 €** [Kannettavan teline](https://www.tori.fi/recommerce/forsale/item/23631612) · Tori · −95 % uushinnasta 98 €; 71 % alle käytettyjen mediaanin 17 €
+- **5 €** [Kannettavan tietokoneen teline](https://www.tori.fi/recommerce/forsale/item/45195456) · Tori · −95 % uushinnasta 98 €; 71 % alle käytettyjen mediaanin 17 €
+- **5 €** [Ikea Läppäriteline](https://www.tori.fi/recommerce/forsale/item/48600229) · Tori · −95 % uushinnasta 98 €; 71 % alle käytettyjen mediaanin 17 €
+- **5 €** [IKEA läppäriteline](https://www.tori.fi/recommerce/forsale/item/42510902) · Tori · −95 % uushinnasta 98 €; 71 % alle käytettyjen mediaanin 17 €
+- **6 €** [Metallinen, kevyt kannettavan  teline](https://www.tori.fi/recommerce/forsale/item/23631809) · Tori · −94 % uushinnasta 98 €; 65 % alle käytettyjen mediaanin 17 €
+- **6 €** [Läppäriteline - notebook stand](https://www.tori.fi/recommerce/forsale/item/41424605) · Tori · −94 % uushinnasta 98 €; 65 % alle käytettyjen mediaanin 17 €
+- **7 €** [Ergonominen läppäriteline](https://www.tori.fi/recommerce/forsale/item/50592743) · Tori · −93 % uushinnasta 98 €; 59 % alle käytettyjen mediaanin 17 €
+- **7 €** [Kannettavan teline](https://www.tori.fi/recommerce/forsale/item/44276636) · Tori · −93 % uushinnasta 98 €; 59 % alle käytettyjen mediaanin 17 €
+- **8 €** [Kannettavan tietokoneen korotusteline, musta metalli](https://www.tori.fi/recommerce/forsale/item/50874030) · Tori · −92 % uushinnasta 98 €; 53 % alle käytettyjen mediaanin 17 €
+- **8 €** [Kokoontaitettava laptop-teline/kannettavan teline/laptop stand](https://www.tori.fi/recommerce/forsale/item/49730771) · Tori · −92 % uushinnasta 98 €; 53 % alle käytettyjen mediaanin 17 €
+- **8 €** [Kokoontaitettava laptop-teline/kannettavan teline/laptop stand](https://www.tori.fi/recommerce/forsale/item/49730945) · Tori · −92 % uushinnasta 98 €; 53 % alle käytettyjen mediaanin 17 €
+- **8 €** [Uusi taitettava alumiininen kannettavan tietokoneen teline / Laptop Stand](https://www.tori.fi/recommerce/forsale/item/48151642) · Tori · −92 % uushinnasta 98 €; 53 % alle käytettyjen mediaanin 17 €
+- **8 €** [Kannettavan tietokoneen teline – taitettava ja säädettävä, valkoinen](https://www.tori.fi/recommerce/forsale/item/49004290) · Tori · −92 % uushinnasta 98 €; 53 % alle käytettyjen mediaanin 17 €
+- **8 €** [Deltaco kannettavan/tabletin teline](https://www.tori.fi/recommerce/forsale/item/38429025) · Tori · −92 % uushinnasta 98 €; 53 % alle käytettyjen mediaanin 17 €
+- **10 €** [ErgoWork Nomad Laptop Stand - Laptop Stand](https://www.tori.fi/recommerce/forsale/item/50739901) · Tori · −90 % uushinnasta 98 €; 41 % alle käytettyjen mediaanin 17 €
+- **10 €** [Saadettava alumiini kannettavan/tabletin/kirjan teline](https://www.tori.fi/recommerce/forsale/item/50082218) · Tori · −90 % uushinnasta 98 €; 41 % alle käytettyjen mediaanin 17 €
+- **10 €** [Ergowork kannettavan tietokoneen teline](https://www.tori.fi/recommerce/forsale/item/39550314) · Tori · −90 % uushinnasta 98 €; 41 % alle käytettyjen mediaanin 17 €
+- **10 €** [Läppäriteline vesa-kiinnityksellä](https://www.tori.fi/recommerce/forsale/item/50147808) · Tori · −90 % uushinnasta 98 €; 41 % alle käytettyjen mediaanin 17 €
+- **10 €** [targus kannettavan tietokoneen teline](https://www.tori.fi/recommerce/forsale/item/48923937) · Tori · −90 % uushinnasta 98 €; 41 % alle käytettyjen mediaanin 17 €
+- **10 €** [kannettavan tietokoneen teline kahdella tuulettimella](https://www.tori.fi/recommerce/forsale/item/50760095) · Tori · −90 % uushinnasta 98 €; 41 % alle käytettyjen mediaanin 17 €
+- **10 €** [Stand for a laptop. Connects to office chair](https://www.tori.fi/recommerce/forsale/item/40673703) · Tori · −90 % uushinnasta 98 €; 41 % alle käytettyjen mediaanin 17 €
+- **10 €** [Kannettavan tietokoneen teline](https://www.huuto.net/kohteet/kannettavan-tietokoneen-teline/655090769) · Huuto · −90 % uushinnasta 98 €; 41 % alle käytettyjen mediaanin 17 €; huutokauppa, hinta voi nousta
+- **12 €** [Amazon Basics säädettävä läppäriteline (metalliverkko, musta)](https://www.tori.fi/recommerce/forsale/item/45221497) · Tori · −88 % uushinnasta 98 €; 29 % alle käytettyjen mediaanin 17 €
+- **13 €** [Säädettävä alumiininen läppäriteline 8-16 tuumalle](https://www.tori.fi/recommerce/forsale/item/47693491) · Tori · −87 % uushinnasta 98 €; 24 % alle käytettyjen mediaanin 17 €
+- **15 €** [Lightweight Foldable Laptop Stand — Nexstand Style](https://www.tori.fi/recommerce/forsale/item/46704929) · Tori · −85 % uushinnasta 98 €; 12 % alle käytettyjen mediaanin 17 €
+- **15 €** [Kannettavan tietokoneen teline 11-13" läppäreille](https://www.tori.fi/recommerce/forsale/item/47052657) · Tori · −85 % uushinnasta 98 €; 12 % alle käytettyjen mediaanin 17 €
+- **15 €** [Griffin Elevated Aluminium Laptop Stand](https://www.tori.fi/recommerce/forsale/item/35638678) · Tori · −85 % uushinnasta 98 €; 12 % alle käytettyjen mediaanin 17 €
+- **15 €** [Jysk läppäriteline](https://www.tori.fi/recommerce/forsale/item/46640714) · Tori · −85 % uushinnasta 98 €; 12 % alle käytettyjen mediaanin 17 €
+- **18 €** [Läppäriteline pähkinäpuuta, pysty](https://www.tori.fi/recommerce/forsale/item/50245110) · Tori · −82 % uushinnasta 98 €; 6 % yli käytettyjen mediaanin 17 €
+- **19 €** [SAMDI:n puinen kannettavan tietokoneen teline](https://www.tori.fi/recommerce/forsale/item/46611958) · Tori · −81 % uushinnasta 98 €; 12 % yli käytettyjen mediaanin 17 €
+- **20 €** [MacBook pöytäteline](https://www.tori.fi/recommerce/forsale/item/37164926) · Tori · −80 % uushinnasta 98 €; 18 % yli käytettyjen mediaanin 17 €
+- **20 €** [Griffin Laptop Stand](https://www.tori.fi/recommerce/forsale/item/50700129) · Tori · −80 % uushinnasta 98 €; 18 % yli käytettyjen mediaanin 17 €
+- **24 €** [2-i-1 laptopställ – 3D-printat](https://www.blocket.se/recommerce/forsale/item/25689995) · Blocket 🇸🇪 · −76 % uushinnasta 98 €; 39 % yli käytettyjen mediaanin 17 €; 9 € + ~15 € posti, kysy lähettääkö Suomeen
 
 ## Näyttövarsi yhdelle näytölle
 
-58 osumaa · mediaani 45 € · hälytysraja 90 € · uutena 130 €
+57 osumaa · mediaani 45 € · hälytysraja 90 € · uutena 130 €
 
 - ⭐ **15 €** [Ergotron MX näyttövarsi.](https://www.tori.fi/recommerce/forsale/item/46317082) · Tori · −88 % uushinnasta 130 €; 67 % alle käytettyjen mediaanin 45 €
 - ⭐ **20 €** [Ergotron Monitorin kiinnike säädettävällä varrella](https://www.tori.fi/recommerce/forsale/item/34378118) · Tori · −85 % uushinnasta 130 €; 56 % alle käytettyjen mediaanin 45 €
@@ -97,7 +97,6 @@ Päivitetty 2026-12-08 15:58 UTC. Lisää asioita kommentoimalla issueen "🛒 T
 - **15 €** [Näytön nivelvarsi pöytäkiinnityksellä](https://www.tori.fi/recommerce/forsale/item/50848577) · Tori · −88 % uushinnasta 130 €; 67 % alle käytettyjen mediaanin 45 €
 - **15 €** [Newstar FPMA-D550BLACK -monitorivarsi](https://www.tori.fi/recommerce/forsale/item/44206340) · Tori · −88 % uushinnasta 130 €; 67 % alle käytettyjen mediaanin 45 €
 - **15 €** [Omron X7 smart AFib upper-arm blood pressure monitor](https://www.tori.fi/recommerce/forsale/item/50481916) · Tori · −88 % uushinnasta 130 €; 67 % alle käytettyjen mediaanin 45 €
-- **20 €** [Bandago kaasujousellinen näytönvarsi / näyttöteline](https://www.tori.fi/recommerce/forsale/item/50788102) · Tori · −85 % uushinnasta 130 €; 56 % alle käytettyjen mediaanin 45 €
 - **25 €** [Deltaco monitorivarsi](https://www.tori.fi/recommerce/forsale/item/49702688) · Tori · −81 % uushinnasta 130 €; 45 % alle käytettyjen mediaanin 45 €
 - **25 €** [Yksivartinen näyttövarsi, pöytäkiinnitys](https://www.tori.fi/recommerce/forsale/item/47044251) · Tori · −81 % uushinnasta 130 €; 45 % alle käytettyjen mediaanin 45 €
 - **25 €** [Multibrackets M Deskmount Basic Single näytönjalka / monitorivarsi](https://www.tori.fi/recommerce/forsale/item/47579506) · Tori · −81 % uushinnasta 130 €; 45 % alle käytettyjen mediaanin 45 €
