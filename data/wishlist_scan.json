@@ -1,5 +1,5 @@
 {
- "generated": 1796882720,
+ "generated": 1796945233,
  "items": {
   "Läppäriteline MacBookille": [
    {
@@ -43,14 +43,6 @@
     "image": "https://img.tori.net/dynamic/default/item/38182211/53b1fb1e-1f95-4d86-a420-4665d54f5291"
    },
    {
-    "id": "tori-50785677",
-    "source": "tori",
-    "title": "Kokoontaitettava kannettava tietokoneteli,laptop stand",
-    "price": 4.0,
-    "url": "https://www.tori.fi/recommerce/forsale/item/50785677",
-    "image": "https://img.tori.net/dynamic/default/item/50785677/eadb6043-62b6-40f4-bfa5-7379b6bf0b75"
-   },
-   {
     "id": "tori-49689657",
     "source": "tori",
     "title": "Fellowes läppäriteline",
@@ -67,20 +59,20 @@
     "image": "https://img.tori.net/dynamic/default/item/43521366/2407153e-b94f-4df1-af69-9e0f5d77865e"
    },
    {
+    "id": "tori-51093059",
+    "source": "tori",
+    "title": "Taitettava läppäriteline",
+    "price": 5.0,
+    "url": "https://www.tori.fi/recommerce/forsale/item/51093059",
+    "image": "https://img.tori.net/dynamic/default/item/51093059/079e1a97-7dda-44fc-a6d0-0ebaa3718af4"
+   },
+   {
     "id": "tori-50924110",
     "source": "tori",
     "title": "Säädettävä alumiininen tietokoneteline / Kannettavan teline",
     "price": 5.0,
     "url": "https://www.tori.fi/recommerce/forsale/item/50924110",
     "image": "https://img.tori.net/dynamic/default/item/50924110/a1662a69-a4c2-45b5-8f52-b0be958e81bf"
-   },
-   {
-    "id": "tori-44510358",
-    "source": "tori",
-    "title": "Kannettavan teline",
-    "price": 5.0,
-    "url": "https://www.tori.fi/recommerce/forsale/item/44510358",
-    "image": "https://img.tori.net/dynamic/default/item/44510358/e4196ac9-e2bf-4012-9aa2-db16a4f7c5c2"
    },
    {
     "id": "tori-50679151",
@@ -606,7 +598,7 @@
     "id": "tori-51058787",
     "source": "tori",
     "title": "Säädettävä työpöytä/ Läppäriteline",
-    "price": 90.0,
+    "price": 80.0,
     "url": "https://www.tori.fi/recommerce/forsale/item/51058787",
     "image": "https://img.tori.net/dynamic/default/item/51058787/e1e778ff-c171-4caa-bef0-95acccb08127"
    },
@@ -709,6 +701,14 @@
     "image": "https://img.tori.net/dynamic/default/item/47044251/c60685c9-a9c2-4654-8737-90406e8365a3"
    },
    {
+    "id": "tori-51079889",
+    "source": "tori",
+    "title": "Kensington SmartFit Space-Saving monitorivarsi",
+    "price": 25.0,
+    "url": "https://www.tori.fi/recommerce/forsale/item/51079889",
+    "image": "https://img.tori.net/dynamic/default/item/51079889/b9fba917-1e0b-4d26-97d5-5d963404b710"
+   },
+   {
     "id": "tori-47579506",
     "source": "tori",
     "title": "Multibrackets M Deskmount Basic Single näytönjalka / monitorivarsi",
@@ -771,6 +771,14 @@
     "price": 30.0,
     "url": "https://www.tori.fi/recommerce/forsale/item/45932080",
     "image": "https://img.tori.net/dynamic/default/item/45932080/68773e1e-51ff-4c77-8bbe-4e7653d58474"
+   },
+   {
+    "id": "tori-51066977",
+    "source": "tori",
+    "title": "Autonomous Single Monitor Arm -monitorivarsi / näyttöteline",
+    "price": 35.0,
+    "url": "https://www.tori.fi/recommerce/forsale/item/51066977",
+    "image": "https://img.tori.net/dynamic/default/item/51066977/853c0643-78ba-4eee-a04c-54a2d1121596"
    },
    {
     "id": "tori-45046764",
@@ -845,14 +853,6 @@
     "image": "https://images.blocketcdn.se/dynamic/default/item/28826354/690bd039-caeb-4c70-982e-9e63027f0a07"
    },
    {
-    "id": "blocket-28703533",
-    "source": "blocket",
-    "title": "Köp 2 till pris av 1  LogilLink monitorarm med justerbar arm, svart",
-    "price": 45.45,
-    "url": "https://www.blocket.se/recommerce/forsale/item/28703533",
-    "image": "https://images.blocketcdn.se/dynamic/default/item/28703533/451fb85d-0ec6-4f23-9af0-3a031b36e90c"
-   },
-   {
     "id": "blocket-27834693",
     "source": "blocket",
     "title": "Digitus DA-90365 monitorarm med gasfjäder, grå, VESA",
@@ -891,6 +891,14 @@
     "price": 49.0,
     "url": "https://www.tori.fi/recommerce/forsale/item/19060948",
     "image": "https://img.tori.net/dynamic/default/2025/1/vertical-0/14/8/190/609/48_bd0db8aa-89d9-4a8b-a432-d8a1015ca9e6.jpg"
+   },
+   {
+    "id": "blocket-27461185",
+    "source": "blocket",
+    "title": "NY i kartong: Onkron G50 Black – Full motion skärmfäste / monitorarm (13–32\")",
+    "price": 49.8,
+    "url": "https://www.blocket.se/recommerce/forsale/item/27461185",
+    "image": "https://images.blocketcdn.se/dynamic/default/item/27461185/3ebe1490-3f2a-475c-bdac-0aee227695f8"
    },
    {
     "id": "blocket-26324794",
@@ -941,6 +949,22 @@
     "image": "https://img.tori.net/dynamic/default/item/45557942/f4d44b06-5b9b-4cf7-8ade-0f0e1e4f9fe0"
    },
    {
+    "id": "tori-46087782",
+    "source": "tori",
+    "title": "LCD ViewMaster näytönvarsi pöytäkiinnityksellä",
+    "price": 55.0,
+    "url": "https://www.tori.fi/recommerce/forsale/item/46087782",
+    "image": "https://img.tori.net/dynamic/default/item/46087782/fd2badaa-8763-46c3-8cbf-c2715b0e6870"
+   },
+   {
+    "id": "blocket-28895504",
+    "source": "blocket",
+    "title": "Arozzi Alzare Neo Pro Skärmarm",
+    "price": 57.63,
+    "url": "https://www.blocket.se/recommerce/forsale/item/28895504",
+    "image": "https://images.blocketcdn.se/dynamic/default/item/28895504/01b1e730-b435-4bb1-b9e3-f526eeb30a01"
+   },
+   {
     "id": "blocket-27997349",
     "source": "blocket",
     "title": "ICY BOX IB-MS504-T monitorarm för 2 skärmar",
@@ -955,14 +979,6 @@
     "price": 58.5,
     "url": "https://www.blocket.se/recommerce/forsale/item/24642329",
     "image": "https://images.blocketcdn.se/dynamic/default/item/24642329/f66b10f2-85af-4fee-a9d0-7c68f31aaeb1"
-   },
-   {
-    "id": "blocket-27461185",
-    "source": "blocket",
-    "title": "NY i kartong: Onkron G50 Black – Full motion skärmfäste / monitorarm (13–32\")",
-    "price": 58.5,
-    "url": "https://www.blocket.se/recommerce/forsale/item/27461185",
-    "image": "https://images.blocketcdn.se/dynamic/default/item/27461185/3ebe1490-3f2a-475c-bdac-0aee227695f8"
    },
    {
     "id": "tori-38969723",
@@ -995,6 +1011,14 @@
     "price": 75.81,
     "url": "https://www.blocket.se/recommerce/forsale/item/27099092",
     "image": "https://images.blocketcdn.se/dynamic/default/item/27099092/10207106-4560-432b-8c5c-4ec49f983cd9"
+   },
+   {
+    "id": "blocket-28907742",
+    "source": "blocket",
+    "title": "Skärmarm för 2 skärmar, gasfjäder, silver",
+    "price": 80.25,
+    "url": "https://www.blocket.se/recommerce/forsale/item/28907742",
+    "image": "https://images.blocketcdn.se/dynamic/default/item/28907742/e6c9a06b-5e45-4e40-b0b9-cccf5d8b81f4"
    },
    {
     "id": "blocket-28542145",
@@ -1067,6 +1091,14 @@
     "price": 276.0,
     "url": "https://www.blocket.se/recommerce/forsale/item/23049442",
     "image": "https://images.blocketcdn.se/dynamic/default/item/23049442/47b77dbc-0bdb-4c92-b873-5548b4e18354"
+   },
+   {
+    "id": "tori-51081578",
+    "source": "tori",
+    "title": "Myydään humanscale m8.1 double monitor arm",
+    "price": 329.0,
+    "url": "https://www.tori.fi/recommerce/forsale/item/51081578",
+    "image": "https://img.tori.net/dynamic/default/item/51081578/3efd2c48-af44-4219-a671-cf21a5c54ecc"
    },
    {
     "id": "blocket-28504014",
