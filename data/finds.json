@@ -1,5 +1,165 @@
 [
  {
+  "id": "tori-50965486",
+  "brand": "Valentino · Tori",
+  "title": "Valentino uusi laukku",
+  "price": 50.0,
+  "value": 171,
+  "score": 3.42,
+  "label": "🔥 KOVA DIILI",
+  "category": "laukku",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50965486",
+  "image": "https://img.tori.net/dynamic/default/item/50965486/a7adb5f2-6355-4896-bf9a-86318f34ffb9",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 138 €",
+   "Japanissa myyty (laukku) mediaani 11 € (n=11)",
+   "⚠️ kate ~-53 € (ROI -92%, myy vestiaire ~7 €; Yahoo JP toteutuneet (laukku): mediaani 11 €, p25 6 € (n=11) → geneerinen ~8 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796900228,
+  "resale": 7,
+  "profit": -53,
+  "roi": -0.92,
+  "exit": "vestiaire",
+  "resale_why": [
+   "Yahoo JP toteutuneet (laukku): mediaani 11 €, p25 6 € (n=11) → geneerinen ~8 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti vestiaire ~7 € → käteen ~4 € kulujen ja tinkimisen jälkeen",
+   "osto 50 € + toimitus = 57 €"
+  ],
+  "risk": {
+   "fake": 80,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-50365098",
+  "brand": "Valentino · Tori",
+  "title": "Valentino slimfit farkut",
+  "price": 55.0,
+  "value": 128,
+  "score": 2.33,
+  "label": "✅ DIILI",
+  "category": "housut",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50365098",
+  "image": "https://img.tori.net/dynamic/default/item/50365098/864aabad-3e0b-4b64-9103-7e9ba90b3cc3",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 138 €",
+   "Japanissa myyty mediaani 10 € (n=100)",
+   "⚠️ kate ~-15 € (ROI -25%, myy grailed ~67 €; brändiarvio ~96 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1796900228,
+  "resale": 67,
+  "profit": -15,
+  "roi": -0.25,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~96 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~67 € → käteen ~47 € kulujen ja tinkimisen jälkeen",
+   "osto 55 € + toimitus = 62 €"
+  ],
+  "risk": {
+   "fake": 28,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2475073128",
+  "brand": "Thierry Mugler · Marktplaats 🇳🇱",
+  "title": "Thierry Mugler Weerstation design met klok en wekker functie",
+  "price": 49.99,
+  "value": 280,
+  "score": 5.6,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/huis-en-inrichting/woonaccessoires-klokken/m2475073128-thierry-mugler-weerstation-design-met-klok-en-wekker-functie",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7850cba8-38fd-45a3-a500-75cdb86a2bf8?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "thierry ×1.4",
+   "Sellpyn mediaani tälle brändille 96 €",
+   "Japanissa myyty (muu) mediaani 99 € (n=51)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
+   "30 EUR + ~20 € posti = 50 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1796900228,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "2dehands-m2474535310",
+  "brand": "Thierry Mugler · 2dehands 🇧🇪",
+  "title": "Thierry Mugler Angel EDP hervulbaar 20 van 25ml Origineel",
+  "price": 40.0,
+  "value": 88,
+  "score": 2.21,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.2dehands.be/v/handtassen-en-accessoires/uiterlijk-parfum/m2474535310-thierry-mugler-angel-edp-hervulbaar-20-van-25ml-origineel",
+  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/5a664ba4-c82d-4b55-ba8b-adfec6a7d199?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "thierry ×1.4",
+   "angel ×0.3",
+   "Sellpyn mediaani tälle brändille 96 €",
+   "Japanissa myyty (muu) mediaani 99 € (n=51)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
+   "20 EUR + ~20 € posti = 40 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "2dehands",
+  "old_price": null,
+  "ts": 1796900228,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "gLmOaKrKms",
   "brand": "Brunello Cucinelli",
   "title": "Brunello Cucinelli Ripustin",
@@ -59243,138 +59403,6 @@
    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
    "myynti grailed ~33 € → käteen ~22 € kulujen ja tinkimisen jälkeen",
    "osto 94 € + toimitus = 110 €"
-  ]
- },
- {
-  "id": "tradera-756944771",
-  "brand": "Alexander McQueen · Tradera 🇸🇪",
-  "title": "Alexander McQueen Sneakers Grå",
-  "price": 52.2,
-  "value": 200,
-  "score": 3.82,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340304/756944771/alexander-mcqueen-sneakers-gra",
-  "image": "https://img.tradera.net/images/273/665074273_1ecea7b1-d99f-4dfa-891a-81e5a8afc096.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 124 €",
-   "Japanissa myyty (kengät) mediaani 56 € (n=5)",
-   "⚠️ kate ~-46 € (ROI -67%, myy grailed ~33 €; Yahoo JP toteutuneet (kengät): mediaani 56 €, p25 29 € (n=5) → geneerinen ~42 € × 1.15 EU-taso)",
-   "600 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794507534,
-  "resale": 33,
-  "profit": -46,
-  "roi": -0.67,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 56 €, p25 29 € (n=5) → geneerinen ~42 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~33 € → käteen ~22 € kulujen ja tinkimisen jälkeen",
-   "osto 52 € + toimitus = 68 €"
-  ]
- },
- {
-  "id": "tradera-752607556",
-  "brand": "Alexander McQueen · Tradera 🇸🇪",
-  "title": "Alexander McQueen Larry sneakers",
-  "price": 64.73,
-  "value": 200,
-  "score": 3.08,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340304/752607556/alexander-mcqueen-larry-sneakers",
-  "image": "https://img.tradera.net/images/648/653897648_43ce3b3b-7037-425d-962f-f59e9164fcc8.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 124 €",
-   "Japanissa myyty (kengät) mediaani 56 € (n=5)",
-   "⚠️ kate ~-58 € (ROI -72%, myy grailed ~33 €; Yahoo JP toteutuneet (kengät): mediaani 56 €, p25 29 € (n=5) → geneerinen ~42 € × 1.15 EU-taso)",
-   "744 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794507534,
-  "resale": 33,
-  "profit": -58,
-  "roi": -0.72,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 56 €, p25 29 € (n=5) → geneerinen ~42 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~33 € → käteen ~22 € kulujen ja tinkimisen jälkeen",
-   "osto 65 € + toimitus = 81 €"
-  ]
- },
- {
-  "id": "tradera-755106052",
-  "brand": "Alexander McQueen · Tradera 🇸🇪",
-  "title": "Alexander McQueen Sneakers Rosa Glitter Storlek 31",
-  "price": 86.91,
-  "value": 200,
-  "score": 2.3,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340157/755106052/alexander-mcqueen-sneakers-rosa-glitter-storlek-31",
-  "image": "https://img.tradera.net/images/528/663618528_ac7c03fc-eeb6-4b02-9274-e3868245b57a.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 124 €",
-   "Japanissa myyty (kengät) mediaani 56 € (n=5)",
-   "⚠️ kate ~-81 € (ROI -78%, myy grailed ~33 €; Yahoo JP toteutuneet (kengät): mediaani 56 €, p25 29 € (n=5) → geneerinen ~42 € × 1.15 EU-taso)",
-   "999 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794507534,
-  "resale": 33,
-  "profit": -81,
-  "roi": -0.78,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 56 €, p25 29 € (n=5) → geneerinen ~42 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~33 € → käteen ~22 € kulujen ja tinkimisen jälkeen",
-   "osto 87 € + toimitus = 103 €"
-  ]
- },
- {
-  "id": "tradera-759122588",
-  "brand": "Alexander McQueen · Tradera 🇸🇪",
-  "title": "Alexander McQueen Sneakers, vita, storlek 40",
-  "price": 60.9,
-  "value": 200,
-  "score": 3.28,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340303/759122588/alexander-mcqueen-sneakers-vita-storlek-40",
-  "image": "https://img.tradera.net/images/763/666772763_55f59d19-5490-49c3-9e68-0a89c59da529.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 124 €",
-   "Japanissa myyty (kengät) mediaani 56 € (n=5)",
-   "⚠️ kate ~-55 € (ROI -71%, myy grailed ~33 €; Yahoo JP toteutuneet (kengät): mediaani 56 €, p25 29 € (n=5) → geneerinen ~42 € × 1.15 EU-taso)",
-   "700 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794507534,
-  "resale": 33,
-  "profit": -55,
-  "roi": -0.71,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 56 €, p25 29 € (n=5) → geneerinen ~42 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~33 € → käteen ~22 € kulujen ja tinkimisen jälkeen",
-   "osto 61 € + toimitus = 77 €"
   ]
  }
 ]
