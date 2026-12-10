@@ -1,39 +1,39 @@
 # Feikki- ja kuntoriski löydöissä
 
-1437 löytöä (data/finds.json). Heuristiikka: risk.py.
+1434 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **10%**, keskitaso: 27%
-- kulunut/huono kunto: **16%**, kunto ei tiedossa: 19%
+- kulunut/huono kunto: **16%**, kunto ei tiedossa: 18%
 
 ## Alustoittain
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 959 | 0% | 18% | 24% | 0% |
+| sellpy.fi | 967 | 0% | 18% | 23% | 0% |
 | marktplaats.nl | 163 | 36% | 47% | 2% | 7% |
-| tori.fi | 124 | 44% | 44% | 0% | 100% |
-| tradera.com | 80 | 6% | 42% | 0% | 100% |
-| 2dehands.be | 51 | 12% | 53% | 8% | 6% |
+| tori.fi | 119 | 45% | 45% | 0% | 100% |
+| tradera.com | 74 | 5% | 41% | 0% | 100% |
+| 2dehands.be | 52 | 12% | 52% | 8% | 6% |
 | blocket.se | 29 | 45% | 52% | 0% | 100% |
 | dba.dk | 18 | 50% | 44% | 0% | 100% |
-| finn.no | 7 | 0% | 71% | 0% | 100% |
+| finn.no | 6 | 0% | 83% | 0% | 100% |
 | emmy.fi | 6 | 0% | 50% | 0% | 0% |
 
 ## Kategorioittain
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 417 | 35% | 12% |
-| takki | 334 | 37% | 22% |
-| kengät | 209 | 64% | 16% |
-| neule | 148 | 16% | 13% |
-| housut | 84 | 6% | 15% |
-| laukku | 69 | 59% | 9% |
-| asuste | 63 | 71% | 8% |
-| huppari | 40 | 22% | 30% |
-| t-paita | 34 | 32% | 41% |
-| kauluspaita | 31 | 0% | 26% |
-| korut | 6 | 100% | 0% |
+| muu | 420 | 35% | 12% |
+| takki | 331 | 36% | 22% |
+| kengät | 202 | 64% | 16% |
+| neule | 146 | 16% | 10% |
+| housut | 88 | 7% | 15% |
+| laukku | 71 | 59% | 8% |
+| asuste | 65 | 69% | 8% |
+| huppari | 39 | 23% | 31% |
+| t-paita | 32 | 31% | 44% |
+| kauluspaita | 31 | 0% | 23% |
+| korut | 7 | 100% | 14% |
 | nahkatakki | 2 | 50% | 0% |
 
 ## Brändit, joissa eniten feikkiriskiä (n ≥ 3)
@@ -51,25 +51,26 @@
 | Rick Owens | 3 | 100% | 0% |
 | Miu Miu | 3 | 100% | 0% |
 | Maison Margiela | 20 | 95% | 0% |
-| Supreme | 16 | 94% | 50% |
-| Canada Goose | 80 | 94% | 4% |
-| Valentino | 37 | 92% | 3% |
+| Canada Goose | 78 | 94% | 4% |
+| Valentino | 39 | 92% | 3% |
 | Arc'teryx | 55 | 89% | 0% |
-| Moncler | 79 | 87% | 6% |
-| Dior | 44 | 86% | 5% |
+| Supreme | 17 | 88% | 47% |
+| Moncler | 78 | 87% | 8% |
 | Fendi | 7 | 86% | 14% |
+| Dior | 46 | 85% | 4% |
 | Saint Laurent | 12 | 83% | 0% |
 | Celine | 17 | 82% | 18% |
 | Gucci | 15 | 73% | 13% |
-| Alexander McQueen | 11 | 73% | 0% |
-| Prada | 17 | 71% | 24% |
-| Versace | 3 | 67% | 33% |
-| Louis Vuitton | 30 | 67% | 20% |
+| Prada | 18 | 72% | 28% |
+| Dolce & Gabbana | 7 | 71% | 43% |
+| Louis Vuitton | 31 | 65% | 19% |
+| Tom Ford | 32 | 59% | 0% |
 
 ## Riskisimmät löydöt
 
 - 100 · [Vintage Celine Macadam Triomphe -olkalaukku, crossbody-tasku](https://www.tori.fi/recommerce/forsale/item/50665112) 149 € (arvio 1235 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; hinta vain 12% arvosta; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 100 · [Dior saddle bag](https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-schoudertassen/m2469294128-dior-saddle-bag) 100 € (arvio 1575 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; hinta vain 6% arvosta; yksityismyyjä, ei tarkastusta
+- 80 · [Valentino uusi laukku](https://www.tori.fi/recommerce/forsale/item/50965486) 50 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Käyttämätön Valentino tum.sininen medium laukku käsilaukku](https://www.tori.fi/recommerce/forsale/item/50696302) 50 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Valentino musta hobo-olkalaukku kultaisilla yksityiskohdilla](https://www.tori.fi/recommerce/forsale/item/50671808) 49 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Valentino olkalaukku](https://www.tori.fi/recommerce/forsale/item/50390553) 47 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
@@ -87,4 +88,3 @@
 - 65 · [Maison Margiela tennarit koko 45 musta nahka](https://www.tori.fi/recommerce/forsale/item/48493672) 120 € (arvio 432 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Givenchy tennarit koko 45 TARJOA](https://www.tori.fi/recommerce/forsale/item/50246258) 50 € (arvio 200 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Miu Miu kengät](https://www.tori.fi/recommerce/forsale/item/50207634) 60 € (arvio 213 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
-- 65 · [Dior B22 Miesten Kengät](https://www.tori.fi/recommerce/forsale/item/50196240) 70 € (arvio 266 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
