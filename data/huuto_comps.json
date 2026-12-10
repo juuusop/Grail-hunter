@@ -62,7 +62,7 @@
    "price": 1.5,
    "title": "Colombo - Rakastunut pari - vanha kortti",
    "closed": "2026-10-04T10:09:00+0300",
-   "ts": 1796275787
+   "ts": 1796937254
   },
   "653190363": {
    "brand": "Givenchy",
@@ -70,7 +70,7 @@
    "price": 1.4,
    "title": "Hajuvesinäyte  Givenchy Irresistible",
    "closed": "2026-11-08T14:38:56+0200",
-   "ts": 1796275827
+   "ts": 1796937294
   },
   "653190274": {
    "brand": "Givenchy",
@@ -78,7 +78,7 @@
    "price": 1.4,
    "title": "Hajuvesinäyte Givenchy L'Interdit",
    "closed": "2026-10-15T01:06:54+0300",
-   "ts": 1796275827
+   "ts": 1796937294
   },
   "654327343": {
    "brand": "Valentino",
@@ -86,7 +86,7 @@
    "price": 2.5,
    "title": "Purkkakuva Pnda CATERINA VALENTE/Oh Valentino",
    "closed": "2026-11-06T17:43:00+0200",
-   "ts": 1796275830
+   "ts": 1796937296
   },
   "653080452": {
    "brand": "Valentino",
@@ -94,7 +94,7 @@
    "price": 1.4,
    "title": "Hajuvesinäyte Valentino Donna Born in Roma Intense",
    "closed": "2026-10-08T20:12:10+0300",
-   "ts": 1796275830
+   "ts": 1796937296
   },
   "653079951": {
    "brand": "Valentino",
@@ -102,7 +102,7 @@
    "price": 1.2,
    "title": "Hajuvesinäyte Valentino Born in Roma miehille",
    "closed": "2026-10-18T05:15:59+0300",
-   "ts": 1796275830
+   "ts": 1796937296
   },
   "654491922": {
    "brand": "Chloé",
@@ -150,7 +150,7 @@
    "price": 1.5,
    "title": "COLOMBO - Poika ja koirat - vanha kortti",
    "closed": "2026-11-17T15:02:14+0200",
-   "ts": 1796275787
+   "ts": 1796937254
   },
   "654154585": {
    "brand": "Valentino",
@@ -158,7 +158,7 @@
    "price": 1.2,
    "title": "Hajuvesinäyte Valentino Born in Roma miehille",
    "closed": "2026-11-13T18:28:55+0200",
-   "ts": 1796275830
+   "ts": 1796937296
   },
   "654549615": {
    "brand": "Premiata",
@@ -233,7 +233,7 @@
    "ts": 1796567957
   }
  },
- "i": 116,
+ "i": 156,
  "groups": {
   "Carpe Diem|muu": {
    "n": 1,
@@ -356,5 +356,5 @@
    "p75": 5.0
   }
  },
- "generated": 1796844025
+ "generated": 1796937320
 }
