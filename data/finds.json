@@ -1,5 +1,269 @@
 [
  {
+  "id": "emmy-8318850531450",
+  "brand": "The North Face · Emmy",
+  "title": "The North Face Olkalaukku, koko Maxi",
+  "price": 24.9,
+  "value": 54,
+  "score": 2.17,
+  "label": "✅ DIILI",
+  "category": "laukku",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://emmy.fi/products/id3151332",
+  "image": "https://cdn.shopify.com/s/files/1/0749/8199/files/3151332-89O85N.jpg?v=1796913525",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 38 €",
+   "⚠️ kate ~-5 € (ROI -17%, myy vinted ~28 €; brändiarvio ~40 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "emmy",
+  "old_price": null,
+  "ts": 1796963461,
+  "resale": 28,
+  "profit": -5,
+  "roi": -0.17,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~40 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~28 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
+   "osto 25 € + toimitus = 31 €"
+  ],
+  "risk": {
+   "fake": 14,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "Emmy tarkastaa tuotteet itse"
+   ]
+  }
+ },
+ {
+  "id": "finn-453938242",
+  "brand": "Celine · Finn 🇳🇴",
+  "title": "CELINE SNEAKERS IN CANVAS strl 35",
+  "price": 124.0,
+  "value": 351,
+  "score": 2.83,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "MEN-INT-L",
+  "link": "https://www.finn.no/recommerce/forsale/item/453938242",
+  "image": "https://images.finncdn.no/dynamic/default/item/453938242/30421dbd-e676-40b4-ae73-e00892235130",
+  "reasons": [
+   "taso A",
+   "céline ×1.2",
+   "Sellpyn mediaani tälle brändille 160 €",
+   "Japanissa myyty mediaani 48 € (n=77)",
+   "kate ~4 € (ROI 4%, myy grailed ~184 €; brändiarvio ~263 € (ei mallivertailua eikä Yahoo-dataa))",
+   "750 NOK + ~22 € posti + ALV 25.5 % + 8 € tullaus (Norja ei EU) = 124 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "finn",
+  "old_price": null,
+  "ts": 1796963462,
+  "resale": 184,
+  "profit": 4,
+  "roi": 0.04,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~263 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~184 € → käteen ~128 € kulujen ja tinkimisen jälkeen",
+   "osto 124 € + toimitus = 124 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "blocket-28884284",
+  "brand": "Moncler · Blocket 🇸🇪",
+  "title": "Moncler dunjacka med huva, svart, storlek 3",
+  "price": 148.05,
+  "value": 334,
+  "score": 2.26,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.blocket.se/recommerce/forsale/item/28884284",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/28884284/1c8ad461-8ffb-4244-8994-a10d764b5e54",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty (takki) mediaani 356 € (n=64)",
+   "kate ~3 € (ROI 2%, myy grailed ~217 €; Yahoo JP toteutuneet (takki): mediaani 356 €, p25 211 € (n=64) → geneerinen ~284 € × 1.15 EU-taso)",
+   "1500 SEK + ~15 € posti = 148 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1796963462,
+  "resale": 217,
+  "profit": 3,
+  "roi": 0.02,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 356 €, p25 211 € (n=64) → geneerinen ~284 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~217 € → käteen ~151 € kulujen ja tinkimisen jälkeen",
+   "osto 148 € + toimitus = 148 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "blocket-28876435",
+  "brand": "Moncler · Blocket 🇸🇪",
+  "title": "Pris kan diskuteras moncler dunjacka med huva",
+  "price": 103.7,
+  "value": 334,
+  "score": 3.22,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.blocket.se/recommerce/forsale/item/28876435",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/28876435/9c2cb53f-137b-4072-88ce-46a9a68c3332",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty (takki) mediaani 356 € (n=64)",
+   "kate ~48 € (ROI 46%, myy grailed ~217 €; Yahoo JP toteutuneet (takki): mediaani 356 €, p25 211 € (n=64) → geneerinen ~284 € × 1.15 EU-taso)",
+   "1000 SEK + ~15 € posti = 104 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1796963462,
+  "resale": 217,
+  "profit": 48,
+  "roi": 0.46,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 356 €, p25 211 € (n=64) → geneerinen ~284 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~217 € → käteen ~151 € kulujen ja tinkimisen jälkeen",
+   "osto 104 € + toimitus = 104 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "blocket-28836643",
+  "brand": "Moncler · Blocket 🇸🇪",
+  "title": "Moncler Jacka",
+  "price": 148.05,
+  "value": 334,
+  "score": 2.26,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.blocket.se/recommerce/forsale/item/28836643",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/28836643/4865d742-a72b-44ee-83d0-ed17dfaf7429",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty (takki) mediaani 356 € (n=64)",
+   "kate ~3 € (ROI 2%, myy grailed ~217 €; Yahoo JP toteutuneet (takki): mediaani 356 €, p25 211 € (n=64) → geneerinen ~284 € × 1.15 EU-taso)",
+   "1500 SEK + ~15 € posti = 148 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1796963462,
+  "resale": 217,
+  "profit": 3,
+  "roi": 0.02,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 356 €, p25 211 € (n=64) → geneerinen ~284 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~217 € → käteen ~151 € kulujen ja tinkimisen jälkeen",
+   "osto 148 € + toimitus = 148 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2475788599",
+  "brand": "Balenciaga · Marktplaats 🇳🇱",
+  "title": "Balenciaga Runner Sneakers Zwart Wit Maat 44",
+  "price": 135.0,
+  "value": 308,
+  "score": 2.28,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "Zo goed als nieuw",
+  "size": "SHOES-EU-44",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2475788599-balenciaga-runner-sneakers-zwart-wit-maat-44",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5553e726-a619-4ab9-9e0d-477e7a7ada91?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty (kengät) mediaani 155 € (n=5)",
+   "⚠️ kate ~-66 € (ROI -49%, myy grailed ~99 €; Yahoo JP toteutuneet (kengät): mediaani 155 €, p25 91 € (n=5) → geneerinen ~123 € × 1.15 EU-taso)",
+   "115 EUR + ~20 € posti = 135 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1796963462,
+  "resale": 99,
+  "profit": -66,
+  "roi": -0.49,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 155 €, p25 91 € (n=5) → geneerinen ~123 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~99 € → käteen ~69 € kulujen ja tinkimisen jälkeen",
+   "osto 135 € + toimitus = 135 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "yBtFCU3VdZ",
   "brand": "Jean Paul Gaultier",
   "title": "Jean Paul Gaultier Kaulahuivi",
@@ -59318,224 +59582,6 @@
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
     "selviä käytön jälkiä/vikoja"
    ]
-  }
- },
- {
-  "id": "dZYNy2qnR8",
-  "brand": "Ermenegildo Zegna",
-  "title": "Ermenegildo Zegna Bleiseri",
-  "price": 69.0,
-  "value": 144,
-  "score": 2.09,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "Erittäin hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/dZYNy2qnR8",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-l-4/o0m5JJ0GNu-8a67-0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 66 €",
-   "kate ~0 € (ROI 0%, myy grailed ~108 €; brändiarvio ~108 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794523370,
-  "resale": 108,
-  "profit": 0,
-  "roi": 0.0,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~108 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~108 € → käteen ~75 € kulujen ja tinkimisen jälkeen",
-   "osto 69 € + toimitus = 75 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "Y1PnpM0Sa8",
-  "brand": "Versace",
-  "title": "Gianni Versace Vyö",
-  "price": 14.0,
-  "value": 40,
-  "score": 2.83,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Hyvä",
-  "size": "BELTS-CM-75",
-  "link": "https://www.sellpy.fi/item/Y1PnpM0Sa8",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-23-l-2/mmItN8KNdv-0dc7-single.jpg",
-  "reasons": [
-   "leather ×1.1",
-   "Sellpyn mediaani tälle brändille 84 €",
-   "kate ~1 € (ROI 3%, myy grailed ~30 €; brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794523370,
-  "resale": 30,
-  "profit": 1,
-  "roi": 0.03,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~30 € → käteen ~20 € kulujen ja tinkimisen jälkeen",
-   "osto 14 € + toimitus = 20 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "XucIFAVcvz",
-  "brand": "Canada Goose",
-  "title": "Canada Goose Vaatepussi",
-  "price": 45.0,
-  "value": 200,
-  "score": 4.44,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/XucIFAVcvz",
-  "image": "https://prod.images.sellpy.net/photoRobot-flexible-4-k-21/XucIFAVcvz-f81d-single.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 164 €",
-   "Japanissa myyty (muu) mediaani 218 € (n=52)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794523370,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 22,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "vBeYQN3yO8",
-  "brand": "John Smedley",
-  "title": "John Smedley Pullover",
-  "price": 23.0,
-  "value": 54,
-  "score": 2.35,
-  "label": "✅ DIILI",
-  "category": "neule",
-  "condition": "Hyvä",
-  "size": "MEN-INT-XXL",
-  "link": "https://www.sellpy.fi/item/vBeYQN3yO8",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-14/KWcadPRUer-dab0-0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 45 €",
-   "⚠️ kate ~-3 € (ROI -12%, myy vinted ~28 €; brändiarvio ~40 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794523370,
-  "resale": 28,
-  "profit": -3,
-  "roi": -0.12,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~40 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~28 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
-   "osto 23 € + toimitus = 29 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "aJzzzAknRt",
-  "brand": "Max Mara",
-  "title": "MaxMara Bucket hat",
-  "price": 42.0,
-  "value": 94,
-  "score": 2.23,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Hyvä",
-  "size": "HATS-CM-57",
-  "link": "https://www.sellpy.fi/item/aJzzzAknRt",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-21-l-4/sSAfgxo9sR-f15c-0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 101 €",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794523370,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "clm3HCU2KA",
-  "brand": "Lardini",
-  "title": "Lardini Puvunhousut",
-  "price": 30.0,
-  "value": 81,
-  "score": 2.7,
-  "label": "🔥 KOVA DIILI",
-  "category": "housut",
-  "condition": "Erittäin hyvä",
-  "size": "MEN-INT-XL/XXL",
-  "link": "https://www.sellpy.fi/item/clm3HCU2KA",
-  "image": "https://prod.images.sellpy.net/photoRobot-hanging-9-k-13/clm3HCU2KA-a7ae-0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 67 €",
-   "kate ~6 € (ROI 17%, myy grailed ~61 €; brändiarvio ~61 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794523370,
-  "resale": 61,
-  "profit": 6,
-  "roi": 0.17,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~61 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~61 € → käteen ~42 € kulujen ja tinkimisen jälkeen",
-   "osto 30 € + toimitus = 36 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
