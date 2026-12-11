@@ -1,5 +1,82 @@
 [
  {
+  "id": "emmy-8319584141434",
+  "brand": "Acne Studios · Emmy",
+  "title": "Acne Studios Farkut, koko W28",
+  "price": 24.9,
+  "value": 65,
+  "score": 2.6,
+  "label": "🔥 KOVA DIILI",
+  "category": "housut",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://emmy.fi/products/id3157557",
+  "image": "https://cdn.shopify.com/s/files/1/0749/8199/files/3027398-G53FH1_11cb1904-3cf4-4d3d-8ebf-fc7c16def667.jpg?v=1797005331",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 73 €",
+   "kate ~0 € (ROI -0%, myy vinted ~34 €; brändiarvio ~49 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "emmy",
+  "old_price": null,
+  "ts": 1797024747,
+  "resale": 34,
+  "profit": 0,
+  "roi": -0.0,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~49 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~34 € → käteen ~31 € kulujen ja tinkimisen jälkeen",
+   "osto 25 € + toimitus = 31 €"
+  ],
+  "risk": {
+   "fake": 14,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Emmy tarkastaa tuotteet itse"
+   ]
+  }
+ },
+ {
+  "id": "emmy-8319583355002",
+  "brand": "Fred Perry · Emmy",
+  "title": "Fred Perry Tennarit, koko 38",
+  "price": 12.9,
+  "value": 47,
+  "score": 3.61,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Käyttökuntoinen",
+  "size": "-",
+  "link": "https://emmy.fi/products/id3156923",
+  "image": "https://cdn.shopify.com/s/files/1/0749/8199/files/3022329-IB0JQG_2ecab3a6-08df-49cb-84df-981bd426a405.jpg?v=1797005304",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 43 €",
+   "kate ~3 € (ROI 18%, myy vinted ~25 €; brändiarvio ~35 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "emmy",
+  "old_price": null,
+  "ts": 1797024747,
+  "resale": 25,
+  "profit": 3,
+  "roi": 0.18,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~35 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~25 € → käteen ~22 € kulujen ja tinkimisen jälkeen",
+   "osto 13 € + toimitus = 19 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "WJvrYIZ1kZ",
   "brand": "Rick Owens",
   "title": "Rick Owens Kangaslaukku",
@@ -59513,80 +59590,6 @@
   "roi": null,
   "exit": "",
   "resale_why": [],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "8DSnPK7cAz",
-  "brand": "Stenströms",
-  "title": "Stenströms Paita Fitted Body",
-  "price": 11.0,
-  "value": 28,
-  "score": 2.55,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-EU_COLLAR-43",
-  "link": "https://www.sellpy.fi/item/8DSnPK7cAz",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-7-k-2/8DSnPK7cAz-398a-0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 37 €",
-   "⚠️ kate ~-4 € (ROI -22%, myy vinted ~15 €; brändiarvio ~21 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794523369,
-  "resale": 15,
-  "profit": -4,
-  "roi": -0.22,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~21 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~15 € → käteen ~13 € kulujen ja tinkimisen jälkeen",
-   "osto 11 € + toimitus = 17 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "XZ69G0Mq2k",
-  "brand": "Tiger of Sweden",
-  "title": "Tiger of Sweden Bomber-takki Vanrock",
-  "price": 17.0,
-  "value": 65,
-  "score": 3.81,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Hyvä",
-  "size": "WMN-EU-50",
-  "link": "https://www.sellpy.fi/item/XZ69G0Mq2k",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-12/DZ49ozY8nT-2d27-0.jpg",
-  "reasons": [
-   "Sellpyn mediaani tälle brändille 27 €",
-   "kate ~8 € (ROI 34%, myy vinted ~34 €; brändiarvio ~49 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794523369,
-  "resale": 34,
-  "profit": 8,
-  "roi": 0.34,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~49 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~34 € → käteen ~31 € kulujen ja tinkimisen jälkeen",
-   "osto 17 € + toimitus = 23 €"
-  ],
   "risk": {
    "fake": 1,
    "fake_level": "matala",
