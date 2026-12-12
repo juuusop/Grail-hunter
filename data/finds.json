@@ -1,5 +1,131 @@
 [
  {
+  "id": "tori-51057303",
+  "brand": "Canada Goose · Tori",
+  "title": "Canada Goose untuvatakki hupulla, musta",
+  "price": 180.0,
+  "value": 380,
+  "score": 2.11,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51057303",
+  "image": "https://img.tori.net/dynamic/default/item/51057303/4a8a2b72-819c-40a2-90c8-13e34e755618",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 166 €",
+   "Japanissa myyty (takki) mediaani 299 € (n=37)",
+   "⚠️ kate ~-52 € (ROI -28%, myy grailed ~194 €; Yahoo JP toteutuneet (takki): mediaani 299 €, p25 208 € (n=37) → geneerinen ~254 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797075509,
+  "resale": 194,
+  "profit": -52,
+  "roi": -0.28,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 299 €, p25 208 € (n=37) → geneerinen ~254 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~194 € → käteen ~135 € kulujen ja tinkimisen jälkeen",
+   "osto 180 € + toimitus = 187 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-51013433",
+  "brand": "Canada Goose · Tori",
+  "title": "Canada Goose untuvatakki M harmaa",
+  "price": 140.0,
+  "value": 380,
+  "score": 2.71,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51013433",
+  "image": "https://img.tori.net/dynamic/default/item/51013433/6cb8d034-b33f-470b-9931-e80452126234",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 166 €",
+   "Japanissa myyty (takki) mediaani 299 € (n=37)",
+   "⚠️ kate ~-12 € (ROI -8%, myy grailed ~194 €; Yahoo JP toteutuneet (takki): mediaani 299 €, p25 208 € (n=37) → geneerinen ~254 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797075509,
+  "resale": 194,
+  "profit": -12,
+  "roi": -0.08,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 299 €, p25 208 € (n=37) → geneerinen ~254 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~194 € → käteen ~135 € kulujen ja tinkimisen jälkeen",
+   "osto 140 € + toimitus = 147 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2475993756",
+  "brand": "Brioni · Marktplaats 🇳🇱",
+  "title": "Studio anneloes brioni jacket jasje L blue/creme/royal blue",
+  "price": 75.0,
+  "value": 320,
+  "score": 4.27,
+  "label": "🚨 INSANE",
+  "category": "takki",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-dames/jasjes-kostuums-en-pakken/m2475993756-studio-anneloes-brioni-jacket-jasje-l-blue-creme-royal-blue",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/741a53ac-b908-43cc-a1b8-7d210e094520?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 90 €",
+   "Japanissa myyty mediaani 111 € (n=71)",
+   "💰 kate ~92 € (ROI 123%, myy grailed ~240 €; brändiarvio ~240 € (ei mallivertailua eikä Yahoo-dataa))",
+   "55 EUR + ~20 € posti = 75 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797075509,
+  "resale": 240,
+  "profit": 92,
+  "roi": 1.23,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~240 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~240 € → käteen ~168 € kulujen ja tinkimisen jälkeen",
+   "osto 75 € + toimitus = 75 €"
+  ],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "fhNEHLKEdz",
   "brand": "Yves Saint Laurent",
   "title": "Yves Saint Laurent Bleiseri YVL90-Y245700",
@@ -59424,136 +59550,6 @@
    "fake_level": "matala",
    "cond": "?",
    "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-753360041",
-  "brand": "R.M. Williams · Tradera 🇸🇪",
-  "title": "R.M. Williams marinblå, vit, brun kavaj, storlek 10",
-  "price": 27.4,
-  "value": 228,
-  "score": 8.32,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1000679/753360041/r-m-williams-marinbla-vit-brun-kavaj-storlek-10",
-  "image": "https://img.tradera.net/images/126/662256126_3d1d4725-954e-4d0d-81a0-753d8cb95ff2.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 118 €",
-   "Japanissa myyty mediaani 25 € (n=29)",
-   "💰 kate ~76 € (ROI 175%, myy grailed ~171 €; brändiarvio ~171 € (ei mallivertailua eikä Yahoo-dataa))",
-   "315 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794527862,
-  "resale": 171,
-  "profit": 76,
-  "roi": 1.75,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~171 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~171 € → käteen ~119 € kulujen ja tinkimisen jälkeen",
-   "osto 27 € + toimitus = 43 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "?",
-   "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "blocket-28181793",
-  "brand": "Louis Vuitton · Blocket 🇸🇪",
-  "title": "Louis Vuitton Jacka S",
-  "price": 105.39,
-  "value": 456,
-  "score": 4.33,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.blocket.se/recommerce/forsale/item/28181793",
-  "image": "https://images.blocketcdn.se/dynamic/default/item/28181793/8164a9e2-c84e-4f34-b358-267a1ca93211",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 200 €",
-   "Japanissa myyty mediaani 75 € (n=73)",
-   "💰 kate ~62 € (ROI 59%, myy grailed ~239 €; brändiarvio ~342 € (ei mallivertailua eikä Yahoo-dataa))",
-   "1000 SEK + ~15 € posti = 105 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "blocket",
-  "old_price": null,
-  "ts": 1794527862,
-  "resale": 239,
-  "profit": 62,
-  "roi": 0.59,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~342 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~239 € → käteen ~167 € kulujen ja tinkimisen jälkeen",
-   "osto 105 € + toimitus = 105 €"
-  ],
-  "risk": {
-   "fake": 50,
-   "fake_level": "korkea",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-759738228",
-  "brand": "Valentino · Tradera 🇸🇪",
-  "title": "Valentino Sneakers",
-  "price": 87.0,
-  "value": 200,
-  "score": 2.29,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340304/759738228/valentino-sneakers",
-  "image": "https://img.tradera.net/images/240/657608240_dd57c45f-c84c-4e81-9e3b-f8644ac3e744.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 135 €",
-   "Japanissa myyty mediaani 19 € (n=53)",
-   "⚠️ kate ~-30 € (ROI -29%, myy grailed ~105 €; brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa))",
-   "1000 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794524716,
-  "resale": 105,
-  "profit": -30,
-  "roi": -0.29,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~105 € → käteen ~73 € kulujen ja tinkimisen jälkeen",
-   "osto 87 € + toimitus = 103 €"
-  ],
-  "risk": {
-   "fake": 42,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
     "kunto ei tiedossa, pyydä lisäkuvat"
    ]
   }
