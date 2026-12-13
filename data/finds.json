@@ -1,5 +1,223 @@
 [
  {
+  "id": "tori-51175186",
+  "brand": "Balenciaga · Tori",
+  "title": "Balenciaga Track kengät.",
+  "price": 120.0,
+  "value": 293,
+  "score": 2.44,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51175186",
+  "image": "https://img.tori.net/dynamic/default/item/51175186/2c3f770b-55bf-4a37-8624-652fd5cbb66a",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty (kengät) mediaani 155 € (n=5)",
+   "⚠️ kate ~-62 € (ROI -49%, myy grailed ~94 €; Yahoo JP toteutuneet (kengät): mediaani 155 €, p25 91 € (n=5) → geneerinen ~123 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797132362,
+  "resale": 94,
+  "profit": -62,
+  "roi": -0.49,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 155 €, p25 91 € (n=5) → geneerinen ~123 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~94 € → käteen ~65 € kulujen ja tinkimisen jälkeen",
+   "osto 120 € + toimitus = 127 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-51166411",
+  "brand": "Moncler · Tori",
+  "title": "Moncler Grenoble untuvatakki L tummanvihreä",
+  "price": 170.0,
+  "value": 435,
+  "score": 2.56,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51166411",
+  "image": "https://img.tori.net/dynamic/default/item/51166411/833ae07f-0081-44e3-b17a-5703900eb58e",
+  "reasons": [
+   "taso A",
+   "grenoble ×1.3",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty (takki) mediaani 356 € (n=64)",
+   "⚠️ kate ~-26 € (ROI -15%, myy grailed ~217 €; Yahoo JP toteutuneet (takki): mediaani 356 €, p25 211 € (n=64) → geneerinen ~284 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797132362,
+  "resale": 217,
+  "profit": -26,
+  "roi": -0.15,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 356 €, p25 211 € (n=64) → geneerinen ~284 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~217 € → käteen ~151 € kulujen ja tinkimisen jälkeen",
+   "osto 170 € + toimitus = 177 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-51064282",
+  "brand": "Moncler · Tori",
+  "title": "Moncler cardigan",
+  "price": 80.0,
+  "value": 209,
+  "score": 2.61,
+  "label": "🔥 KOVA DIILI",
+  "category": "neule",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51064282",
+  "image": "https://img.tori.net/dynamic/default/item/51064282/cc93f255-df07-44f3-9b17-19b62ea09492",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty mediaani 287 € (n=88)",
+   "⚠️ kate ~-11 € (ROI -12%, myy grailed ~110 €; brändiarvio ~157 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797132362,
+  "resale": 110,
+  "profit": -11,
+  "roi": -0.12,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~157 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~110 € → käteen ~76 € kulujen ja tinkimisen jälkeen",
+   "osto 80 € + toimitus = 87 €"
+  ],
+  "risk": {
+   "fake": 28,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-37454358",
+  "brand": "Dior · Tori",
+  "title": "Christian Dior nahkainen olkalaukku musta",
+  "price": 100.0,
+  "value": 228,
+  "score": 2.28,
+  "label": "✅ DIILI",
+  "category": "laukku",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/37454358",
+  "image": "https://img.tori.net/dynamic/default/item/37454358/737b1aed-38ea-4993-a00b-5ad5bd72d198",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 144 €",
+   "Japanissa myyty (laukku) mediaani 63 € (n=21)",
+   "⚠️ kate ~-87 € (ROI -81%, myy vestiaire ~29 €; Yahoo JP toteutuneet (laukku): mediaani 63 €, p25 14 € (n=21) → geneerinen ~38 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797132362,
+  "resale": 29,
+  "profit": -87,
+  "roi": -0.81,
+  "exit": "vestiaire",
+  "resale_why": [
+   "Yahoo JP toteutuneet (laukku): mediaani 63 €, p25 14 € (n=21) → geneerinen ~38 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti vestiaire ~29 € → käteen ~20 € kulujen ja tinkimisen jälkeen",
+   "osto 100 € + toimitus = 107 €"
+  ],
+  "risk": {
+   "fake": 64,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2475970209",
+  "brand": "Chrome Hearts · Marktplaats 🇳🇱",
+  "title": "Chrome Hearts Zwarte Rits Hoodie met Print",
+  "price": 140.0,
+  "value": 300,
+  "score": 2.14,
+  "label": "✅ DIILI",
+  "category": "huppari",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/truien-en-vesten/m2475970209-chrome-hearts-zwarte-rits-hoodie-met-print",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3f360178-ccd1-4bed-881e-6f73cf1d7e5e?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso S",
+   "Japanissa myyty mediaani 104 € (n=90)",
+   "⚠️ kate ~-30 € (ROI -22%, myy grailed ~158 €; brändiarvio ~225 € (ei mallivertailua eikä Yahoo-dataa))",
+   "120 EUR + ~20 € posti = 140 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797132362,
+  "resale": 158,
+  "profit": -30,
+  "roi": -0.22,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~225 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~158 € → käteen ~110 € kulujen ja tinkimisen jälkeen",
+   "osto 140 € + toimitus = 140 €"
+  ],
+  "risk": {
+   "fake": 48,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "Cp3wPXcDXk",
   "brand": "Corneliani",
   "title": "Corneliani Ripustin",
@@ -59305,206 +59523,6 @@
    "why": [
     "paljon väärennetty brändi",
     "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "2dehands-m2465020638",
-  "brand": "Ann Demeulemeester · 2dehands 🇧🇪",
-  "title": "Ann Demeulemeester designer t-shirt lange mouwen 30%silk XL",
-  "price": 85.0,
-  "value": 200,
-  "score": 2.35,
-  "label": "✅ DIILI",
-  "category": "kauluspaita",
-  "condition": "Zo goed als nieuw",
-  "size": "MEN-INT-XL",
-  "link": "https://www.2dehands.be/v/kleding-dames/t-shirts/m2465020638-ann-demeulemeester-designer-t-shirt-lange-mouwen-30-silk-xl",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/6fa2d699-cc4e-4a70-8101-33f512adf521?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 160 €",
-   "Japanissa myyty mediaani 129 € (n=82)",
-   "kate ~20 € (ROI 23%, myy grailed ~150 €; brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa))",
-   "65 EUR + ~20 € posti = 85 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794551816,
-  "resale": 150,
-  "profit": 20,
-  "roi": 0.23,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~150 € → käteen ~104 € kulujen ja tinkimisen jälkeen",
-   "osto 85 € + toimitus = 85 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "2dehands-m2465017757",
-  "brand": "Ann Demeulemeester · 2dehands 🇧🇪",
-  "title": "Ann Demeulemeester designer off-white t-shirt met print M44",
-  "price": 70.0,
-  "value": 200,
-  "score": 2.86,
-  "label": "🔥 KOVA DIILI",
-  "category": "kauluspaita",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-heren/t-shirts/m2465017757-ann-demeulemeester-designer-off-white-t-shirt-met-print-m44",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/02f85098-9cd3-4de6-8fe1-a4122cea20ec?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 160 €",
-   "Japanissa myyty mediaani 129 € (n=82)",
-   "kate ~34 € (ROI 49%, myy grailed ~150 €; brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa))",
-   "50 EUR + ~20 € posti = 70 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794551816,
-  "resale": 150,
-  "profit": 34,
-  "roi": 0.49,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~150 € → käteen ~104 € kulujen ja tinkimisen jälkeen",
-   "osto 70 € + toimitus = 70 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "2dehands-m2465015784",
-  "brand": "Ann Demeulemeester · 2dehands 🇧🇪",
-  "title": "Ann Demeulemeester designer mannen t-shirt met print maat XL",
-  "price": 70.0,
-  "value": 200,
-  "score": 2.86,
-  "label": "🔥 KOVA DIILI",
-  "category": "kauluspaita",
-  "condition": "Zo goed als nieuw",
-  "size": "MEN-INT-XL",
-  "link": "https://www.2dehands.be/v/kleding-heren/t-shirts/m2465015784-ann-demeulemeester-designer-mannen-t-shirt-met-print-maat-xl",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/98fd08c4-b359-4f2e-893b-a319013f64c9?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 160 €",
-   "Japanissa myyty mediaani 129 € (n=82)",
-   "kate ~34 € (ROI 49%, myy grailed ~150 €; brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa))",
-   "50 EUR + ~20 € posti = 70 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794551816,
-  "resale": 150,
-  "profit": 34,
-  "roi": 0.49,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~150 € → käteen ~104 € kulujen ja tinkimisen jälkeen",
-   "osto 70 € + toimitus = 70 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "2dehands-m2465012000",
-  "brand": "Ann Demeulemeester · 2dehands 🇧🇪",
-  "title": "Ann Demeulemeester designer t-shirt met reliëf 15%silk M42",
-  "price": 70.0,
-  "value": 140,
-  "score": 2.0,
-  "label": "✅ DIILI",
-  "category": "kauluspaita",
-  "condition": "Gedragen",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-heren/t-shirts/m2465012000-ann-demeulemeester-designer-t-shirt-met-relief-15-silk-m42",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/f02a1a6a-b0bc-461d-9165-2e894fb17de9?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 160 €",
-   "Japanissa myyty mediaani 129 € (n=82)",
-   "kate ~3 € (ROI 4%, myy grailed ~105 €; brändiarvio ~105 € (ei mallivertailua eikä Yahoo-dataa))",
-   "50 EUR + ~20 € posti = 70 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794551816,
-  "resale": 105,
-  "profit": 3,
-  "roi": 0.04,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~105 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~105 € → käteen ~73 € kulujen ja tinkimisen jälkeen",
-   "osto 70 € + toimitus = 70 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "2dehands-m2464991542",
-  "brand": "Ann Demeulemeester · 2dehands 🇧🇪",
-  "title": "Ann Demeulemeester designer kleedje roze M 42",
-  "price": 70.0,
-  "value": 190,
-  "score": 2.71,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-dames/jurken/m2464991542-ann-demeulemeester-designer-kleedje-roze-m-42",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/301db413-0736-4c2f-8940-fd2522468895?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 160 €",
-   "Japanissa myyty (muu) mediaani 129 € (n=71)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
-   "50 EUR + ~20 € posti = 70 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794551816,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 3,
-   "fake_level": "matala",
-   "cond": "?",
-   "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
    ]
   }
  }
