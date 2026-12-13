@@ -1,6 +1,6 @@
 # Feikki- ja kuntoriski löydöissä
 
-1428 löytöä (data/finds.json). Heuristiikka: risk.py.
+1427 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **10%**, keskitaso: 27%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 18%
@@ -9,28 +9,29 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 973 | 0% | 18% | 23% | 0% |
-| marktplaats.nl | 165 | 36% | 46% | 2% | 7% |
-| tori.fi | 124 | 44% | 46% | 0% | 100% |
+| sellpy.fi | 979 | 0% | 18% | 23% | 0% |
+| marktplaats.nl | 163 | 37% | 46% | 2% | 7% |
+| tori.fi | 125 | 44% | 46% | 0% | 100% |
 | tradera.com | 57 | 7% | 35% | 0% | 100% |
-| 2dehands.be | 44 | 14% | 55% | 7% | 5% |
+| 2dehands.be | 38 | 16% | 47% | 8% | 5% |
 | blocket.se | 31 | 39% | 58% | 0% | 100% |
-| dba.dk | 18 | 50% | 44% | 0% | 100% |
+| dba.dk | 16 | 50% | 44% | 0% | 100% |
 | emmy.fi | 9 | 0% | 33% | 0% | 0% |
 | finn.no | 7 | 14% | 71% | 0% | 100% |
+| huuto.net | 2 | 50% | 50% | 0% | 100% |
 
 ## Kategorioittain
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 423 | 34% | 12% |
-| takki | 335 | 37% | 22% |
-| kengät | 196 | 63% | 18% |
+| muu | 418 | 33% | 12% |
+| takki | 334 | 37% | 22% |
+| kengät | 200 | 62% | 19% |
 | neule | 147 | 16% | 12% |
-| housut | 88 | 7% | 15% |
+| housut | 90 | 8% | 14% |
 | laukku | 72 | 58% | 8% |
 | asuste | 63 | 68% | 6% |
-| huppari | 38 | 26% | 29% |
+| huppari | 37 | 27% | 27% |
 | t-paita | 31 | 32% | 42% |
 | kauluspaita | 26 | 0% | 19% |
 | korut | 7 | 100% | 14% |
@@ -45,25 +46,25 @@
 | Givenchy | 9 | 100% | 11% |
 | Chanel | 15 | 100% | 13% |
 | Loro Piana | 9 | 100% | 0% |
-| Goyard | 18 | 100% | 0% |
-| Bottega Veneta | 6 | 100% | 17% |
+| Goyard | 17 | 100% | 0% |
+| Bottega Veneta | 5 | 100% | 20% |
 | Balenciaga | 25 | 96% | 8% |
-| Maison Margiela | 20 | 95% | 0% |
-| Canada Goose | 79 | 94% | 4% |
+| Maison Margiela | 19 | 95% | 0% |
+| Canada Goose | 73 | 93% | 4% |
 | Arc'teryx | 55 | 89% | 0% |
 | Loewe | 9 | 89% | 0% |
 | Supreme | 17 | 88% | 47% |
 | Moncler | 83 | 88% | 7% |
 | Valentino | 30 | 87% | 3% |
 | Fendi | 7 | 86% | 14% |
-| Dior | 47 | 85% | 4% |
+| Dior | 48 | 83% | 4% |
 | Celine | 18 | 83% | 17% |
 | Saint Laurent | 12 | 83% | 0% |
+| Prada | 20 | 75% | 25% |
 | Rick Owens | 4 | 75% | 0% |
 | Gucci | 15 | 73% | 13% |
-| Prada | 18 | 72% | 28% |
 | Dolce & Gabbana | 7 | 71% | 43% |
-| Stone Island | 13 | 62% | 46% |
+| Stone Island | 14 | 64% | 43% |
 | Louis Vuitton | 31 | 61% | 16% |
 
 ## Riskisimmät löydöt
