@@ -1,5 +1,134 @@
 [
  {
+  "id": "tori-51085678",
+  "brand": "Prada · Tori",
+  "title": "Prada Milano kauluspaita",
+  "price": 60.0,
+  "value": 122,
+  "score": 2.03,
+  "label": "✅ DIILI",
+  "category": "kauluspaita",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51085678",
+  "image": "https://img.tori.net/dynamic/default/item/51085678/2e15b5ad-3c3a-47b8-a7da-19b91a75bcea",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 152 €",
+   "Japanissa myyty mediaani 103 € (n=90)",
+   "⚠️ kate ~-23 € (ROI -34%, myy grailed ~64 €; brändiarvio ~92 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797236695,
+  "resale": 64,
+  "profit": -23,
+  "roi": -0.34,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~92 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~64 € → käteen ~44 € kulujen ja tinkimisen jälkeen",
+   "osto 60 € + toimitus = 67 €"
+  ],
+  "risk": {
+   "fake": 24,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-51154641",
+  "brand": "Gucci · Tori",
+  "title": "Gucci kauluspaita M sininen, miesten",
+  "price": 60.0,
+  "value": 122,
+  "score": 2.03,
+  "label": "✅ DIILI",
+  "category": "kauluspaita",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51154641",
+  "image": "https://img.tori.net/dynamic/default/item/51154641/169f435b-bbf4-4def-a859-d641a6de0f8e",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 163 €",
+   "Japanissa myyty mediaani 87 € (n=76)",
+   "⚠️ kate ~-23 € (ROI -34%, myy grailed ~64 €; brändiarvio ~92 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797236695,
+  "resale": 64,
+  "profit": -23,
+  "roi": -0.34,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~92 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~64 € → käteen ~44 € kulujen ja tinkimisen jälkeen",
+   "osto 60 € + toimitus = 67 €"
+  ],
+  "risk": {
+   "fake": 24,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2435579294",
+  "brand": "Louis Vuitton · Marktplaats 🇳🇱",
+  "title": "Louis Vuitton Run Away Sneaker Monogram Denim 41",
+  "price": 110.0,
+  "value": 252,
+  "score": 2.29,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2435579294-louis-vuitton-run-away-sneaker-monogram-denim-41",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d305a16a-26e9-41ac-a719-4c8d51c7fd1f?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 197 €",
+   "Japanissa myyty (muu) mediaani 27 € (n=6)",
+   "⚠️ kate ~-100 € (ROI -91%, myy grailed ~14 €; Yahoo JP toteutuneet (muu): mediaani 27 €, p25 7 € (n=6) → geneerinen ~17 € × 1.15 EU-taso)",
+   "90 EUR + ~20 € posti = 110 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797236695,
+  "resale": 14,
+  "profit": -100,
+  "roi": -0.91,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 27 €, p25 7 € (n=6) → geneerinen ~17 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~14 € → käteen ~10 € kulujen ja tinkimisen jälkeen",
+   "osto 110 € + toimitus = 110 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "moSym6hT4I",
   "brand": "Jil Sander",
   "title": "Jil Sander Paita",
@@ -59354,133 +59483,6 @@
    "cond": "ok",
    "why": [
     "jonkin verran väärennöksiä",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2465061289",
-  "brand": "Tom Ford · Marktplaats 🇳🇱",
-  "title": "Tom Ford - Soleil Neige edp 50 ml",
-  "price": 70.0,
-  "value": 200,
-  "score": 2.86,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/uiterlijk-parfum/m2465061289-tom-ford-soleil-neige-edp-50-ml",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/514902be-03f6-4b3f-b546-716b518f5edd?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 125 €",
-   "Japanissa myyty (muu) mediaani 73 € (n=61)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
-   "50 EUR + ~20 € posti = 70 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794581915,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 18,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2464397701",
-  "brand": "Canada Goose · Marktplaats 🇳🇱",
-  "title": "Canada goose MacMillan",
-  "price": 150.0,
-  "value": 400,
-  "score": 2.67,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2464397701-canada-goose-macmillan",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c633f806-3154-46b7-8474-9237d82d7759?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 164 €",
-   "Japanissa myyty (takki) mediaani 220 € (n=30)",
-   "⚠️ kate ~-40 € (ROI -27%, myy grailed ~158 €; Yahoo JP toteutuneet (takki): mediaani 220 €, p25 172 € (n=30) → geneerinen ~196 € × 1.15 EU-taso)",
-   "130 EUR + ~20 € posti = 150 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794581915,
-  "resale": 158,
-  "profit": -40,
-  "roi": -0.27,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 220 €, p25 172 € (n=30) → geneerinen ~196 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~158 € → käteen ~110 € kulujen ja tinkimisen jälkeen",
-   "osto 150 € + toimitus = 150 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2465372915",
-  "brand": "Canada Goose · Marktplaats 🇳🇱",
-  "title": "Canada Goose MacMillan Parka Zwart Maat L Nieuw",
-  "price": 100.0,
-  "value": 420,
-  "score": 4.2,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "Nieuw",
-  "size": "MEN-INT-L",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2465372915-canada-goose-macmillan-parka-zwart-maat-l-nieuw",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5fb8ed06-8e9f-4d0d-9947-46876ab15052?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 164 €",
-   "Japanissa myyty (takki) mediaani 220 € (n=30)",
-   "kate ~15 € (ROI 15%, myy grailed ~166 €; Yahoo JP toteutuneet (takki): mediaani 220 €, p25 172 € (n=30) → geneerinen ~196 € × 1.15 EU-taso)",
-   "80 EUR + ~20 € posti = 100 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794581915,
-  "resale": 166,
-  "profit": 15,
-  "roi": 0.15,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 220 €, p25 172 € (n=30) → geneerinen ~196 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~166 € → käteen ~115 € kulujen ja tinkimisen jälkeen",
-   "osto 100 € + toimitus = 100 €"
-  ],
-  "risk": {
-   "fake": 50,
-   "fake_level": "korkea",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
     "yksityismyyjä, ei tarkastusta"
    ]
   }
