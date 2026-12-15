@@ -1,5 +1,904 @@
 [
  {
+  "id": "oI8jF43hQt",
+  "brand": "Brunello Cucinelli",
+  "title": "Brunello Cucinelli Pikeepaita",
+  "price": 50.0,
+  "value": 140,
+  "score": 2.8,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-INT-XXL",
+  "link": "https://www.sellpy.fi/item/oI8jF43hQt",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-26-l-4/oI8jF43hQt-efcd-0.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 132 €",
+   "Japanissa myyty (muu) mediaani 154 € (n=46)",
+   "kate ~4 € (ROI 7%, myy grailed ~87 €; Yahoo JP toteutuneet (muu): mediaani 154 €, p25 61 € (n=46) → geneerinen ~108 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323703,
+  "resale": 87,
+  "profit": 4,
+  "roi": 0.07,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 154 €, p25 61 € (n=46) → geneerinen ~108 € × 1.15 EU-taso",
+   "myynti grailed ~87 € → käteen ~60 € kulujen ja tinkimisen jälkeen",
+   "osto 50 € + toimitus = 56 €"
+  ],
+  "risk": {
+   "fake": 18,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
+  "id": "iUtAjVByyb",
+  "brand": "Alexander McQueen",
+  "title": "Alexander McQueen Olohousut",
+  "price": 25.0,
+  "value": 94,
+  "score": 3.78,
+  "label": "🔥 KOVA DIILI",
+  "category": "housut",
+  "condition": "Hyväksyttävä",
+  "size": "WMN-INT-XL",
+  "link": "https://www.sellpy.fi/item/iUtAjVByyb",
+  "image": "https://prod.images.sellpy.net/photoRobot-hanging-17-l-2/5JdmJ9kuE2-eedf-0.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 129 €",
+   "Japanissa myyty mediaani 79 € (n=83)",
+   "kate ~18 € (ROI 58%, myy grailed ~70 €; brändiarvio ~70 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 70,
+  "profit": 18,
+  "roi": 0.58,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~70 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~70 € → käteen ~49 € kulujen ja tinkimisen jälkeen",
+   "osto 25 € + toimitus = 31 €"
+  ],
+  "risk": {
+   "fake": 16,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
+  "id": "8tBMM55Ow7",
+  "brand": "Gucci",
+  "title": "Gucci Vaatepussi",
+  "price": 90.0,
+  "value": 192,
+  "score": 2.13,
+  "label": "✅ DIILI",
+  "category": "laukku",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/8tBMM55Ow7",
+  "image": "https://prod.images.sellpy.net/photoRobot-flexible-16-l-1/8tBMM55Ow7-d06e-single.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty (laukku) mediaani 91 € (n=29)",
+   "⚠️ kate ~-41 € (ROI -43%, myy vestiaire ~81 €; Yahoo JP toteutuneet (laukku): mediaani 91 €, p25 50 € (n=29) → geneerinen ~70 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 81,
+  "profit": -41,
+  "roi": -0.43,
+  "exit": "vestiaire",
+  "resale_why": [
+   "Yahoo JP toteutuneet (laukku): mediaani 91 €, p25 50 € (n=29) → geneerinen ~70 € × 1.15 EU-taso",
+   "myynti vestiaire ~81 € → käteen ~55 € kulujen ja tinkimisen jälkeen",
+   "osto 90 € + toimitus = 96 €"
+  ],
+  "risk": {
+   "fake": 29,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "zc9yGAiKnX",
+  "brand": "Brunello Cucinelli",
+  "title": "Brunello Cucinelli Pikeepaita",
+  "price": 55.0,
+  "value": 225,
+  "score": 4.09,
+  "label": "🚨 INSANE",
+  "category": "neule",
+  "condition": "Hyvä",
+  "size": "MEN-EU-58",
+  "link": "https://www.sellpy.fi/item/zc9yGAiKnX",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-20-l-1/keitBOAhOD-b5cf-0.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 132 €",
+   "Japanissa myyty mediaani 158 € (n=53)",
+   "kate ~57 € (ROI 93%, myy grailed ~169 €; brändiarvio ~169 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 169,
+  "profit": 57,
+  "roi": 0.93,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~169 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~169 € → käteen ~118 € kulujen ja tinkimisen jälkeen",
+   "osto 55 € + toimitus = 61 €"
+  ],
+  "risk": {
+   "fake": 16,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "uuO94CBBtF",
+  "brand": "Saint Laurent",
+  "title": "Saint Laurent Silmälasit Classic 9",
+  "price": 36.0,
+  "value": 123,
+  "score": 3.42,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Hyväksyttävä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/uuO94CBBtF",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/vS2VY4QlWP-dd1a-single.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 150 €",
+   "Japanissa myyty (muu) mediaani 24 € (n=45)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 34,
+   "fake_level": "keski",
+   "cond": "kulunut",
+   "why": [
+    "paljon väärennetty brändi",
+    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
+  "id": "GAFnhPTNgy",
+  "brand": "The North Face",
+  "title": "The North Face Reppusuoja",
+  "price": 20.0,
+  "value": 40,
+  "score": 2.0,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/GAFnhPTNgy",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-12-k-14/GAFnhPTNgy-1d5a-single.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 41 €",
+   "⚠️ kate ~-7 € (ROI -27%, myy vinted ~21 €; brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 21,
+  "profit": -7,
+  "roi": -0.27,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~21 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
+   "osto 20 € + toimitus = 26 €"
+  ],
+  "risk": {
+   "fake": 8,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "MokfOqroDl",
+  "brand": "Porter",
+  "title": "Porter Reppu",
+  "price": 25.0,
+  "value": 59,
+  "score": 2.35,
+  "label": "✅ DIILI",
+  "category": "laukku",
+  "condition": "Hyväksyttävä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/MokfOqroDl",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-13/8akQ0Gjyn0-b258-0-timed-sequence.jpg",
+  "reasons": [
+   "taso C",
+   "⚠️ kate ~-3 € (ROI -10%, myy vinted ~31 €; brändiarvio ~44 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 31,
+  "profit": -3,
+  "roi": -0.1,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~44 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~31 € → käteen ~28 € kulujen ja tinkimisen jälkeen",
+   "osto 25 € + toimitus = 31 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
+   ]
+  }
+ },
+ {
+  "id": "sWJfA3HahX",
+  "brand": "ROA",
+  "title": "Roa Vaelluskengät Lhakra U2",
+  "price": 101.0,
+  "value": 203,
+  "score": 2.01,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "Erittäin hyvä",
+  "size": "SHOES-EU-45",
+  "link": "https://www.sellpy.fi/item/sWJfA3HahX",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-12/2j3e12MvL8-58be-0.jpg",
+  "reasons": [
+   "taso C",
+   "nahka ×1.1",
+   "leather ×1.1",
+   "harvinainen: verkko",
+   "⚠️ kate ~-1 € (ROI -1%, myy grailed ~152 €; brändiarvio ~152 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 152,
+  "profit": -1,
+  "roi": -0.01,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~152 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~152 € → käteen ~106 € kulujen ja tinkimisen jälkeen",
+   "osto 101 € + toimitus = 107 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "69g9ICSoRb",
+  "brand": "Versace",
+  "title": "Gianni Versace Solmio",
+  "price": 20.0,
+  "value": 69,
+  "score": 3.46,
+  "label": "🔥 KOVA DIILI",
+  "category": "asuste",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/69g9ICSoRb",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-23-l-4/k8NLbtp860-2008-single.jpg",
+  "reasons": [
+   "taso B",
+   "silkki ×1.2",
+   "gianni ×1.6",
+   "Sellpyn mediaani tälle brändille 79 €",
+   "kate ~10 € (ROI 38%, myy grailed ~52 €; brändiarvio ~52 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 52,
+  "profit": 10,
+  "roi": 0.38,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~52 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~52 € → käteen ~36 € kulujen ja tinkimisen jälkeen",
+   "osto 20 € + toimitus = 26 €",
+   "asuste: matala kate-kategoria, paljon tarjontaa"
+  ],
+  "risk": {
+   "fake": 34,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "asuste: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "XuQ287lwCJ",
+  "brand": "Our Legacy",
+  "title": "Our Legacy Bleiseri",
+  "price": 48.0,
+  "value": 158,
+  "score": 3.3,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "MEN-EU-52",
+  "link": "https://www.sellpy.fi/item/XuQ287lwCJ",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-7-k-7/Mq1uIv29Lc-b627-0.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 75 €",
+   "kate ~29 € (ROI 53%, myy grailed ~118 €; brändiarvio ~118 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 118,
+  "profit": 29,
+  "roi": 0.53,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~118 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~118 € → käteen ~82 € kulujen ja tinkimisen jälkeen",
+   "osto 48 € + toimitus = 54 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "a1nuyvFgEW",
+  "brand": "Givenchy",
+  "title": "Givenchy Paita",
+  "price": 39.0,
+  "value": 88,
+  "score": 2.26,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Hyväksyttävä",
+  "size": "WMN-EU-48",
+  "link": "https://www.sellpy.fi/item/a1nuyvFgEW",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-l-4/rfDxIfLidS-b061-0.jpg",
+  "reasons": [
+   "taso C",
+   "silkki ×1.05",
+   "Sellpyn mediaani tälle brändille 96 €",
+   "Japanissa myyty (muu) mediaani 12 € (n=50)",
+   "⚠️ kate ~-41 € (ROI -91%, myy vinted ~5 €; Yahoo JP toteutuneet (muu): mediaani 12 €, p25 4 € (n=50) → geneerinen ~8 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 5,
+  "profit": -41,
+  "roi": -0.91,
+  "exit": "vinted",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 12 €, p25 4 € (n=50) → geneerinen ~8 € × 1.15 EU-taso",
+   "myynti vinted ~5 € → käteen ~4 € kulujen ja tinkimisen jälkeen",
+   "osto 39 € + toimitus = 45 €"
+  ],
+  "risk": {
+   "fake": 18,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
+  "id": "k7sjwtDsbg",
+  "brand": "Max Mara",
+  "title": "MaxMara Kaulahuivi",
+  "price": 45.0,
+  "value": 94,
+  "score": 2.08,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/k7sjwtDsbg",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-9/XMCC0zE89O-fe24-0.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 106 €",
+   "⚠️ kate ~-2 € (ROI -4%, myy grailed ~70 €; brändiarvio ~70 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 70,
+  "profit": -2,
+  "roi": -0.04,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~70 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~70 € → käteen ~49 € kulujen ja tinkimisen jälkeen",
+   "osto 45 € + toimitus = 51 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "muSLDTz8Cw",
+  "brand": "Etro",
+  "title": "Etro Bleiseri",
+  "price": 53.0,
+  "value": 121,
+  "score": 2.28,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "WMN-EU-46",
+  "link": "https://www.sellpy.fi/item/muSLDTz8Cw",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-7-k-15/GnMiGgTjZq-30bf-0.jpg",
+  "reasons": [
+   "taso C",
+   "silkki ×1.05",
+   "Sellpyn mediaani tälle brändille 73 €",
+   "⚠️ kate ~-2 € (ROI -3%, myy vinted ~64 €; brändiarvio ~91 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 64,
+  "profit": -2,
+  "roi": -0.03,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~91 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~64 € → käteen ~57 € kulujen ja tinkimisen jälkeen",
+   "osto 53 € + toimitus = 59 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "scv4BkJrb8",
+  "brand": "Tiger of Sweden",
+  "title": "Tiger of Sweden Bleiseri",
+  "price": 12.0,
+  "value": 65,
+  "score": 5.4,
+  "label": "🚨 INSANE",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "MEN-EU-54",
+  "link": "https://www.sellpy.fi/item/scv4BkJrb8",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-8/FpengRQUUq-829d-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 23 €",
+   "kate ~13 € (ROI 72%, myy vinted ~34 €; brändiarvio ~49 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 34,
+  "profit": 13,
+  "roi": 0.72,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~49 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~34 € → käteen ~31 € kulujen ja tinkimisen jälkeen",
+   "osto 12 € + toimitus = 18 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "p8ye4nR8HX",
+  "brand": "Premiata",
+  "title": "Premiata Slip-ons",
+  "price": 16.0,
+  "value": 126,
+  "score": 7.88,
+  "label": "🚨 INSANE",
+  "category": "kengät",
+  "condition": "Hyvä",
+  "size": "SHOES-EU-43",
+  "link": "https://www.sellpy.fi/item/p8ye4nR8HX",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-22-l-2/Rdu1uKa3xV-9cd9-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 44 €",
+   "kate ~44 € (ROI 200%, myy grailed ~94 €; brändiarvio ~94 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 94,
+  "profit": 44,
+  "roi": 2.0,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~94 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~94 € → käteen ~66 € kulujen ja tinkimisen jälkeen",
+   "osto 16 € + toimitus = 22 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "8bBiENQZLo",
+  "brand": "The North Face",
+  "title": "The North Face Crop top",
+  "price": 17.0,
+  "value": 40,
+  "score": 2.35,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "WMN-INT-XL",
+  "link": "https://www.sellpy.fi/item/8bBiENQZLo",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-14/6R1EmlJty9-352d-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 41 €",
+   "⚠️ kate ~-4 € (ROI -17%, myy vinted ~21 €; brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 21,
+  "profit": -4,
+  "roi": -0.17,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~21 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
+   "osto 17 € + toimitus = 23 €"
+  ],
+  "risk": {
+   "fake": 8,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "s1izVf6E5a",
+  "brand": "Givenchy",
+  "title": "Givenchy Paita",
+  "price": 18.0,
+  "value": 84,
+  "score": 4.67,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-EU_COLLAR-42",
+  "link": "https://www.sellpy.fi/item/s1izVf6E5a",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-21/oSZX63vBvX-49db-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 96 €",
+   "Japanissa myyty (muu) mediaani 12 € (n=50)",
+   "⚠️ kate ~-20 € (ROI -83%, myy vinted ~5 €; Yahoo JP toteutuneet (muu): mediaani 12 €, p25 4 € (n=50) → geneerinen ~8 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 5,
+  "profit": -20,
+  "roi": -0.83,
+  "exit": "vinted",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 12 €, p25 4 € (n=50) → geneerinen ~8 € × 1.15 EU-taso",
+   "myynti vinted ~5 € → käteen ~4 € kulujen ja tinkimisen jälkeen",
+   "osto 18 € + toimitus = 24 €"
+  ],
+  "risk": {
+   "fake": 22,
+   "fake_level": "keski",
+   "cond": "kulunut",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
+  "id": "LRHfehDNzf",
+  "brand": "Balmain",
+  "title": "Balmain Naisten takki",
+  "price": 80.0,
+  "value": 173,
+  "score": 2.16,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "WMN-EU-54",
+  "link": "https://www.sellpy.fi/item/LRHfehDNzf",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-21/MEXyTmC8WC-0fd0-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 94 €",
+   "kate ~4 € (ROI 5%, myy grailed ~130 €; brändiarvio ~130 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 130,
+  "profit": 4,
+  "roi": 0.05,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~130 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~130 € → käteen ~90 € kulujen ja tinkimisen jälkeen",
+   "osto 80 € + toimitus = 86 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "PIBmn2mY1b",
+  "brand": "Filippa K",
+  "title": "Filippa K Naisten takki",
+  "price": 17.0,
+  "value": 72,
+  "score": 4.24,
+  "label": "🚨 INSANE",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "WMN-EU-48",
+  "link": "https://www.sellpy.fi/item/PIBmn2mY1b",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-6-k-9/we3wZmecwa-bd1e-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 30 €",
+   "kate ~11 € (ROI 49%, myy vinted ~38 €; brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 38,
+  "profit": 11,
+  "roi": 0.49,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~38 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
+   "osto 17 € + toimitus = 23 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "3WhSkn45SL",
+  "brand": "The North Face",
+  "title": "The North Face Fleece-takki",
+  "price": 15.0,
+  "value": 72,
+  "score": 4.8,
+  "label": "🚨 INSANE",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "WMN-INT-XXL",
+  "link": "https://www.sellpy.fi/item/3WhSkn45SL",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-14/2E5AvmPuE9-94cb-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 41 €",
+   "kate ~13 € (ROI 63%, myy vinted ~38 €; brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 38,
+  "profit": 13,
+  "roi": 0.63,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~38 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
+   "osto 15 € + toimitus = 21 €"
+  ],
+  "risk": {
+   "fake": 10,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "FQgvq7SDi0",
+  "brand": "Filippa K",
+  "title": "Filippa K Henley-paita",
+  "price": 13.0,
+  "value": 45,
+  "score": 3.46,
+  "label": "🔥 KOVA DIILI",
+  "category": "neule",
+  "condition": "Hyvä",
+  "size": "MEN-INT-L",
+  "link": "https://www.sellpy.fi/item/FQgvq7SDi0",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-9/FQgvq7SDi0-3df9-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 30 €",
+   "kate ~2 € (ROI 13%, myy vinted ~24 €; brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323704,
+  "resale": 24,
+  "profit": 2,
+  "roi": 0.13,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~24 € → käteen ~21 € kulujen ja tinkimisen jälkeen",
+   "osto 13 € + toimitus = 19 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "gkGHBsfXQa",
+  "brand": "Tiger of Sweden",
+  "title": "Tiger of Sweden Puvunhousut",
+  "price": 10.0,
+  "value": 36,
+  "score": 3.65,
+  "label": "🔥 KOVA DIILI",
+  "category": "housut",
+  "condition": "Hyvä",
+  "size": "WMN-EU-44",
+  "link": "https://www.sellpy.fi/item/gkGHBsfXQa",
+  "image": "https://prod.images.sellpy.net/photoRobot-hanging-8-k-6/zkcYtgZIlY-c5fa-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 23 €",
+   "kate ~1 € (ROI 7%, myy vinted ~19 €; brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797323706,
+  "resale": 19,
+  "profit": 1,
+  "roi": 0.07,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
+   "osto 10 € + toimitus = 16 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "BRyNxIGJHP",
+  "brand": "Adidas (haku: raf simons)",
+  "title": "Adidas Lenkkarit Raf Simons Stan Smith",
+  "price": 28.0,
+  "value": 295,
+  "score": 10.52,
+  "label": "📉 🚨 INSANE",
+  "category": "kengät",
+  "condition": "Hyvä",
+  "size": "SHOES-EU-44.67",
+  "link": "https://www.sellpy.fi/item/BRyNxIGJHP",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-10/BRyNxIGJHP-40d2-0.jpg",
+  "reasons": [
+   "hinta laski 33 → 28 €",
+   "tiedoissa 'raf simons', brändiksi listattu 'Adidas'",
+   "nahka ×1.1"
+  ],
+  "source": "haku",
+  "old_price": 33.0,
+  "ts": 1797323706,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "dba-27617097",
   "brand": "Maison Margiela · DBA 🇩🇰",
   "title": "Maison margiela gats sneakers",
@@ -58622,923 +59521,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "Cgk6hQ9EpV",
-  "brand": "Marimekko",
-  "title": "Marimekko Pöytätabletit Unikko",
-  "price": 18.0,
-  "value": 36,
-  "score": 2.0,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/Cgk6hQ9EpV",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-4/MiOOKOzIsZ-3f42-0-timed-sequence.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 67 €",
-   "⚠️ kate ~-7 € (ROI -29%, myy vinted ~19 €; brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794605810,
-  "resale": 19,
-  "profit": -7,
-  "roi": -0.29,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
-   "osto 18 € + toimitus = 24 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "Iqvu3fDskk",
-  "brand": "Raf Simons",
-  "title": "Raf Simons Solmio",
-  "price": 99.0,
-  "value": 147,
-  "score": 1.48,
-  "label": "📉 💎 HARVINAINEN",
-  "category": "asuste",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/Iqvu3fDskk",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-23-l-2/Iqvu3fDskk-ff71-single.jpg",
-  "reasons": [
-   "hinta laski 110 → 99 €",
-   "harvinainen brändi",
-   "taso S",
-   "silkki ×1.05",
-   "Japanissa myyty mediaani 141 € (n=53)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": 110.0,
-  "ts": 1794605810,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 12,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "K9Z9nHhln1",
-  "brand": "Y-3",
-  "title": "Y-3 Yohji Yamamoto x Adidas Baseball-lakki",
-  "price": 40.5,
-  "value": 66,
-  "score": 1.63,
-  "label": "📉 💎 HARVINAINEN",
-  "category": "muu",
-  "condition": "Hyväksyttävä",
-  "size": "HATS-CM-60",
-  "link": "https://www.sellpy.fi/item/K9Z9nHhln1",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-16/mDSbxVRXxR-db78-0.jpg",
-  "reasons": [
-   "hinta laski 44 → 40 €",
-   "taso C",
-   "archive ×1.2",
-   "runway ×1.4",
-   "harvinainen: runway",
-   "Sellpyn mediaani tälle brändille 54 €",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": 44.5,
-  "ts": 1794605810,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "Z5a8WKE4Wk",
-  "brand": "Missoni",
-  "title": "Missoni Neulepaita",
-  "price": 45.0,
-  "value": 94,
-  "score": 2.1,
-  "label": "✅ DIILI",
-  "category": "neule",
-  "condition": "Uusi",
-  "size": "WMN-INT-XL",
-  "link": "https://www.sellpy.fi/item/Z5a8WKE4Wk",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-9/j0TN7DfmHm-cd92-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 130 €",
-   "⚠️ kate ~-2 € (ROI -4%, myy grailed ~70 €; brändiarvio ~70 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794605810,
-  "resale": 70,
-  "profit": -2,
-  "roi": -0.04,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~70 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~70 € → käteen ~49 € kulujen ja tinkimisen jälkeen",
-   "osto 45 € + toimitus = 51 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "gGR9dXDnXC",
-  "brand": "New Balance (haku: made in usa new balance)",
-  "title": "New Balance Urheilukengät 993",
-  "price": 82.0,
-  "value": 129,
-  "score": 1.57,
-  "label": "💎 HARVINAINEN",
-  "category": "kengät",
-  "condition": "Hyvä",
-  "size": "SHOES-EU-44",
-  "link": "https://www.sellpy.fi/item/gGR9dXDnXC",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-l-1/gGR9dXDnXC-0e7f-0.jpg",
-  "reasons": [
-   "tiedoissa 'made in usa', brändiksi listattu 'New Balance'",
-   "harvinainen: verkko"
-  ],
-  "source": "haku",
-  "old_price": null,
-  "ts": 1794605811,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "gdklbUDrPM",
-  "brand": "C.P.Twentynine (haku: kashmir)",
-  "title": "C.P.Twentynine Pipo",
-  "price": 9.0,
-  "value": 23,
-  "score": 2.61,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Erittäin hyvä",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/gdklbUDrPM",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-22-l-5/gdklbUDrPM-72f8-0-timed-sequence.jpg",
-  "reasons": [
-   "tiedoissa 'kashmir', brändiksi listattu 'C.P.Twentynine'",
-   "kashmir ×1.15"
-  ],
-  "source": "haku",
-  "old_price": null,
-  "ts": 1794605811,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "RNUYBQuMiR",
-  "brand": "C&A (haku: kashmir)",
-  "title": "C&A Neulepaita",
-  "price": 15.0,
-  "value": 53,
-  "score": 3.52,
-  "label": "🔥 KOVA DIILI",
-  "category": "neule",
-  "condition": "Hyvä",
-  "size": "MEN-INT-XL",
-  "link": "https://www.sellpy.fi/item/RNUYBQuMiR",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-11-l-2/RNUYBQuMiR-d66d-0.jpg",
-  "reasons": [
-   "tiedoissa 'kashmir', brändiksi listattu 'C&A'",
-   "kashmir ×1.15"
-  ],
-  "source": "haku",
-  "old_price": null,
-  "ts": 1794605811,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "tradera-760862238",
-  "brand": "Maison Margiela · Tradera 🇸🇪",
-  "title": "Maison Margiela 5AC Bucket Bag – Vit",
-  "price": 96.22,
-  "value": 370,
-  "score": 3.85,
-  "label": "🔥 KOVA DIILI",
-  "category": "laukku",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/302662/760862238/maison-margiela-5ac-bucket-bag-vit",
-  "image": "https://img.tradera.net/images/950/668135950_76c21217-b76d-4e9d-8129-933b62cedfd3.jpg",
-  "reasons": [
-   "taso A",
-   "5ac ×1.3",
-   "Sellpyn mediaani tälle brändille 120 €",
-   "Japanissa myyty mediaani 112 € (n=44)",
-   "kate ~20 € (ROI 18%, myy vestiaire ~194 €; brändiarvio ~278 € (ei mallivertailua eikä Yahoo-dataa))",
-   "1106 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794605419,
-  "resale": 194,
-  "profit": 20,
-  "roi": 0.18,
-  "exit": "vestiaire",
-  "resale_why": [
-   "brändiarvio ~278 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti vestiaire ~194 € → käteen ~132 € kulujen ja tinkimisen jälkeen",
-   "osto 96 € + toimitus = 112 €"
-  ],
-  "risk": {
-   "fake": 64,
-   "fake_level": "korkea",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "laukku: väärennetyimpiä tuotetyyppejä",
-    "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-761009956",
-  "brand": "MM6 Maison Margiela · Tradera 🇸🇪",
-  "title": "Supreme / MM6 Maison Margiela T-shirt",
-  "price": 26.1,
-  "value": 68,
-  "score": 2.62,
-  "label": "🔥 KOVA DIILI",
-  "category": "kauluspaita",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1000652/761009956/supreme-mm6-maison-margiela-t-shirt",
-  "image": "https://img.tradera.net/images/893/668252893_24c4ed3a-4747-43bb-92c9-5787002b8961.jpg",
-  "reasons": [
-   "taso C",
-   "⚠️ kate ~-7 € (ROI -16%, myy grailed ~51 €; brändiarvio ~51 € (ei mallivertailua eikä Yahoo-dataa))",
-   "300 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794605419,
-  "resale": 51,
-  "profit": -7,
-  "roi": -0.16,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~51 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~51 € → käteen ~35 € kulujen ja tinkimisen jälkeen",
-   "osto 26 € + toimitus = 42 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "?",
-   "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-755966541",
-  "brand": "Bottega Veneta · Tradera 🇸🇪",
-  "title": "Bottega Veneta kängor (stlk 43)",
-  "price": 174.0,
-  "value": 399,
-  "score": 2.29,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340304/755966541/bottega-veneta-kangor-stlk-43-",
-  "image": "https://img.tradera.net/images/610/664300610_61ed21af-2a66-4bc7-a02b-a766f8b9687f.jpg",
-  "reasons": [
-   "taso A",
-   "veneta ×1.2",
-   "Sellpyn mediaani tälle brändille 159 €",
-   "Japanissa myyty (kengät) mediaani 61 € (n=6)",
-   "⚠️ kate ~-167 € (ROI -88%, myy grailed ~34 €; Yahoo JP toteutuneet (kengät): mediaani 61 €, p25 27 € (n=6) → geneerinen ~44 € × 1.15 EU-taso)",
-   "2000 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794605419,
-  "resale": 34,
-  "profit": -167,
-  "roi": -0.88,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 61 €, p25 27 € (n=6) → geneerinen ~44 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~34 € → käteen ~23 € kulujen ja tinkimisen jälkeen",
-   "osto 174 € + toimitus = 190 €"
-  ],
-  "risk": {
-   "fake": 42,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-760948647",
-  "brand": "Tom Ford · Tradera 🇸🇪",
-  "title": "Sneakers, Tom Ford vit/blå stlk 10,5 , 44,5",
-  "price": 87.0,
-  "value": 332,
-  "score": 3.82,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340304/760948647/sneakers-tom-ford-vit-bla-stlk-10-5-44-5",
-  "image": "https://img.tradera.net/images/885/668203885_26b14d72-a2f5-40cc-9dcf-6f937a0c420c.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 125 €",
-   "Japanissa myyty mediaani 73 € (n=73)",
-   "💰 kate ~71 € (ROI 69%, myy grailed ~249 €; brändiarvio ~249 € (ei mallivertailua eikä Yahoo-dataa))",
-   "1000 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794605419,
-  "resale": 249,
-  "profit": 71,
-  "roi": 0.69,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~249 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~249 € → käteen ~174 € kulujen ja tinkimisen jälkeen",
-   "osto 87 € + toimitus = 103 €"
-  ],
-  "risk": {
-   "fake": 23,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-759082758",
-  "brand": "Brunello Cucinelli · Tradera 🇸🇪",
-  "title": "Brunello Cucinelli cashmere tröja",
-  "price": 86.91,
-  "value": 285,
-  "score": 3.28,
-  "label": "🔥 KOVA DIILI",
-  "category": "neule",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1000727/759082758/brunello-cucinelli-cashmere-troja",
-  "image": "https://img.tradera.net/images/639/666741639_d7a32e1c-ace5-4bb4-ada6-9e2dbb479c14.jpg",
-  "reasons": [
-   "taso A",
-   "cashmere ×1.2",
-   "Sellpyn mediaani tälle brändille 120 €",
-   "Japanissa myyty mediaani 184 € (n=60)",
-   "kate ~46 € (ROI 45%, myy grailed ~214 €; brändiarvio ~214 € (ei mallivertailua eikä Yahoo-dataa))",
-   "999 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794605419,
-  "resale": 214,
-  "profit": 46,
-  "roi": 0.45,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~214 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~214 € → käteen ~149 € kulujen ja tinkimisen jälkeen",
-   "osto 87 € + toimitus = 103 €"
-  ],
-  "risk": {
-   "fake": 22,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "dba-26296802",
-  "brand": "Celine · DBA 🇩🇰",
-  "title": "Lille Celine taske",
-  "price": 84.89,
-  "value": 201,
-  "score": 2.36,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.dba.dk/recommerce/forsale/item/26296802",
-  "image": "https://images.dbastatic.dk/dynamic/default/item/26296802/791d3c60-5db8-4fb9-bd4d-73f5fdd9ea0d",
-  "reasons": [
-   "taso A",
-   "céline ×1.2",
-   "Sellpyn mediaani tälle brändille 157 €",
-   "Japanissa myyty (muu) mediaani 74 € (n=15)",
-   "⚠️ kate ~-62 € (ROI -73%, myy grailed ~34 €; Yahoo JP toteutuneet (muu): mediaani 74 €, p25 14 € (n=15) → geneerinen ~44 € × 1.15 EU-taso)",
-   "500 DKK + ~18 € posti = 85 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "dba",
-  "old_price": null,
-  "ts": 1794605419,
-  "resale": 34,
-  "profit": -62,
-  "roi": -0.73,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (muu): mediaani 74 €, p25 14 € (n=15) → geneerinen ~44 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~34 € → käteen ~23 € kulujen ja tinkimisen jälkeen",
-   "osto 85 € + toimitus = 85 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "x5XegdN3id",
-  "brand": "Raf Simons",
-  "title": "Raf Simons T-paita",
-  "price": 152.0,
-  "value": 158,
-  "score": 1.04,
-  "label": "💎 HARVINAINEN",
-  "category": "t-paita",
-  "condition": "Hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/x5XegdN3id",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/x5XegdN3id-7d66-0.jpg",
-  "reasons": [
-   "harvinainen brändi",
-   "taso S",
-   "Japanissa myyty mediaani 141 € (n=53)",
-   "⚠️ kate ~-75 € (ROI -48%, myy grailed ~118 €; brändiarvio ~118 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794584195,
-  "resale": 118,
-  "profit": -75,
-  "roi": -0.48,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~118 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~118 € → käteen ~82 € kulujen ja tinkimisen jälkeen",
-   "osto 152 € + toimitus = 158 €",
-   "t-paita: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 10,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "2HmeZFOJ6S",
-  "brand": "Y-3",
-  "title": "Y-3 Yohji Yamamoto Slip-ons",
-  "price": 53.0,
-  "value": 69,
-  "score": 1.29,
-  "label": "💎 HARVINAINEN",
-  "category": "kengät",
-  "condition": "Hyväksyttävä",
-  "size": "SHOES-EU-44.67",
-  "link": "https://www.sellpy.fi/item/2HmeZFOJ6S",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-2/2HmeZFOJ6S-1511-0.jpg",
-  "reasons": [
-   "taso C",
-   "harvinainen: verkko",
-   "Sellpyn mediaani tälle brändille 54 €",
-   "⚠️ kate ~-26 € (ROI -45%, myy vinted ~36 €; brändiarvio ~52 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794584195,
-  "resale": 36,
-  "profit": -26,
-  "roi": -0.45,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~52 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~36 € → käteen ~33 € kulujen ja tinkimisen jälkeen",
-   "osto 53 € + toimitus = 59 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
-   ]
-  }
- },
- {
-  "id": "iQ5gJFqtXH",
-  "brand": "Rick Owens",
-  "title": "Rick Owens Rannelämmittimet Island",
-  "price": 125.0,
-  "value": 194,
-  "score": 1.55,
-  "label": "💎 HARVINAINEN",
-  "category": "asuste",
-  "condition": "Hyvä",
-  "size": "GLOVES-INT-S",
-  "link": "https://www.sellpy.fi/item/iQ5gJFqtXH",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-22-l-4/jBddW21J2f-c2c9-single.jpg",
-  "reasons": [
-   "taso A",
-   "archive ×1.2",
-   "runway ×1.4",
-   "harvinainen: runway",
-   "Sellpyn mediaani tälle brändille 154 €",
-   "Japanissa myyty mediaani 282 € (n=90)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794584195,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "sJkgBcVyoT",
-  "brand": "Prada",
-  "title": "Prada Linea Rossa Urheilukengät",
-  "price": 126.0,
-  "value": 288,
-  "score": 2.29,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "Hyvä",
-  "size": "SHOES-EU-44.5",
-  "link": "https://www.sellpy.fi/item/sJkgBcVyoT",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-21-l-4/UbZsvik2Ch-162c-0.jpg",
-  "reasons": [
-   "taso A",
-   "nahka ×1.1",
-   "linea rossa ×1.3",
-   "Sellpyn mediaani tälle brändille 165 €",
-   "Japanissa myyty (kengät) mediaani 48 € (n=10)",
-   "⚠️ kate ~-103 € (ROI -78%, myy grailed ~41 €; Yahoo JP toteutuneet (kengät): mediaani 48 €, p25 32 € (n=10) → geneerinen ~40 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794584195,
-  "resale": 41,
-  "profit": -103,
-  "roi": -0.78,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 48 €, p25 32 € (n=10) → geneerinen ~40 € × 1.15 EU-taso",
-   "myynti grailed ~41 € → käteen ~28 € kulujen ja tinkimisen jälkeen",
-   "osto 126 € + toimitus = 132 €"
-  ],
-  "risk": {
-   "fake": 23,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "D9pJPD2Vad",
-  "brand": "Moncler",
-  "title": "Moncler Takki",
-  "price": 152.0,
-  "value": 352,
-  "score": 2.32,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "Erittäin hyvä",
-  "size": "WMN-INT-XL",
-  "link": "https://www.sellpy.fi/item/D9pJPD2Vad",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-12-l-2/DID5wZMWhy-a502-0.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 137 €",
-   "Japanissa myyty (takki) mediaani 384 € (n=63)",
-   "💰 kate ~109 € (ROI 69%, myy grailed ~382 €; Yahoo JP toteutuneet (takki): mediaani 384 €, p25 281 € (n=63) → geneerinen ~332 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794584195,
-  "resale": 382,
-  "profit": 109,
-  "roi": 0.69,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 384 €, p25 281 € (n=63) → geneerinen ~332 € × 1.15 EU-taso",
-   "myynti grailed ~382 € → käteen ~267 € kulujen ja tinkimisen jälkeen",
-   "osto 152 € + toimitus = 158 €"
-  ],
-  "risk": {
-   "fake": 18,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "SXvZa7Pdj9",
-  "brand": "The North Face",
-  "title": "The North Face Fleece-takki",
-  "price": 11.0,
-  "value": 56,
-  "score": 5.09,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/SXvZa7Pdj9",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-14/gVtNF9VDS3-dc73-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 58 €",
-   "kate ~10 € (ROI 57%, myy vinted ~29 €; brändiarvio ~42 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794584195,
-  "resale": 29,
-  "profit": 10,
-  "roi": 0.57,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~42 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~29 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
-   "osto 11 € + toimitus = 17 €"
-  ],
-  "risk": {
-   "fake": 10,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "3T9HYMKTOk",
-  "brand": "Stüssy",
-  "title": "Stüssy Huppari",
-  "price": 16.0,
-  "value": 34,
-  "score": 2.11,
-  "label": "✅ DIILI",
-  "category": "huppari",
-  "condition": "Hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/3T9HYMKTOk",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-10/eSE4lMUcV5-f7ec-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 61 €",
-   "⚠️ kate ~-6 € (ROI -27%, myy vinted ~18 €; brändiarvio ~26 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794584196,
-  "resale": 18,
-  "profit": -6,
-  "roi": -0.27,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~26 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~18 € → käteen ~16 € kulujen ja tinkimisen jälkeen",
-   "osto 16 € + toimitus = 22 €"
-  ],
-  "risk": {
-   "fake": 10,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "qc1KHsge7b",
-  "brand": "Corneliani",
-  "title": "Corneliani Bleiseri",
-  "price": 20.0,
-  "value": 67,
-  "score": 3.36,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/qc1KHsge7b",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-2/BDATd08AVS-9f74-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 57 €",
-   "kate ~6 € (ROI 22%, myy vinted ~35 €; brändiarvio ~50 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794584196,
-  "resale": 35,
-  "profit": 6,
-  "roi": 0.22,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~50 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~35 € → käteen ~32 € kulujen ja tinkimisen jälkeen",
-   "osto 20 € + toimitus = 26 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "dvmzDRCoCn",
-  "brand": "Filippa K",
-  "title": "Filippa K Neuletakki",
-  "price": 12.0,
-  "value": 45,
-  "score": 3.75,
-  "label": "🔥 KOVA DIILI",
-  "category": "neule",
-  "condition": "Hyvä",
-  "size": "WMN-INT-XL",
-  "link": "https://www.sellpy.fi/item/dvmzDRCoCn",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-6-k-14/RsXahmPjVp-0d24-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 32 €",
-   "kate ~3 € (ROI 19%, myy vinted ~24 €; brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794584196,
-  "resale": 24,
-  "profit": 3,
-  "roi": 0.19,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~24 € → käteen ~21 € kulujen ja tinkimisen jälkeen",
-   "osto 12 € + toimitus = 18 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "g7oWEcaW1V",
-  "brand": "Oscar Jacobson",
-  "title": "Oscar Jacobson Bleiseri",
-  "price": 16.0,
-  "value": 67,
-  "score": 4.2,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/g7oWEcaW1V",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-15/g7oWEcaW1V-7a99-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 39 €",
-   "kate ~10 € (ROI 45%, myy vinted ~35 €; brändiarvio ~50 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794584196,
-  "resale": 35,
-  "profit": 10,
-  "roi": 0.45,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~50 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~35 € → käteen ~32 € kulujen ja tinkimisen jälkeen",
-   "osto 16 € + toimitus = 22 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
   }
  }
 ]
