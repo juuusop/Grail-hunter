@@ -1,5 +1,131 @@
 [
  {
+  "id": "blocket-29009257",
+  "brand": "Moncler · Blocket 🇸🇪",
+  "title": "Moncler Dunjacka Vinterjacka M Svart",
+  "price": 146.94,
+  "value": 334,
+  "score": 2.28,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.blocket.se/recommerce/forsale/item/29009257",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/29009257/b338f0cf-51aa-47b8-8625-446bd5981ef7",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty (takki) mediaani 287 € (n=69)",
+   "⚠️ kate ~-6 € (ROI -4%, myy grailed ~202 €; Yahoo JP toteutuneet (takki): mediaani 287 €, p25 241 € (n=69) → geneerinen ~264 € × 1.15 EU-taso)",
+   "1500 SEK + ~15 € posti = 147 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1797457852,
+  "resale": 202,
+  "profit": -6,
+  "roi": -0.04,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 287 €, p25 241 € (n=69) → geneerinen ~264 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~202 € → käteen ~141 € kulujen ja tinkimisen jälkeen",
+   "osto 147 € + toimitus = 147 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2472602081",
+  "brand": "Moncler · Marktplaats 🇳🇱",
+  "title": "moncler padded jacket",
+  "price": 169.99,
+  "value": 352,
+  "score": 2.07,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2472602081-moncler-padded-jacket",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5f5a85a1-9945-4e42-be50-6d63448e9dca?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty (takki) mediaani 287 € (n=69)",
+   "⚠️ kate ~-22 € (ROI -13%, myy grailed ~213 €; Yahoo JP toteutuneet (takki): mediaani 287 €, p25 241 € (n=69) → geneerinen ~264 € × 1.15 EU-taso)",
+   "150 EUR + ~20 € posti = 170 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797457852,
+  "resale": 213,
+  "profit": -22,
+  "roi": -0.13,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 287 €, p25 241 € (n=69) → geneerinen ~264 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~213 € → käteen ~148 € kulujen ja tinkimisen jälkeen",
+   "osto 170 € + toimitus = 170 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2477623614",
+  "brand": "Alden · Marktplaats 🇳🇱",
+  "title": "Voss Alden Overhemd XL - Kreukvrij & Comfortabel",
+  "price": 65.0,
+  "value": 185,
+  "score": 2.84,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Nieuw",
+  "size": "MEN-INT-XL",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/overhemden/m2477623614-voss-alden-overhemd-xl-kreukvrij-comfortabel",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4f9d9efc-83d0-45fb-b0fd-5c1bf8477895?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Japanissa myyty mediaani 285 € (n=78)",
+   "kate ~32 € (ROI 49%, myy grailed ~139 €; brändiarvio ~139 € (ei mallivertailua eikä Yahoo-dataa))",
+   "45 EUR + ~20 € posti = 65 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797457852,
+  "resale": 139,
+  "profit": 32,
+  "roi": 0.49,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~139 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~139 € → käteen ~97 € kulujen ja tinkimisen jälkeen",
+   "osto 65 € + toimitus = 65 €"
+  ],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "tjudmDSDuG",
   "brand": "Tom Ford",
   "title": "Tom Ford Silmälasit TF 5013",
@@ -59288,142 +59414,6 @@
     "laukku: väärennetyimpiä tuotetyyppejä",
     "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
     "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-760647426",
-  "brand": "Valentino · Tradera 🇸🇪",
-  "title": "Valentino Garavani open sneakers",
-  "price": 90.04,
-  "value": 200,
-  "score": 2.22,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340303/760647426/valentino-garavani-open-sneakers",
-  "image": "https://img.tradera.net/images/177/667965177_c52215db-9034-4b96-9534-60b10b10ccda.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 135 €",
-   "Japanissa myyty mediaani 16 € (n=53)",
-   "⚠️ kate ~-33 € (ROI -31%, myy grailed ~105 €; brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa))",
-   "1035 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794787343,
-  "resale": 105,
-  "profit": -33,
-  "roi": -0.31,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~105 € → käteen ~73 € kulujen ja tinkimisen jälkeen",
-   "osto 90 € + toimitus = 106 €"
-  ],
-  "risk": {
-   "fake": 42,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2466369522",
-  "brand": "Balenciaga · Marktplaats 🇳🇱",
-  "title": "Balenciaga Speed Lace-Up Sneakers Maat 45",
-  "price": 120.0,
-  "value": 293,
-  "score": 2.44,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "SHOES-EU-45",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2466369522-balenciaga-speed-lace-up-sneakers-maat-45",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d29895c0-87ec-4545-af2e-dbfd5591500b?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 163 €",
-   "Japanissa myyty mediaani 86 € (n=88)",
-   "⚠️ kate ~-13 € (ROI -11%, myy grailed ~154 €; brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa))",
-   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794787343,
-  "resale": 154,
-  "profit": -13,
-  "roi": -0.11,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~154 € → käteen ~107 € kulujen ja tinkimisen jälkeen",
-   "osto 120 € + toimitus = 120 €"
-  ],
-  "risk": {
-   "fake": 52,
-   "fake_level": "korkea",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2466360004",
-  "brand": "Balenciaga · Marktplaats 🇳🇱",
-  "title": "Balenciaga Track Sneakers Maat 44 Zwart/Grijs",
-  "price": 95.0,
-  "value": 216,
-  "score": 2.27,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "Gedragen",
-  "size": "SHOES-EU-44",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2466360004-balenciaga-track-sneakers-maat-44-zwart-grijs",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3f27a343-ff8d-4570-b382-55c801877b97?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 163 €",
-   "Japanissa myyty mediaani 86 € (n=88)",
-   "⚠️ kate ~-16 € (ROI -17%, myy grailed ~113 €; brändiarvio ~162 € (ei mallivertailua eikä Yahoo-dataa))",
-   "75 EUR + ~20 € posti = 95 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794787343,
-  "resale": 113,
-  "profit": -16,
-  "roi": -0.17,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~162 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~113 € → käteen ~79 € kulujen ja tinkimisen jälkeen",
-   "osto 95 € + toimitus = 95 €"
-  ],
-  "risk": {
-   "fake": 52,
-   "fake_level": "korkea",
-   "cond": "kulunut",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta",
-    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
    ]
   }
  }
