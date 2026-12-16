@@ -1,5 +1,201 @@
 [
  {
+  "id": "emmy-8320513900666",
+  "brand": "The North Face · Emmy",
+  "title": "The North Face Lippalakki, koko 50 - 52 cm",
+  "price": 14.9,
+  "value": 38,
+  "score": 2.55,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Käyttökuntoinen",
+  "size": "-",
+  "link": "https://emmy.fi/products/id3159861",
+  "image": "https://cdn.shopify.com/s/files/1/0749/8199/files/3159861-LJ0MU5.jpg?v=1797410457",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 41 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "emmy",
+  "old_price": null,
+  "ts": 1797426151,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 9,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Emmy tarkastaa tuotteet itse"
+   ]
+  }
+ },
+ {
+  "id": "emmy-8320513802362",
+  "brand": "The North Face · Emmy",
+  "title": "The North Face Lippalakki, koko 50 - 52 cm",
+  "price": 14.9,
+  "value": 36,
+  "score": 2.42,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://emmy.fi/products/id3159858",
+  "image": "https://cdn.shopify.com/s/files/1/0749/8199/files/3159858-1BDVUO.jpg?v=1797410447",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 41 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "emmy",
+  "old_price": null,
+  "ts": 1797426151,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 9,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Emmy tarkastaa tuotteet itse"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2476338610",
+  "brand": "Rick Owens · Marktplaats 🇳🇱",
+  "title": "Rick Owens Abstract Low Sneakers Zwart/Wit",
+  "price": 120.0,
+  "value": 470,
+  "score": 3.92,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2476338610-rick-owens-abstract-low-sneakers-zwart-wit",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1b69daff-40f3-4c67-a6d5-ff934423802c?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 151 €",
+   "Japanissa myyty (kengät) mediaani 296 € (n=10)",
+   "kate ~13 € (ROI 11%, myy grailed ~191 €; Yahoo JP toteutuneet (kengät): mediaani 296 €, p25 156 € (n=10) → geneerinen ~226 € × 1.15 EU-taso)",
+   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797426151,
+  "resale": 191,
+  "profit": 13,
+  "roi": 0.11,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 296 €, p25 156 € (n=10) → geneerinen ~226 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~191 € → käteen ~133 € kulujen ja tinkimisen jälkeen",
+   "osto 120 € + toimitus = 120 €"
+  ],
+  "risk": {
+   "fake": 65,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2477399069",
+  "brand": "Kapital · Marktplaats 🇳🇱",
+  "title": "Kapital jorts",
+  "price": 45.0,
+  "value": 185,
+  "score": 4.11,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/broeken-en-pantalons/m2477399069-kapital-jorts",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5531a601-dfee-430c-b779-84cf4f28a419?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Japanissa myyty (muu) mediaani 69 € (n=55)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
+   "25 EUR + ~20 € posti = 45 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797426151,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "marktplaats-m2477398494",
+  "brand": "Balenciaga · Marktplaats 🇳🇱",
+  "title": "Balenciaga Runner Sneakers - Maat 45 - Nieuw",
+  "price": 110.0,
+  "value": 323,
+  "score": 2.94,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Nieuw",
+  "size": "SHOES-EU-45",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2477398494-balenciaga-runner-sneakers-maat-45-nieuw",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9423faf0-ebfc-47f0-b26c-1865cfe307ed?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 156 €",
+   "Japanissa myyty (kengät) mediaani 103 € (n=5)",
+   "⚠️ kate ~-68 € (ROI -62%, myy grailed ~61 €; Yahoo JP toteutuneet (kengät): mediaani 103 €, p25 41 € (n=5) → geneerinen ~72 € × 1.15 EU-taso)",
+   "90 EUR + ~20 € posti = 110 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797426151,
+  "resale": 61,
+  "profit": -68,
+  "roi": -0.62,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 103 €, p25 41 € (n=5) → geneerinen ~72 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~61 € → käteen ~42 € kulujen ja tinkimisen jälkeen",
+   "osto 110 € + toimitus = 110 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "oyBYzRLDKn",
   "brand": "Jil Sander",
   "title": "Jil Sander Olkalaukku",
@@ -59270,211 +59466,6 @@
     "paljon väärennetty brändi",
     "kengät: väärennetyimpiä tuotetyyppejä",
     "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2465310647",
-  "brand": "Goyard · Marktplaats 🇳🇱",
-  "title": "Goyard",
-  "price": 120.0,
-  "value": 240,
-  "score": 2.0,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/toilettassen/m2465310647-goyard",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b29b9ad5-6be2-4a55-970e-588fb4fc4d64?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Japanissa myyty (muu) mediaani 402 € (n=46)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
-   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794726845,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "2dehands-m2465649607",
-  "brand": "Louis Vuitton · 2dehands 🇧🇪",
-  "title": "Tas louis vuitton",
-  "price": 120.0,
-  "value": 240,
-  "score": 2.0,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/handtassen-en-accessoires/tassen-damestassen/m2465649607-tas-louis-vuitton",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/bfeef034-3827-4ab0-b6f2-896df23c27d7?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 200 €",
-   "Japanissa myyty mediaani 75 € (n=73)",
-   "⚠️ kate ~-32 € (ROI -27%, myy grailed ~126 €; brändiarvio ~180 € (ei mallivertailua eikä Yahoo-dataa))",
-   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794726845,
-  "resale": 126,
-  "profit": -32,
-  "roi": -0.27,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~180 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~126 € → käteen ~88 € kulujen ja tinkimisen jälkeen",
-   "osto 120 € + toimitus = 120 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "2dehands-m2465521415",
-  "brand": "Goyard · 2dehands 🇧🇪",
-  "title": "Sac goyard",
-  "price": 120.0,
-  "value": 240,
-  "score": 2.0,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/handtassen-en-accessoires/tassen-reistassen-en-weekendtassen/m2465521415-sac-goyard",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/44c36fcb-4b9a-4f44-be53-87ad6168c834?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Japanissa myyty (muu) mediaani 402 € (n=46)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
-   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794726845,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "tori-49561893",
-  "brand": "Arc'teryx · Tori",
-  "title": "Myydään Arcteryx sininen goretex-takki",
-  "price": 120.0,
-  "value": 280,
-  "score": 2.33,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/49561893",
-  "image": "https://img.tori.net/dynamic/default/item/49561893/7337749b-3b51-40cc-abf2-e80b08f90f42",
-  "reasons": [
-   "taso B",
-   "goretex ×1.15",
-   "Sellpyn mediaani tälle brändille 95 €",
-   "Japanissa myyty (takki) mediaani 222 € (n=20)",
-   "⚠️ kate ~-27 € (ROI -22%, myy grailed ~143 €; Yahoo JP toteutuneet (takki): mediaani 222 €, p25 152 € (n=20) → geneerinen ~187 € × 1.15 EU-taso)"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1794702083,
-  "resale": 143,
-  "profit": -27,
-  "roi": -0.22,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 222 €, p25 152 € (n=20) → geneerinen ~187 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~143 € → käteen ~100 € kulujen ja tinkimisen jälkeen",
-   "osto 120 € + toimitus = 127 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-761229926",
-  "brand": "Wales Bonner · Tradera 🇸🇪",
-  "title": "Adidas x Wales Bonner Samba-sneakers",
-  "price": 122.67,
-  "value": 311,
-  "score": 2.54,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340303/761229926/adidas-x-wales-bonner-samba-sneakers",
-  "image": "https://img.tradera.net/images/886/667832886_b0ba16e4-475e-44d8-addf-ebee0d7bc082.jpg",
-  "reasons": [
-   "taso B",
-   "samba ×1.3",
-   "Japanissa myyty (kengät) mediaani 102 € (n=47)",
-   "⚠️ kate ~-119 € (ROI -86%, myy grailed ~29 €; Yahoo JP toteutuneet (kengät): mediaani 102 €, p25 51 € (n=47) → geneerinen ~76 € × 1.15 EU-taso)",
-   "1410 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794702083,
-  "resale": 29,
-  "profit": -119,
-  "roi": -0.86,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 102 €, p25 51 € (n=47) → geneerinen ~76 € × 1.15 EU-taso",
-   "massakollaboraatio/diffuusio 'adidas' ×0.35",
-   "myynti grailed ~29 € → käteen ~20 € kulujen ja tinkimisen jälkeen",
-   "osto 123 € + toimitus = 139 €"
-  ],
-  "risk": {
-   "fake": 3,
-   "fake_level": "matala",
-   "cond": "?",
-   "why": [
     "kunto ei tiedossa, pyydä lisäkuvat"
    ]
   }
