@@ -1,5 +1,382 @@
 [
  {
+  "id": "GW9OGbIJUm",
+  "brand": "Gucci",
+  "title": "Gucci Ripustin",
+  "price": 27.0,
+  "value": 128,
+  "score": 4.74,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/GW9OGbIJUm",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-23-l-4/GW9OGbIJUm-3175-single.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty (muu) mediaani 161 € (n=5)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797460814,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 22,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "h4CVGVkFDp",
+  "brand": "Yves Saint Laurent",
+  "title": "Yves Saint Laurent Bleiseri",
+  "price": 45.0,
+  "value": 134,
+  "score": 2.99,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-INT-L",
+  "link": "https://www.sellpy.fi/item/h4CVGVkFDp",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-1/h4CVGVkFDp-a337-0.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 98 €",
+   "kate ~19 € (ROI 37%, myy grailed ~100 €; brändiarvio ~100 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797460814,
+  "resale": 100,
+  "profit": 19,
+  "roi": 0.37,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~100 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~100 € → käteen ~70 € kulujen ja tinkimisen jälkeen",
+   "osto 45 € + toimitus = 51 €"
+  ],
+  "risk": {
+   "fake": 18,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
+  "id": "nIiSGeFsZV",
+  "brand": "Salomon",
+  "title": "Salomon Kaulanlämmitin",
+  "price": 11.0,
+  "value": 36,
+  "score": 3.27,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/nIiSGeFsZV",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-8/nIiSGeFsZV-730c-0-timed-sequence.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 54 €",
+   "kate ~0 € (ROI 1%, myy vinted ~19 €; brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797460814,
+  "resale": 19,
+  "profit": 0,
+  "roi": 0.01,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
+   "osto 11 € + toimitus = 17 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "9bqBFBvM27",
+  "brand": "Nostra Santissima",
+  "title": "Nostra Santissima Reisitaskuhousut Man23Wp09",
+  "price": 45.0,
+  "value": 162,
+  "score": 3.6,
+  "label": "🔥 KOVA DIILI",
+  "category": "housut",
+  "condition": "Hyvä",
+  "size": "WMN-EU-46",
+  "link": "https://www.sellpy.fi/item/9bqBFBvM27",
+  "image": "https://prod.images.sellpy.net/photoRobot-hanging-15-l-5/9bqBFBvM27-0de6-0.jpg",
+  "reasons": [
+   "taso B",
+   "kate ~34 € (ROI 66%, myy grailed ~122 €; brändiarvio ~122 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797460814,
+  "resale": 122,
+  "profit": 34,
+  "roi": 0.66,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~122 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~122 € → käteen ~85 € kulujen ja tinkimisen jälkeen",
+   "osto 45 € + toimitus = 51 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "PSCcFZx5wI",
+  "brand": "Barbour",
+  "title": "Barbour international Päällyspaita Steve Mcqueen Isdt 1964",
+  "price": 38.0,
+  "value": 94,
+  "score": 2.48,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-INT-L",
+  "link": "https://www.sellpy.fi/item/PSCcFZx5wI",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-14-l-6/PSCcFZx5wI-aafe-0.jpg",
+  "reasons": [
+   "taso C",
+   "international ×1.2",
+   "Sellpyn mediaani tälle brändille 88 €",
+   "kate ~1 € (ROI 1%, myy vinted ~49 €; brändiarvio ~70 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797460814,
+  "resale": 49,
+  "profit": 1,
+  "roi": 0.01,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~70 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~49 € → käteen ~44 € kulujen ja tinkimisen jälkeen",
+   "osto 38 € + toimitus = 44 €"
+  ],
+  "risk": {
+   "fake": 8,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
+  "id": "AErtCyta4F",
+  "brand": "Balmain",
+  "title": "Balmain Hierontatyökalu Scalp Massager",
+  "price": 24.0,
+  "value": 101,
+  "score": 4.2,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "Uusi",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/AErtCyta4F",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/AErtCyta4F-a1de-single.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 94 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797460814,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "sBzmMog4nO",
+  "brand": "Max Mara",
+  "title": "MaxMara Olkalaukku",
+  "price": 15.0,
+  "value": 164,
+  "score": 10.92,
+  "label": "🚨 INSANE",
+  "category": "laukku",
+  "condition": "Uusi",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/sBzmMog4nO",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-21-l-2/sBzmMog4nO-c208-0-timed-sequence.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 106 €",
+   "💰 kate ~63 € (ROI 300%, myy vestiaire ~123 €; brändiarvio ~123 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797460814,
+  "resale": 123,
+  "profit": 63,
+  "roi": 3.0,
+  "exit": "vestiaire",
+  "resale_why": [
+   "brändiarvio ~123 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vestiaire ~123 € → käteen ~84 € kulujen ja tinkimisen jälkeen",
+   "osto 15 € + toimitus = 21 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "1QZ7ErEYLH",
+  "brand": "Tiger of Sweden",
+  "title": "Tiger of Sweden Paita",
+  "price": 10.0,
+  "value": 36,
+  "score": 3.6,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "MEN-EU_COLLAR-43",
+  "link": "https://www.sellpy.fi/item/1QZ7ErEYLH",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-13-l-3/1QZ7ErEYLH-77ca-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 23 €",
+   "kate ~1 € (ROI 7%, myy vinted ~19 €; brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797460814,
+  "resale": 19,
+  "profit": 1,
+  "roi": 0.07,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
+   "osto 10 € + toimitus = 16 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "pzFsABpbm7",
+  "brand": "Tiger of Sweden",
+  "title": "Tiger of Sweden Chinos-housut Rodman",
+  "price": 12.0,
+  "value": 36,
+  "score": 3.04,
+  "label": "🔥 KOVA DIILI",
+  "category": "housut",
+  "condition": "Hyvä",
+  "size": "MEN-EU-52",
+  "link": "https://www.sellpy.fi/item/pzFsABpbm7",
+  "image": "https://prod.images.sellpy.net/photoRobot-hanging-10-l-1/pzFsABpbm7-c178-single.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 23 €",
+   "⚠️ kate ~-1 € (ROI -5%, myy vinted ~19 €; brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797460814,
+  "resale": 19,
+  "profit": -1,
+  "roi": -0.05,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
+   "osto 12 € + toimitus = 18 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "2P8L9JOhVd",
+  "brand": "The North Face",
+  "title": "The North Face Fleece-takki",
+  "price": 28.0,
+  "value": 72,
+  "score": 2.57,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "MEN-INT-L",
+  "link": "https://www.sellpy.fi/item/2P8L9JOhVd",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-15/2P8L9JOhVd-e150-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 41 €",
+   "kate ~0 € (ROI 0%, myy vinted ~38 €; brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797460814,
+  "resale": 38,
+  "profit": 0,
+  "roi": 0.0,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~38 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
+   "osto 28 € + toimitus = 34 €"
+  ],
+  "risk": {
+   "fake": 8,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "blocket-29009257",
   "brand": "Moncler · Blocket 🇸🇪",
   "title": "Moncler Dunjacka Vinterjacka M Svart",
@@ -58989,430 +59366,6 @@
    "fake_level": "matala",
    "cond": "?",
    "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-761580192",
-  "brand": "R.M. Williams · Tradera 🇸🇪",
-  "title": "R.M. Williams skor strl 3 1/2",
-  "price": 17.4,
-  "value": 200,
-  "score": 11.47,
-  "label": "🚨 INSANE",
-  "category": "kengät",
-  "condition": "-",
-  "size": "MEN-INT-L",
-  "link": "https://www.tradera.com/item/340303/761580192/r-m-williams-skor-strl-3-1-2",
-  "image": "https://img.tradera.net/images/840/668688840_60d493c5-3865-4cec-935f-88ff4832adae.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 118 €",
-   "Japanissa myyty (kengät) mediaani 45 € (n=14)",
-   "⚠️ kate ~-4 € (ROI -12%, myy grailed ~43 €; Yahoo JP toteutuneet (kengät): mediaani 45 €, p25 33 € (n=14) → geneerinen ~39 € × 1.15 EU-taso)",
-   "200 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794810092,
-  "resale": 43,
-  "profit": -4,
-  "roi": -0.12,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 45 €, p25 33 € (n=14) → geneerinen ~39 € × 1.15 EU-taso",
-   "myynti grailed ~43 € → käteen ~29 € kulujen ja tinkimisen jälkeen",
-   "osto 17 € + toimitus = 33 €"
-  ],
-  "risk": {
-   "fake": 3,
-   "fake_level": "matala",
-   "cond": "?",
-   "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2465094224",
-  "brand": "Paco Rabanne · Marktplaats 🇳🇱",
-  "title": "Vrachtwagen Geurhanger - Dior Sauvage & Paco Rabanne",
-  "price": 21.0,
-  "value": 84,
-  "score": 4.0,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/auto-diversen/auto-accessoires/m2465094224-vrachtwagen-geurhanger-dior-sauvage-paco-rabanne",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/928cafef-716b-4abe-b10e-e023e52c2526?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 54 €",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
-   "1 EUR + ~20 € posti = 21 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794810092,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 3,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "marktplaats-m2466349542",
-  "brand": "Dior · Marktplaats 🇳🇱",
-  "title": "Christian Dior B30 Sneakers Maat 43 - Zo goed als nieuw",
-  "price": 100.0,
-  "value": 280,
-  "score": 2.8,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Zo goed als nieuw",
-  "size": "SHOES-EU-43",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2466349542-christian-dior-b30-sneakers-maat-43-zo-goed-als-nieuw",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d1320da8-26eb-4d4d-8d60-f799b2820dda?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 145 €",
-   "Japanissa myyty mediaani 26 € (n=83)",
-   "kate ~2 € (ROI 2%, myy grailed ~147 €; brändiarvio ~210 € (ei mallivertailua eikä Yahoo-dataa))",
-   "80 EUR + ~20 € posti = 100 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1794810092,
-  "resale": 147,
-  "profit": 2,
-  "roi": 0.02,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~210 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~147 € → käteen ~102 € kulujen ja tinkimisen jälkeen",
-   "osto 100 € + toimitus = 100 €"
-  ],
-  "risk": {
-   "fake": 52,
-   "fake_level": "korkea",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "2dehands-m2466365768",
-  "brand": "Dior · 2dehands 🇧🇪",
-  "title": "Dior tshirt",
-  "price": 80.0,
-  "value": 160,
-  "score": 2.0,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-heren/t-shirts/m2466365768-dior-tshirt",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/500bb425-0f15-4258-bb72-9d6230ccb1e9?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 145 €",
-   "Japanissa myyty (muu) mediaani 17 € (n=7)",
-   "⚠️ kate ~-73 € (ROI -92%, myy grailed ~10 €; Yahoo JP toteutuneet (muu): mediaani 17 €, p25 8 € (n=7) → geneerinen ~12 € × 1.15 EU-taso)",
-   "60 EUR + ~20 € posti = 80 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794810092,
-  "resale": 10,
-  "profit": -73,
-  "roi": -0.92,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (muu): mediaani 17 €, p25 8 € (n=7) → geneerinen ~12 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~10 € → käteen ~7 € kulujen ja tinkimisen jälkeen",
-   "osto 80 € + toimitus = 80 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "2dehands-m2465823096",
-  "brand": "Dior · 2dehands 🇧🇪",
-  "title": "Dior B30",
-  "price": 170.0,
-  "value": 160,
-  "score": 0.94,
-  "label": "💎 HARVINAINEN",
-  "category": "muu",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-heren/schoenen/m2465823096-dior-b30",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/21997874-462c-4bcc-8efb-49fd475801f0?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "harvinainen: mesh",
-   "Sellpyn mediaani tälle brändille 145 €",
-   "Japanissa myyty (muu) mediaani 17 € (n=7)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
-   "150 EUR + ~20 € posti = 170 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1794810092,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "tori-49955209",
-  "brand": "Comme des Garçons Homme Plus · Tori",
-  "title": "Comme des Garcons Homme Plus t-paita",
-  "price": 70.0,
-  "value": 142,
-  "score": 2.04,
-  "label": "✅ DIILI",
-  "category": "t-paita",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/49955209",
-  "image": "https://img.tori.net/dynamic/default/item/49955209/f3881d22-3cbc-4772-adb0-288d134f0879",
-  "reasons": [
-   "harvinainen brändi",
-   "taso S",
-   "Japanissa myyty mediaani 112 € (n=56)",
-   "⚠️ kate ~-3 € (ROI -4%, myy grailed ~106 €; brändiarvio ~106 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1794787343,
-  "resale": 106,
-  "profit": -3,
-  "roi": -0.04,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~106 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~106 € → käteen ~74 € kulujen ja tinkimisen jälkeen",
-   "osto 70 € + toimitus = 77 €",
-   "t-paita: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 4,
-   "fake_level": "matala",
-   "cond": "?",
-   "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-761372586",
-  "brand": "Valentino · Tradera 🇸🇪",
-  "title": "Valentino sneakers",
-  "price": 86.56,
-  "value": 200,
-  "score": 2.3,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340303/761372586/valentino-sneakers",
-  "image": "https://img.tradera.net/images/890/655288890_edbd2046-46b3-49ee-a574-c51358298a71.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 135 €",
-   "Japanissa myyty mediaani 16 € (n=53)",
-   "⚠️ kate ~-30 € (ROI -29%, myy grailed ~105 €; brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa))",
-   "995 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794787343,
-  "resale": 105,
-  "profit": -30,
-  "roi": -0.29,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~105 € → käteen ~73 € kulujen ja tinkimisen jälkeen",
-   "osto 87 € + toimitus = 103 €"
-  ],
-  "risk": {
-   "fake": 42,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-761372588",
-  "brand": "Valentino · Tradera 🇸🇪",
-  "title": "Valentino Sneakers",
-  "price": 78.3,
-  "value": 200,
-  "score": 2.55,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340303/761372588/valentino-sneakers",
-  "image": "https://img.tradera.net/images/754/655288754_d4934eb8-f1d2-42b5-9fc5-d2c089d94e36.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 135 €",
-   "Japanissa myyty mediaani 16 € (n=53)",
-   "⚠️ kate ~-21 € (ROI -23%, myy grailed ~105 €; brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa))",
-   "900 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794787343,
-  "resale": 105,
-  "profit": -21,
-  "roi": -0.23,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~105 € → käteen ~73 € kulujen ja tinkimisen jälkeen",
-   "osto 78 € + toimitus = 94 €"
-  ],
-  "risk": {
-   "fake": 42,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-761372587",
-  "brand": "Valentino · Tradera 🇸🇪",
-  "title": "Valentino Garavani Sneakers",
-  "price": 86.56,
-  "value": 200,
-  "score": 2.3,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340303/761372587/valentino-garavani-sneakers",
-  "image": "https://img.tradera.net/images/505/655288505_1f9f5ee4-1e67-4960-bb1b-54be72fb97ab.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 135 €",
-   "Japanissa myyty mediaani 16 € (n=53)",
-   "⚠️ kate ~-30 € (ROI -29%, myy grailed ~105 €; brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa))",
-   "995 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794787343,
-  "resale": 105,
-  "profit": -30,
-  "roi": -0.29,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~105 € → käteen ~73 € kulujen ja tinkimisen jälkeen",
-   "osto 87 € + toimitus = 103 €"
-  ],
-  "risk": {
-   "fake": 42,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-760857307",
-  "brand": "Valentino · Tradera 🇸🇪",
-  "title": "Mario Valentino väska",
-  "price": 78.3,
-  "value": 171,
-  "score": 2.18,
-  "label": "✅ DIILI",
-  "category": "laukku",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/302662/760857307/mario-valentino-vaska",
-  "image": "https://img.tradera.net/images/093/668132093_c964df9a-1bc3-4694-a30d-6e5f809e3b36.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 135 €",
-   "Japanissa myyty mediaani 16 € (n=53)",
-   "⚠️ kate ~-33 € (ROI -35%, myy vestiaire ~90 €; brändiarvio ~128 € (ei mallivertailua eikä Yahoo-dataa))",
-   "900 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794787343,
-  "resale": 90,
-  "profit": -33,
-  "roi": -0.35,
-  "exit": "vestiaire",
-  "resale_why": [
-   "brändiarvio ~128 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti vestiaire ~90 € → käteen ~61 € kulujen ja tinkimisen jälkeen",
-   "osto 78 € + toimitus = 94 €"
-  ],
-  "risk": {
-   "fake": 51,
-   "fake_level": "korkea",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "laukku: väärennetyimpiä tuotetyyppejä",
-    "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
     "kunto ei tiedossa, pyydä lisäkuvat"
    ]
   }
