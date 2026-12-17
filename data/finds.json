@@ -1,5 +1,140 @@
 [
  {
+  "id": "marktplaats-m2478003667",
+  "brand": "Louis Vuitton · Marktplaats 🇳🇱",
+  "title": "Louis Vuitton Sneaker (niet orgineel) Zwart/Wit Maat 44",
+  "price": 170.0,
+  "value": 420,
+  "score": 2.47,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "Zo goed als nieuw",
+  "size": "SHOES-EU-44",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478003667-louis-vuitton-sneaker-niet-orgineel-zwart-wit-maat-44",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ad508385-311e-4e90-aae8-030795effe8d?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 188 €",
+   "Japanissa myyty (kengät) mediaani 150 € (n=6)",
+   "⚠️ kate ~-99 € (ROI -59%, myy grailed ~101 €; Yahoo JP toteutuneet (kengät): mediaani 150 €, p25 102 € (n=6) → geneerinen ~126 € × 1.15 EU-taso)",
+   "150 EUR + ~20 € posti = 170 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797551032,
+  "resale": 101,
+  "profit": -99,
+  "roi": -0.59,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 150 €, p25 102 € (n=6) → geneerinen ~126 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~101 € → käteen ~71 € kulujen ja tinkimisen jälkeen",
+   "osto 170 € + toimitus = 170 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2477624815",
+  "brand": "Goyard · Marktplaats 🇳🇱",
+  "title": "Goyard duffle bag",
+  "price": 160.0,
+  "value": 360,
+  "score": 2.25,
+  "label": "✅ DIILI",
+  "category": "laukku",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-damestassen/m2477624815-goyard-duffle-bag",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/45495c8f-db19-41d6-ae1c-f077d0aff792?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Japanissa myyty (laukku) mediaani 315 € (n=33)",
+   "⚠️ kate ~-37 € (ROI -23%, myy vestiaire ~182 €; Yahoo JP toteutuneet (laukku): mediaani 315 €, p25 136 € (n=33) → geneerinen ~226 € × 1.15 EU-taso)",
+   "140 EUR + ~20 € posti = 160 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797551032,
+  "resale": 182,
+  "profit": -37,
+  "roi": -0.23,
+  "exit": "vestiaire",
+  "resale_why": [
+   "Yahoo JP toteutuneet (laukku): mediaani 315 €, p25 136 € (n=33) → geneerinen ~226 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti vestiaire ~182 € → käteen ~123 € kulujen ja tinkimisen jälkeen",
+   "osto 160 € + toimitus = 160 €"
+  ],
+  "risk": {
+   "fake": 64,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
+  "id": "2dehands-m2478043269",
+  "brand": "Louis Vuitton · 2dehands 🇧🇪",
+  "title": "Louis Vuitton sneakers – zwart/wit",
+  "price": 120.0,
+  "value": 399,
+  "score": 3.33,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.2dehands.be/v/kleding-heren/schoenen/m2478043269-louis-vuitton-sneakers-zwart-wit",
+  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/3e9e5498-0689-4d1c-b0f9-db5d4a0f0dbd?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 188 €",
+   "Japanissa myyty (kengät) mediaani 150 € (n=6)",
+   "⚠️ kate ~-53 € (ROI -44%, myy grailed ~96 €; Yahoo JP toteutuneet (kengät): mediaani 150 €, p25 102 € (n=6) → geneerinen ~126 € × 1.15 EU-taso)",
+   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "2dehands",
+  "old_price": null,
+  "ts": 1797551032,
+  "resale": 96,
+  "profit": -53,
+  "roi": -0.44,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 150 €, p25 102 € (n=6) → geneerinen ~126 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~96 € → käteen ~67 € kulujen ja tinkimisen jälkeen",
+   "osto 120 € + toimitus = 120 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "ncenkYzx8T",
   "brand": "Brunello Cucinelli",
   "title": "Brunello Cucinelli Housut",
@@ -59346,132 +59481,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "FZoTMtp3lv",
-  "brand": "Brunello Cucinelli",
-  "title": "Brunello Cucinelli Lenkkarit",
-  "price": 54.0,
-  "value": 245,
-  "score": 4.54,
-  "label": "🚨 INSANE",
-  "category": "kengät",
-  "condition": "Hyväksyttävä",
-  "size": "SHOES-EU-45",
-  "link": "https://www.sellpy.fi/item/FZoTMtp3lv",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-6-k-21/jKQ1JyMtxr-3f82-0.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 119 €",
-   "Japanissa myyty mediaani 195 € (n=55)",
-   "💰 kate ~68 € (ROI 114%, myy grailed ~184 €; brändiarvio ~184 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794967959,
-  "resale": 184,
-  "profit": 68,
-  "roi": 1.14,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~184 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~184 € → käteen ~128 € kulujen ja tinkimisen jälkeen",
-   "osto 54 € + toimitus = 60 €"
-  ],
-  "risk": {
-   "fake": 29,
-   "fake_level": "keski",
-   "cond": "kulunut",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
-    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
-   ]
-  }
- },
- {
-  "id": "GRKEnDI86z",
-  "brand": "Courrèges",
-  "title": "Courrèges Bleiseri",
-  "price": 45.0,
-  "value": 144,
-  "score": 3.2,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Hyvä",
-  "size": "MEN-EU-52",
-  "link": "https://www.sellpy.fi/item/GRKEnDI86z",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-16-k-13/HiNZfhCJCu-c18d-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 68 €",
-   "kate ~24 € (ROI 48%, myy grailed ~108 €; brändiarvio ~108 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794967960,
-  "resale": 108,
-  "profit": 24,
-  "roi": 0.48,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~108 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~108 € → käteen ~75 € kulujen ja tinkimisen jälkeen",
-   "osto 45 € + toimitus = 51 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "tradera-756771743",
-  "brand": "Celine · Tradera 🇸🇪",
-  "title": "Celine Axelremsväska Crossbody Väska Vintage",
-  "price": 139.2,
-  "value": 301,
-  "score": 2.16,
-  "label": "✅ DIILI",
-  "category": "laukku",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/302662/756771743/celine-axelremsvaska-crossbody-vaska-vintage",
-  "image": "https://img.tradera.net/images/299/664934299_27083a7a-e32a-4d92-a4a8-04e09a95c87d.jpg",
-  "reasons": [
-   "taso A",
-   "céline ×1.2",
-   "Sellpyn mediaani tälle brändille 156 €",
-   "Japanissa myyty (laukku) mediaani 124 € (n=31)",
-   "⚠️ kate ~-104 € (ROI -67%, myy vestiaire ~75 €; Yahoo JP toteutuneet (laukku): mediaani 124 €, p25 72 € (n=31) → geneerinen ~98 € × 1.15 EU-taso)",
-   "1600 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794963654,
-  "resale": 75,
-  "profit": -104,
-  "roi": -0.67,
-  "exit": "vestiaire",
-  "resale_why": [
-   "Yahoo JP toteutuneet (laukku): mediaani 124 €, p25 72 € (n=31) → geneerinen ~98 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti vestiaire ~75 € → käteen ~51 € kulujen ja tinkimisen jälkeen",
-   "osto 139 € + toimitus = 155 €"
-  ],
-  "risk": {
-   "fake": 51,
-   "fake_level": "korkea",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "laukku: väärennetyimpiä tuotetyyppejä",
-    "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
   }
  }
 ]
