@@ -1,10 +1,10 @@
 # 🛒 Toivelista: nykyiset osumat
 
-Päivitetty 2026-12-16 18:24 UTC. Lisää asioita kommentoimalla issueen "🛒 Toivelista". Hinnat perillä Suomessa (Ruotsi + ~15 € posti).
+Päivitetty 2026-12-17 00:38 UTC. Lisää asioita kommentoimalla issueen "🛒 Toivelista". Hinnat perillä Suomessa (Ruotsi + ~15 € posti).
 
 ## Läppäriteline MacBookille
 
-79 osumaa · mediaani 20 € · hälytysraja 70 € · uutena 98 €
+78 osumaa · mediaani 20 € · hälytysraja 70 € · uutena 98 €
 
 - ⭐ **17 €** [Mozi AR-2 kannettavan teline kääntyvällä alustalla](https://www.tori.fi/recommerce/forsale/item/47929282) · Tori · −83 % uushinnasta 98 €; 15 % alle käytettyjen mediaanin 20 €
 - ⭐ **20 €** [Twelve South pöytäteline MacBookille](https://www.tori.fi/recommerce/forsale/item/50444790) · Tori · −80 % uushinnasta 98 €; 0 % alle käytettyjen mediaanin 20 €
@@ -27,7 +27,6 @@ Päivitetty 2026-12-16 18:24 UTC. Lisää asioita kommentoimalla issueen "🛒 T
 - **3 €** [Pinkki läppäriteline](https://www.tori.fi/recommerce/forsale/item/38820161) · Tori · −97 % uushinnasta 98 €; 85 % alle käytettyjen mediaanin 20 €
 - **3 €** [Läppäriteline](https://www.tori.fi/recommerce/forsale/item/38182211) · Tori · −97 % uushinnasta 98 €; 85 % alle käytettyjen mediaanin 20 €
 - **4 €** [Fellowes läppäriteline](https://www.tori.fi/recommerce/forsale/item/49689657) · Tori · −96 % uushinnasta 98 €; 80 % alle käytettyjen mediaanin 20 €
-- **4 €** [Ergowork Xwork Foldable Stand kannettavan teline](https://www.tori.fi/recommerce/forsale/item/43521366) · Tori · −96 % uushinnasta 98 €; 80 % alle käytettyjen mediaanin 20 €
 - **5 €** [Taitettava läppäriteline](https://www.tori.fi/recommerce/forsale/item/51093059) · Tori · −95 % uushinnasta 98 €; 75 % alle käytettyjen mediaanin 20 €
 - **5 €** [Säädettävä alumiininen tietokoneteline / Kannettavan teline](https://www.tori.fi/recommerce/forsale/item/50924110) · Tori · −95 % uushinnasta 98 €; 75 % alle käytettyjen mediaanin 20 €
 - **5 €** [Kannettavan teline](https://www.tori.fi/recommerce/forsale/item/23631612) · Tori · −95 % uushinnasta 98 €; 75 % alle käytettyjen mediaanin 20 €
@@ -66,6 +65,7 @@ Päivitetty 2026-12-16 18:24 UTC. Lisää asioita kommentoimalla issueen "🛒 T
 - **24 €** [2-i-1 laptopställ – 3D-printat](https://www.blocket.se/recommerce/forsale/item/25689995) · Blocket 🇸🇪 · −76 % uushinnasta 98 €; 18 % yli käytettyjen mediaanin 20 €; 9 € + ~15 € posti, kysy lähettääkö Suomeen
 - **24 €** [Kensington laptopställ justerbart](https://www.blocket.se/recommerce/forsale/item/22222772) · Blocket 🇸🇪 · −76 % uushinnasta 98 €; 19 % yli käytettyjen mediaanin 20 €; 9 € + ~15 € posti, kysy lähettääkö Suomeen
 - **28 €** [RTAKO laptopställ i aluminium med vridbar fot, hopfällbart](https://www.blocket.se/recommerce/forsale/item/28980914) · Blocket 🇸🇪 · −71 % uushinnasta 98 €; 40 % yli käytettyjen mediaanin 20 €; 13 € + ~15 € posti, kysy lähettääkö Suomeen
+- **32 €** [Hama Laptopställ Aluminium](https://www.blocket.se/recommerce/forsale/item/23480427) · Blocket 🇸🇪 · −67 % uushinnasta 98 €; 62 % yli käytettyjen mediaanin 20 €; 17 € + ~15 € posti, kysy lähettääkö Suomeen
 
 ## Näyttövarsi yhdelle näytölle
 
