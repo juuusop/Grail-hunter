@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 17.12.2026 15:57 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 17.12.2026 20:06 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,8 @@ Päivitetty 17.12.2026 15:57 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478109587-aldo-brue-sneakers-42-valt-als-42-5-loro-piana-stijl"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/79d3794b-419b-47b6-8396-c2eae440dfd2?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Loro Piana · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478109587-aldo-brue-sneakers-42-valt-als-42-5-loro-piana-stijl)**<br>Aldo Bruè sneakers 42 (valt als 42.5)Loro Piana stijl | **140 €**<br>arvio ~490 €<br>kate ~117 €<br>⚠️ feikkiriski 65 | 3.5 | kengät<br>- | 17.12. 20:06 |
+| <a href="https://www.2dehands.be/v/kleding-heren/schoenen/m2478108276-aldo-brue-sneakers-42-valt-als-42-5-loro-piana-stijl"><img src="https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/d15ad4e2-6353-4844-b15c-322740f70709?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Loro Piana · 2dehands 🇧🇪](https://www.2dehands.be/v/kleding-heren/schoenen/m2478108276-aldo-brue-sneakers-42-valt-als-42-5-loro-piana-stijl)**<br>Aldo Bruè sneakers 42 (valt als 42.5)Loro Piana stijl | **140 €**<br>arvio ~490 €<br>kate ~117 €<br>⚠️ feikkiriski 65 | 3.5 | kengät<br>- | 17.12. 20:06 |
 | <a href="https://www.sellpy.fi/item/E2zo2ZiLFI"><img src="https://prod.images.sellpy.net/photoRobot-fixed-22-l-3/E2zo2ZiLFI-6b60-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Magaschoni (haku: kashmir)](https://www.sellpy.fi/item/E2zo2ZiLFI)**<br>Magaschoni Pipo | **8 €**<br>arvio ~23 € | 2.93 | asuste<br>HATS-INT-M | 17.12. 15:57 |
 | <a href="https://www.sellpy.fi/item/3vGSOS9Kr0"><img src="https://prod.images.sellpy.net/photoRobot-standard-15-k-13/3vGSOS9Kr0-a0b6-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Donna Lane (haku: kashmir)](https://www.sellpy.fi/item/3vGSOS9Kr0)**<br>Donna Lane Kaulahuivi | **7 €**<br>arvio ~21 € | 3.02 | asuste<br>- | 17.12. 15:57 |
 | <a href="https://www.sellpy.fi/item/Fa7U69zAWs"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-15/Fa7U69zAWs-b2d6-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/Fa7U69zAWs)**<br>Arc'teryx Pipo Bird Head Toque | **26 €**<br>arvio ~67 €<br>kate ~-9 €<br>🟡 feikkiriski 27 | 2.58 | asuste<br>ONE SIZE | 17.12. 15:57 |
@@ -109,5 +111,3 @@ Päivitetty 17.12.2026 15:57 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://emmy.fi/products/id3161287"><img src="https://cdn.shopify.com/s/files/1/0749/8199/files/3161287-OBQ8KO.jpg?v=1797498208" width="90"></a> | ✅ DIILI<br>**[Salomon · Emmy](https://emmy.fi/products/id3161287)**<br>Salomon Urheilupipo, koko 50 - 52 cm | **18 €**<br>arvio ~36 € | 2.01 | muu<br>- | 17.12. 15:31 |
 | <a href="https://www.sellpy.fi/item/cX0J3neT0o"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-l-2/cX0J3neT0o-9079-0.jpg" width="90"></a> | ✅ DIILI<br>**[Stefanel (haku: kashmir)](https://www.sellpy.fi/item/cX0J3neT0o)**<br>Stefanel Kaulahuivi | **22 €**<br>arvio ~47 € | 2.13 | muu<br>- | 17.12. 09:20 |
 | <a href="https://www.sellpy.fi/item/CDIErtfLPw"><img src="https://prod.images.sellpy.net/photoRobot-manual-12-k-14/v4iQz9yFeD-5c94-single.jpg" width="90"></a> | ✅ DIILI<br>**[Falconeri (haku: kashmir)](https://www.sellpy.fi/item/CDIErtfLPw)**<br>Falconeri Hiuslenkki | **23 €**<br>arvio ~49 € | 2.14 | muu<br>- | 17.12. 09:20 |
-| <a href="https://www.sellpy.fi/item/0zAknfh6Dq"><img src="https://prod.images.sellpy.net/photoRobot-hanging-10-k-7/5RZclm4x4m-6572-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Séfr](https://www.sellpy.fi/item/0zAknfh6Dq)**<br>Séfr Shortsit Sven | **19 €** (oli 21)<br>arvio ~65 €<br>kate ~6 € | 3.41 | housut<br>MEN-INT-XL | 17.12. 09:20 |
-| <a href="https://www.sellpy.fi/item/beMOdw9vLG"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-l-3/ZrlBlVncuT-6a74-0.jpg" width="90"></a> | ✅ DIILI<br>**[Colombo](https://www.sellpy.fi/item/beMOdw9vLG)**<br>Colombo Poolopaita | **64 €**<br>arvio ~158 €<br>kate ~-33 € | 2.46 | neule<br>WMN-INT-XL | 17.12. 09:20 |

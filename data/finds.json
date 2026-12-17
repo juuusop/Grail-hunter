@@ -1,5 +1,93 @@
 [
  {
+  "id": "marktplaats-m2478109587",
+  "brand": "Loro Piana · Marktplaats 🇳🇱",
+  "title": "Aldo Bruè sneakers 42 (valt als 42.5)Loro Piana stijl",
+  "price": 140.0,
+  "value": 490,
+  "score": 3.5,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478109587-aldo-brue-sneakers-42-valt-als-42-5-loro-piana-stijl",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/79d3794b-419b-47b6-8396-c2eae440dfd2?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty mediaani 94 € (n=100)",
+   "💰 kate ~117 € (ROI 83%, myy grailed ~368 €; brändiarvio ~368 € (ei mallivertailua eikä Yahoo-dataa))",
+   "120 EUR + ~20 € posti = 140 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797537979,
+  "resale": 368,
+  "profit": 117,
+  "roi": 0.83,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~368 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~368 € → käteen ~257 € kulujen ja tinkimisen jälkeen",
+   "osto 140 € + toimitus = 140 €"
+  ],
+  "risk": {
+   "fake": 65,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
+  "id": "2dehands-m2478108276",
+  "brand": "Loro Piana · 2dehands 🇧🇪",
+  "title": "Aldo Bruè sneakers 42 (valt als 42.5)Loro Piana stijl",
+  "price": 140.0,
+  "value": 490,
+  "score": 3.5,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.2dehands.be/v/kleding-heren/schoenen/m2478108276-aldo-brue-sneakers-42-valt-als-42-5-loro-piana-stijl",
+  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/d15ad4e2-6353-4844-b15c-322740f70709?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty mediaani 94 € (n=100)",
+   "💰 kate ~117 € (ROI 83%, myy grailed ~368 €; brändiarvio ~368 € (ei mallivertailua eikä Yahoo-dataa))",
+   "120 EUR + ~20 € posti = 140 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "2dehands",
+  "old_price": null,
+  "ts": 1797537979,
+  "resale": 368,
+  "profit": 117,
+  "roi": 0.83,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~368 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~368 € → käteen ~257 € kulujen ja tinkimisen jälkeen",
+   "osto 140 € + toimitus = 140 €"
+  ],
+  "risk": {
+   "fake": 65,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "67UWRTZviT",
   "brand": "Dior",
   "title": "Christian Dior Nylonsukkahousut Diorella Ultra",
@@ -59408,80 +59496,6 @@
     "paljon väärennetty brändi",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
-  }
- },
- {
-  "id": "n9kGp5vHFr",
-  "brand": "Tiger of Sweden",
-  "title": "Tiger of Sweden Neulepaita",
-  "price": 11.0,
-  "value": 40,
-  "score": 3.68,
-  "label": "🔥 KOVA DIILI",
-  "category": "neule",
-  "condition": "Hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/n9kGp5vHFr",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-12/knLrxovdae-33dc-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 26 €",
-   "kate ~2 € (ROI 12%, myy vinted ~21 €; brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794945365,
-  "resale": 21,
-  "profit": 2,
-  "roi": 0.12,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~21 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 11 € + toimitus = 17 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "k0sFI2cNFQ",
-  "brand": "Haglöfs",
-  "title": "Haglöfs Fleece-takki",
-  "price": 24.0,
-  "value": 72,
-  "score": 3.0,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Hyvä",
-  "size": "WMN-INT-XL",
-  "link": "https://www.sellpy.fi/item/k0sFI2cNFQ",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-13/k0sFI2cNFQ-3536-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 67 €",
-   "kate ~4 € (ROI 14%, myy vinted ~38 €; brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794945365,
-  "resale": 38,
-  "profit": 4,
-  "roi": 0.14,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~38 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
-   "osto 24 € + toimitus = 30 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
