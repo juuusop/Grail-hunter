@@ -70,7 +70,7 @@
    "price": 1.4,
    "title": "Hajuvesinäyte  Givenchy Irresistible",
    "closed": "2026-11-08T14:38:56+0200",
-   "ts": 1796937294
+   "ts": 1797508349
   },
   "653190274": {
    "brand": "Givenchy",
@@ -78,7 +78,7 @@
    "price": 1.4,
    "title": "Hajuvesinäyte Givenchy L'Interdit",
    "closed": "2026-10-15T01:06:54+0300",
-   "ts": 1796937294
+   "ts": 1797508349
   },
   "654327343": {
    "brand": "Valentino",
@@ -86,7 +86,7 @@
    "price": 2.5,
    "title": "Purkkakuva Pnda CATERINA VALENTE/Oh Valentino",
    "closed": "2026-11-06T17:43:00+0200",
-   "ts": 1796937296
+   "ts": 1797508351
   },
   "653080452": {
    "brand": "Valentino",
@@ -94,7 +94,7 @@
    "price": 1.4,
    "title": "Hajuvesinäyte Valentino Donna Born in Roma Intense",
    "closed": "2026-10-08T20:12:10+0300",
-   "ts": 1796937296
+   "ts": 1797508351
   },
   "653079951": {
    "brand": "Valentino",
@@ -231,9 +231,17 @@
    "title": "03-04 Pacific Supreme #88 Vincent Lecavalier",
    "closed": "2026-12-03T17:07:18+0200",
    "ts": 1797192933
+  },
+  "653474265": {
+   "brand": "Iron Heart",
+   "cat": "muu",
+   "price": 2.0,
+   "title": "THE MAN WITH THE IRON HEART ( Jason Clarke )",
+   "closed": "2026-12-13T10:50:14+0200",
+   "ts": 1797508366
   }
  },
- "i": 125,
+ "i": 165,
  "groups": {
   "Carpe Diem|muu": {
    "n": 1,
@@ -354,7 +362,13 @@
    "median": 5.0,
    "p25": 5.0,
    "p75": 5.0
+  },
+  "Iron Heart|muu": {
+   "n": 1,
+   "median": 2.0,
+   "p25": 2.0,
+   "p75": 2.0
   }
  },
- "generated": 1797437801
+ "generated": 1797508391
 }
