@@ -1,5 +1,5 @@
 {
- "generated": 1797457853,
+ "generated": 1797473092,
  "items": [
   {
    "id": "tori-33268564",
@@ -1064,13 +1064,13 @@
     "céline ×1.2",
     "triomphe ×1.2",
     "malli 'triomphe' ~1300 €",
-    "Sellpyn mediaani tälle brändille 160 €",
-    "Japanissa myyty (laukku) mediaani 85 € (n=30)",
+    "Sellpyn mediaani tälle brändille 158 €",
+    "Japanissa myyty (laukku) mediaani 75 € (n=30)",
     "💰 kate ~432 € (ROI 277%, myy vestiaire ~864 €; malli 'triomphe' ~1300 € (taulukko: Phoebe Philo -ajan Luggage/Box/Belt ovat kysyttyjä))"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1797132362,
+   "ts": 1797473090,
    "resale": 864,
    "profit": 432,
    "roi": 2.77,
@@ -1529,20 +1529,20 @@
    "reasons": [
     "harvinainen brändi",
     "taso B",
-    "Japanissa myyty (muu) mediaani 37 € (n=53)",
-    "⚠️ kate ~-4 € (ROI -17%, myy grailed ~30 €; Yahoo JP toteutuneet (muu): mediaani 37 €, p25 16 € (n=53) → geneerinen ~26 € × 1.15 EU-taso)",
+    "Japanissa myyty (muu) mediaani 36 € (n=49)",
+    "⚠️ kate ~-5 € (ROI -18%, myy grailed ~30 €; Yahoo JP toteutuneet (muu): mediaani 36 €, p25 16 € (n=49) → geneerinen ~26 € × 1.15 EU-taso)",
     "5 EUR + ~20 € posti = 25 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
    ],
    "source": "marktplaats",
    "old_price": null,
-   "ts": 1797024747,
+   "ts": 1797473090,
    "resale": 30,
-   "profit": -4,
-   "roi": -0.17,
+   "profit": -5,
+   "roi": -0.18,
    "exit": "grailed",
    "resale_why": [
-    "Yahoo JP toteutuneet (muu): mediaani 37 €, p25 16 € (n=53) → geneerinen ~26 € × 1.15 EU-taso",
-    "myynti grailed ~30 € → käteen ~21 € kulujen ja tinkimisen jälkeen",
+    "Yahoo JP toteutuneet (muu): mediaani 36 €, p25 16 € (n=49) → geneerinen ~26 € × 1.15 EU-taso",
+    "myynti grailed ~30 € → käteen ~20 € kulujen ja tinkimisen jälkeen",
     "osto 25 € + toimitus = 25 €"
    ],
    "risk": {
@@ -2826,48 +2826,6 @@
    }
   },
   {
-   "id": "tradera-760581596",
-   "brand": "Comme des Garçons Homme Plus · Tradera 🇸🇪",
-   "title": "Comme des Garçons Homme Plus sneakers, black and red, EUR 41",
-   "price": 87.09,
-   "value": 399,
-   "score": 4.58,
-   "label": "🚨 INSANE",
-   "category": "kengät",
-   "condition": "-",
-   "size": "-",
-   "link": "https://www.tradera.com/item/340304/760581596/comme-des-garçons-homme-plus-sneakers-black-and-red-eur-41",
-   "image": "https://img.tradera.net/images/315/665960315_fa4fa829-dbed-4d46-bda8-0e7f10f9a923.jpg",
-   "reasons": [
-    "harvinainen brändi",
-    "taso S",
-    "Japanissa myyty mediaani 112 € (n=56)",
-    "💰 kate ~106 € (ROI 103%, myy grailed ~299 €; brändiarvio ~299 € (ei mallivertailua eikä Yahoo-dataa))",
-    "1001 SEK, Ruotsi: tarkista toimitus Suomeen"
-   ],
-   "source": "tradera",
-   "old_price": null,
-   "ts": 1794875650,
-   "thumb": "data:image/jpeg;base64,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",
-   "resale": 299,
-   "profit": 106,
-   "roi": 1.03,
-   "exit": "grailed",
-   "resale_why": [
-    "brändiarvio ~299 € (ei mallivertailua eikä Yahoo-dataa)",
-    "myynti grailed ~299 € → käteen ~209 € kulujen ja tinkimisen jälkeen",
-    "osto 87 € + toimitus = 103 €"
-   ],
-   "risk": {
-    "fake": 3,
-    "fake_level": "matala",
-    "cond": "?",
-    "why": [
-     "kunto ei tiedossa, pyydä lisäkuvat"
-    ]
-   }
-  },
-  {
    "id": "tori-49045953",
    "brand": "Givenchy · Tori",
    "title": "Myydään Givenchy takki",
@@ -3267,13 +3225,13 @@
    "image": "https://images.huuto.net/v1/4908/95f0a50c76dd657bc8bdb5a22ff/561691548-m.jpg",
    "reasons": [
     "taso B",
-    "Sellpyn mediaani tälle brändille 105 €",
-    "Japanissa myyty mediaani 24 € (n=44)",
+    "Sellpyn mediaani tälle brändille 110 €",
+    "Japanissa myyty mediaani 67 € (n=52)",
     "kate ~10 € (ROI 43%, myy grailed ~46 €; brändiarvio ~46 € (ei mallivertailua eikä Yahoo-dataa))"
    ],
    "source": "huuto",
    "old_price": null,
-   "ts": 1797186855,
+   "ts": 1797473090,
    "thumb": "data:image/jpeg;base64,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",
    "resale": 46,
    "profit": 10,
@@ -3595,48 +3553,6 @@
     ]
    },
    "thumb": "data:image/jpeg;base64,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"
-  },
-  {
-   "id": "tradera-760891614",
-   "brand": "The Row · Tradera 🇸🇪",
-   "title": "The Row-sneakers",
-   "price": 93.96,
-   "value": 399,
-   "score": 4.25,
-   "label": "🚨 INSANE",
-   "category": "kengät",
-   "condition": "-",
-   "size": "-",
-   "link": "https://www.tradera.com/item/340303/760891614/the-row-sneakers",
-   "image": "https://img.tradera.net/images/559/668160559_9661cfee-abb3-4d46-bdee-4549cb5fd74b.jpg",
-   "reasons": [
-    "taso A",
-    "Sellpyn mediaani tälle brändille 165 €",
-    "Japanissa myyty (kengät) mediaani 124 € (n=6)",
-    "⚠️ kate ~-38 € (ROI -35%, myy grailed ~103 €; Yahoo JP toteutuneet (kengät): mediaani 124 €, p25 65 € (n=6) → geneerinen ~94 € × 1.15 EU-taso)",
-    "1080 SEK, Ruotsi: tarkista toimitus Suomeen"
-   ],
-   "source": "tradera",
-   "old_price": null,
-   "ts": 1794875650,
-   "resale": 103,
-   "profit": -38,
-   "roi": -0.35,
-   "exit": "grailed",
-   "resale_why": [
-    "Yahoo JP toteutuneet (kengät): mediaani 124 €, p25 65 € (n=6) → geneerinen ~94 € × 1.15 EU-taso",
-    "myynti grailed ~103 € → käteen ~72 € kulujen ja tinkimisen jälkeen",
-    "osto 94 € + toimitus = 110 €"
-   ],
-   "risk": {
-    "fake": 3,
-    "fake_level": "matala",
-    "cond": "?",
-    "why": [
-     "kunto ei tiedossa, pyydä lisäkuvat"
-    ]
-   },
-   "thumb": "data:image/jpeg;base64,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"
   },
   {
    "id": "2dehands-m2464220892",
@@ -5730,21 +5646,21 @@
    "image": "https://img.tori.net/dynamic/default/item/50943602/ab2ac402-7d3d-4b19-af57-4bf2e549b16d",
    "reasons": [
     "taso B",
-    "Sellpyn mediaani tälle brändille 159 €",
-    "Japanissa myyty (kengät) mediaani 155 € (n=5)",
-    "⚠️ kate ~-22 € (ROI -25%, myy grailed ~94 €; Yahoo JP toteutuneet (kengät): mediaani 155 €, p25 91 € (n=5) → geneerinen ~123 € × 1.15 EU-taso)"
+    "Sellpyn mediaani tälle brändille 156 €",
+    "Japanissa myyty (kengät) mediaani 103 € (n=5)",
+    "⚠️ kate ~-49 € (ROI -56%, myy grailed ~55 €; Yahoo JP toteutuneet (kengät): mediaani 103 €, p25 41 € (n=5) → geneerinen ~72 € × 1.15 EU-taso)"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1797132362,
-   "resale": 94,
-   "profit": -22,
-   "roi": -0.25,
+   "ts": 1797473090,
+   "resale": 55,
+   "profit": -49,
+   "roi": -0.56,
    "exit": "grailed",
    "resale_why": [
-    "Yahoo JP toteutuneet (kengät): mediaani 155 €, p25 91 € (n=5) → geneerinen ~123 € × 1.15 EU-taso",
+    "Yahoo JP toteutuneet (kengät): mediaani 103 €, p25 41 € (n=5) → geneerinen ~72 € × 1.15 EU-taso",
     "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-    "myynti grailed ~94 € → käteen ~65 € kulujen ja tinkimisen jälkeen",
+    "myynti grailed ~55 € → käteen ~38 € kulujen ja tinkimisen jälkeen",
     "osto 80 € + toimitus = 87 €"
    ],
    "risk": {
@@ -6115,6 +6031,51 @@
    "thumb": null
   },
   {
+   "id": "blocket-28803473",
+   "brand": "Dior · Blocket 🇸🇪",
+   "title": "Dior jacka S röd herr",
+   "price": 85.37,
+   "value": 304,
+   "score": 3.56,
+   "label": "🔥 KOVA DIILI",
+   "category": "takki",
+   "condition": "-",
+   "size": "-",
+   "link": "https://www.blocket.se/recommerce/forsale/item/28803473",
+   "image": "https://images.blocketcdn.se/dynamic/default/item/28803473/a8b52bcf-08db-46cd-9723-ca12a647b919",
+   "reasons": [
+    "taso A",
+    "Sellpyn mediaani tälle brändille 135 €",
+    "Japanissa myyty (takki) mediaani 338 € (n=7)",
+    "💰 kate ~63 € (ROI 74%, myy grailed ~213 €; Yahoo JP toteutuneet (takki): mediaani 338 €, p25 218 € (n=7) → geneerinen ~278 € × 1.15 EU-taso)",
+    "800 SEK + ~15 € posti = 85 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+   ],
+   "source": "blocket",
+   "old_price": null,
+   "ts": 1797473090,
+   "resale": 213,
+   "profit": 63,
+   "roi": 0.74,
+   "exit": "grailed",
+   "resale_why": [
+    "Yahoo JP toteutuneet (takki): mediaani 338 €, p25 218 € (n=7) → geneerinen ~278 € × 1.15 EU-taso",
+    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+    "myynti grailed ~213 € → käteen ~148 € kulujen ja tinkimisen jälkeen",
+    "osto 85 € + toimitus = 85 €"
+   ],
+   "risk": {
+    "fake": 50,
+    "fake_level": "korkea",
+    "cond": "?",
+    "why": [
+     "paljon väärennetty brändi",
+     "yksityismyyjä, ei tarkastusta",
+     "kunto ei tiedossa, pyydä lisäkuvat"
+    ]
+   },
+   "thumb": "data:image/jpeg;base64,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"
+  },
+  {
    "id": "tori-19830709",
    "brand": "OAMC · Tori",
    "title": "Adidas x OAMC kengät",
@@ -6156,51 +6117,6 @@
    }
   },
   {
-   "id": "blocket-28803473",
-   "brand": "Dior · Blocket 🇸🇪",
-   "title": "Dior jacka S röd herr",
-   "price": 85.93,
-   "value": 304,
-   "score": 3.54,
-   "label": "🔥 KOVA DIILI",
-   "category": "takki",
-   "condition": "-",
-   "size": "-",
-   "link": "https://www.blocket.se/recommerce/forsale/item/28803473",
-   "image": "https://images.blocketcdn.se/dynamic/default/item/28803473/a8b52bcf-08db-46cd-9723-ca12a647b919",
-   "reasons": [
-    "taso A",
-    "Sellpyn mediaani tälle brändille 144 €",
-    "Japanissa myyty (takki) mediaani 157 € (n=6)",
-    "⚠️ kate ~-28 € (ROI -32%, myy grailed ~84 €; Yahoo JP toteutuneet (takki): mediaani 157 €, p25 62 € (n=6) → geneerinen ~110 € × 1.15 EU-taso)",
-    "800 SEK + ~15 € posti = 86 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-   ],
-   "source": "blocket",
-   "old_price": null,
-   "ts": 1797024747,
-   "resale": 84,
-   "profit": -28,
-   "roi": -0.32,
-   "exit": "grailed",
-   "resale_why": [
-    "Yahoo JP toteutuneet (takki): mediaani 157 €, p25 62 € (n=6) → geneerinen ~110 € × 1.15 EU-taso",
-    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-    "myynti grailed ~84 € → käteen ~58 € kulujen ja tinkimisen jälkeen",
-    "osto 86 € + toimitus = 86 €"
-   ],
-   "risk": {
-    "fake": 50,
-    "fake_level": "korkea",
-    "cond": "?",
-    "why": [
-     "paljon väärennetty brändi",
-     "yksityismyyjä, ei tarkastusta",
-     "kunto ei tiedossa, pyydä lisäkuvat"
-    ]
-   },
-   "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wgARCAB4AHgDASIAAhEBAxEB/8QAGgAAAwEBAQEAAAAAAAAAAAAAAAIDAQQFBv/EABgBAQEBAQEAAAAAAAAAAAAAAAABAgME/9oADAMBAAIQAxAAAAHkhpnvCPe7fPnYOnFaiE2MY7Onyul5+4g1lSQnnso9lqc7t2VSUAEWiMkqKxSnG7zdZzCI4X2aNsqtmroYu4Ym4MspXi5oKONXj0O26Y1prCY800kM62Ruem/H9TznyRU3i8STtWkNW2T1dhTEFEZrzZrH0HP58cJjGr2PVr2nr41hgILW+Zeftyejz97NY5a92OXCdhMzWa30tMyZCaJc53p0sy53c3o3io2Z5SAXqUNzJhNedzhnuMFjdIOnbYL40mGSAH//xAAkEAACAgICAgICAwAAAAAAAAAAAQIREBIDEyAhBDAxMxQiQf/aAAgBAQABBQJyGPEf7Jo/BRQpEZmxedTQ60daNaKNSqxQvQpFll4vzaw4qkxMsvwsvxYiUSyy819TVlF/ayxmwvo9n4akRqcv48ia0nFGpWNRcbY4SiOUTtQuRuXN+44o78tI+XJS5tmjsmbzNpFstkm2aighxSOf99nwuPTj+R8uz/XivGnh4olzzccUampqampKj2VcXA0ZoxcTOs6vCyyyyTuSXr0NkbbxWLHLFlmyOyh8rYpYhGlWXZTNWU80aC4h8Jxx9pFjzSNUSiicoo3ibo7BcjFEhGlRQ8f/xAAhEQACAgICAQUAAAAAAAAAAAAAAQIREBITIAMiMEFRYf/aAAgBAwEBPwHjYoSNSiUbGq6LpKN+y0OAsWbI3Rszc2KRSxSHFFFYrO7bKHSOT8N2Xiyz1Hkl8ZtinL7JMUiI8//EABoRAAICAwAAAAAAAAAAAAAAAAERAEACIFH/2gAIAQIBAT8BvZFQbrtr/8QAKBAAAQIEBQIHAAAAAAAAAAAAAAExAhASIREwMkFxA1AgIkBhkaHB/9oACAEBAAY/Au0W75eVKP7mxSvisinmhWEcsgjOR8yREkuGw/0OajUpqUc1KObGKWuR8yrV4inp/OdTVbJfAdM79MIW4m2ZZPUNPSMsrZH/xAAjEAADAAICAgMAAwEAAAAAAAAAAREhMRBRQWEgcZGBofHR/9oACAEBAAE/IRZdjPsbPN2RFWIatH0JcS4KUnsgQLpEqYQ0g0ZYZkNU4lxMUQTEMfwVh5HAg5wr4aYuC/E0PIhRvgiqJFGRfKLfHlQc6Md8r5U2RCS7Ra8j4GG+NL0Z64PIsGvAm6Y6WBtBuC23qGsXsezJ02JvZg2mZlB2xHv9DRsYvcMNIx++J5Q6/TtvQ1fZjvMKRYT8D/wIQE5Z/Y/2CDqf9E0/RlPwPIoYKkJiji2EOx/1IdWnT/5PYak4RkfDp0Dq2ZDVZhtFPa8DXGQudoQOmFRDww1S1JiVF6OoaC/g8os+4kly55VumpewpzIqiXQwF4HHkjrEf01w1wcQywb58GciR6g80Nom2sknvhIN5E6l+Bk6ispiZl9kNMe46MQ42jQmyJ7SPUPQQnYP5H0gvaY6DDPJWb/ZA/bAw2f/2gAMAwEAAgADAAAAED9+8tB4AebT8r7TDbE6VBeBQR89R/wM88hDfUSJ/wDuh0RUkg0ztOkGkcD2L5z0F/3/xAAeEQEBAQACAwADAAAAAAAAAAABABEQITFBUSBhof/aAAgBAwEBPxA9Dewx07ukNdY8kreEs/UmdNkFn4ZG+SHerTblj7fukvEbSvDL2fUR8LD5KepJ0W9jcGQLC6lEP5dw2Iq2PUfhaleGl0LF3bcgvDAikklO5Kq8/wD/xAAaEQADAQEBAQAAAAAAAAAAAAAAAREQISAw/9oACAECAQE/EIyE1P40v0XSCSaoxuHS6XxROKCt3ymT3BIetcy4x5//xAAlEAEAAgEEAgEFAQEAAAAAAAABABEhMUFRYXGBkRCxwdHwoeH/2gAIAQEAAT8QuMsdmw9Ta38x7yIzm9jiKstR5DiUOS+IB2iOnDFSlmIVgEmcuSw1PuD8/MY5Jwko1R1GZFw+qIFTaCYaYpps2ZiC5j1gGKsw1+kbFFiLqLmYYDk1hMdqXWGuOSUzvnRijDEojE7TLf6Ed5RmgYrmDjuWqFMC7xCCmSW7Q2oAloXzCXGISoFV7EdMb5zG4HRG1vUEqiwg2xOzHuY4gkuLGKscMbWkDtiDg7g0RXknNXzHbMlR3WGIaQvfP0QGWVdz4Jnw8yg6L4mW1VO8gAY3FtR2DRsBeI7qfb+oUl4FApvRi1tndkrDP/Jjqh5IFcj3+ojQXi4lulVP5gOWarAvzcByOll+01IOFr++ZUQcmRqzduDZHRbPNWZZW+Ci5A6ymxe7zKyuqoyprnz9panyj8RigA8X4jMXPCH2lN+XnIldoVA9imWI4Ri/PwQ5peKp+SW/zFBEvn8QcDvcESBxhzcEEBZfp/c0Drsv83gNHKoWy43cEMoWYJRrNpY4GKaJz0SNbrmNp5d5XQMXsAIoMcXArEqmXeIlQoEOFQDsuBaxIKi2x/mDOswBi6x8RFyUZjjwiGkMEUc2JipI3cghkxDlYSqXcxprUVsEs0Uev+RGgVIWN7vdt03igNBUTUheCaMHk5mRtZkMQLiuhHlLEAiNErqb65l4c2OwjiPbBxcHrA4IO1y129SoJlll6mCGoNpyxHVDHhYAyMOxGBo/oT8UpWb1BaMZ+4hotNpu8iq1ZgxSamI6weop+iPDIO1eozlh3ITp8ZgND4QA3e4WFImDc7XHDcysKGwZQjZ4MtcaS2yf/9k="
-  },
-  {
    "id": "tori-47295182",
    "brand": "Celine · Tori",
    "title": "Celine boots",
@@ -6216,13 +6132,13 @@
    "reasons": [
     "taso A",
     "céline ×1.2",
-    "Sellpyn mediaani tälle brändille 160 €",
-    "Japanissa myyty mediaani 48 € (n=77)",
+    "Sellpyn mediaani tälle brändille 158 €",
+    "Japanissa myyty mediaani 32 € (n=84)",
     "kate ~21 € (ROI 20%, myy grailed ~184 €; brändiarvio ~263 € (ei mallivertailua eikä Yahoo-dataa))"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1797132362,
+   "ts": 1797473090,
    "thumb": "data:image/jpeg;base64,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",
    "resale": 184,
    "profit": 21,
@@ -8739,6 +8655,51 @@
    "thumb": "data:image/jpeg;base64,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"
   },
   {
+   "id": "marktplaats-m2477842076",
+   "brand": "Dior · Marktplaats 🇳🇱",
+   "title": "Dior B30",
+   "price": 94.99,
+   "value": 294,
+   "score": 3.1,
+   "label": "🔥 KOVA DIILI",
+   "category": "kengät",
+   "condition": "Nieuw",
+   "size": "-",
+   "link": "https://www.marktplaats.nl/v/kleding-dames/schoenen/m2477842076-dior-b30",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6abbc84b-e590-4656-a938-c61538aab5da?rule=ecg_mp_eps$_83.jpg",
+   "reasons": [
+    "taso A",
+    "Sellpyn mediaani tälle brändille 135 €",
+    "Japanissa myyty mediaani 59 € (n=76)",
+    "kate ~13 € (ROI 13%, myy grailed ~154 €; brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa))",
+    "75 EUR + ~20 € posti = 95 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+   ],
+   "source": "marktplaats",
+   "old_price": null,
+   "ts": 1797473090,
+   "resale": 154,
+   "profit": 13,
+   "roi": 0.13,
+   "exit": "grailed",
+   "resale_why": [
+    "brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa)",
+    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+    "myynti grailed ~154 € → käteen ~108 € kulujen ja tinkimisen jälkeen",
+    "osto 95 € + toimitus = 95 €"
+   ],
+   "risk": {
+    "fake": 52,
+    "fake_level": "korkea",
+    "cond": "ok",
+    "why": [
+     "paljon väärennetty brändi",
+     "kengät: väärennetyimpiä tuotetyyppejä",
+     "yksityismyyjä, ei tarkastusta"
+    ]
+   },
+   "thumb": "data:image/jpeg;base64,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"
+  },
+  {
    "id": "tradera-752607556",
    "brand": "Alexander McQueen · Tradera 🇸🇪",
    "title": "Alexander McQueen Larry sneakers",
@@ -9170,6 +9131,50 @@
     ]
    },
    "thumb": "data:image/jpeg;base64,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"
+  },
+  {
+   "id": "tori-51299418",
+   "brand": "Canada Goose · Tori",
+   "title": "Canada Goose untuvatakki S musta",
+   "price": 125.0,
+   "value": 380,
+   "score": 3.04,
+   "label": "🔥 KOVA DIILI",
+   "category": "takki",
+   "condition": "-",
+   "size": "-",
+   "link": "https://www.tori.fi/recommerce/forsale/item/51299418",
+   "image": "https://img.tori.net/dynamic/default/item/51299418/e645c3ef-d9b7-4e4a-b141-aa3f63def661",
+   "reasons": [
+    "taso B",
+    "Sellpyn mediaani tälle brändille 164 €",
+    "Japanissa myyty (takki) mediaani 281 € (n=35)",
+    "⚠️ kate ~-7 € (ROI -5%, myy grailed ~180 €; Yahoo JP toteutuneet (takki): mediaani 281 €, p25 189 € (n=35) → geneerinen ~235 € × 1.15 EU-taso)"
+   ],
+   "source": "tori",
+   "old_price": null,
+   "ts": 1797473090,
+   "resale": 180,
+   "profit": -7,
+   "roi": -0.05,
+   "exit": "grailed",
+   "resale_why": [
+    "Yahoo JP toteutuneet (takki): mediaani 281 €, p25 189 € (n=35) → geneerinen ~235 € × 1.15 EU-taso",
+    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+    "myynti grailed ~180 € → käteen ~125 € kulujen ja tinkimisen jälkeen",
+    "osto 125 € + toimitus = 132 €"
+   ],
+   "risk": {
+    "fake": 40,
+    "fake_level": "keski",
+    "cond": "?",
+    "why": [
+     "paljon väärennetty brändi",
+     "yksityismyyjä, ei tarkastusta",
+     "kunto ei tiedossa, pyydä lisäkuvat"
+    ]
+   },
+   "thumb": "data:image/jpeg;base64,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"
   },
   {
    "id": "tradera-761229926",
@@ -11316,6 +11321,51 @@
    "thumb": "data:image/jpeg;base64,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"
   },
   {
+   "id": "tori-51175186",
+   "brand": "Balenciaga · Tori",
+   "title": "Balenciaga Track kengät.",
+   "price": 105.0,
+   "value": 293,
+   "score": 2.79,
+   "label": "🔥 KOVA DIILI",
+   "category": "kengät",
+   "condition": "-",
+   "size": "-",
+   "link": "https://www.tori.fi/recommerce/forsale/item/51175186",
+   "image": "https://img.tori.net/dynamic/default/item/51175186/2c3f770b-55bf-4a37-8624-652fd5cbb66a",
+   "reasons": [
+    "taso B",
+    "Sellpyn mediaani tälle brändille 156 €",
+    "Japanissa myyty (kengät) mediaani 103 € (n=5)",
+    "⚠️ kate ~-74 € (ROI -66%, myy grailed ~55 €; Yahoo JP toteutuneet (kengät): mediaani 103 €, p25 41 € (n=5) → geneerinen ~72 € × 1.15 EU-taso)"
+   ],
+   "source": "tori",
+   "old_price": null,
+   "ts": 1797473090,
+   "resale": 55,
+   "profit": -74,
+   "roi": -0.66,
+   "exit": "grailed",
+   "resale_why": [
+    "Yahoo JP toteutuneet (kengät): mediaani 103 €, p25 41 € (n=5) → geneerinen ~72 € × 1.15 EU-taso",
+    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+    "myynti grailed ~55 € → käteen ~38 € kulujen ja tinkimisen jälkeen",
+    "osto 105 € + toimitus = 112 €"
+   ],
+   "risk": {
+    "fake": 52,
+    "fake_level": "korkea",
+    "cond": "?",
+    "why": [
+     "paljon väärennetty brändi",
+     "kengät: väärennetyimpiä tuotetyyppejä",
+     "yksityismyyjä, ei tarkastusta",
+     "kunto ei tiedossa, pyydä lisäkuvat"
+    ]
+   },
+   "thumb": "data:image/jpeg;base64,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"
+  },
+  {
    "id": "dba-27275859",
    "brand": "Maison Margiela · DBA 🇩🇰",
    "title": "Maison Margiela sneakers str 43",
@@ -12174,12 +12224,12 @@
     "taso A",
     "nahka ×1.1",
     "Sellpyn mediaani tälle brändille 152 €",
-    "Japanissa myyty mediaani 115 € (n=80)",
+    "Japanissa myyty mediaani 103 € (n=90)",
     "⚠️ kate ~-8 € (ROI -14%, myy grailed ~70 €; brändiarvio ~100 € (ei mallivertailua eikä Yahoo-dataa))"
    ],
    "source": "huuto",
    "old_price": null,
-   "ts": 1797186855,
+   "ts": 1797473090,
    "resale": 70,
    "profit": -8,
    "roi": -0.14,
@@ -16168,51 +16218,6 @@
    "thumb": "data:image/jpeg;base64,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"
   },
   {
-   "id": "tori-51175186",
-   "brand": "Balenciaga · Tori",
-   "title": "Balenciaga Track kengät.",
-   "price": 120.0,
-   "value": 293,
-   "score": 2.44,
-   "label": "✅ DIILI",
-   "category": "kengät",
-   "condition": "-",
-   "size": "-",
-   "link": "https://www.tori.fi/recommerce/forsale/item/51175186",
-   "image": "https://img.tori.net/dynamic/default/item/51175186/2c3f770b-55bf-4a37-8624-652fd5cbb66a",
-   "reasons": [
-    "taso B",
-    "Sellpyn mediaani tälle brändille 159 €",
-    "Japanissa myyty (kengät) mediaani 155 € (n=5)",
-    "⚠️ kate ~-62 € (ROI -49%, myy grailed ~94 €; Yahoo JP toteutuneet (kengät): mediaani 155 €, p25 91 € (n=5) → geneerinen ~123 € × 1.15 EU-taso)"
-   ],
-   "source": "tori",
-   "old_price": null,
-   "ts": 1797132362,
-   "resale": 94,
-   "profit": -62,
-   "roi": -0.49,
-   "exit": "grailed",
-   "resale_why": [
-    "Yahoo JP toteutuneet (kengät): mediaani 155 €, p25 91 € (n=5) → geneerinen ~123 € × 1.15 EU-taso",
-    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-    "myynti grailed ~94 € → käteen ~65 € kulujen ja tinkimisen jälkeen",
-    "osto 120 € + toimitus = 127 €"
-   ],
-   "risk": {
-    "fake": 52,
-    "fake_level": "korkea",
-    "cond": "?",
-    "why": [
-     "paljon väärennetty brändi",
-     "kengät: väärennetyimpiä tuotetyyppejä",
-     "yksityismyyjä, ei tarkastusta",
-     "kunto ei tiedossa, pyydä lisäkuvat"
-    ]
-   },
-   "thumb": "data:image/jpeg;base64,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"
-  },
-  {
    "id": "tori-33984263",
    "brand": "Comme des Garçons · Tori",
    "title": "Comme des Garçons - hame",
@@ -16562,6 +16567,50 @@
     ]
    },
    "thumb": "data:image/jpeg;base64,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"
+  },
+  {
+   "id": "marktplaats-m2477520225",
+   "brand": "Kiko Kostadinov · Marktplaats 🇳🇱",
+   "title": "Asics UB3-S Gel-Nimbus 9 Kiko Kostadinov Rum Raisin",
+   "price": 105.0,
+   "value": 255,
+   "score": 2.43,
+   "label": "✅ DIILI",
+   "category": "kengät",
+   "condition": "Gedragen",
+   "size": "-",
+   "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2477520225-asics-ub3-s-gel-nimbus-9-kiko-kostadinov-rum-raisin",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fd569837-06bd-433c-aee3-d69ebde41751?rule=ecg_mp_eps$_83.jpg",
+   "reasons": [
+    "taso B",
+    "asics ×1.3",
+    "Japanissa myyty (kengät) mediaani 92 € (n=44)",
+    "⚠️ kate ~-89 € (ROI -85%, myy vestiaire ~23 €; Yahoo JP toteutuneet (kengät): mediaani 92 €, p25 51 € (n=44) → geneerinen ~72 € × 1.15 EU-taso)",
+    "85 EUR + ~20 € posti = 105 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+    "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+   ],
+   "source": "marktplaats",
+   "old_price": null,
+   "ts": 1797473090,
+   "resale": 23,
+   "profit": -89,
+   "roi": -0.85,
+   "exit": "vestiaire",
+   "resale_why": [
+    "Yahoo JP toteutuneet (kengät): mediaani 92 €, p25 51 € (n=44) → geneerinen ~72 € × 1.15 EU-taso",
+    "massakollaboraatio/diffuusio 'asics' ×0.4",
+    "myynti vestiaire ~23 € → käteen ~16 € kulujen ja tinkimisen jälkeen",
+    "osto 105 € + toimitus = 105 €"
+   ],
+   "risk": {
+    "fake": 4,
+    "fake_level": "matala",
+    "cond": "kulunut",
+    "why": [
+     "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
+    ]
+   },
+   "thumb": "data:image/jpeg;base64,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"
   },
   {
    "id": "blocket-27443803",
@@ -17798,6 +17847,50 @@
    "thumb": "data:image/jpeg;base64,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"
   },
   {
+   "id": "marktplaats-m2477258539",
+   "brand": "Kiko Kostadinov · Marktplaats 🇳🇱",
+   "title": "Asics UB12-S Gel-SD-Lyte Kiko Kostadinov Sneakers 45 Groen",
+   "price": 150.0,
+   "value": 346,
+   "score": 2.31,
+   "label": "✅ DIILI",
+   "category": "kengät",
+   "condition": "-",
+   "size": "-",
+   "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2477258539-asics-ub12-s-gel-sd-lyte-kiko-kostadinov-sneakers-45-groen",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d30caed6-a685-41e6-b689-b24e46513967?rule=ecg_mp_eps$_83.jpg",
+   "reasons": [
+    "taso B",
+    "asics ×1.3",
+    "harvinainen: mesh",
+    "Japanissa myyty (kengät) mediaani 92 € (n=44)",
+    "⚠️ kate ~-129 € (ROI -86%, myy grailed ~31 €; Yahoo JP toteutuneet (kengät): mediaani 92 €, p25 51 € (n=44) → geneerinen ~72 € × 1.15 EU-taso)",
+    "130 EUR + ~20 € posti = 150 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+   ],
+   "source": "marktplaats",
+   "old_price": null,
+   "ts": 1797473090,
+   "resale": 31,
+   "profit": -129,
+   "roi": -0.86,
+   "exit": "grailed",
+   "resale_why": [
+    "Yahoo JP toteutuneet (kengät): mediaani 92 €, p25 51 € (n=44) → geneerinen ~72 € × 1.15 EU-taso",
+    "massakollaboraatio/diffuusio 'asics' ×0.4",
+    "myynti grailed ~31 € → käteen ~21 € kulujen ja tinkimisen jälkeen",
+    "osto 150 € + toimitus = 150 €"
+   ],
+   "risk": {
+    "fake": 4,
+    "fake_level": "matala",
+    "cond": "?",
+    "why": [
+     "kunto ei tiedossa, pyydä lisäkuvat"
+    ]
+   },
+   "thumb": "data:image/jpeg;base64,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"
+  },
+  {
    "id": "tradera-755106052",
    "brand": "Alexander McQueen · Tradera 🇸🇪",
    "title": "Alexander McQueen Sneakers Rosa Glitter Storlek 31",
@@ -18540,6 +18633,48 @@
    "thumb": "data:image/jpeg;base64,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"
   },
   {
+   "id": "finn-477355725",
+   "brand": "Craig Green · Finn 🇳🇴",
+   "title": "Adidas X Craig Green sneakers joggesko str 45 1/3 brun/grå",
+   "price": 116.68,
+   "value": 266,
+   "score": 2.28,
+   "label": "✅ DIILI",
+   "category": "kengät",
+   "condition": "-",
+   "size": "SHOES-EU-45",
+   "link": "https://www.finn.no/recommerce/forsale/item/477355725",
+   "image": "https://images.finncdn.no/dynamic/default/item/477355725/c703dec4-3be2-48f5-b8ea-586ba960b911",
+   "reasons": [
+    "taso B",
+    "Japanissa myyty mediaani 109 € (n=17)",
+    "⚠️ kate ~-68 € (ROI -59%, myy grailed ~70 €; brändiarvio ~70 € (ei mallivertailua eikä Yahoo-dataa))",
+    "700 NOK + ~22 € posti + ALV 25.5 % + 8 € tullaus (Norja ei EU) = 117 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+   ],
+   "source": "finn",
+   "old_price": null,
+   "ts": 1797473090,
+   "resale": 70,
+   "profit": -68,
+   "roi": -0.59,
+   "exit": "grailed",
+   "resale_why": [
+    "brändiarvio ~70 € (ei mallivertailua eikä Yahoo-dataa)",
+    "massakollaboraatio/diffuusio 'adidas' ×0.35",
+    "myynti grailed ~70 € → käteen ~48 € kulujen ja tinkimisen jälkeen",
+    "osto 117 € + toimitus = 117 €"
+   ],
+   "thumb": "data:image/jpeg;base64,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",
+   "risk": {
+    "fake": 4,
+    "fake_level": "matala",
+    "cond": "?",
+    "why": [
+     "kunto ei tiedossa, pyydä lisäkuvat"
+    ]
+   }
+  },
+  {
    "id": "tradera-755405031",
    "brand": "Canada Goose · Tradera 🇸🇪",
    "title": "Canada Goose Hoodie",
@@ -18580,48 +18715,6 @@
     "why": [
      "paljon väärennetty brändi",
      "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
-     "kunto ei tiedossa, pyydä lisäkuvat"
-    ]
-   }
-  },
-  {
-   "id": "finn-477355725",
-   "brand": "Craig Green · Finn 🇳🇴",
-   "title": "Adidas X Craig Green sneakers joggesko str 45 1/3 brun/grå",
-   "price": 117.51,
-   "value": 266,
-   "score": 2.26,
-   "label": "✅ DIILI",
-   "category": "kengät",
-   "condition": "-",
-   "size": "SHOES-EU-45",
-   "link": "https://www.finn.no/recommerce/forsale/item/477355725",
-   "image": "https://images.finncdn.no/dynamic/default/item/477355725/c703dec4-3be2-48f5-b8ea-586ba960b911",
-   "reasons": [
-    "taso B",
-    "Japanissa myyty (kengät) mediaani 103 € (n=11)",
-    "⚠️ kate ~-98 € (ROI -83%, myy grailed ~28 €; Yahoo JP toteutuneet (kengät): mediaani 103 €, p25 46 € (n=11) → geneerinen ~74 € × 1.15 EU-taso)",
-    "700 NOK + ~22 € posti + ALV 25.5 % + 8 € tullaus (Norja ei EU) = 118 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-   ],
-   "source": "finn",
-   "old_price": null,
-   "ts": 1797024747,
-   "resale": 28,
-   "profit": -98,
-   "roi": -0.83,
-   "exit": "grailed",
-   "resale_why": [
-    "Yahoo JP toteutuneet (kengät): mediaani 103 €, p25 46 € (n=11) → geneerinen ~74 € × 1.15 EU-taso",
-    "massakollaboraatio/diffuusio 'adidas' ×0.35",
-    "myynti grailed ~28 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-    "osto 118 € + toimitus = 118 €"
-   ],
-   "thumb": "data:image/jpeg;base64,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",
-   "risk": {
-    "fake": 4,
-    "fake_level": "matala",
-    "cond": "?",
-    "why": [
      "kunto ei tiedossa, pyydä lisäkuvat"
     ]
    }
@@ -20358,20 +20451,20 @@
    "reasons": [
     "taso A",
     "Sellpyn mediaani tälle brändille 152 €",
-    "Japanissa myyty (kengät) mediaani 162 € (n=6)",
-    "⚠️ kate ~-41 € (ROI -38%, myy grailed ~95 €; Yahoo JP toteutuneet (kengät): mediaani 162 €, p25 87 € (n=6) → geneerinen ~124 € × 1.15 EU-taso)"
+    "Japanissa myyty (kengät) mediaani 69 € (n=6)",
+    "⚠️ kate ~-79 € (ROI -74%, myy grailed ~41 €; Yahoo JP toteutuneet (kengät): mediaani 69 €, p25 37 € (n=6) → geneerinen ~53 € × 1.15 EU-taso)"
    ],
    "source": "huuto",
    "old_price": null,
-   "ts": 1797186855,
-   "resale": 95,
-   "profit": -41,
-   "roi": -0.38,
+   "ts": 1797473090,
+   "resale": 41,
+   "profit": -79,
+   "roi": -0.74,
    "exit": "grailed",
    "resale_why": [
-    "Yahoo JP toteutuneet (kengät): mediaani 162 €, p25 87 € (n=6) → geneerinen ~124 € × 1.15 EU-taso",
+    "Yahoo JP toteutuneet (kengät): mediaani 69 €, p25 37 € (n=6) → geneerinen ~53 € × 1.15 EU-taso",
     "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-    "myynti grailed ~95 € → käteen ~66 € kulujen ja tinkimisen jälkeen",
+    "myynti grailed ~41 € → käteen ~28 € kulujen ja tinkimisen jälkeen",
     "osto 99 € + toimitus = 107 €"
    ],
    "risk": {
@@ -21527,6 +21620,50 @@
    "thumb": "data:image/jpeg;base64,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"
   },
   {
+   "id": "tori-51280606",
+   "brand": "Canada Goose · Tori",
+   "title": "Canada Goose untuvatakki M musta",
+   "price": 180.0,
+   "value": 380,
+   "score": 2.11,
+   "label": "✅ DIILI",
+   "category": "takki",
+   "condition": "-",
+   "size": "-",
+   "link": "https://www.tori.fi/recommerce/forsale/item/51280606",
+   "image": "https://img.tori.net/dynamic/default/item/51280606/c285058f-dd06-4408-81fd-9f44b8b8e0bb",
+   "reasons": [
+    "taso B",
+    "Sellpyn mediaani tälle brändille 164 €",
+    "Japanissa myyty (takki) mediaani 281 € (n=35)",
+    "⚠️ kate ~-62 € (ROI -33%, myy grailed ~180 €; Yahoo JP toteutuneet (takki): mediaani 281 €, p25 189 € (n=35) → geneerinen ~235 € × 1.15 EU-taso)"
+   ],
+   "source": "tori",
+   "old_price": null,
+   "ts": 1797473090,
+   "resale": 180,
+   "profit": -62,
+   "roi": -0.33,
+   "exit": "grailed",
+   "resale_why": [
+    "Yahoo JP toteutuneet (takki): mediaani 281 €, p25 189 € (n=35) → geneerinen ~235 € × 1.15 EU-taso",
+    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+    "myynti grailed ~180 € → käteen ~125 € kulujen ja tinkimisen jälkeen",
+    "osto 180 € + toimitus = 187 €"
+   ],
+   "risk": {
+    "fake": 40,
+    "fake_level": "keski",
+    "cond": "?",
+    "why": [
+     "paljon väärennetty brändi",
+     "yksityismyyjä, ei tarkastusta",
+     "kunto ei tiedossa, pyydä lisäkuvat"
+    ]
+   },
+   "thumb": "data:image/jpeg;base64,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"
+  },
+  {
    "id": "tori-46284191",
    "brand": "Arc'teryx · Tori",
    "title": "Arcteryx Alden pants",
@@ -21652,55 +21789,6 @@
     ]
    },
    "thumb": "data:image/jpeg;base64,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"
-  },
-  {
-   "id": "tradera-761750057",
-   "brand": "Rick Owens · Tradera 🇸🇪",
-   "title": "Rick Owens Stooges Leather Biker Vest",
-   "price": 407.25,
-   "value": 855,
-   "score": 2.1,
-   "label": "✅ DIILI",
-   "category": "nahkatakki",
-   "condition": "-",
-   "size": "-",
-   "link": "https://www.tradera.com/item/344185/761750057/rick-owens-stooges-leather-biker-vest",
-   "image": "https://img.tradera.net/images/049/668821049_22fea8ce-808e-4281-8192-c35061653bd9.jpg",
-   "reasons": [
-    "taso A",
-    "leather ×1.4",
-    "stooges ×1.5",
-    "harvinainen: stooges",
-    "malli 'stooges' ~900 €",
-    "Sellpyn mediaani tälle brändille 154 €",
-    "Japanissa myyty mediaani 245 € (n=86)",
-    "⚠️ kate ~-5 € (ROI -1%, myy grailed ~598 €; malli 'stooges' ~900 € (taulukko: mainline-nahkatakit ovat Rickin arvokkain kategoria))",
-    "4681 SEK, Ruotsi: tarkista toimitus Suomeen"
-   ],
-   "source": "tradera",
-   "old_price": null,
-   "ts": 1794875650,
-   "resale": 598,
-   "profit": -5,
-   "roi": -0.01,
-   "exit": "grailed",
-   "resale_why": [
-    "malli 'stooges' ~900 € (taulukko: mainline-nahkatakit ovat Rickin arvokkain kategoria)",
-    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-    "myynti grailed ~598 € → käteen ~418 € kulujen ja tinkimisen jälkeen",
-    "osto 407 € + toimitus = 423 €"
-   ],
-   "risk": {
-    "fake": 29,
-    "fake_level": "keski",
-    "cond": "?",
-    "why": [
-     "paljon väärennetty brändi",
-     "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
-     "kunto ei tiedossa, pyydä lisäkuvat"
-    ]
-   },
-   "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wgARCAB4AHgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAECAwQFBv/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/aAAwDAQACEAMQAAABuknisGJjExjBqSTGAjAMjjIbUFtoz0HY0eezHT38K9ew8+hG0IwDHKElUTGQnh0Wxrurgd9dbulyukkgIYhMbQrx34Cq+qdpFVm4lCWzqcPpJqARgJiQly5tGUlISxIyrVGVcp0MOpN7i0YFmEi5cubVjHKFq0ssq6Lcq14d6bHFpIQYRNKMPQ5yyvz3LBplsYhbtxbjQ4tmREMTAIAUxBRgW2gW2AgwGAf/xAAkEAACAQMCBwEBAAAAAAAAAAABAgADETEgIQQQEhMiMEEyM//aAAgBAQABBQLWNh7vnseoFnDp1h1p1Fp1fUzBQahaAXPcZgdgmA5WI99ZjGmtGmbriDLfgbAsCOGqqsIsdJlRfEAdK3ExBOnbp8aK766plrKrCPubifDuUbpOpnsD5xsA+JFlT9CH+lTacPftaauBhokfC5+ZlSUPxpq4Bl9lhymYDY5HD401cfIIcrBgiLihjTUxyEaCxm0vtKONNTHIQ5XmJS1PjHJZezDleC5iCw1Fbw0p2zDTJgpQU4EGr//EABQRAQAAAAAAAAAAAAAAAAAAAGD/2gAIAQMBAT8BAf/EABQRAQAAAAAAAAAAAAAAAAAAAGD/2gAIAQIBAT8BAf/EACUQAAEDAwMDBQAAAAAAAAAAAAEAETAQITECEiBBYYEiQFFSwf/aAAgBAQAGPwL2wl7rfr8BNbwm1RXVrU2k2HROLGmWTGDdr9ROAnoa/IWzVpt9oSslPMxsm4CB+QoHLyv1TzXxQydqmcx/vAy2WFePNMcv/8QAIhAAAgICAgIDAQEAAAAAAAAAAAERITFBIFFhgTBxoRDR/9oACAEBAAE/IeXfUC+35ngX5fL5foM0/oHC/wC1oekrF2JpqV8MoYqglSzMVCr9ghnGTEBPgvm0IiVbLPFL10KjcMSgXDY0CejAbCM75CoTlcllEQamVp5FQoxS07Q/UzKX6IX3A7lGVIh+si5MqSHJfZEjbT6ZgsLI1uE5ZDr4GhmFOkKn4w+anMdhWA5vK1Iv2CU8ssmxoi0hsPAzWTvizKY/8LLyYwYl2LU0iiJRtH+F0k0PrxZnGpJMg2qzYcQHkgwaTzG88JGzKaSeDP8AjQeQoGw6P2cluJjyLS8GQrJxUigjMoyKmmLH2csop+/5RKBZYSKfoPFR5g9/RWxpTckliHRk20NgcjwQ7aK0SoaAczZ80BGnAk7R0g3YSlEieglHH//aAAwDAQACAAMAAAAQlZ51SiX/AOfm+lgjwyqkKrVEj9r7YGotg7n14Yi7sSp25dmvjm7owk5gz44wggof/wD/xAAaEQEAAwEBAQAAAAAAAAAAAAABABAgETAx/9oACAEDAQE/EPLk5OROZLcGHBRGOCin5ghbruf/xAAUEQEAAAAAAAAAAAAAAAAAAABg/9oACAECAQE/EAH/xAAlEAEAAwACAQMEAwEAAAAAAAABABEhMUFREGFxgZGhwSCx0fD/2gAIAQEAAT8QISpUqETLUqiQcO9/AYfv0IQhCEIQh6E5J/1e76EIQh6EIQly9Nq4QIzZaWq+Xz9ZqNBqkT2qYw2eR/sJII9kIQPUYemChx8zrM99xCLxu9ykupXhVvPma2/AJGLZUtXuMnMa1xilQZicMIepByWjcZ5a8NZftvcA13Vi/ZUaFwbnMuQthUsoNYQnQUrZZVpRaohnDtVp7PZ9ITgoETsf4DCWwwG1S8vrZyZJBjDNZRT6G+8IeFG/MtQrDhAGgtyqI3wUfpv9Tc7gQUAcH8CEpUDs7EV4dkAVO1v0N6jrStqEpht4NlN4YnD6xzlBwUBVFR6QI+Ah6kJYRObReQXmF3RrNqcMBgQL2GxOeKQtQoeol6i8/N/qOen7YnC28PPmDCAoLx1B9bjn4kuGlbjqBpWrPXiVbszYlsWrfsQEnAbuI0IF/wDEGF+0eYa+1iQ0nlx4h6XL9P4cuIo4+Y8gdl6jKT5ePxLh7F39CNbeGPbr2Ydol+uh/wAZWvCdS45sBT5g/wAGEd/FFXwi7nRBWjY2F1zDVPOQKFzdYwUonVPxD5mDS3kO19ww14+H5gwZcuPE+wQuDLpnuJ8RGhG1MNc63Hw3n9RbyIrXvsVgu4WCkCfiPiKSmIVgYMuHoftQ0EDEsdWtjtAzuoAGtv8AtlUsK4tPhIuWgfQgtmqpt+owKzjmUBVKcQYMuXCKYIpRRIK04Nk4CY3E1pqvuyu7uaVhCiot+8A6rrI7r1vQKqd+C68QYMuDBjs5IGIbuRTGi4qXtL2AKCviXkkjdlkPgQ4gwYM//9k="
   },
   {
    "id": "tori-50054702",
@@ -22343,20 +22431,20 @@
    "reasons": [
     "taso A",
     "Sellpyn mediaani tälle brändille 150 €",
-    "Japanissa myyty (muu) mediaani 25 € (n=51)",
-    "⚠️ kate ~-79 € (ROI -91%, myy grailed ~12 €; Yahoo JP toteutuneet (muu): mediaani 25 €, p25 6 € (n=51) → geneerinen ~16 € × 1.15 EU-taso)"
+    "Japanissa myyty (muu) mediaani 24 € (n=45)",
+    "⚠️ kate ~-78 € (ROI -90%, myy grailed ~13 €; Yahoo JP toteutuneet (muu): mediaani 24 €, p25 10 € (n=45) → geneerinen ~17 € × 1.15 EU-taso)"
    ],
    "source": "tori",
    "old_price": null,
-   "ts": 1797132362,
-   "resale": 12,
-   "profit": -79,
-   "roi": -0.91,
+   "ts": 1797473090,
+   "resale": 13,
+   "profit": -78,
+   "roi": -0.9,
    "exit": "grailed",
    "resale_why": [
-    "Yahoo JP toteutuneet (muu): mediaani 25 €, p25 6 € (n=51) → geneerinen ~16 € × 1.15 EU-taso",
+    "Yahoo JP toteutuneet (muu): mediaani 24 €, p25 10 € (n=45) → geneerinen ~17 € × 1.15 EU-taso",
     "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-    "myynti grailed ~12 € → käteen ~8 € kulujen ja tinkimisen jälkeen",
+    "myynti grailed ~13 € → käteen ~9 € kulujen ja tinkimisen jälkeen",
     "osto 80 € + toimitus = 87 €"
    ],
    "risk": {
@@ -22503,6 +22591,52 @@
    "thumb": "data:image/jpeg;base64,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"
   },
   {
+   "id": "blocket-29014241",
+   "brand": "Dior · Blocket 🇸🇪",
+   "title": "dior sneakers",
+   "price": 129.26,
+   "value": 266,
+   "score": 2.06,
+   "label": "✅ DIILI",
+   "category": "kengät",
+   "condition": "-",
+   "size": "-",
+   "link": "https://www.blocket.se/recommerce/forsale/item/29014241",
+   "image": "https://images.blocketcdn.se/dynamic/default/item/29014241/9c4fb275-d80a-4d5c-9376-5183952bbb69",
+   "reasons": [
+    "taso A",
+    "Sellpyn mediaani tälle brändille 135 €",
+    "Japanissa myyty mediaani 59 € (n=76)",
+    "⚠️ kate ~-32 € (ROI -25%, myy grailed ~140 €; brändiarvio ~200 € (ei mallivertailua eikä Yahoo-dataa))",
+    "1299 SEK + ~15 € posti = 129 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+   ],
+   "source": "blocket",
+   "old_price": null,
+   "ts": 1797473090,
+   "resale": 140,
+   "profit": -32,
+   "roi": -0.25,
+   "exit": "grailed",
+   "resale_why": [
+    "brändiarvio ~200 € (ei mallivertailua eikä Yahoo-dataa)",
+    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+    "myynti grailed ~140 € → käteen ~97 € kulujen ja tinkimisen jälkeen",
+    "osto 129 € + toimitus = 129 €"
+   ],
+   "risk": {
+    "fake": 52,
+    "fake_level": "korkea",
+    "cond": "?",
+    "why": [
+     "paljon väärennetty brändi",
+     "kengät: väärennetyimpiä tuotetyyppejä",
+     "yksityismyyjä, ei tarkastusta",
+     "kunto ei tiedossa, pyydä lisäkuvat"
+    ]
+   },
+   "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wgARCAB4AHgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAECAwQFBv/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/aAAwDAQACEAMQAAAB60oPGjNo8xZ3zgFegfng9FZ5pnoF57bHYAlQBJEBec7/AJ+yYjUYgGgNmPWdxqWNRAK0Mq8/3vO2XoNQGAAGnNoO+EsaiAVMDN570HntSd+XfZUbs8Uro5zPdVdXoAMaiSCpORh8/wB7g6inBWa2SE2CthM9EpLGkMK5yZyeB3eFqJNWaLse0bRAxnpAWdIYIizl8Xr87UzK2iw0ZInWdN8RkmejannSGFCAyZgCkEqxAS6ALvAToyBUAf/EACYQAAAEBQQDAAMAAAAAAAAAAAABAgMEEBEgMxITITEUMDIiNEH/2gAIAQEAAQUCFOBvtDeaG82N5sbzY3Wwa0U3UAlJUdp9XVFRC5rVn+BdXwuaZyXjL0Q2e13En0Q2e1/D6IfPbEYAkaTMtJ1IjMUObGeVJxOCSOYdoL5Suml77DOa2K/Xkk+bW8llBF4ZlyViPuZSjsM2+rC7mQMR+OaDofqjejrY2qf9BdWRnYUmVZNq1FNPxY8zun4g8QwcDUKgaJ2QTVDQgzHimPFCS0pl/8QAGBEBAQADAAAAAAAAAAAAAAAAATARIED/2gAIAQMBAT8BiwYMHrxp/8QAGREAAwEBAQAAAAAAAAAAAAAAAAERMBAg/9oACAECAQE/AREIQnhYLBYLBYLGlKXv/8QAKRAAAAMHAgUFAAAAAAAAAAAAAAECEBEgITAycYGhAxIxYZEiM0JRgv/aAAgBAQAGPwIPZcLxeQvIXkLyF5C4hJRHEdHSI8UdIlYolEvFFMS8UUxLa90g50x0HQ2ozEpq8kOGXymOG7py7jifl7h2dJiMxHRTmLWinMRZolEnNdELjpIZKDvAWIS9TnC/YX7D3Ng/nfoLhJQmewvLwLy8Ai+m/wD/xAAmEAACAQMEAgICAwAAAAAAAAAAAREQITEgQVFhobEwcYGRweHw/9oACAEBAAE/ITlfinR/TOppzM1NXl7H/bkOcdOuav8AqNtM0SH8hNL8DJIvvfCYftoyG7Dv8sx+DxX60N3FcePumHwez60JQ6onFxOVOv2fVW6+AbDXgTBJJlibA/SDCMxPTagWbYIacNQ+9QIp6fsTik24KyXCccKBbLNi37Ek8uyvy3EcMWJrdEFmoeSvdYo8kClYYjanj9OBa/00PA9Nn1PY6QLuQWaC8uuKKkwzK7GbGXkTYSLGDo5fDqzNM4J5EiRsuV2xE7RK4pB/HVxRhfQq7D2OnTeoccE3ktzEEGDxVU5JJUrKMSS4joiZsLnLa2H+IHyYehgoUuQsiDN5BcGYRNf/2gAMAwEAAgADAAAAEHBUAAGlDBZjjruSDEfnsjjUPPZIK8kHAMQLcRaVAEBKfT85ACWASE42MHXvwwg/PP/EABoRAAMBAQEBAAAAAAAAAAAAAAABETAxECD/2gAIAQMBAT8QG4UpRPAsCwL46wfcH3CEREQT3//EABsRAAIDAQEBAAAAAAAAAAAAAAABETAxECAh/9oACAECAQE/EBJIdH8UXlF54xyRMeeMUYoxRLJEiRLv/8QAJxABAAIBAwMDBQEBAAAAAAAAAQARITFBUWFxoRCx8CCBkcHR8eH/2gAIAQEAAT8QGF2BY1ylUN7T5Z+pd/F/k4/xP8g3/f8Ak/02Df2jb3ocJwaawSXVjFStjeA83Lsm5DGkF5lDcJ8QpG0RJcuXCpFO8eRnRf5RNhF7vaNBhI1cEGsXJyewx2JdQS9JXH0uupDFxxHiKlFVxvMivCvRpnvxm/pf0OuuPlKiTGWO2u3Y2gteK6QvjMTV7/XUVdanlNYm7KhpX3bhd8EFKc4jBAIeh6VKlTC3n3Jl2lQDF5gY1zAoqKvtfJLcNpXdoxoyA2BdLg1lFgyTmDWRdWGrx3ioS0hZcPEUlBqCklTH4NH01MkADebltVz0lBElvA8JYGXWkYxKjg11mHL6ud0PFttR7sIILqzTvefxLLiVAqfwWFNsTygzDfPPoyfTE1gNRPRmD3qHh6MawoYawppjtMiwvWmrgTAoQGhbRocQJg/HukS3pFqiIVF2pzDS0ZguQjGLTc6ikqBAlEQm9PbS1vEqO9lrbMyIwIaj2ZvGM6gIdoBuBKUbw1xA+YcvWZLMChsy5BRtLrYe0TQzafEYxn2cMK1MjAi2NeYBlmGEeIryOuYnQHaJWldiFzG0sMQjKmXHYmV+5UW1p2iDo/mKglPnf+or2IZm9s4ZeGoLFlQ+IRL16xi3pNFLScnkgzBV3PTSZPMtqZ5h3QHU56zDmNrK2hhWt4tmam/tHozISK0uahgprZvkmH4fMp+f3jWAvqH/AFBcoXo/ua6MvnmCaju/3CRJrk8XEUmPxvEyUHh/2CMqN29FXGOSf//Z"
+  },
+  {
    "id": "tori-26379165",
    "brand": "Facetasm · Tori",
    "title": "Facetasm creeper kengät",
@@ -22631,6 +22765,50 @@
      "yksityismyyjä, ei tarkastusta"
     ]
    }
+  },
+  {
+   "id": "tori-51181984",
+   "brand": "Canada Goose · Tori",
+   "title": "Canada goose black parka",
+   "price": 185.0,
+   "value": 380,
+   "score": 2.05,
+   "label": "✅ DIILI",
+   "category": "takki",
+   "condition": "-",
+   "size": "-",
+   "link": "https://www.tori.fi/recommerce/forsale/item/51181984",
+   "image": "https://img.tori.net/dynamic/default/item/51181984/b2df1b95-7367-487b-b6d5-01c06a1605f1",
+   "reasons": [
+    "taso B",
+    "Sellpyn mediaani tälle brändille 164 €",
+    "Japanissa myyty (takki) mediaani 281 € (n=35)",
+    "⚠️ kate ~-67 € (ROI -35%, myy grailed ~180 €; Yahoo JP toteutuneet (takki): mediaani 281 €, p25 189 € (n=35) → geneerinen ~235 € × 1.15 EU-taso)"
+   ],
+   "source": "tori",
+   "old_price": null,
+   "ts": 1797473090,
+   "resale": 180,
+   "profit": -67,
+   "roi": -0.35,
+   "exit": "grailed",
+   "resale_why": [
+    "Yahoo JP toteutuneet (takki): mediaani 281 €, p25 189 € (n=35) → geneerinen ~235 € × 1.15 EU-taso",
+    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+    "myynti grailed ~180 € → käteen ~125 € kulujen ja tinkimisen jälkeen",
+    "osto 185 € + toimitus = 192 €"
+   ],
+   "risk": {
+    "fake": 40,
+    "fake_level": "keski",
+    "cond": "?",
+    "why": [
+     "paljon väärennetty brändi",
+     "yksityismyyjä, ei tarkastusta",
+     "kunto ei tiedossa, pyydä lisäkuvat"
+    ]
+   },
+   "thumb": "data:image/jpeg;base64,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"
   },
   {
    "id": "tori-49955209",
@@ -23113,6 +23291,97 @@
      "kunto ei tiedossa, pyydä lisäkuvat"
     ]
    }
+  },
+  {
+   "id": "tori-51057454",
+   "brand": "Celine · Tori",
+   "title": "Celine olkalaukku",
+   "price": 150.0,
+   "value": 301,
+   "score": 2.01,
+   "label": "✅ DIILI",
+   "category": "laukku",
+   "condition": "-",
+   "size": "-",
+   "link": "https://www.tori.fi/recommerce/forsale/item/51057454",
+   "image": "https://img.tori.net/dynamic/default/item/51057454/949de1de-9ccc-49b3-a94d-6325bd92916d",
+   "reasons": [
+    "taso A",
+    "céline ×1.2",
+    "Sellpyn mediaani tälle brändille 158 €",
+    "Japanissa myyty (laukku) mediaani 75 € (n=30)",
+    "⚠️ kate ~-129 € (ROI -82%, myy vestiaire ~41 €; Yahoo JP toteutuneet (laukku): mediaani 75 €, p25 33 € (n=30) → geneerinen ~54 € × 1.15 EU-taso)"
+   ],
+   "source": "tori",
+   "old_price": null,
+   "ts": 1797473090,
+   "resale": 41,
+   "profit": -129,
+   "roi": -0.82,
+   "exit": "vestiaire",
+   "resale_why": [
+    "Yahoo JP toteutuneet (laukku): mediaani 75 €, p25 33 € (n=30) → geneerinen ~54 € × 1.15 EU-taso",
+    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+    "myynti vestiaire ~41 € → käteen ~28 € kulujen ja tinkimisen jälkeen",
+    "osto 150 € + toimitus = 157 €"
+   ],
+   "risk": {
+    "fake": 64,
+    "fake_level": "korkea",
+    "cond": "?",
+    "why": [
+     "paljon väärennetty brändi",
+     "laukku: väärennetyimpiä tuotetyyppejä",
+     "yksityismyyjä, ei tarkastusta",
+     "kunto ei tiedossa, pyydä lisäkuvat"
+    ]
+   },
+   "thumb": "data:image/jpeg;base64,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"
+  },
+  {
+   "id": "finn-482942818",
+   "brand": "Dior · Finn 🇳🇴",
+   "title": "Christian Dior blazer,S",
+   "price": 151.31,
+   "value": 304,
+   "score": 2.01,
+   "label": "✅ DIILI",
+   "category": "takki",
+   "condition": "-",
+   "size": "-",
+   "link": "https://www.finn.no/recommerce/forsale/item/482942818",
+   "image": "https://images.finncdn.no/dynamic/default/item/482942818/6840df83-0a1b-4d5f-8452-1b06392229a7",
+   "reasons": [
+    "taso A",
+    "Sellpyn mediaani tälle brändille 135 €",
+    "Japanissa myyty (takki) mediaani 338 € (n=7)",
+    "⚠️ kate ~-3 € (ROI -2%, myy grailed ~213 €; Yahoo JP toteutuneet (takki): mediaani 338 €, p25 218 € (n=7) → geneerinen ~278 € × 1.15 EU-taso)",
+    "999 NOK + ~22 € posti + ALV 25.5 % + 8 € tullaus (Norja ei EU) = 151 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+   ],
+   "source": "finn",
+   "old_price": null,
+   "ts": 1797473090,
+   "resale": 213,
+   "profit": -3,
+   "roi": -0.02,
+   "exit": "grailed",
+   "resale_why": [
+    "Yahoo JP toteutuneet (takki): mediaani 338 €, p25 218 € (n=7) → geneerinen ~278 € × 1.15 EU-taso",
+    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+    "myynti grailed ~213 € → käteen ~148 € kulujen ja tinkimisen jälkeen",
+    "osto 151 € + toimitus = 151 €"
+   ],
+   "risk": {
+    "fake": 40,
+    "fake_level": "keski",
+    "cond": "?",
+    "why": [
+     "paljon väärennetty brändi",
+     "yksityismyyjä, ei tarkastusta",
+     "kunto ei tiedossa, pyydä lisäkuvat"
+    ]
+   },
+   "thumb": "data:image/jpeg;base64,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"
   },
   {
    "id": "2dehands-m2465012000",
@@ -24705,53 +24974,6 @@
     ]
    },
    "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wgARCAB4AHgDASIAAhEBAxEB/8QAGwABAQADAQEBAAAAAAAAAAAAAAYBBAUCAwf/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIQAxAAAAGkA+f00COx6wefXryZMHq5hq83wAAOR1+GTuMh59eT0xkU0zQndAAAnqGaOMB9fl0jmZwHd4XaKUAACXqJU5YHb4lKTIHY4/VKoAACUq5I5wFbJWhE5wM9Pl9ErwAAJGujzQBm7hb0/P2cDf0N0swAAI6xjDSzgfW7iLcg/n9/gNvU2i2AAAig1AbdqETqA2wtgAf/xAAnEAAABQIFBAMBAAAAAAAAAAAEBRAgNAMRAAElMjMCEiMxISIkQf/aAAgBAQABBQJanV201vmyn1d1Nw3OwV4LO4Vxln4F/qlufhcZ7Hlm1xn7Xs8Slm5xlzLbTlLOZxjIW2lKW87jCSttLUukuMJS209S+U4fKW35VAy3DpS2+igpbh0tMveM9yBJLhstKfzUxU5UDSXDJSUJGK8hAslwqSgWTgVKQNJX/8QAFBEBAAAAAAAAAAAAAAAAAAAAYP/aAAgBAwEBPwEB/8QAFBEBAAAAAAAAAAAAAAAAAAAAYP/aAAgBAgEBPwEB/8QAJhAAAQMDAgUFAAAAAAAAAAAAIAECAxARcWFyITBRYoESQWOCof/aAAgBAQAGPwKrndEC3sDXdUN+vDkN04GmruQ5NTjTXkSHGgevusEiGzAKveDtpptDzf8AQXafgPqHg1wFvjBMG4LdgNNwW0BhvqlFrHk31bmj81jycmax7kpJuWseTkzWPNJM1j3B/8QAJRAAAQIEBgMBAQAAAAAAAAAAAREgABChsSExUWGB8EFxkcEw/9oACAEBAAE/IZ7nBkVjiAhiOxm1wX8cVMGZhIGUueqnoD0JJIZo8wMzJXSfl5ewRZ5gR5keBuC8uITZmfpClh8QF54Gn7ZWNEZkesXn8FyzOLAX3XD7Vni9qqwvo30BnY2YXIT6IWZYKQMpn8TZ9OLMsjCTls+wtPGLUyFAbzNHypFpij1G8hQGh3nT3kvZlMVB0WQoHos6P/LwWXFJulM//9oADAMBAAIAAwAAABDyhSBRDzzyggAiDzzzygABDzzDwDAATzzywAQQzzzzzQhiDzzyiTSgDzzyADzzzzz/xAAUEQEAAAAAAAAAAAAAAAAAAABg/9oACAEDAQE/EAH/xAAUEQEAAAAAAAAAAAAAAAAAAABg/9oACAECAQE/EAH/xAAoEAABAgQFBQEAAwAAAAAAAAABABEQIVFhIDFBcaGRscHR8IEw4fH/2gAIAQEAAT8Qj/lGhMSSTmVaBuAnOhqro80nqyLtMvuhZBxLVTud83IxycWIA/Q8Oi4RLEOmQStimPITqnEMlOSza5cfheGxzd9AEo5lGaBMLRBJAXRRjWueoY2/6AAe0YkByJHVUQdo+uB9Y36blIYaJxflmDSZHwhJFZ7Jmq6Yn3jfqE9S9J4hmoIwDwIiud0D3jeHSIBaR8BEJgVcYG7ad8p4DNZt1QQCYMUfIxk4KeeIRmsq70MkIMDo+MZvYjjkdl9S1ZEWroeWM/yDwjnKqEj4MmaVJReNSHLGT2W8U8BsgOU0mVqjHMXPVvBxk+ycE8LDnhC1L5RPLx2wQHCAV6uwhajvEJoy/gETmuEAU1rD0nBiVI9ZolkA6k+ieD//2Q=="
-  },
-  {
-   "id": "tradera-757413421",
-   "brand": "Rick Owens · Tradera 🇸🇪",
-   "title": "(Oanvända) RICK OWENS SS25 HOLLYWOOD RUNWAY BOXERS SHORTS BLACK COTTON CANVAS",
-   "price": 247.95,
-   "value": 383,
-   "score": 1.54,
-   "label": "💎 HARVINAINEN",
-   "category": "housut",
-   "condition": "-",
-   "size": "-",
-   "link": "https://www.tradera.com/item/1000663/757413421/-oanvanda-rick-owens-ss25-hollywood-runway-boxers-shorts-black-cotton-canvas",
-   "image": "https://img.tradera.net/images/877/657234877_7d9a77bb-90c7-40be-b275-fd696a73e257.jpg",
-   "reasons": [
-    "taso A",
-    "runway ×1.4",
-    "harvinainen: runway",
-    "Sellpyn mediaani tälle brändille 154 €",
-    "Japanissa myyty (housut) mediaani 284 € (n=6)",
-    "⚠️ kate ~-154 € (ROI -58%, myy grailed ~158 €; Yahoo JP toteutuneet (housut): mediaani 284 €, p25 128 € (n=6) → geneerinen ~206 € × 1.15 EU-taso)",
-    "2850 SEK, Ruotsi: tarkista toimitus Suomeen"
-   ],
-   "source": "tradera",
-   "old_price": null,
-   "ts": 1794875650,
-   "thumb": "data:image/jpeg;base64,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",
-   "resale": 158,
-   "profit": -154,
-   "roi": -0.58,
-   "exit": "grailed",
-   "resale_why": [
-    "Yahoo JP toteutuneet (housut): mediaani 284 €, p25 128 € (n=6) → geneerinen ~206 € × 1.15 EU-taso",
-    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-    "myynti grailed ~158 € → käteen ~110 € kulujen ja tinkimisen jälkeen",
-    "osto 248 € + toimitus = 264 €"
-   ],
-   "risk": {
-    "fake": 22,
-    "fake_level": "keski",
-    "cond": "?",
-    "why": [
-     "paljon väärennetty brändi",
-     "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
-     "kunto ei tiedossa, pyydä lisäkuvat"
-    ]
-   }
   },
   {
    "id": "2dehands-m2462028475",
