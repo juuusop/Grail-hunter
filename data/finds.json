@@ -1,5 +1,48 @@
 [
  {
+  "id": "czHzGAP9nm",
+  "brand": "Arc'teryx",
+  "title": "Arc'teryx Treenilippis",
+  "price": 32.0,
+  "value": 67,
+  "score": 2.1,
+  "label": "✅ DIILI",
+  "category": "asuste",
+  "condition": "Uusi",
+  "size": "HATS-CM-36/38",
+  "link": "https://www.sellpy.fi/item/czHzGAP9nm",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-21-l-2/czHzGAP9nm-9254-0-timed-sequence.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 102 €",
+   "Japanissa myyty (asuste) mediaani 29 € (n=11)",
+   "⚠️ kate ~-15 € (ROI -40%, myy grailed ~33 €; Yahoo JP toteutuneet (asuste): mediaani 29 €, p25 26 € (n=11) → geneerinen ~28 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797475828,
+  "resale": 33,
+  "profit": -15,
+  "roi": -0.4,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (asuste): mediaani 29 €, p25 26 € (n=11) → geneerinen ~28 € × 1.15 EU-taso",
+   "myynti grailed ~33 € → käteen ~23 € kulujen ja tinkimisen jälkeen",
+   "osto 32 € + toimitus = 38 €",
+   "asuste: matala kate-kategoria, paljon tarjontaa"
+  ],
+  "risk": {
+   "fake": 27,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "asuste: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "tori-51299418",
   "brand": "Canada Goose · Tori",
   "title": "Canada Goose untuvatakki S musta",
@@ -59363,49 +59406,6 @@
    "why": [
     "paljon väärennetty brändi",
     "aurinkolasit: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "JdVAnO2ywQ",
-  "brand": "Valentino",
-  "title": "Valentino Collegepaita Vltn",
-  "price": 86.0,
-  "value": 142,
-  "score": 1.65,
-  "label": "💎 HARVINAINEN",
-  "category": "huppari",
-  "condition": "Hyvä",
-  "size": "MEN-INT-XL",
-  "link": "https://www.sellpy.fi/item/JdVAnO2ywQ",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/s0UVG0RggI-dd8c-0.jpg",
-  "reasons": [
-   "taso C",
-   "runway ×1.4",
-   "harvinainen: runway",
-   "Sellpyn mediaani tälle brändille 135 €",
-   "Japanissa myyty mediaani 16 € (n=53)",
-   "⚠️ kate ~-18 € (ROI -19%, myy grailed ~106 €; brändiarvio ~106 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794821073,
-  "resale": 106,
-  "profit": -18,
-  "roi": -0.19,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~106 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~106 € → käteen ~74 € kulujen ja tinkimisen jälkeen",
-   "osto 86 € + toimitus = 92 €"
-  ],
-  "risk": {
-   "fake": 22,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
   }

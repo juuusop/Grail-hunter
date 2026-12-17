@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 17.12.2026 02:04 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 17.12.2026 02:50 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 17.12.2026 02:04 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/czHzGAP9nm"><img src="https://prod.images.sellpy.net/photoRobot-fixed-21-l-2/czHzGAP9nm-9254-0-timed-sequence.jpg" width="90"></a> | ✅ DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/czHzGAP9nm)**<br>Arc'teryx Treenilippis | **32 €**<br>arvio ~67 €<br>kate ~-15 €<br>🟡 feikkiriski 27 | 2.1 | asuste<br>HATS-CM-36/38 | 17.12. 02:50 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/51299418"><img src="https://img.tori.net/dynamic/default/item/51299418/e645c3ef-d9b7-4e4a-b141-aa3f63def661" width="90"></a> | 🔥 KOVA DIILI<br>**[Canada Goose · Tori](https://www.tori.fi/recommerce/forsale/item/51299418)**<br>Canada Goose untuvatakki S musta | **125 €**<br>arvio ~380 €<br>kate ~-7 €<br>🟡 feikkiriski 40 | 3.04 | takki<br>- | 17.12. 02:04 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/51280606"><img src="https://img.tori.net/dynamic/default/item/51280606/c285058f-dd06-4408-81fd-9f44b8b8e0bb" width="90"></a> | ✅ DIILI<br>**[Canada Goose · Tori](https://www.tori.fi/recommerce/forsale/item/51280606)**<br>Canada Goose untuvatakki M musta | **180 €**<br>arvio ~380 €<br>kate ~-62 €<br>🟡 feikkiriski 40 | 2.11 | takki<br>- | 17.12. 02:04 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/51181984"><img src="https://img.tori.net/dynamic/default/item/51181984/b2df1b95-7367-487b-b6d5-01c06a1605f1" width="90"></a> | ✅ DIILI<br>**[Canada Goose · Tori](https://www.tori.fi/recommerce/forsale/item/51181984)**<br>Canada goose black parka | **185 €**<br>arvio ~380 €<br>kate ~-67 €<br>🟡 feikkiriski 40 | 2.05 | takki<br>- | 17.12. 02:04 |
@@ -110,4 +111,3 @@ Päivitetty 17.12.2026 02:04 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/f4npR7oUBy"><img src="https://prod.images.sellpy.net/photoRobot-standard-7-k-7/TFN9HcWD5H-d959-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Filippa K](https://www.sellpy.fi/item/f4npR7oUBy)**<br>Filippa K Sadetakki | **11 €**<br>arvio ~56 €<br>kate ~10 €<br>🩹 kunto: kulunut | 5.09 | takki<br>WMN-EU-46 | 16.12. 03:56 |
 | <a href="https://www.sellpy.fi/item/zWiNsJtcB2"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-1/zWiNsJtcB2-7dcd-0.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Nike (haku: fragment design)](https://www.sellpy.fi/item/zWiNsJtcB2)**<br>Nike Urheilukengät Zoom Spiridon | **25 €** (oli 27)<br>arvio ~171 € | 6.85 | kengät<br>SHOES-EU-44.5 | 16.12. 03:56 |
 | <a href="https://www.sellpy.fi/item/gGR9dXDnXC"><img src="https://prod.images.sellpy.net/photoRobot-case-14-l-1/gGR9dXDnXC-0e7f-0.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/gGR9dXDnXC)**<br>New Balance Urheilukengät 993 | **64 €** (oli 67)<br>arvio ~129 € | 2.01 | kengät<br>SHOES-EU-44 | 16.12. 03:56 |
-| <a href="https://www.sellpy.fi/item/kHIbXYDhH6"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/kHIbXYDhH6-24b9-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Parajumpers](https://www.sellpy.fi/item/kHIbXYDhH6)**<br>Parajumpers Kangasmerkki | **19 €**<br>arvio ~72 € | 3.79 | muu<br>- | 16.12. 03:56 |
