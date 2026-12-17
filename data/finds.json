@@ -1,5 +1,203 @@
 [
  {
+  "id": "emmy-8320772800634",
+  "brand": "Arc'teryx · Emmy",
+  "title": "Arc'teryx Lippalakki, koko 54",
+  "price": 27.9,
+  "value": 115,
+  "score": 4.13,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "MEN-EU-54",
+  "link": "https://emmy.fi/products/id3159587",
+  "image": "https://cdn.shopify.com/s/files/1/0749/8199/files/3159587-MO8M9S.jpg?v=1797495298",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 102 €",
+   "Japanissa myyty mediaani 92 € (n=63)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "emmy",
+  "old_price": null,
+  "ts": 1797496233,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 25,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Emmy tarkastaa tuotteet itse"
+   ]
+  }
+ },
+ {
+  "id": "tori-51293489",
+  "brand": "Moncler · Tori",
+  "title": "Moncler untuvatakki",
+  "price": 150.0,
+  "value": 334,
+  "score": 2.23,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51293489",
+  "image": "https://img.tori.net/dynamic/default/item/51293489/93c7fdee-a350-42f9-99ef-8eeb44593df3",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty (takki) mediaani 287 € (n=69)",
+   "⚠️ kate ~-16 € (ROI -10%, myy grailed ~202 €; Yahoo JP toteutuneet (takki): mediaani 287 €, p25 241 € (n=69) → geneerinen ~264 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797496233,
+  "resale": 202,
+  "profit": -16,
+  "roi": -0.1,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 287 €, p25 241 € (n=69) → geneerinen ~264 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~202 € → käteen ~141 € kulujen ja tinkimisen jälkeen",
+   "osto 150 € + toimitus = 157 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-51290280",
+  "brand": "Moncler · Tori",
+  "title": "Moncler untuvatakki L musta",
+  "price": 100.0,
+  "value": 334,
+  "score": 3.34,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51290280",
+  "image": "https://img.tori.net/dynamic/default/item/51290280/8b506550-fdc9-4ee9-8e46-47aaef31fc10",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty (takki) mediaani 287 € (n=69)",
+   "kate ~34 € (ROI 32%, myy grailed ~202 €; Yahoo JP toteutuneet (takki): mediaani 287 €, p25 241 € (n=69) → geneerinen ~264 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797496233,
+  "resale": 202,
+  "profit": 34,
+  "roi": 0.32,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 287 €, p25 241 € (n=69) → geneerinen ~264 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~202 € → käteen ~141 € kulujen ja tinkimisen jälkeen",
+   "osto 100 € + toimitus = 107 €"
+  ],
+  "risk": {
+   "fake": 50,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2473887163",
+  "brand": "Brioni · Marktplaats 🇳🇱",
+  "title": "6 paar  sokken  ZILLI, BRIONI",
+  "price": 60.0,
+  "value": 168,
+  "score": 2.8,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/sokken-en-kousen/m2473887163-6-paar-sokken-zilli-brioni",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/67341879-b52c-4e7b-9f73-8e4f39930553?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 107 €",
+   "Japanissa myyty (muu) mediaani 117 € (n=54)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
+   "40 EUR + ~20 € posti = 60 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797496233,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "marktplaats-m2469744458",
+  "brand": "Brioni · Marktplaats 🇳🇱",
+  "title": "Brioni - Sakko Blazer - IT40",
+  "price": 120.0,
+  "value": 320,
+  "score": 2.67,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-dames/jassen-winter/m2469744458-brioni-sakko-blazer-it40",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ba67c129-cd22-48d8-b8af-d0f0c29e959b?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 107 €",
+   "Japanissa myyty mediaani 110 € (n=71)",
+   "kate ~48 € (ROI 40%, myy grailed ~240 €; brändiarvio ~240 € (ei mallivertailua eikä Yahoo-dataa))",
+   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797496233,
+  "resale": 240,
+  "profit": 48,
+  "roi": 0.4,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~240 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~240 € → käteen ~168 € kulujen ja tinkimisen jälkeen",
+   "osto 120 € + toimitus = 120 €"
+  ],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "czHzGAP9nm",
   "brand": "Arc'teryx",
   "title": "Arc'teryx Treenilippis",
@@ -59204,209 +59402,6 @@
    "cond": "?",
    "why": [
     "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-761213131",
-  "brand": "Visvim · Tradera 🇸🇪",
-  "title": "US9 . VISVIM . BRIGADIER BOOTS MID-FOLK . CAMEL",
-  "price": 454.14,
-  "value": 465,
-  "score": 1.03,
-  "label": "💎 HARVINAINEN",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340304/761213131/us9-visvim-brigadier-boots-mid-folk-camel",
-  "image": "https://img.tradera.net/images/975/668407975_d2d66c1c-7bcd-4486-b065-b81a439b2d8e.jpg",
-  "reasons": [
-   "harvinainen brändi",
-   "taso S",
-   "Japanissa myyty (kengät) mediaani 220 € (n=14)",
-   "⚠️ kate ~-308 € (ROI -65%, myy grailed ~233 €; Yahoo JP toteutuneet (kengät): mediaani 220 €, p25 130 € (n=14) → geneerinen ~175 € × 1.4 EU-taso)",
-   "5220 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794846494,
-  "resale": 233,
-  "profit": -308,
-  "roi": -0.65,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 220 €, p25 130 € (n=14) → geneerinen ~175 € × 1.4 EU-taso",
-   "myynti grailed ~233 € → käteen ~162 € kulujen ja tinkimisen jälkeen",
-   "osto 454 € + toimitus = 470 €"
-  ],
-  "risk": {
-   "fake": 3,
-   "fake_level": "matala",
-   "cond": "?",
-   "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-761231176",
-  "brand": "Visvim · Tradera 🇸🇪",
-  "title": "0 . VISVIM . LONG RIDER SHIRT L/S BLEACHED . *F.I.L. EXCLUSIVE . 0114105011019",
-  "price": 143.98,
-  "value": 266,
-  "score": 1.85,
-  "label": "💎 HARVINAINEN",
-  "category": "kauluspaita",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1000678/761231176/0-visvim-long-rider-shirt-l-s-bleached-f-i-l-exclusive-0114105011019",
-  "image": "https://img.tradera.net/images/976/652572976_954942d0-0722-4793-b8f6-9cc435420b5b.jpg",
-  "reasons": [
-   "harvinainen brändi",
-   "taso S",
-   "Japanissa myyty mediaani 218 € (n=81)",
-   "⚠️ kate ~-21 € (ROI -13%, myy grailed ~200 €; brändiarvio ~200 € (ei mallivertailua eikä Yahoo-dataa))",
-   "1655 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794846494,
-  "resale": 200,
-  "profit": -21,
-  "roi": -0.13,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~200 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~200 € → käteen ~139 € kulujen ja tinkimisen jälkeen",
-   "osto 144 € + toimitus = 160 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "?",
-   "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-761212035",
-  "brand": "Visvim · Tradera 🇸🇪",
-  "title": "bnwt . visvim sport . vs walker slack shorts (ny/sf) . storlek 1. 0121308008002",
-  "price": 212.19,
-  "value": 299,
-  "score": 1.41,
-  "label": "💎 HARVINAINEN",
-  "category": "housut",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1000663/761212035/bnwt-visvim-sport-vs-walker-slack-shorts-ny-sf-storlek-1-0121308008002",
-  "image": "https://img.tradera.net/images/098/668407098_9cf00b28-2ba3-4933-9648-bce2fa9ee661.jpg",
-  "reasons": [
-   "harvinainen brändi",
-   "taso S",
-   "Japanissa myyty (housut) mediaani 367 € (n=16)",
-   "kate ~29 € (ROI 13%, myy grailed ~368 €; Yahoo JP toteutuneet (housut): mediaani 367 €, p25 186 € (n=16) → geneerinen ~276 € × 1.4 EU-taso)",
-   "2439 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794846494,
-  "resale": 368,
-  "profit": 29,
-  "roi": 0.13,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (housut): mediaani 367 €, p25 186 € (n=16) → geneerinen ~276 € × 1.4 EU-taso",
-   "myynti grailed ~368 € → käteen ~257 € kulujen ja tinkimisen jälkeen",
-   "osto 212 € + toimitus = 228 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "?",
-   "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-761564861",
-  "brand": "Visvim · Tradera 🇸🇪",
-  "title": "M . AS NEW . VISVIM . MESA BLAZER (COTTON/PAPER) . VS0001739 . MADE IN JAPAN",
-  "price": 299.54,
-  "value": 612,
-  "score": 2.04,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1000679/761564861/m-as-new-visvim-mesa-blazer-cotton-paper-vs0001739-made-in-japan",
-  "image": "https://img.tradera.net/images/789/668676789_c8f59396-b11b-4201-bc86-abcc306e1f60.jpg",
-  "reasons": [
-   "harvinainen brändi",
-   "taso S",
-   "made in japan ×1.15",
-   "Japanissa myyty (takki) mediaani 360 € (n=21)",
-   "⚠️ kate ~-81 € (ROI -26%, myy grailed ~336 €; Yahoo JP toteutuneet (takki): mediaani 360 €, p25 145 € (n=21) → geneerinen ~252 € × 1.4 EU-taso)",
-   "3443 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1794846494,
-  "resale": 336,
-  "profit": -81,
-  "roi": -0.26,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 360 €, p25 145 € (n=21) → geneerinen ~252 € × 1.4 EU-taso",
-   "myynti grailed ~336 € → käteen ~235 € kulujen ja tinkimisen jälkeen",
-   "osto 300 € + toimitus = 316 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "?",
-   "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "3KrkDYZ1yR",
-  "brand": "Gucci",
-  "title": "Gucci Aurinkolasit GG2452/S",
-  "price": 29.0,
-  "value": 128,
-  "score": 4.41,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/3KrkDYZ1yR",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/3KrkDYZ1yR-9aeb-single.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 169 €",
-   "Japanissa myyty mediaani 66 € (n=82)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1794821073,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 34,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
   }
  }
