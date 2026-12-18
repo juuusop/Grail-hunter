@@ -1,5 +1,83 @@
 [
  {
+  "id": "v3krtxmjtg",
+  "brand": "Colombo",
+  "title": "Colombo Neulepaita",
+  "price": 34.0,
+  "value": 163,
+  "score": 4.79,
+  "label": "🚨 INSANE",
+  "category": "neule",
+  "condition": "Hyvä",
+  "size": "WMN-EU-46",
+  "link": "https://www.sellpy.fi/item/v3krtxmjtg",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-15/v3krtxmjtg-808e-0.jpg",
+  "reasons": [
+   "taso B",
+   "kashmir ×1.15",
+   "silkki ×1.05",
+   "Japanissa myyty (neule) mediaani 72 € (n=5)",
+   "⚠️ kate ~-7 € (ROI -18%, myy grailed ~48 €; Yahoo JP toteutuneet (neule): mediaani 72 €, p25 20 € (n=5) → geneerinen ~46 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797637111,
+  "resale": 48,
+  "profit": -7,
+  "roi": -0.18,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (neule): mediaani 72 €, p25 20 € (n=5) → geneerinen ~46 € × 1.15 EU-taso",
+   "myynti grailed ~48 € → käteen ~33 € kulujen ja tinkimisen jälkeen",
+   "osto 34 € + toimitus = 40 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "wCEsAxFV92",
+  "brand": "Gucci",
+  "title": "Gucci Silmälasit GG2114",
+  "price": 37.0,
+  "value": 90,
+  "score": 2.42,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Hyväksyttävä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/wCEsAxFV92",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/Kui8xdiMV3-63a2-single.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty (muu) mediaani 161 € (n=5)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797637111,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 27,
+   "fake_level": "keski",
+   "cond": "kulunut",
+   "why": [
+    "paljon väärennetty brändi",
+    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "tori-51250647",
   "brand": "Yves Saint Laurent · Tori",
   "title": "Yves Saint Laurent miesten takki, beige, vetoketju",
@@ -59420,87 +59498,6 @@
     "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
     "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "jEVbKzbGc2",
-  "brand": "Oscar Jacobson",
-  "title": "Oscar Jacobson Bleiseri",
-  "price": 20.0,
-  "value": 67,
-  "score": 3.36,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-EU-54",
-  "link": "https://www.sellpy.fi/item/jEVbKzbGc2",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-8-k-12/ShGv3RI4RR-6226-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 38 €",
-   "kate ~6 € (ROI 22%, myy vinted ~35 €; brändiarvio ~50 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795028122,
-  "resale": 35,
-  "profit": 6,
-  "roi": 0.22,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~50 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~35 € → käteen ~32 € kulujen ja tinkimisen jälkeen",
-   "osto 20 € + toimitus = 26 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "tFmCUWuoTA",
-  "brand": "Alexander McQueen",
-  "title": "Alexander McQueen Kaulaliina",
-  "price": 115.0,
-  "value": 252,
-  "score": 2.19,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/tFmCUWuoTA",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/tFmCUWuoTA-96de-single.jpg",
-  "reasons": [
-   "taso B",
-   "silkki ×1.05",
-   "Sellpyn mediaani tälle brändille 124 €",
-   "Japanissa myyty mediaani 50 € (n=77)",
-   "kate ~11 € (ROI 9%, myy grailed ~189 €; brändiarvio ~189 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795028122,
-  "resale": 189,
-  "profit": 11,
-  "roi": 0.09,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~189 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~189 € → käteen ~132 € kulujen ja tinkimisen jälkeen",
-   "osto 115 € + toimitus = 121 €"
-  ],
-  "risk": {
-   "fake": 18,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
   }
  }
