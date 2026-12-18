@@ -1,5 +1,137 @@
 [
  {
+  "id": "tori-51370874",
+  "brand": "Maison Margiela · Tori",
+  "title": "Maison Margiela tennarit gats kengät koko 43",
+  "price": 109.0,
+  "value": 332,
+  "score": 3.05,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "SHOES-EU-43",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51370874",
+  "image": "https://img.tori.net/dynamic/default/item/51370874/184f5078-2f34-46b7-ab65-c29ce86b699d",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 122 €",
+   "Japanissa myyty (kengät) mediaani 149 € (n=5)",
+   "⚠️ kate ~-49 € (ROI -42%, myy grailed ~96 €; Yahoo JP toteutuneet (kengät): mediaani 149 €, p25 103 € (n=5) → geneerinen ~126 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797609208,
+  "resale": 96,
+  "profit": -49,
+  "roi": -0.42,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 149 €, p25 103 € (n=5) → geneerinen ~126 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~96 € → käteen ~67 € kulujen ja tinkimisen jälkeen",
+   "osto 109 € + toimitus = 116 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "blocket-18859547",
+  "brand": "Moncler · Blocket 🇸🇪",
+  "title": "Moncler dunjacka unisex vintage retro",
+  "price": 136.8,
+  "value": 334,
+  "score": 2.44,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.blocket.se/recommerce/forsale/item/18859547",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/18859547/f09d9c05-3931-4fb1-93f0-5eabd44038e5",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty (takki) mediaani 287 € (n=69)",
+   "kate ~4 € (ROI 3%, myy grailed ~202 €; Yahoo JP toteutuneet (takki): mediaani 287 €, p25 241 € (n=69) → geneerinen ~264 € × 1.15 EU-taso)",
+   "1400 SEK + ~15 € posti = 137 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1797609208,
+  "resale": 202,
+  "profit": 4,
+  "roi": 0.03,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 287 €, p25 241 € (n=69) → geneerinen ~264 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~202 € → käteen ~141 € kulujen ja tinkimisen jälkeen",
+   "osto 137 € + toimitus = 137 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "2dehands-m2478230192",
+  "brand": "Loro Piana · 2dehands 🇧🇪",
+  "title": "Aldo Bruè  Field JacketNieuw (Loro Piana/Zegna stijl)",
+  "price": 170.0,
+  "value": 616,
+  "score": 3.62,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.2dehands.be/v/kleding-heren/jassen-zomer/m2478230192-aldo-brue-field-jacketnieuw-loro-piana-zegna-stijl",
+  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/bea81ea3-1f44-4fd4-946e-3d30bd196467?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "made in italy ×1.1",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty (takki) mediaani 109 € (n=30)",
+   "⚠️ kate ~-109 € (ROI -64%, myy grailed ~88 €; Yahoo JP toteutuneet (takki): mediaani 109 €, p25 44 € (n=30) → geneerinen ~76 € × 1.15 EU-taso)",
+   "150 EUR + ~20 € posti = 170 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "2dehands",
+  "old_price": null,
+  "ts": 1797609208,
+  "resale": 88,
+  "profit": -109,
+  "roi": -0.64,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 109 €, p25 44 € (n=30) → geneerinen ~76 € × 1.15 EU-taso",
+   "myynti grailed ~88 € → käteen ~61 € kulujen ja tinkimisen jälkeen",
+   "osto 170 € + toimitus = 170 €"
+  ],
+  "risk": {
+   "fake": 50,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "wf78ZBFm3X",
   "brand": "Dior",
   "title": "Christian Dior Nylonsukkahousut Diorfilla Ultra",
@@ -59342,116 +59474,6 @@
     "paljon väärennetty brändi",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
-  }
- },
- {
-  "id": "zYmh7WI5IN",
-  "brand": "Salomon",
-  "title": "Salomon Hiihtolasit",
-  "price": 17.0,
-  "value": 36,
-  "score": 2.12,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/zYmh7WI5IN",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-13-k-1/twMEBPK97F-6f50-single.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 61 €",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795028122,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "RgdKwEFeVj",
-  "brand": "The North Face",
-  "title": "The North Face Fleece-paita",
-  "price": 20.0,
-  "value": 45,
-  "score": 2.25,
-  "label": "✅ DIILI",
-  "category": "neule",
-  "condition": "Hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/RgdKwEFeVj",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-7-k-7/8cyatMJJZs-8063-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 46 €",
-   "⚠️ kate ~-5 € (ROI -18%, myy vinted ~24 €; brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795028122,
-  "resale": 24,
-  "profit": -5,
-  "roi": -0.18,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~24 € → käteen ~21 € kulujen ja tinkimisen jälkeen",
-   "osto 20 € + toimitus = 26 €"
-  ],
-  "risk": {
-   "fake": 6,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "q3p1AyGvVS",
-  "brand": "Filippa K",
-  "title": "Filippa K Paita",
-  "price": 11.0,
-  "value": 36,
-  "score": 3.27,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/q3p1AyGvVS",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-16/q3p1AyGvVS-0a19-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 34 €",
-   "kate ~0 € (ROI 1%, myy vinted ~19 €; brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795028122,
-  "resale": 19,
-  "profit": 0,
-  "roi": 0.01,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
-   "osto 11 € + toimitus = 17 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
