@@ -1,5 +1,230 @@
 [
  {
+  "id": "tori-51250647",
+  "brand": "Yves Saint Laurent · Tori",
+  "title": "Yves Saint Laurent miesten takki, beige, vetoketju",
+  "price": 45.0,
+  "value": 182,
+  "score": 4.05,
+  "label": "🚨 INSANE",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51250647",
+  "image": "https://img.tori.net/dynamic/default/item/51250647/6a7695f8-2d2a-4289-a433-42f735b684f3",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 98 €",
+   "kate ~14 € (ROI 28%, myy grailed ~96 €; brändiarvio ~136 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797626310,
+  "resale": 96,
+  "profit": 14,
+  "roi": 0.28,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~136 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~96 € → käteen ~66 € kulujen ja tinkimisen jälkeen",
+   "osto 45 € + toimitus = 52 €"
+  ],
+  "risk": {
+   "fake": 50,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-51385254",
+  "brand": "Balenciaga · Tori",
+  "title": "Balenciaga Track kengät 43",
+  "price": 115.0,
+  "value": 293,
+  "score": 2.54,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51385254",
+  "image": "https://img.tori.net/dynamic/default/item/51385254/bba9b082-597c-4cdf-8754-0071d5c28e6e",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 156 €",
+   "Japanissa myyty (kengät) mediaani 103 € (n=5)",
+   "⚠️ kate ~-84 € (ROI -69%, myy grailed ~55 €; Yahoo JP toteutuneet (kengät): mediaani 103 €, p25 41 € (n=5) → geneerinen ~72 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797626310,
+  "resale": 55,
+  "profit": -84,
+  "roi": -0.69,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 103 €, p25 41 € (n=5) → geneerinen ~72 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~55 € → käteen ~38 € kulujen ja tinkimisen jälkeen",
+   "osto 115 € + toimitus = 122 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2478162086",
+  "brand": "Louis Vuitton · Marktplaats 🇳🇱",
+  "title": "Loro Piana Sneakers Heren Louis Vuitton Tatic Dior CD 2026",
+  "price": 199.95,
+  "value": 420,
+  "score": 2.1,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478162086-loro-piana-sneakers-heren-louis-vuitton-tatic-dior-cd-2026",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c07a949e-3749-48d0-aeb5-b98e78787c10?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 188 €",
+   "Japanissa myyty (kengät) mediaani 150 € (n=6)",
+   "⚠️ kate ~-129 € (ROI -65%, myy grailed ~101 €; Yahoo JP toteutuneet (kengät): mediaani 150 €, p25 102 € (n=6) → geneerinen ~126 € × 1.15 EU-taso)",
+   "180 EUR + ~20 € posti = 200 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797626311,
+  "resale": 101,
+  "profit": -129,
+  "roi": -0.65,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 150 €, p25 102 € (n=6) → geneerinen ~126 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~101 € → käteen ~71 € kulujen ja tinkimisen jälkeen",
+   "osto 200 € + toimitus = 200 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2478133572",
+  "brand": "Dior · Marktplaats 🇳🇱",
+  "title": "Dior B25 Sneaker Grijs maat 43",
+  "price": 80.0,
+  "value": 235,
+  "score": 2.94,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Gedragen",
+  "size": "SHOES-EU-43",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478133572-dior-b25-sneaker-grijs-maat-43",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ea651fbb-c2cb-4df7-8f35-97e51aa370c6?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "oblique ×1.2",
+   "Sellpyn mediaani tälle brändille 135 €",
+   "Japanissa myyty mediaani 59 € (n=76)",
+   "kate ~6 € (ROI 7%, myy grailed ~123 €; brändiarvio ~176 € (ei mallivertailua eikä Yahoo-dataa))",
+   "60 EUR + ~20 € posti = 80 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797626311,
+  "resale": 123,
+  "profit": 6,
+  "roi": 0.07,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~176 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~123 € → käteen ~86 € kulujen ja tinkimisen jälkeen",
+   "osto 80 € + toimitus = 80 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "kulunut",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2478400341",
+  "brand": "Dior · Marktplaats 🇳🇱",
+  "title": "Dior B23 High Top Sneakers Oblique Transparant Maat 44",
+  "price": 120.0,
+  "value": 383,
+  "score": 3.19,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "SHOES-EU-44",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478400341-dior-b23-high-top-sneakers-oblique-transparant-maat-44",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/370b7bd9-3dab-4173-9c89-da5070ebcf9e?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "oblique ×1.2",
+   "b23 ×1.2",
+   "Sellpyn mediaani tälle brändille 135 €",
+   "Japanissa myyty mediaani 59 € (n=76)",
+   "kate ~20 € (ROI 17%, myy grailed ~201 €; brändiarvio ~287 € (ei mallivertailua eikä Yahoo-dataa))",
+   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797626311,
+  "resale": 201,
+  "profit": 20,
+  "roi": 0.17,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~287 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~201 € → käteen ~140 € kulujen ja tinkimisen jälkeen",
+   "osto 120 € + toimitus = 120 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "tori-51370874",
   "brand": "Maison Margiela · Tori",
   "title": "Maison Margiela tennarit gats kengät koko 43",
@@ -59271,203 +59496,6 @@
   ],
   "risk": {
    "fake": 18,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "VgNzJW9zHN",
-  "brand": "Oakley",
-  "title": "Oakley Pikeepaita",
-  "price": 11.0,
-  "value": 22,
-  "score": 2.04,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/VgNzJW9zHN",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-2/VgNzJW9zHN-e53a-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 27 €",
-   "⚠️ kate ~-7 € (ROI -38%, myy vinted ~12 €; brändiarvio ~16 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795028122,
-  "resale": 12,
-  "profit": -7,
-  "roi": -0.38,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~16 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~12 € → käteen ~10 € kulujen ja tinkimisen jälkeen",
-   "osto 11 € + toimitus = 17 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "Yg1VR41ZaY",
-  "brand": "Salomon",
-  "title": "Salomon Urheilupaita",
-  "price": 18.0,
-  "value": 40,
-  "score": 2.22,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "WMN-INT-XL",
-  "link": "https://www.sellpy.fi/item/Yg1VR41ZaY",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-6/Yg1VR41ZaY-35ba-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 61 €",
-   "⚠️ kate ~-5 € (ROI -21%, myy vinted ~21 €; brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795028122,
-  "resale": 21,
-  "profit": -5,
-  "roi": -0.21,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~21 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 18 € + toimitus = 24 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "SfzQekiA6P",
-  "brand": "Barbour",
-  "title": "Barbour Takki",
-  "price": 22.0,
-  "value": 45,
-  "score": 2.04,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "Huono",
-  "size": "WMN-INT-XL",
-  "link": "https://www.sellpy.fi/item/SfzQekiA6P",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-12/MEzHYgGoTx-4e48-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 104 €",
-   "⚠️ kate ~-7 € (ROI -24%, myy vinted ~24 €; brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795028122,
-  "resale": 24,
-  "profit": -7,
-  "roi": -0.24,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~24 € → käteen ~21 € kulujen ja tinkimisen jälkeen",
-   "osto 22 € + toimitus = 28 €"
-  ],
-  "risk": {
-   "fake": 8,
-   "fake_level": "matala",
-   "cond": "huono",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
-    "kunto huono"
-   ]
-  }
- },
- {
-  "id": "5xsZGiaIrS",
-  "brand": "Chanel",
-  "title": "Chanel Silmälasit 3167",
-  "price": 41.0,
-  "value": 288,
-  "score": 7.02,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "Hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/5xsZGiaIrS",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-13-k-2/DR0re0HB6M-9da6-single.jpg",
-  "reasons": [
-   "taso S",
-   "Sellpyn mediaani tälle brändille 134 €",
-   "Japanissa myyty (muu) mediaani 54 € (n=5)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795028122,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 26,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
-    "hinta vain 14% arvosta",
-    "aitoustodiste mainittu ('sarjanumero')",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "DNaHCMQdoH",
-  "brand": "Burberry",
-  "title": "Burberry Lyhythihainen pusero",
-  "price": 45.0,
-  "value": 90,
-  "score": 2.0,
-  "label": "✅ DIILI",
-  "category": "neule",
-  "condition": "Erittäin hyvä",
-  "size": "MEN-EU_COLLAR-43",
-  "link": "https://www.sellpy.fi/item/DNaHCMQdoH",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-25-l-4/DNaHCMQdoH-c3bb-0.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 142 €",
-   "⚠️ kate ~-4 € (ROI -8%, myy grailed ~68 €; brändiarvio ~68 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795028122,
-  "resale": 68,
-  "profit": -4,
-  "roi": -0.08,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~68 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~68 € → käteen ~47 € kulujen ja tinkimisen jälkeen",
-   "osto 45 € + toimitus = 51 €"
-  ],
-  "risk": {
-   "fake": 13,
    "fake_level": "matala",
    "cond": "ok",
    "why": [
