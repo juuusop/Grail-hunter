@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 19.12.2026 14:44 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 19.12.2026 15:46 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 19.12.2026 14:44 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478459495-louis-vuitton-lv-trainer-wit-bruin-maat-43"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a77333d6-a327-4bfb-a7be-22d90bd9d203?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Louis Vuitton · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478459495-louis-vuitton-lv-trainer-wit-bruin-maat-43)**<br>Louis Vuitton LV Trainer Wit Bruin Maat 43 | **135 €**<br>arvio ~420 €<br>kate ~-64 €<br>⚠️ feikkiriski 52 | 3.11 | kengät<br>SHOES-EU-43 | 19.12. 15:46 |
 | <a href="https://www.sellpy.fi/item/jGzL4jpu68"><img src="https://prod.images.sellpy.net/photoRobot-case-6-k-21/9gqZV0YToZ-edfd-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Jean Paul Gaultier](https://www.sellpy.fi/item/jGzL4jpu68)**<br>Jean Paul Gaultier Kirjekuorilaukku | **53 €**<br>arvio ~162 €<br>kate ~-32 € | 3.06 | laukku<br>- | 19.12. 14:44 |
 | <a href="https://www.sellpy.fi/item/ybF26QuxGU"><img src="https://prod.images.sellpy.net/photoRobot-standard-17-k-3/ybF26QuxGU-d91e-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Colombo](https://www.sellpy.fi/item/ybF26QuxGU)**<br>Colombo Neulepaita | **40 €**<br>arvio ~150 €<br>kate ~-9 € | 3.75 | neule<br>WMN-EU-44 | 19.12. 14:44 |
 | <a href="https://www.sellpy.fi/item/L9WCRImVeM"><img src="https://prod.images.sellpy.net/photoRobot-standard-16-k-3/L9WCRImVeM-f2d4-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Colombo](https://www.sellpy.fi/item/L9WCRImVeM)**<br>Colombo Neulepaita | **53 €**<br>arvio ~181 €<br>kate ~-22 € | 3.42 | neule<br>WMN-EU-48 | 19.12. 14:44 |
@@ -110,4 +111,3 @@ Päivitetty 19.12.2026 14:44 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/ItMZarFE90"><img src="https://prod.images.sellpy.net/photoRobot-case-21-l-5/QGtAagmStK-d62f-0.jpg" width="90"></a> | ✅ DIILI<br>**[Salomon](https://www.sellpy.fi/item/ItMZarFE90)**<br>Salomon Baseball-lakki | **18 €**<br>arvio ~40 € | 2.22 | muu<br>ONE SIZE | 18.12. 08:54 |
 | <a href="https://www.sellpy.fi/item/stiZk9MASj"><img src="https://prod.images.sellpy.net/photoRobot-hanging-8-k-5/stiZk9MASj-d7fb-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Tiger of Sweden](https://www.sellpy.fi/item/stiZk9MASj)**<br>Tiger of Sweden Chinos-housut Transit 4 | **11 €**<br>arvio ~36 €<br>kate ~0 € | 3.31 | housut<br>MEN-EU-52 | 18.12. 08:54 |
 | <a href="https://www.sellpy.fi/item/mbIG68fAHu"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-14/mbIG68fAHu-118c-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Oscar Jacobson](https://www.sellpy.fi/item/mbIG68fAHu)**<br>Oscar Jacobson Bleiseri Joel Blazer | **24 €**<br>arvio ~86 €<br>kate ~11 € | 3.6 | takki<br>MEN-INT-XL | 18.12. 08:54 |
-| <a href="https://www.sellpy.fi/item/ivwDZwpYp8"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-7/ivwDZwpYp8-4fae-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Tiger of Sweden](https://www.sellpy.fi/item/ivwDZwpYp8)**<br>Tiger of Sweden Bleiseri Purl Gw | **19 €**<br>arvio ~65 €<br>kate ~6 € | 3.41 | takki<br>MEN-EU-52 | 18.12. 08:54 |

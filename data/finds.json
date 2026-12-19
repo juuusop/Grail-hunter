@@ -1,5 +1,50 @@
 [
  {
+  "id": "marktplaats-m2478459495",
+  "brand": "Louis Vuitton · Marktplaats 🇳🇱",
+  "title": "Louis Vuitton LV Trainer Wit Bruin Maat 43",
+  "price": 135.0,
+  "value": 420,
+  "score": 3.11,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Zo goed als nieuw",
+  "size": "SHOES-EU-43",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478459495-louis-vuitton-lv-trainer-wit-bruin-maat-43",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a77333d6-a327-4bfb-a7be-22d90bd9d203?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 188 €",
+   "Japanissa myyty (kengät) mediaani 150 € (n=6)",
+   "⚠️ kate ~-64 € (ROI -48%, myy grailed ~101 €; Yahoo JP toteutuneet (kengät): mediaani 150 €, p25 102 € (n=6) → geneerinen ~126 € × 1.15 EU-taso)",
+   "115 EUR + ~20 € posti = 135 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797695162,
+  "resale": 101,
+  "profit": -64,
+  "roi": -0.48,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 150 €, p25 102 € (n=6) → geneerinen ~126 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~101 € → käteen ~71 € kulujen ja tinkimisen jälkeen",
+   "osto 135 € + toimitus = 135 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "jGzL4jpu68",
   "brand": "Jean Paul Gaultier",
   "title": "Jean Paul Gaultier Kirjekuorilaukku",
@@ -59396,49 +59441,6 @@
   "risk": {
    "fake": 28,
    "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tori-50039074",
-  "brand": "Moncler · Tori",
-  "title": "Moncler untuvatakki M valkoinen",
-  "price": 100.0,
-  "value": 334,
-  "score": 3.34,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50039074",
-  "image": "https://img.tori.net/dynamic/default/item/50039074/a7264eea-7758-42d4-a2df-bf69839e4db9",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 138 €",
-   "Japanissa myyty (takki) mediaani 251 € (n=54)",
-   "⚠️ kate ~-16 € (ROI -15%, myy grailed ~130 €; Yahoo JP toteutuneet (takki): mediaani 251 €, p25 90 € (n=54) → geneerinen ~170 € × 1.15 EU-taso)"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795045192,
-  "resale": 130,
-  "profit": -16,
-  "roi": -0.15,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 251 €, p25 90 € (n=54) → geneerinen ~170 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~130 € → käteen ~91 € kulujen ja tinkimisen jälkeen",
-   "osto 100 € + toimitus = 107 €"
-  ],
-  "risk": {
-   "fake": 50,
-   "fake_level": "korkea",
    "cond": "?",
    "why": [
     "paljon väärennetty brändi",
