@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 18.12.2026 23:38 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 19.12.2026 00:02 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 18.12.2026 23:38 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.marktplaats.nl/v/huis-en-inrichting/woonaccessoires-schilderijen-tekeningen-en-foto-s/m2478378973-margaret-macdonald-mackintosh-the-skinny-ladies-art-nouveau"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/968fd6b9-dda3-4dfe-bc55-d87c8b2fca73?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Mackintosh · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/huis-en-inrichting/woonaccessoires-schilderijen-tekeningen-en-foto-s/m2478378973-margaret-macdonald-mackintosh-the-skinny-ladies-art-nouveau)**<br>Margaret Macdonald Mackintosh The Skinny Ladies Art Nouveau | **55 €**<br>arvio ~112 €<br>🩹 kunto: kulunut | 2.04 | muu<br>- | 19.12. 00:02 |
 | <a href="https://www.sellpy.fi/item/v3krtxmjtg"><img src="https://prod.images.sellpy.net/photoRobot-standard-4-k-15/v3krtxmjtg-808e-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Colombo](https://www.sellpy.fi/item/v3krtxmjtg)**<br>Colombo Neulepaita | **34 €**<br>arvio ~163 €<br>kate ~-7 € | 4.79 | neule<br>WMN-EU-46 | 18.12. 23:38 |
 | <a href="https://www.sellpy.fi/item/wCEsAxFV92"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/Kui8xdiMV3-63a2-single.jpg" width="90"></a> | ✅ DIILI<br>**[Gucci](https://www.sellpy.fi/item/wCEsAxFV92)**<br>Gucci Silmälasit GG2114 | **37 €**<br>arvio ~90 €<br>🟡 feikkiriski 27 · 🩹 kunto: kulunut | 2.42 | muu<br>- | 18.12. 23:38 |
 | <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478162086-loro-piana-sneakers-heren-louis-vuitton-tatic-dior-cd-2026"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c07a949e-3749-48d0-aeb5-b98e78787c10?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Louis Vuitton · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478162086-loro-piana-sneakers-heren-louis-vuitton-tatic-dior-cd-2026)**<br>Loro Piana Sneakers Heren Louis Vuitton Tatic Dior CD 2026 | **200 €**<br>arvio ~420 €<br>kate ~-129 €<br>⚠️ feikkiriski 52 | 2.1 | kengät<br>- | 18.12. 20:38 |
@@ -112,4 +113,3 @@ Genser | **117 €**<br>arvio ~190 €<br>kate ~-105 € | 1.62 | muu<br>- | 18.
 | <a href="https://www.sellpy.fi/item/YmbuYfYZdg"><img src="https://prod.images.sellpy.net/photoRobot-fixed-22-l-4/YmbuYfYZdg-0ef7-0-timed-sequence.jpg" width="90"></a> | 🚨 INSANE<br>**[Yves Saint Laurent](https://www.sellpy.fi/item/YmbuYfYZdg)**<br>Yves Saint Laurent Nylonsukkahousut | **20 €**<br>arvio ~101 €<br>kate ~27 €<br>🟡 feikkiriski 22 | 5.04 | muu<br>WMN-EU-42/44 | 17.12. 23:47 |
 | <a href="https://www.sellpy.fi/item/SySaGRbNlz"><img src="https://prod.images.sellpy.net/photoRobot-fixed-22-l-4/SySaGRbNlz-0128-1-timed-sequence.jpg" width="90"></a> | 🚨 INSANE<br>**[Yves Saint Laurent](https://www.sellpy.fi/item/SySaGRbNlz)**<br>Yves Saint Laurent Nylonsukkahousut | **20 €**<br>arvio ~101 €<br>kate ~27 €<br>🟡 feikkiriski 22 | 5.04 | muu<br>WMN-EU-42/44 | 17.12. 23:47 |
 | <a href="https://www.sellpy.fi/item/viyLDqFOBc"><img src="https://prod.images.sellpy.net/photoRobot-fixed-22-l-4/viyLDqFOBc-ac4b-0-timed-sequence.jpg" width="90"></a> | 🚨 INSANE<br>**[Yves Saint Laurent](https://www.sellpy.fi/item/viyLDqFOBc)**<br>Yves Saint Laurent Nylonsukkahousut Fantaisie | **20 €**<br>arvio ~101 €<br>kate ~27 €<br>🟡 feikkiriski 22 | 5.04 | muu<br>WMN-EU-42/44 | 17.12. 23:47 |
-| <a href="https://www.sellpy.fi/item/BGx70BB9Od"><img src="https://prod.images.sellpy.net/photoRobot-fixed-22-l-4/BGx70BB9Od-cc0d-0-timed-sequence.jpg" width="90"></a> | 🚨 INSANE<br>**[Yves Saint Laurent](https://www.sellpy.fi/item/BGx70BB9Od)**<br>Yves Saint Laurent Nylonsukkahousut Allure 20 | **20 €**<br>arvio ~101 €<br>kate ~27 €<br>🟡 feikkiriski 22 | 5.04 | muu<br>WMN-EU-42/44 | 17.12. 23:47 |
