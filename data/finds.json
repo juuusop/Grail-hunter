@@ -1,5 +1,74 @@
 [
  {
+  "id": "EoVeSo4C1F",
+  "brand": "Filippa K",
+  "title": "Filippa K Paita",
+  "price": 12.0,
+  "value": 36,
+  "score": 3.0,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "MEN-INT-XL",
+  "link": "https://www.sellpy.fi/item/EoVeSo4C1F",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-7-k-15/EoVeSo4C1F-63b8-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 30 €",
+   "⚠️ kate ~-1 € (ROI -5%, myy vinted ~19 €; brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797717282,
+  "resale": 19,
+  "profit": -1,
+  "roi": -0.05,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
+   "osto 12 € + toimitus = 18 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "wlDrPx3Pc3",
+  "brand": "Elégance (haku: kashmir)",
+  "title": "Elégance Yläosa",
+  "price": 29.0,
+  "value": 59,
+  "score": 2.02,
+  "label": "✅ DIILI",
+  "category": "neule",
+  "condition": "Erittäin hyvä",
+  "size": "WMN-EU-48",
+  "link": "https://www.sellpy.fi/item/wlDrPx3Pc3",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-l-5/wlDrPx3Pc3-5c9f-0.jpg",
+  "reasons": [
+   "tiedoissa 'kashmir', brändiksi listattu 'Elégance'",
+   "kashmir ×1.15"
+  ],
+  "source": "haku",
+  "old_price": null,
+  "ts": 1797717284,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "marktplaats-m2478649757",
   "brand": "Goyard · Marktplaats 🇳🇱",
   "title": "Goyard Groene Tote Tas met Pochette - Nieuw",
@@ -59362,83 +59431,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "j7AHXeBB3i",
-  "brand": "Filippa K",
-  "title": "Filippa K Shortsit",
-  "price": 12.0,
-  "value": 45,
-  "score": 3.75,
-  "label": "🔥 KOVA DIILI",
-  "category": "housut",
-  "condition": "Erittäin hyvä",
-  "size": "MEN-EU-56",
-  "link": "https://www.sellpy.fi/item/j7AHXeBB3i",
-  "image": "https://prod.images.sellpy.net/photoRobot-hanging-9-k-8/SmQhG1JjAa-b01f-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 34 €",
-   "kate ~3 € (ROI 19%, myy vinted ~24 €; brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795049946,
-  "resale": 24,
-  "profit": 3,
-  "roi": 0.19,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~24 € → käteen ~21 € kulujen ja tinkimisen jälkeen",
-   "osto 12 € + toimitus = 18 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "WGgDqlUGPH",
-  "brand": "Santoni",
-  "title": "Santoni Urheilukengät",
-  "price": 72.0,
-  "value": 118,
-  "score": 1.63,
-  "label": "💎 HARVINAINEN",
-  "category": "kengät",
-  "condition": "Hyväksyttävä",
-  "size": "SHOES-EU-44",
-  "link": "https://www.sellpy.fi/item/WGgDqlUGPH",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-12/A5l7wD26yB-6ca2-0.jpg",
-  "reasons": [
-   "taso C",
-   "harvinainen: verkko",
-   "Sellpyn mediaani tälle brändille 104 €",
-   "⚠️ kate ~-16 € (ROI -21%, myy grailed ~88 €; brändiarvio ~88 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795049946,
-  "resale": 88,
-  "profit": -16,
-  "roi": -0.21,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~88 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~88 € → käteen ~61 € kulujen ja tinkimisen jälkeen",
-   "osto 72 € + toimitus = 78 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
-   ]
   }
  }
 ]
