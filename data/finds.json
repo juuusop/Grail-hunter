@@ -1,5 +1,49 @@
 [
  {
+  "id": "marktplaats-m2478231156",
+  "brand": "Loro Piana · Marktplaats 🇳🇱",
+  "title": "Aldo Bruè  Field Jacket  (Loro Piana/Zegna stijl)",
+  "price": 170.0,
+  "value": 616,
+  "score": 3.62,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/jassen-zomer/m2478231156-aldo-brue-field-jacket-loro-piana-zegna-stijl",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6aba9b45-e1ed-46e2-b31f-7bb775bf4e14?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "made in italy ×1.1",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty (takki) mediaani 109 € (n=30)",
+   "⚠️ kate ~-109 € (ROI -64%, myy grailed ~88 €; Yahoo JP toteutuneet (takki): mediaani 109 €, p25 44 € (n=30) → geneerinen ~76 € × 1.15 EU-taso)",
+   "150 EUR + ~20 € posti = 170 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797677466,
+  "resale": 88,
+  "profit": -109,
+  "roi": -0.64,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 109 €, p25 44 € (n=30) → geneerinen ~76 € × 1.15 EU-taso",
+   "myynti grailed ~88 € → käteen ~61 € kulujen ja tinkimisen jälkeen",
+   "osto 170 € + toimitus = 170 €"
+  ],
+  "risk": {
+   "fake": 50,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "KtZX3gKQhB",
   "brand": "Ermenegildo Zegna",
   "title": "Zegna Sport Lenkkarit",
@@ -59428,50 +59472,6 @@
   ],
   "risk": {
    "fake": 52,
-   "fake_level": "korkea",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2466743230",
-  "brand": "Loewe · Marktplaats 🇳🇱",
-  "title": "Oncloud X Loewe",
-  "price": 90.0,
-  "value": 323,
-  "score": 3.59,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2466743230-oncloud-x-loewe",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/02b2d341-8347-4970-a346-abcad7d571b0?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 161 €",
-   "Japanissa myyty mediaani 116 € (n=85)",
-   "kate ~28 € (ROI 31%, myy grailed ~170 €; brändiarvio ~242 € (ei mallivertailua eikä Yahoo-dataa))",
-   "70 EUR + ~20 € posti = 90 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795045193,
-  "resale": 170,
-  "profit": 28,
-  "roi": 0.31,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~242 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~170 € → käteen ~118 € kulujen ja tinkimisen jälkeen",
-   "osto 90 € + toimitus = 90 €"
-  ],
-  "risk": {
-   "fake": 65,
    "fake_level": "korkea",
    "cond": "ok",
    "why": [

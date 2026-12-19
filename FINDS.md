@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 19.12.2026 08:41 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 19.12.2026 10:51 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 19.12.2026 08:41 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.marktplaats.nl/v/kleding-heren/jassen-zomer/m2478231156-aldo-brue-field-jacket-loro-piana-zegna-stijl"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6aba9b45-e1ed-46e2-b31f-7bb775bf4e14?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Loro Piana · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/jassen-zomer/m2478231156-aldo-brue-field-jacket-loro-piana-zegna-stijl)**<br>Aldo Bruè  Field Jacket  (Loro Piana/Zegna stijl) | **170 €**<br>arvio ~616 €<br>kate ~-109 €<br>⚠️ feikkiriski 50 | 3.62 | takki<br>- | 19.12. 10:51 |
 | <a href="https://www.sellpy.fi/item/KtZX3gKQhB"><img src="https://prod.images.sellpy.net/photoRobot-case-6-k-21/KtZX3gKQhB-a9db-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Ermenegildo Zegna](https://www.sellpy.fi/item/KtZX3gKQhB)**<br>Zegna Sport Lenkkarit | **28 €**<br>arvio ~97 €<br>kate ~17 €<br>🩹 kunto: kulunut | 3.46 | kengät<br>SHOES-EU-43.5 | 19.12. 08:41 |
 | <a href="https://www.sellpy.fi/item/L5dl5fkaIS"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-k-8/L5dl5fkaIS-84e2-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[The North Face](https://www.sellpy.fi/item/L5dl5fkaIS)**<br>The North Face Fleece-takki | **23 €**<br>arvio ~72 €<br>kate ~5 € | 3.13 | takki<br>MEN-INT-L | 19.12. 08:41 |
 | <a href="https://www.sellpy.fi/item/BjI7XFjYR4"><img src="https://prod.images.sellpy.net/photoRobot-standard-14-l-4/BjI7XFjYR4-8ff3-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Stenströms](https://www.sellpy.fi/item/BjI7XFjYR4)**<br>Stenströms Oxford-pusero Slimline | **19 €**<br>arvio ~63 €<br>kate ~5 € | 3.32 | kengät<br>MEN-EU_COLLAR-41 | 19.12. 08:41 |
@@ -110,6 +111,3 @@ Päivitetty 19.12.2026 08:41 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/oYDRJLCRGp"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-5/oYDRJLCRGp-eb50-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[The North Face](https://www.sellpy.fi/item/oYDRJLCRGp)**<br>The North Face Fleece-takki | **25 €**<br>arvio ~80 €<br>kate ~7 € | 3.2 | takki<br>MEN-INT-L | 18.12. 08:54 |
 | <a href="https://www.sellpy.fi/item/xFEg1BP5KR"><img src="https://prod.images.sellpy.net/photoRobot-manual-23-l-2/vqj6NeA5Z6-27d8-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Dior](https://www.sellpy.fi/item/xFEg1BP5KR)**<br>Dior Aurinkolasit DiorBlackSuit S3I | **40 €**<br>arvio ~144 €<br>🟡 feikkiriski 34 | 3.6 | muu<br>- | 18.12. 08:54 |
 | <a href="https://www.finn.no/recommerce/forsale/item/483015611"><img src="https://images.finncdn.no/dynamic/default/item/483015611/880f3d9e-d60d-4975-bbcc-62743ee6dbc8" width="90"></a> | ✅ DIILI<br>**[Canada Goose · Finn 🇳🇴](https://www.finn.no/recommerce/forsale/item/483015611)**<br>Canada Goose Solaris parka | **176 €**<br>arvio ~380 €<br>kate ~-50 €<br>🟡 feikkiriski 40 | 2.16 | takki<br>- | 18.12. 02:51 |
-| <a href="https://www.finn.no/recommerce/forsale/item/473272013"><img src="https://images.finncdn.no/dynamic/default/item/473272013/607d2134-4493-43a3-b61c-707d40b9654c" width="90"></a> | 💎 HARVINAINEN<br>**[Kansai Yamamoto · Finn 🇳🇴](https://www.finn.no/recommerce/forsale/item/473272013)**<br>Vintage Kansai Yamamoto
-
-Genser | **117 €**<br>arvio ~190 €<br>kate ~-105 € | 1.62 | muu<br>- | 18.12. 02:51 |
