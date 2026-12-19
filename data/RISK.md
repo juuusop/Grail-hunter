@@ -9,11 +9,11 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1050 | 0% | 21% | 22% | 0% |
-| marktplaats.nl | 150 | 43% | 38% | 4% | 7% |
-| tori.fi | 112 | 43% | 49% | 0% | 100% |
-| 2dehands.be | 37 | 27% | 41% | 5% | 8% |
+| sellpy.fi | 1051 | 0% | 21% | 22% | 0% |
+| marktplaats.nl | 149 | 42% | 38% | 4% | 7% |
+| tori.fi | 115 | 42% | 50% | 0% | 100% |
 | blocket.se | 34 | 38% | 59% | 0% | 100% |
+| 2dehands.be | 34 | 29% | 38% | 3% | 9% |
 | dba.dk | 15 | 53% | 47% | 0% | 100% |
 | emmy.fi | 13 | 0% | 23% | 0% | 0% |
 | tradera.com | 11 | 9% | 45% | 0% | 100% |
@@ -24,16 +24,16 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 400 | 30% | 14% |
-| takki | 341 | 35% | 19% |
-| kengät | 183 | 61% | 23% |
-| neule | 139 | 16% | 12% |
+| muu | 396 | 31% | 14% |
+| takki | 343 | 35% | 19% |
+| kengät | 187 | 59% | 24% |
+| neule | 139 | 15% | 13% |
 | asuste | 109 | 82% | 5% |
-| housut | 100 | 6% | 21% |
+| housut | 99 | 6% | 20% |
 | laukku | 79 | 58% | 10% |
 | huppari | 30 | 23% | 27% |
 | t-paita | 27 | 30% | 41% |
-| kauluspaita | 17 | 12% | 12% |
+| kauluspaita | 16 | 12% | 6% |
 | korut | 7 | 100% | 14% |
 | nahkatakki | 1 | 0% | 0% |
 
@@ -48,20 +48,20 @@
 | Chrome Hearts | 3 | 100% | 0% |
 | Fendi | 5 | 100% | 20% |
 | Maison Margiela | 18 | 94% | 0% |
+| Arc'teryx | 102 | 92% | 1% |
 | Canada Goose | 63 | 92% | 5% |
-| Arc'teryx | 100 | 92% | 1% |
-| Moncler | 83 | 90% | 8% |
+| Moncler | 81 | 90% | 9% |
 | Givenchy | 10 | 90% | 30% |
 | Balenciaga | 25 | 88% | 8% |
-| Loewe | 8 | 88% | 0% |
 | Hermès | 7 | 86% | 0% |
+| Loewe | 7 | 86% | 0% |
 | Supreme | 14 | 86% | 57% |
 | Dior | 46 | 85% | 7% |
 | Valentino | 26 | 85% | 4% |
 | Prada | 19 | 84% | 21% |
 | Saint Laurent | 12 | 83% | 8% |
 | Celine | 16 | 81% | 19% |
-| Gucci | 16 | 75% | 19% |
+| Gucci | 15 | 80% | 20% |
 | Rick Owens | 4 | 75% | 0% |
 | Acne Studios | 8 | 62% | 50% |
 | Stone Island | 12 | 58% | 42% |
