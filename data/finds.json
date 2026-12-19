@@ -1,5 +1,70 @@
 [
  {
+  "id": "kLTVDYQKme",
+  "brand": "Salomon",
+  "title": "Salomon Nesteytysvyö Sensibelt",
+  "price": 44.0,
+  "value": 40,
+  "score": 0.91,
+  "label": "💎 HARVINAINEN",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/kLTVDYQKme",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-13-k-5/kLTVDYQKme-3e93-single.jpg",
+  "reasons": [
+   "taso C",
+   "harvinainen: verkko",
+   "Sellpyn mediaani tälle brändille 54 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797706489,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "wtweQ6uEX8",
+  "brand": "Mei Mei (haku: tabi)",
+  "title": "Mei Mei Tossut",
+  "price": 13.0,
+  "value": 238,
+  "score": 18.31,
+  "label": "🚨 INSANE",
+  "category": "kengät",
+  "condition": "Erittäin hyvä",
+  "size": "SHOES-EU-44",
+  "link": "https://www.sellpy.fi/item/wtweQ6uEX8",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-5/wtweQ6uEX8-cecd-0.jpg",
+  "reasons": [
+   "tiedoissa 'tabi', brändiksi listattu 'Mei Mei'"
+  ],
+  "source": "haku",
+  "old_price": null,
+  "ts": 1797706490,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "marktplaats-m2478459495",
   "brand": "Louis Vuitton · Marktplaats 🇳🇱",
   "title": "Louis Vuitton LV Trainer Wit Bruin Maat 43",
@@ -59370,83 +59435,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "CBxYhGxLbM",
-  "brand": "Nike (haku: sacai)",
-  "title": "Nike Lenkkarit Nike sacai",
-  "price": 76.0,
-  "value": 210,
-  "score": 2.76,
-  "label": "📉 🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Hyvä",
-  "size": "SHOES-EU-44",
-  "link": "https://www.sellpy.fi/item/CBxYhGxLbM",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-5/CBxYhGxLbM-b2d4-0.jpg",
-  "reasons": [
-   "hinta laski 78 → 76 €",
-   "tiedoissa 'sacai', brändiksi listattu 'Nike'",
-   "runway ×1.4",
-   "harvinainen: runway"
-  ],
-  "source": "haku",
-  "old_price": 78.0,
-  "ts": 1795049948,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "tori-50067054",
-  "brand": "Moncler · Tori",
-  "title": "Moncler Cardigan toppahupulla — tummansininen",
-  "price": 99.0,
-  "value": 209,
-  "score": 2.11,
-  "label": "✅ DIILI",
-  "category": "neule",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50067054",
-  "image": "https://img.tori.net/dynamic/default/item/50067054/5197fdeb-44f6-40d8-ad2f-4d27842167f0",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 138 €",
-   "Japanissa myyty mediaani 172 € (n=91)",
-   "⚠️ kate ~-30 € (ROI -28%, myy grailed ~110 €; brändiarvio ~157 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795045192,
-  "resale": 110,
-  "profit": -30,
-  "roi": -0.28,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~157 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~110 € → käteen ~76 € kulujen ja tinkimisen jälkeen",
-   "osto 99 € + toimitus = 106 €"
-  ],
-  "risk": {
-   "fake": 28,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
   }
  }
 ]
