@@ -1,5 +1,135 @@
 [
  {
+  "id": "tori-51387999",
+  "brand": "Sacai · Tori",
+  "title": "Nike Blazer Mid Sacai Black Grey",
+  "price": 60.0,
+  "value": 239,
+  "score": 3.99,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51387999",
+  "image": "https://img.tori.net/dynamic/default/item/51387999/aa6f98b9-cf90-4476-8d76-545098531f5a",
+  "reasons": [
+   "taso B",
+   "Japanissa myyty mediaani 108 € (n=50)",
+   "⚠️ kate ~-24 € (ROI -35%, myy grailed ~63 €; brändiarvio ~63 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797656907,
+  "resale": 63,
+  "profit": -24,
+  "roi": -0.35,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~63 € (ei mallivertailua eikä Yahoo-dataa)",
+   "massakollaboraatio/diffuusio 'nike' ×0.35",
+   "myynti grailed ~63 € → käteen ~43 € kulujen ja tinkimisen jälkeen",
+   "osto 60 € + toimitus = 67 €"
+  ],
+  "risk": {
+   "fake": 29,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-51391472",
+  "brand": "Arc'teryx · Tori",
+  "title": "Arcteryx takki L",
+  "price": 85.0,
+  "value": 243,
+  "score": 2.86,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51391472",
+  "image": "https://img.tori.net/dynamic/default/item/51391472/31f61fad-f77e-4628-93b7-7c20b8595058",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 102 €",
+   "Japanissa myyty (takki) mediaani 206 € (n=23)",
+   "⚠️ kate ~-2 € (ROI -2%, myy grailed ~129 €; Yahoo JP toteutuneet (takki): mediaani 206 €, p25 132 € (n=23) → geneerinen ~169 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797656907,
+  "resale": 129,
+  "profit": -2,
+  "roi": -0.02,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 206 €, p25 132 € (n=23) → geneerinen ~169 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~129 € → käteen ~90 € kulujen ja tinkimisen jälkeen",
+   "osto 85 € + toimitus = 92 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-51374651",
+  "brand": "Arc'teryx · Tori",
+  "title": "Arc'teryx Atom Hoody -takki, miesten XL, violetti",
+  "price": 120.0,
+  "value": 292,
+  "score": 2.43,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "MEN-INT-XL",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51374651",
+  "image": "https://img.tori.net/dynamic/default/item/51374651/b18e36de-8a37-4680-893c-ce180c645ecd",
+  "reasons": [
+   "taso B",
+   "atom ×1.2",
+   "Sellpyn mediaani tälle brändille 102 €",
+   "Japanissa myyty (takki) mediaani 206 € (n=23)",
+   "⚠️ kate ~-37 € (ROI -29%, myy grailed ~129 €; Yahoo JP toteutuneet (takki): mediaani 206 €, p25 132 € (n=23) → geneerinen ~169 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797656907,
+  "resale": 129,
+  "profit": -37,
+  "roi": -0.29,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 206 €, p25 132 € (n=23) → geneerinen ~169 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~129 € → käteen ~90 € kulujen ja tinkimisen jälkeen",
+   "osto 120 € + toimitus = 127 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "I72uKAmUeR",
   "brand": "Paul Smith",
   "title": "Paul Smith Paita",
@@ -59363,123 +59493,6 @@
    "fake_level": "matala",
    "cond": "kulunut",
    "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "OdH4m2Oqjd",
-  "brand": "Aspesi",
-  "title": "Aspesi Pikeepaita",
-  "price": 21.0,
-  "value": 50,
-  "score": 2.4,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/OdH4m2Oqjd",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-16/OdH4m2Oqjd-09cf-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 60 €",
-   "⚠️ kate ~-1 € (ROI -4%, myy grailed ~38 €; brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795028122,
-  "resale": 38,
-  "profit": -1,
-  "roi": -0.04,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~38 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
-   "osto 21 € + toimitus = 27 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "yKv7fx9BHd",
-  "brand": "Ermenegildo Zegna",
-  "title": "Zegna Sport Henley-paita Slim Fit",
-  "price": 32.0,
-  "value": 65,
-  "score": 2.02,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Hyvä",
-  "size": "MEN-INT-XL",
-  "link": "https://www.sellpy.fi/item/yKv7fx9BHd",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-21/yKv7fx9BHd-5c8c-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 67 €",
-   "⚠️ kate ~-4 € (ROI -11%, myy grailed ~49 €; brändiarvio ~49 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795028122,
-  "resale": 49,
-  "profit": -4,
-  "roi": -0.11,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~49 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~49 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
-   "osto 32 € + toimitus = 38 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "q6ybYrIrv9",
-  "brand": "The North Face",
-  "title": "The North Face Olohousut",
-  "price": 11.0,
-  "value": 31,
-  "score": 2.86,
-  "label": "🔥 KOVA DIILI",
-  "category": "housut",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/q6ybYrIrv9",
-  "image": "https://prod.images.sellpy.net/photoRobot-hanging-9-k-15/q6ybYrIrv9-e118-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 46 €",
-   "⚠️ kate ~-2 € (ROI -13%, myy vinted ~16 €; brändiarvio ~23 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795028122,
-  "resale": 16,
-  "profit": -2,
-  "roi": -0.13,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~23 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~16 € → käteen ~15 € kulujen ja tinkimisen jälkeen",
-   "osto 11 € + toimitus = 17 €"
-  ],
-  "risk": {
-   "fake": 6,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
     "selviä käytön jälkiä/vikoja"
    ]
   }
