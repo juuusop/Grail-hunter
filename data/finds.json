@@ -1,5 +1,70 @@
 [
  {
+  "id": "qhErnS6scy",
+  "brand": "Nike x Off-White (haku: virgil abloh)",
+  "title": "Nike x Off-White Lenkkitossut Zoom Fly Mercurial",
+  "price": 59.0,
+  "value": 125,
+  "score": 2.12,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "Hyväksyttävä",
+  "size": "SHOES-EU-44",
+  "link": "https://www.sellpy.fi/item/qhErnS6scy",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-6-k-21/qhErnS6scy-e8b2-0.jpg",
+  "reasons": [
+   "tiedoissa 'virgil abloh', brändiksi listattu 'Nike x Off-White'"
+  ],
+  "source": "haku",
+  "old_price": null,
+  "ts": 1797726704,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
+   ]
+  }
+ },
+ {
+  "id": "7fQnVKcUUK",
+  "brand": "Peter Hahn (haku: kashmir)",
+  "title": "Peter Hahn Poncho",
+  "price": 21.0,
+  "value": 59,
+  "score": 2.79,
+  "label": "🔥 KOVA DIILI",
+  "category": "neule",
+  "condition": "Erittäin hyvä",
+  "size": "ONE SIZE",
+  "link": "https://www.sellpy.fi/item/7fQnVKcUUK",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-4/7fQnVKcUUK-13e5-0.jpg",
+  "reasons": [
+   "tiedoissa 'kashmir', brändiksi listattu 'Peter Hahn'",
+   "kashmir ×1.15"
+  ],
+  "source": "haku",
+  "old_price": null,
+  "ts": 1797726704,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "dba-27771111",
   "brand": "Moncler · DBA 🇩🇰",
   "title": "Moncler Vintage White Blazer Jacket Luxury Designer Tailored Jacket  Classic",
@@ -59384,80 +59449,6 @@
    "why": [
     "selviä käytön jälkiä/vikoja"
    ]
-  }
- },
- {
-  "id": "GCNxcVA5r6",
-  "brand": "Etro",
-  "title": "Etro Neuletakki",
-  "price": 28.0,
-  "value": 72,
-  "score": 2.57,
-  "label": "🔥 KOVA DIILI",
-  "category": "neule",
-  "condition": "Hyvä",
-  "size": "WMN-EU-46",
-  "link": "https://www.sellpy.fi/item/GCNxcVA5r6",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-14/qtXtecMvBn-a54a-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 73 €",
-   "kate ~0 € (ROI 0%, myy vinted ~38 €; brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795049946,
-  "resale": 38,
-  "profit": 0,
-  "roi": 0.0,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~38 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
-   "osto 28 € + toimitus = 34 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "mJG1DjBm1v",
-  "brand": "Etro",
-  "title": "Etro Mekko",
-  "price": 26.0,
-  "value": 58,
-  "score": 2.22,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Hyvä",
-  "size": "WMN-EU-48",
-  "link": "https://www.sellpy.fi/item/mJG1DjBm1v",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-5/3F87WpToVE-ee5e-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 73 €",
-   "⚠️ kate ~-4 € (ROI -14%, myy vinted ~30 €; brändiarvio ~44 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795049946,
-  "resale": 30,
-  "profit": -4,
-  "roi": -0.14,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~44 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~30 € → käteen ~27 € kulujen ja tinkimisen jälkeen",
-   "osto 26 € + toimitus = 32 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
