@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 20.12.2026 16:09 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 20.12.2026 18:05 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 20.12.2026 16:09 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.dba.dk/recommerce/forsale/item/27753624"><img src="https://images.dbastatic.dk/dynamic/default/item/27753624/2353d572-597e-4495-b77d-28fd0ac415a3" width="90"></a> | 🔥 KOVA DIILI<br>**[Brioni · DBA 🇩🇰](https://www.dba.dk/recommerce/forsale/item/27753624)**<br>Brioni Nomentano blazer marineblå, made in Italy | **125 €**<br>arvio ~334 €<br>kate ~50 € | 2.67 | takki<br>- | 20.12. 18:05 |
 | <a href="https://www.sellpy.fi/item/GWliU3RNG3"><img src="https://prod.images.sellpy.net/photoRobot-fixed-22-l-6/GWliU3RNG3-363a-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Monoprix (haku: kashmir)](https://www.sellpy.fi/item/GWliU3RNG3)**<br>Monoprix Pipo | **6 €**<br>arvio ~21 € | 3.25 | asuste<br>ONE SIZE | 20.12. 16:09 |
 | <a href="https://www.sellpy.fi/item/qoA7lSBPHc"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-8/qoA7lSBPHc-24e2-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Caruso](https://www.sellpy.fi/item/qoA7lSBPHc)**<br>Caruso Bleiseri Asm1Jm202F S008AZ | **48 €** (oli 51)<br>arvio ~160 €<br>kate ~30 € | 3.33 | takki<br>MEN-EU-56 | 20.12. 16:09 |
 | <a href="https://www.sellpy.fi/item/dzxVfoHn9P"><img src="https://prod.images.sellpy.net/photoRobot-standard-7-k-10/dzxVfoHn9P-6960-0.jpg" width="90"></a> | ✅ DIILI<br>**[The North Face](https://www.sellpy.fi/item/dzxVfoHn9P)**<br>The North Face Pitkähihainen urheilupaita | **14 €**<br>arvio ~28 €<br>kate ~-7 €<br>🩹 kunto: kulunut | 2.0 | muu<br>MEN-INT-L | 20.12. 16:09 |
@@ -110,4 +111,3 @@ Päivitetty 20.12.2026 16:09 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478400341-dior-b23-high-top-sneakers-oblique-transparant-maat-44"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/370b7bd9-3dab-4173-9c89-da5070ebcf9e?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Dior · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478400341-dior-b23-high-top-sneakers-oblique-transparant-maat-44)**<br>Dior B23 High Top Sneakers Oblique Transparant Maat 44 | **120 €**<br>arvio ~383 €<br>kate ~20 €<br>⚠️ feikkiriski 52 | 3.19 | kengät<br>SHOES-EU-44 | 18.12. 20:38 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/51250647"><img src="https://img.tori.net/dynamic/default/item/51250647/6a7695f8-2d2a-4289-a433-42f735b684f3" width="90"></a> | 🚨 INSANE<br>**[Yves Saint Laurent · Tori](https://www.tori.fi/recommerce/forsale/item/51250647)**<br>Yves Saint Laurent miesten takki, beige, vetoketju | **45 €**<br>arvio ~182 €<br>kate ~14 €<br>⚠️ feikkiriski 50 | 4.05 | takki<br>- | 18.12. 20:38 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/51385254"><img src="https://img.tori.net/dynamic/default/item/51385254/bba9b082-597c-4cdf-8754-0071d5c28e6e" width="90"></a> | 🔥 KOVA DIILI<br>**[Balenciaga · Tori](https://www.tori.fi/recommerce/forsale/item/51385254)**<br>Balenciaga Track kengät 43 | **115 €**<br>arvio ~293 €<br>kate ~-84 €<br>⚠️ feikkiriski 52 | 2.54 | kengät<br>- | 18.12. 20:38 |
-| <a href="https://www.tori.fi/recommerce/forsale/item/51370874"><img src="https://img.tori.net/dynamic/default/item/51370874/184f5078-2f34-46b7-ab65-c29ce86b699d" width="90"></a> | 🔥 KOVA DIILI<br>**[Maison Margiela · Tori](https://www.tori.fi/recommerce/forsale/item/51370874)**<br>Maison Margiela tennarit gats kengät koko 43 | **109 €**<br>arvio ~332 €<br>kate ~-49 €<br>⚠️ feikkiriski 52 | 3.05 | kengät<br>SHOES-EU-43 | 18.12. 15:53 |

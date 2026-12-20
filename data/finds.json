@@ -1,5 +1,47 @@
 [
  {
+  "id": "dba-27753624",
+  "brand": "Brioni · DBA 🇩🇰",
+  "title": "Brioni Nomentano blazer marineblå, made in Italy",
+  "price": 125.02,
+  "value": 334,
+  "score": 2.67,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.dba.dk/recommerce/forsale/item/27753624",
+  "image": "https://images.dbastatic.dk/dynamic/default/item/27753624/2353d572-597e-4495-b77d-28fd0ac415a3",
+  "reasons": [
+   "taso B",
+   "made in italy ×1.1",
+   "Sellpyn mediaani tälle brändille 107 €",
+   "Japanissa myyty mediaani 106 € (n=66)",
+   "kate ~50 € (ROI 40%, myy grailed ~250 €; brändiarvio ~250 € (ei mallivertailua eikä Yahoo-dataa))",
+   "800 DKK + ~18 € posti = 125 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "dba",
+  "old_price": null,
+  "ts": 1797789907,
+  "resale": 250,
+  "profit": 50,
+  "roi": 0.4,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~250 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~250 € → käteen ~175 € kulujen ja tinkimisen jälkeen",
+   "osto 125 € + toimitus = 125 €"
+  ],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "?",
+   "why": [
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "dzxVfoHn9P",
   "brand": "The North Face",
   "title": "The North Face Pitkähihainen urheilupaita",
@@ -59401,45 +59443,6 @@
     "paljon väärennetty brändi",
     "aurinkolasit: väärennetyimpiä tuotetyyppejä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "D5xCs0GONy",
-  "brand": "John Smedley",
-  "title": "John Smedley Neulepaita",
-  "price": 20.0,
-  "value": 42,
-  "score": 2.1,
-  "label": "✅ DIILI",
-  "category": "neule",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/D5xCs0GONy",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-1/m8ZAtIU4Hz-4fbf-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 46 €",
-   "⚠️ kate ~-6 € (ROI -23%, myy vinted ~22 €; brändiarvio ~32 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795077484,
-  "resale": 22,
-  "profit": -6,
-  "roi": -0.23,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~32 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~22 € → käteen ~20 € kulujen ja tinkimisen jälkeen",
-   "osto 20 € + toimitus = 26 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
    ]
   }
  }
