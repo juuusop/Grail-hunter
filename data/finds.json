@@ -1,5 +1,166 @@
 [
  {
+  "id": "emmy-8321448444026",
+  "brand": "The North Face · Emmy",
+  "title": "The North Face Olkalaukku, koko Mini",
+  "price": 19.9,
+  "value": 54,
+  "score": 2.71,
+  "label": "🔥 KOVA DIILI",
+  "category": "laukku",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://emmy.fi/products/id3162409",
+  "image": "https://cdn.shopify.com/s/files/1/0749/8199/files/3162409-VIA6UI.jpg?v=1797736118",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 41 €",
+   "kate ~0 € (ROI -1%, myy vinted ~28 €; brändiarvio ~40 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "emmy",
+  "old_price": null,
+  "ts": 1797750802,
+  "resale": 28,
+  "profit": 0,
+  "roi": -0.01,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~40 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~28 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
+   "osto 20 € + toimitus = 26 €"
+  ],
+  "risk": {
+   "fake": 14,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "Emmy tarkastaa tuotteet itse"
+   ]
+  }
+ },
+ {
+  "id": "emmy-8321438515322",
+  "brand": "Marimekko · Emmy",
+  "title": "Marimekko Toilettilaukku, koko Mini",
+  "price": 12.9,
+  "value": 36,
+  "score": 2.79,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://emmy.fi/products/id3161698",
+  "image": "https://cdn.shopify.com/s/files/1/0749/8199/files/3161698-IO68VR.jpg?v=1797735137",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 66 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "emmy",
+  "old_price": null,
+  "ts": 1797750802,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "tori-51442844",
+  "brand": "Moncler · Tori",
+  "title": "Moncler Eliot Jacket",
+  "price": 130.0,
+  "value": 334,
+  "score": 2.57,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51442844",
+  "image": "https://img.tori.net/dynamic/default/item/51442844/da4c2b8d-34de-4ef6-b390-750d504e54c5",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty (takki) mediaani 287 € (n=69)",
+   "kate ~4 € (ROI 3%, myy grailed ~202 €; Yahoo JP toteutuneet (takki): mediaani 287 €, p25 241 € (n=69) → geneerinen ~264 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797750802,
+  "resale": 202,
+  "profit": 4,
+  "roi": 0.03,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 287 €, p25 241 € (n=69) → geneerinen ~264 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~202 € → käteen ~141 € kulujen ja tinkimisen jälkeen",
+   "osto 130 € + toimitus = 137 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "blocket-29094521",
+  "brand": "Moncler · Blocket 🇸🇪",
+  "title": "Moncler dunjacka 104cm/ca 3år",
+  "price": 165.67,
+  "value": 334,
+  "score": 2.02,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.blocket.se/recommerce/forsale/item/29094521",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/29094521/92185514-123c-421f-805d-ec6e1728e86b",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 146 €",
+   "Japanissa myyty (takki) mediaani 287 € (n=69)",
+   "⚠️ kate ~-25 € (ROI -15%, myy grailed ~202 €; Yahoo JP toteutuneet (takki): mediaani 287 €, p25 241 € (n=69) → geneerinen ~264 € × 1.15 EU-taso)",
+   "1700 SEK + ~15 € posti = 166 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1797750802,
+  "resale": 202,
+  "profit": -25,
+  "roi": -0.15,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 287 €, p25 241 € (n=69) → geneerinen ~264 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~202 € → käteen ~141 € kulujen ja tinkimisen jälkeen",
+   "osto 166 € + toimitus = 166 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "ULKH0djrbY",
   "brand": "Maison Margiela",
   "title": "Maison Margiela Rantakassi",
@@ -59260,175 +59421,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "tori-50080940",
-  "brand": "Fendi · Tori",
-  "title": "Fendi vetoketjullinen college",
-  "price": 60.0,
-  "value": 128,
-  "score": 2.14,
-  "label": "✅ DIILI",
-  "category": "huppari",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50080940",
-  "image": "https://img.tori.net/dynamic/default/item/50080940/9b38c1e6-7cd7-4577-9d55-afa8ca11f41f",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 140 €",
-   "Japanissa myyty mediaani 45 € (n=84)",
-   "⚠️ kate ~-20 € (ROI -31%, myy grailed ~67 €; brändiarvio ~96 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795062897,
-  "resale": 67,
-  "profit": -20,
-  "roi": -0.31,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~96 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~67 € → käteen ~47 € kulujen ja tinkimisen jälkeen",
-   "osto 60 € + toimitus = 67 €"
-  ],
-  "risk": {
-   "fake": 48,
-   "fake_level": "korkea",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-761851565",
-  "brand": "Arc'teryx · Tradera 🇸🇪",
-  "title": "Arc'teryx svarta shorts, storlek 8 (38)",
-  "price": 48.28,
-  "value": 137,
-  "score": 2.83,
-  "label": "🔥 KOVA DIILI",
-  "category": "housut",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/341736/761851565/arc-teryx-svarta-shorts-storlek-8-38-",
-  "image": "https://img.tradera.net/images/304/668904304_27e39b93-64fe-4dee-9640-eff6ede43246.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 95 €",
-   "Japanissa myyty mediaani 76 € (n=70)",
-   "⚠️ kate ~-14 € (ROI -22%, myy grailed ~72 €; brändiarvio ~103 € (ei mallivertailua eikä Yahoo-dataa))",
-   "555 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1795062897,
-  "resale": 72,
-  "profit": -14,
-  "roi": -0.22,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~103 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~72 € → käteen ~50 € kulujen ja tinkimisen jälkeen",
-   "osto 48 € + toimitus = 64 €"
-  ],
-  "risk": {
-   "fake": 22,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-761713250",
-  "brand": "Helmut Lang · Tradera 🇸🇪",
-  "title": "Helmut Lang-kjol",
-  "price": 23.49,
-  "value": 114,
-  "score": 4.85,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340347/761713250/helmut-lang-kjol",
-  "image": "https://img.tradera.net/images/508/667268508_db327c4d-1705-4897-a795-2d52f5de7726.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 71 €",
-   "Japanissa myyty (muu) mediaani 71 € (n=43)",
-   "kate ~1 € (ROI 1%, myy grailed ~58 €; Yahoo JP toteutuneet (muu): mediaani 71 €, p25 35 € (n=43) → geneerinen ~53 € × 1.15 EU-taso)",
-   "270 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1795062897,
-  "resale": 58,
-  "profit": 1,
-  "roi": 0.01,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (muu): mediaani 71 €, p25 35 € (n=43) → geneerinen ~53 € × 1.15 EU-taso",
-   "myynti grailed ~58 € → käteen ~40 € kulujen ja tinkimisen jälkeen",
-   "osto 23 € + toimitus = 39 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "?",
-   "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-762004476",
-  "brand": "Helmut Lang · Tradera 🇸🇪",
-  "title": "Helmut Lang-byxor",
-  "price": 46.98,
-  "value": 128,
-  "score": 2.73,
-  "label": "🔥 KOVA DIILI",
-  "category": "housut",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1631/762004476/helmut-lang-byxor",
-  "image": "https://img.tradera.net/images/985/669024985_911c73aa-5943-465a-8622-b2476d4d61db.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 71 €",
-   "Japanissa myyty (housut) mediaani 102 € (n=13)",
-   "⚠️ kate ~-10 € (ROI -16%, myy grailed ~76 €; Yahoo JP toteutuneet (housut): mediaani 102 €, p25 37 € (n=13) → geneerinen ~70 € × 1.15 EU-taso)",
-   "540 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1795062897,
-  "resale": 76,
-  "profit": -10,
-  "roi": -0.16,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (housut): mediaani 102 €, p25 37 € (n=13) → geneerinen ~70 € × 1.15 EU-taso",
-   "myynti grailed ~76 € → käteen ~53 € kulujen ja tinkimisen jälkeen",
-   "osto 47 € + toimitus = 63 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "?",
-   "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
   }
  }
 ]
