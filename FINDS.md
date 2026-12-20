@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 20.12.2026 11:09 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 20.12.2026 13:22 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 20.12.2026 11:09 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.2dehands.be/v/kleding-heren/schoenen/m2478781783-dior-sneakers-grijs-wit-mooie-staa"><img src="https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/3d0443d4-649b-43ba-befc-bf243be98dc4?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Dior · 2dehands 🇧🇪](https://www.2dehands.be/v/kleding-heren/schoenen/m2478781783-dior-sneakers-grijs-wit-mooie-staa)**<br>Dior Sneakers Grijs/Wit – Mooie Staa | **120 €**<br>arvio ~280 €<br>kate ~-18 €<br>⚠️ feikkiriski 52 | 2.33 | kengät<br>- | 20.12. 13:22 |
 | <a href="https://www.sellpy.fi/item/4tEOCmiHZ3"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-8/4tEOCmiHZ3-54e2-0.jpg" width="90"></a> | ✅ DIILI<br>**[The North Face](https://www.sellpy.fi/item/4tEOCmiHZ3)**<br>The North Face Fleece-takki | **26 €**<br>arvio ~56 €<br>kate ~-5 €<br>🩹 kunto: kulunut | 2.15 | takki<br>MEN-INT-XXL | 20.12. 11:09 |
 | <a href="https://www.sellpy.fi/item/teNBeqlcL2"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-21/teNBeqlcL2-f74b-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Givenchy](https://www.sellpy.fi/item/teNBeqlcL2)**<br>Givenchy Bleiseri | **66 €**<br>arvio ~216 €<br>kate ~41 € | 3.27 | takki<br>MEN-EU-56 | 20.12. 11:09 |
 | <a href="https://www.sellpy.fi/item/hOYOxeAhxx"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-k-5/hOYOxeAhxx-a9f0-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Filippa K](https://www.sellpy.fi/item/hOYOxeAhxx)**<br>Filippa K Kauluspaita | **12 €**<br>arvio ~36 €<br>kate ~-1 € | 3.0 | kauluspaita<br>MEN-INT-XL | 20.12. 11:09 |
@@ -110,4 +111,3 @@ Päivitetty 20.12.2026 11:09 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.blocket.se/recommerce/forsale/item/18859547"><img src="https://images.blocketcdn.se/dynamic/default/item/18859547/f09d9c05-3931-4fb1-93f0-5eabd44038e5" width="90"></a> | ✅ DIILI<br>**[Moncler · Blocket 🇸🇪](https://www.blocket.se/recommerce/forsale/item/18859547)**<br>Moncler dunjacka unisex vintage retro | **137 €**<br>arvio ~334 €<br>kate ~4 €<br>🟡 feikkiriski 40 | 2.44 | takki<br>- | 18.12. 15:53 |
 | <a href="https://www.2dehands.be/v/kleding-heren/jassen-zomer/m2478230192-aldo-brue-field-jacketnieuw-loro-piana-zegna-stijl"><img src="https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/bea81ea3-1f44-4fd4-946e-3d30bd196467?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Loro Piana · 2dehands 🇧🇪](https://www.2dehands.be/v/kleding-heren/jassen-zomer/m2478230192-aldo-brue-field-jacketnieuw-loro-piana-zegna-stijl)**<br>Aldo Bruè  Field JacketNieuw (Loro Piana/Zegna stijl) | **170 €**<br>arvio ~616 €<br>kate ~-109 €<br>⚠️ feikkiriski 50 | 3.62 | takki<br>- | 18.12. 15:53 |
 | <a href="https://www.sellpy.fi/item/6mHDfN7Owi"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-8/6mHDfN7Owi-6399-single.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Tuntematon (haku: chrome hearts)](https://www.sellpy.fi/item/6mHDfN7Owi)**<br>Laatikko chrome hearts | **21 €** (oli 22)<br>arvio ~170 € | 8.1 | muu<br>- | 18.12. 15:37 |
-| <a href="https://www.sellpy.fi/item/wf78ZBFm3X"><img src="https://prod.images.sellpy.net/photoRobot-fixed-22-l-4/wf78ZBFm3X-3adc-0-timed-sequence.jpg" width="90"></a> | 🚨 INSANE<br>**[Dior](https://www.sellpy.fi/item/wf78ZBFm3X)**<br>Christian Dior Nylonsukkahousut Diorfilla Ultra | **20 €**<br>arvio ~160 €<br>kate ~-18 €<br>🟡 feikkiriski 29 | 8.0 | muu<br>ONE SIZE | 18.12. 15:37 |
