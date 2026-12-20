@@ -1,5 +1,90 @@
 [
  {
+  "id": "dzQe58kuB0",
+  "brand": "Maison Margiela",
+  "title": "Maison Margiela Kangaslaukku Replica",
+  "price": 43.0,
+  "value": 119,
+  "score": 2.77,
+  "label": "🔥 KOVA DIILI",
+  "category": "laukku",
+  "condition": "Hyväksyttävä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/dzQe58kuB0",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-22-l-4/dzQe58kuB0-03d5-0-timed-sequence.jpg",
+  "reasons": [
+   "taso A",
+   "kangaslaukku ×0.4",
+   "replica ×1.2",
+   "malli 'replica' ~170 €",
+   "Sellpyn mediaani tälle brändille 122 €",
+   "Japanissa myyty (laukku) mediaani 117 € (n=8)",
+   "kate ~32 € (ROI 65%, myy vestiaire ~119 €; malli 'replica' ~170 € (taulukko: Replica/GAT myy hyvin mutta tarjontaa paljon))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797797026,
+  "resale": 119,
+  "profit": 32,
+  "roi": 0.65,
+  "exit": "vestiaire",
+  "resale_why": [
+   "malli 'replica' ~170 € (taulukko: Replica/GAT myy hyvin mutta tarjontaa paljon)",
+   "myynti vestiaire ~119 € → käteen ~81 € kulujen ja tinkimisen jälkeen",
+   "osto 43 € + toimitus = 49 €"
+  ],
+  "risk": {
+   "fake": 29,
+   "fake_level": "keski",
+   "cond": "kulunut",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
+   ]
+  }
+ },
+ {
+  "id": "W0yiw1CPLR",
+  "brand": "Roberto Cavalli",
+  "title": "Roberto Cavalli Paita",
+  "price": 23.0,
+  "value": 56,
+  "score": 2.43,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-INT-XXL",
+  "link": "https://www.sellpy.fi/item/W0yiw1CPLR",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-21/W0yiw1CPLR-4697-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 71 €",
+   "kate ~0 € (ROI 0%, myy grailed ~42 €; brändiarvio ~42 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797797026,
+  "resale": 42,
+  "profit": 0,
+  "roi": 0.0,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~42 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~42 € → käteen ~29 € kulujen ja tinkimisen jälkeen",
+   "osto 23 € + toimitus = 29 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "dba-27753624",
   "brand": "Brioni · DBA 🇩🇰",
   "title": "Brioni Nomentano blazer marineblå, made in Italy",
@@ -59368,82 +59453,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "UsJaQnK2qW",
-  "brand": "Valentino",
-  "title": "Valentino Silmälasit V2619",
-  "price": 30.0,
-  "value": 108,
-  "score": 3.6,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/UsJaQnK2qW",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/SUwvnaoRfV-bcc1-single.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 132 €",
-   "Japanissa myyty (muu) mediaani 19 € (n=38)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795077484,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 34,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "LNyxa4MDLj",
-  "brand": "Chanel",
-  "title": "Chanel Aurinkolasit 1242",
-  "price": 72.0,
-  "value": 320,
-  "score": 4.44,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/LNyxa4MDLj",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-23-l-2/kLJ11J3Xjc-8f21-single.jpg",
-  "reasons": [
-   "taso S",
-   "Sellpyn mediaani tälle brändille 134 €",
-   "Japanissa myyty (muu) mediaani 54 € (n=5)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795077484,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 34,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
   }
  }
 ]
