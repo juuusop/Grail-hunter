@@ -1,5 +1,165 @@
 [
  {
+  "id": "4tEOCmiHZ3",
+  "brand": "The North Face",
+  "title": "The North Face Fleece-takki",
+  "price": 26.0,
+  "value": 56,
+  "score": 2.15,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-INT-XXL",
+  "link": "https://www.sellpy.fi/item/4tEOCmiHZ3",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-8/4tEOCmiHZ3-54e2-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 41 €",
+   "⚠️ kate ~-5 € (ROI -17%, myy vinted ~29 €; brändiarvio ~42 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797764992,
+  "resale": 29,
+  "profit": -5,
+  "roi": -0.17,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~42 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~29 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
+   "osto 26 € + toimitus = 32 €"
+  ],
+  "risk": {
+   "fake": 8,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
+  "id": "teNBeqlcL2",
+  "brand": "Givenchy",
+  "title": "Givenchy Bleiseri",
+  "price": 66.0,
+  "value": 216,
+  "score": 3.27,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "MEN-EU-56",
+  "link": "https://www.sellpy.fi/item/teNBeqlcL2",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-21/teNBeqlcL2-f74b-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 96 €",
+   "Japanissa myyty mediaani 12 € (n=70)",
+   "kate ~41 € (ROI 57%, myy grailed ~162 €; brändiarvio ~162 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797764992,
+  "resale": 162,
+  "profit": 41,
+  "roi": 0.57,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~162 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~162 € → käteen ~113 € kulujen ja tinkimisen jälkeen",
+   "osto 66 € + toimitus = 72 €"
+  ],
+  "risk": {
+   "fake": 18,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "hOYOxeAhxx",
+  "brand": "Filippa K",
+  "title": "Filippa K Kauluspaita",
+  "price": 12.0,
+  "value": 36,
+  "score": 3.0,
+  "label": "🔥 KOVA DIILI",
+  "category": "kauluspaita",
+  "condition": "Hyvä",
+  "size": "MEN-INT-XL",
+  "link": "https://www.sellpy.fi/item/hOYOxeAhxx",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-5/hOYOxeAhxx-a9f0-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 30 €",
+   "⚠️ kate ~-1 € (ROI -5%, myy vinted ~19 €; brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797764992,
+  "resale": 19,
+  "profit": -1,
+  "roi": -0.05,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
+   "osto 12 € + toimitus = 18 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "DRHfVRek4v",
+  "brand": "Giorgio Armani",
+  "title": "Giorgio Armani Kauluspaita",
+  "price": 25.0,
+  "value": 67,
+  "score": 2.69,
+  "label": "🔥 KOVA DIILI",
+  "category": "kauluspaita",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-INT-L",
+  "link": "https://www.sellpy.fi/item/DRHfVRek4v",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-l-1/DRHfVRek4v-53a9-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 58 €",
+   "kate ~4 € (ROI 12%, myy grailed ~50 €; brändiarvio ~50 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1797764992,
+  "resale": 50,
+  "profit": 4,
+  "roi": 0.12,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~50 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~50 € → käteen ~35 € kulujen ja tinkimisen jälkeen",
+   "osto 25 € + toimitus = 31 €"
+  ],
+  "risk": {
+   "fake": 5,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "emmy-8321448444026",
   "brand": "The North Face · Emmy",
   "title": "The North Face Olkalaukku, koko Mini",
@@ -59276,151 +59436,6 @@
     "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
-  }
- },
- {
-  "id": "v5BC97YORw",
-  "brand": "Hope",
-  "title": "Hope Housut",
-  "price": 16.0,
-  "value": 49,
-  "score": 3.04,
-  "label": "🔥 KOVA DIILI",
-  "category": "housut",
-  "condition": "Hyvä",
-  "size": "PANTS-INCH-38",
-  "link": "https://www.sellpy.fi/item/v5BC97YORw",
-  "image": "https://prod.images.sellpy.net/photoRobot-hanging-8-k-7/e1em014uwG-d985-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 36 €",
-   "kate ~1 € (ROI 6%, myy vinted ~26 €; brändiarvio ~37 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795077484,
-  "resale": 26,
-  "profit": 1,
-  "roi": 0.06,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~37 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~26 € → käteen ~23 € kulujen ja tinkimisen jälkeen",
-   "osto 16 € + toimitus = 22 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "dQYexJPQYi",
-  "brand": "Paul Smith",
-  "title": "Paul Smith Pullover",
-  "price": 10.0,
-  "value": 49,
-  "score": 4.9,
-  "label": "🚨 INSANE",
-  "category": "neule",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/dQYexJPQYi",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-16/zhLQmnytvQ-0eea-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 35 €",
-   "kate ~7 € (ROI 46%, myy vinted ~26 €; brändiarvio ~37 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795077484,
-  "resale": 26,
-  "profit": 7,
-  "roi": 0.46,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~37 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~26 € → käteen ~23 € kulujen ja tinkimisen jälkeen",
-   "osto 10 € + toimitus = 16 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "5fT6TzpCSH",
-  "brand": "Tiger of Sweden",
-  "title": "Tiger of Sweden Bleiseri",
-  "price": 20.0,
-  "value": 65,
-  "score": 3.24,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Hyvä",
-  "size": "MEN-EU-54",
-  "link": "https://www.sellpy.fi/item/5fT6TzpCSH",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-7-k-6/5fT6TzpCSH-45ba-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 26 €",
-   "kate ~5 € (ROI 19%, myy vinted ~34 €; brändiarvio ~49 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795077484,
-  "resale": 34,
-  "profit": 5,
-  "roi": 0.19,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~49 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~34 € → käteen ~31 € kulujen ja tinkimisen jälkeen",
-   "osto 20 € + toimitus = 26 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "ceDWcYMKCu",
-  "brand": "New Balance (haku: made in usa new balance)",
-  "title": "New Balance Lenkkitossut 990v5",
-  "price": 90.0,
-  "value": 129,
-  "score": 1.43,
-  "label": "💎 HARVINAINEN",
-  "category": "kengät",
-  "condition": "Hyvä",
-  "size": "SHOES-EU-44",
-  "link": "https://www.sellpy.fi/item/ceDWcYMKCu",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-7/ceDWcYMKCu-e23c-0.jpg",
-  "reasons": [
-   "tiedoissa 'made in usa', brändiksi listattu 'New Balance'",
-   "harvinainen: verkko"
-  ],
-  "source": "haku",
-  "old_price": null,
-  "ts": 1795077486,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
