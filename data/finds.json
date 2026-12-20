@@ -1,5 +1,47 @@
 [
  {
+  "id": "dba-27748408",
+  "brand": "Acronym · DBA 🇩🇰",
+  "title": "Nike ACRONYM Air Force 1 sneakers med lynlås, str. 44,5, sorte",
+  "price": 352.43,
+  "value": 798,
+  "score": 2.26,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "SHOES-EU-44",
+  "link": "https://www.dba.dk/recommerce/forsale/item/27748408",
+  "image": "https://images.dbastatic.dk/dynamic/default/item/27748408/e5f2368d-3842-4f9a-b03c-8f31a962a467",
+  "reasons": [
+   "harvinainen brändi",
+   "taso S",
+   "Japanissa myyty (kengät) mediaani 38 € (n=25)",
+   "⚠️ kate ~-345 € (ROI -98%, myy vestiaire ~10 €; Yahoo JP toteutuneet (kengät): mediaani 38 €, p25 16 € (n=25) → geneerinen ~27 € × 1.15 EU-taso)",
+   "2500 DKK + ~18 € posti = 352 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "dba",
+  "old_price": null,
+  "ts": 1797802756,
+  "resale": 10,
+  "profit": -345,
+  "roi": -0.98,
+  "exit": "vestiaire",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 38 €, p25 16 € (n=25) → geneerinen ~27 € × 1.15 EU-taso",
+   "massakollaboraatio/diffuusio 'nike' ×0.35",
+   "myynti vestiaire ~10 € → käteen ~7 € kulujen ja tinkimisen jälkeen",
+   "osto 352 € + toimitus = 352 €"
+  ],
+  "risk": {
+   "fake": 4,
+   "fake_level": "matala",
+   "cond": "?",
+   "why": [
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "dzQe58kuB0",
   "brand": "Maison Margiela",
   "title": "Maison Margiela Kangaslaukku Replica",
@@ -59409,44 +59451,6 @@
    "brändiarvio ~108 € (ei mallivertailua eikä Yahoo-dataa)",
    "myynti vestiaire ~108 € → käteen ~73 € kulujen ja tinkimisen jälkeen",
    "osto 50 € + toimitus = 56 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "q8lDJY43Lt",
-  "brand": "Our Legacy",
-  "title": "Our Legacy T-paita",
-  "price": 11.0,
-  "value": 50,
-  "score": 4.5,
-  "label": "🚨 INSANE",
-  "category": "t-paita",
-  "condition": "Hyvä",
-  "size": "MEN-EU-52",
-  "link": "https://www.sellpy.fi/item/q8lDJY43Lt",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-9-k-9/4HiK8lKPdk-5b45-0.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 71 €",
-   "kate ~9 € (ROI 52%, myy grailed ~38 €; brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795077484,
-  "resale": 38,
-  "profit": 9,
-  "roi": 0.52,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~38 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
-   "osto 11 € + toimitus = 17 €",
-   "t-paita: matala kate-kategoria, paljon tarjontaa"
   ],
   "risk": {
    "fake": 2,
