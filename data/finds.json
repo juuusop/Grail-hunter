@@ -1,5 +1,155 @@
 [
  {
+  "id": "ULKH0djrbY",
+  "brand": "Maison Margiela",
+  "title": "Maison Margiela Rantakassi",
+  "price": 62.0,
+  "value": 170,
+  "score": 2.74,
+  "label": "📉 🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/ULKH0djrbY",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/ULKH0djrbY-3f21-single.jpg",
+  "reasons": [
+   "hinta laski 75 → 62 €",
+   "taso A",
+   "rantakassi ×0.5",
+   "replica ×1.2",
+   "malli 'replica' ~170 €",
+   "Sellpyn mediaani tälle brändille 122 €",
+   "Japanissa myyty (muu) mediaani 114 € (n=39)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": 75.0,
+  "ts": 1797745099,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 18,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "D09coqyysD",
+  "brand": "C.P. Company",
+  "title": "C.P. Company Ulkoiluhousut",
+  "price": 28.0,
+  "value": 139,
+  "score": 4.95,
+  "label": "📉 🚨 INSANE",
+  "category": "housut",
+  "condition": "Erittäin hyvä",
+  "size": "MEN-INT-L",
+  "link": "https://www.sellpy.fi/item/D09coqyysD",
+  "image": "https://prod.images.sellpy.net/photoRobot-hanging-9-j-1/D09coqyysD-28d6-0.jpg",
+  "reasons": [
+   "hinta laski 167 → 28 €",
+   "taso C",
+   "goggle ×1.4",
+   "Sellpyn mediaani tälle brändille 76 €",
+   "kate ~39 € (ROI 114%, myy grailed ~104 €; brändiarvio ~104 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": 167.0,
+  "ts": 1797745100,
+  "resale": 104,
+  "profit": 39,
+  "roi": 1.14,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~104 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~104 € → käteen ~72 € kulujen ja tinkimisen jälkeen",
+   "osto 28 € + toimitus = 34 €"
+  ],
+  "risk": {
+   "fake": 7,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "OBStczPMb1",
+  "brand": "Levi Strauss & Co (haku: jjjjound)",
+  "title": "Levi Strauss & Co Baseball-lakki",
+  "price": 36.0,
+  "value": 132,
+  "score": 3.66,
+  "label": "📉 🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "ONE SIZE",
+  "link": "https://www.sellpy.fi/item/OBStczPMb1",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-21-l-4/JYBMtNh7df-b8a0-0.jpg",
+  "reasons": [
+   "hinta laski 38 → 36 €",
+   "tiedoissa 'jjjjound', brändiksi listattu 'Levi Strauss & Co'",
+   "nahka ×1.1",
+   "leather ×1.1"
+  ],
+  "source": "haku",
+  "old_price": 38.0,
+  "ts": 1797745100,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "X9f5eq19eh",
+  "brand": "New Balance (haku: made in usa new balance)",
+  "title": "New Balance Lenkkarit 997",
+  "price": 49.0,
+  "value": 100,
+  "score": 2.04,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "Hyväksyttävä",
+  "size": "SHOES-EU-44",
+  "link": "https://www.sellpy.fi/item/X9f5eq19eh",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-10/X9f5eq19eh-9d2c-0.jpg",
+  "reasons": [
+   "tiedoissa 'made in usa', brändiksi listattu 'New Balance'"
+  ],
+  "source": "haku",
+  "old_price": null,
+  "ts": 1797745100,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
+   ]
+  }
+ },
+ {
   "id": "tori-51438674",
   "brand": "Maison Margiela · Tori",
   "title": "Maison margiela tennarit 44,5",
@@ -59278,182 +59428,6 @@
    "cond": "?",
    "why": [
     "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-761873282",
-  "brand": "Helmut Lang · Tradera 🇸🇪",
-  "title": "Helmut Lang-tröja",
-  "price": 28.71,
-  "value": 142,
-  "score": 4.96,
-  "label": "🚨 INSANE",
-  "category": "neule",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/1629/761873282/helmut-lang-troja",
-  "image": "https://img.tradera.net/images/655/668921655_3788d84a-3454-45ca-8523-57c6428de9f2.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 71 €",
-   "Japanissa myyty mediaani 84 € (n=78)",
-   "kate ~29 € (ROI 66%, myy grailed ~106 €; brändiarvio ~106 € (ei mallivertailua eikä Yahoo-dataa))",
-   "330 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1795062897,
-  "resale": 106,
-  "profit": 29,
-  "roi": 0.66,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~106 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~106 € → käteen ~74 € kulujen ja tinkimisen jälkeen",
-   "osto 29 € + toimitus = 45 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "?",
-   "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2467462866",
-  "brand": "Dior · Marktplaats 🇳🇱",
-  "title": "Dior B25 Sneakers - Zwart/Wit",
-  "price": 85.0,
-  "value": 280,
-  "score": 3.29,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2467462866-dior-b25-sneakers-zwart-wit",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/52af59eb-de21-4000-a783-37f0fb8b1c6d?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 142 €",
-   "Japanissa myyty mediaani 26 € (n=83)",
-   "kate ~17 € (ROI 20%, myy grailed ~147 €; brändiarvio ~210 € (ei mallivertailua eikä Yahoo-dataa))",
-   "65 EUR + ~20 € posti = 85 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795062897,
-  "resale": 147,
-  "profit": 17,
-  "roi": 0.2,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~210 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~147 € → käteen ~102 € kulujen ja tinkimisen jälkeen",
-   "osto 85 € + toimitus = 85 €"
-  ],
-  "risk": {
-   "fake": 52,
-   "fake_level": "korkea",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2467452277",
-  "brand": "Dior · Marktplaats 🇳🇱",
-  "title": "Dior B22 Sneakers – Black |Maat 43",
-  "price": 120.0,
-  "value": 280,
-  "score": 2.33,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "Zo goed als nieuw",
-  "size": "SHOES-EU-43",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2467452277-dior-b22-sneakers-black-maat-43",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7028f005-67e1-4697-a8e8-88c860eff206?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "harvinainen: mesh",
-   "Sellpyn mediaani tälle brändille 142 €",
-   "Japanissa myyty mediaani 26 € (n=83)",
-   "⚠️ kate ~-18 € (ROI -15%, myy grailed ~147 €; brändiarvio ~210 € (ei mallivertailua eikä Yahoo-dataa))",
-   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795062897,
-  "resale": 147,
-  "profit": -18,
-  "roi": -0.15,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~210 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~147 € → käteen ~102 € kulujen ja tinkimisen jälkeen",
-   "osto 120 € + toimitus = 120 €"
-  ],
-  "risk": {
-   "fake": 52,
-   "fake_level": "korkea",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2467449667",
-  "brand": "Dior · Marktplaats 🇳🇱",
-  "title": "Dior B30 Sneakers – Black / White  | Maat 44",
-  "price": 120.0,
-  "value": 280,
-  "score": 2.33,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "Zo goed als nieuw",
-  "size": "SHOES-EU-44",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2467449667-dior-b30-sneakers-black-white-maat-44",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8c3d4faa-c3a2-4442-aff6-6072bd69ab73?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "harvinainen: mesh",
-   "Sellpyn mediaani tälle brändille 142 €",
-   "Japanissa myyty mediaani 26 € (n=83)",
-   "⚠️ kate ~-18 € (ROI -15%, myy grailed ~147 €; brändiarvio ~210 € (ei mallivertailua eikä Yahoo-dataa))",
-   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795062897,
-  "resale": 147,
-  "profit": -18,
-  "roi": -0.15,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~210 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~147 € → käteen ~102 € kulujen ja tinkimisen jälkeen",
-   "osto 120 € + toimitus = 120 €"
-  ],
-  "risk": {
-   "fake": 52,
-   "fake_level": "korkea",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta"
    ]
   }
  }

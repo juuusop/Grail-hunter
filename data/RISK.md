@@ -1,6 +1,6 @@
 # Feikki- ja kuntoriski löydöissä
 
-1435 löytöä (data/finds.json). Heuristiikka: risk.py.
+1433 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **10%**, keskitaso: 28%
 - kulunut/huono kunto: **17%**, kunto ei tiedossa: 14%
@@ -10,14 +10,14 @@
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
 | sellpy.fi | 1053 | 0% | 21% | 22% | 0% |
-| marktplaats.nl | 150 | 41% | 39% | 4% | 7% |
-| tori.fi | 112 | 41% | 51% | 0% | 100% |
-| 2dehands.be | 36 | 28% | 39% | 3% | 8% |
+| marktplaats.nl | 146 | 39% | 40% | 4% | 7% |
+| tori.fi | 114 | 42% | 50% | 0% | 100% |
+| 2dehands.be | 37 | 30% | 38% | 3% | 8% |
 | blocket.se | 34 | 38% | 59% | 0% | 100% |
 | dba.dk | 16 | 50% | 50% | 0% | 100% |
 | emmy.fi | 13 | 0% | 23% | 0% | 0% |
-| tradera.com | 10 | 10% | 50% | 0% | 100% |
 | finn.no | 9 | 11% | 67% | 0% | 100% |
+| tradera.com | 9 | 11% | 56% | 0% | 100% |
 | huuto.net | 2 | 50% | 50% | 0% | 100% |
 
 ## Kategorioittain
@@ -25,11 +25,11 @@
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
 | muu | 397 | 31% | 14% |
-| takki | 345 | 35% | 19% |
-| kengät | 184 | 58% | 24% |
-| neule | 140 | 14% | 13% |
+| takki | 345 | 36% | 19% |
+| kengät | 182 | 57% | 25% |
+| neule | 140 | 15% | 13% |
 | asuste | 109 | 82% | 5% |
-| housut | 98 | 6% | 20% |
+| housut | 98 | 6% | 19% |
 | laukku | 81 | 58% | 10% |
 | huppari | 30 | 23% | 27% |
 | t-paita | 27 | 30% | 41% |
@@ -47,20 +47,20 @@
 | Chanel | 14 | 100% | 14% |
 | Chrome Hearts | 3 | 100% | 0% |
 | Fendi | 5 | 100% | 20% |
-| Maison Margiela | 18 | 94% | 0% |
-| Canada Goose | 65 | 92% | 5% |
+| Maison Margiela | 19 | 95% | 0% |
+| Canada Goose | 66 | 92% | 5% |
 | Arc'teryx | 102 | 92% | 1% |
 | Givenchy | 10 | 90% | 30% |
 | Moncler | 79 | 90% | 9% |
+| Balenciaga | 24 | 88% | 8% |
 | Celine | 15 | 87% | 20% |
-| Balenciaga | 22 | 86% | 9% |
 | Hermès | 7 | 86% | 0% |
 | Supreme | 14 | 86% | 57% |
-| Dior | 46 | 85% | 7% |
 | Valentino | 26 | 85% | 4% |
 | Prada | 19 | 84% | 21% |
 | Saint Laurent | 12 | 83% | 8% |
 | Loewe | 6 | 83% | 0% |
+| Dior | 41 | 83% | 7% |
 | Gucci | 15 | 80% | 20% |
 | Rick Owens | 4 | 75% | 0% |
 | Acne Studios | 8 | 62% | 50% |
@@ -79,6 +79,7 @@
 - 80 · [Valentino musta hobo-olkalaukku kultaisilla yksityiskohdilla](https://www.tori.fi/recommerce/forsale/item/50671808) 49 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Valentino olkalaukku](https://www.tori.fi/recommerce/forsale/item/50390553) 47 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Käyttämätön Valentino tum.sininen medium laukku käsilaukku](https://www.tori.fi/recommerce/forsale/item/50134394) 50 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
+- 65 · [Maison margiela tennarit 44,5](https://www.tori.fi/recommerce/forsale/item/51438674) 80 € (arvio 332 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Salomon Cross Dust MM6 x Maison Margiela LimitedEdition 40,5](https://www.marktplaats.nl/v/kleding-dames/schoenen/m2477647147-salomon-cross-dust-mm6-x-maison-margiela-limitededition-40-5) 95 € (arvio 368 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
 - 65 · [Aldo Bruè sneakers 42 (valt als 42.5)Loro Piana stijl](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478109587-aldo-brue-sneakers-42-valt-als-42-5-loro-piana-stijl) 140 € (arvio 490 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
 - 65 · [Aldo Bruè sneakers 42 (valt als 42.5)Loro Piana stijl](https://www.2dehands.be/v/kleding-heren/schoenen/m2478108276-aldo-brue-sneakers-42-valt-als-42-5-loro-piana-stijl) 140 € (arvio 490 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
@@ -88,4 +89,3 @@
 - 65 · [Balenciaga tennarit koko 45, mustat](https://www.tori.fi/recommerce/forsale/item/50943602) 80 € (arvio 293 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Hermes skor stl 44](https://www.blocket.se/recommerce/forsale/item/28550773) 158 € (arvio 532 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Hermès Zwarte Sneakers - Nieuw 1 op 1](https://www.marktplaats.nl/v/kleding-dames/schoenen/m2473132424-hermes-zwarte-sneakers-nieuw-1-op-1) 145 € (arvio 588 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
-- 65 · [Dior B30 Zwarte Sneakers Maat 45](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2470448241-dior-b30-zwarte-sneakers-maat-45) 80 € (arvio 280 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
