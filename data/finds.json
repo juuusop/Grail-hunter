@@ -1,5 +1,48 @@
 [
  {
+  "id": "tori-51505631",
+  "brand": "Canada Goose · Tori",
+  "title": "Canada Goose Expedition Parka",
+  "price": 150.0,
+  "value": 380,
+  "score": 2.53,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51505631",
+  "image": "https://img.tori.net/dynamic/default/item/51505631/7363deb8-6028-41e2-b17e-d54620b64cb1",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 166 €",
+   "Japanissa myyty (takki) mediaani 265 € (n=44)",
+   "⚠️ kate ~-39 € (ROI -25%, myy grailed ~169 €; Yahoo JP toteutuneet (takki): mediaani 265 €, p25 178 € (n=44) → geneerinen ~222 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797894500,
+  "resale": 169,
+  "profit": -39,
+  "roi": -0.25,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 265 €, p25 178 € (n=44) → geneerinen ~222 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~169 € → käteen ~118 € kulujen ja tinkimisen jälkeen",
+   "osto 150 € + toimitus = 157 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "dNe5YIjhEs",
   "brand": "Marni",
   "title": "Marni Kaulakoru",
@@ -59389,48 +59432,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "iQ5gJFqtXH",
-  "brand": "Rick Owens",
-  "title": "Rick Owens Rannelämmittimet Island",
-  "price": 115.0,
-  "value": 194,
-  "score": 1.68,
-  "label": "📉 💎 HARVINAINEN",
-  "category": "asuste",
-  "condition": "Hyvä",
-  "size": "GLOVES-INT-S",
-  "link": "https://www.sellpy.fi/item/iQ5gJFqtXH",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-22-l-4/jBddW21J2f-c2c9-single.jpg",
-  "reasons": [
-   "hinta laski 125 → 115 €",
-   "taso A",
-   "archive ×1.2",
-   "runway ×1.4",
-   "harvinainen: runway",
-   "Sellpyn mediaani tälle brändille 154 €",
-   "Japanissa myyty mediaani 245 € (n=86)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": 125.0,
-  "ts": 1795132276,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
   }
  }
 ]

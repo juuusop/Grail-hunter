@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 21.12.2026 19:28 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 21.12.2026 23:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 21.12.2026 19:28 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.tori.fi/recommerce/forsale/item/51505631"><img src="https://img.tori.net/dynamic/default/item/51505631/7363deb8-6028-41e2-b17e-d54620b64cb1" width="90"></a> | 🔥 KOVA DIILI<br>**[Canada Goose · Tori](https://www.tori.fi/recommerce/forsale/item/51505631)**<br>Canada Goose Expedition Parka | **150 €**<br>arvio ~380 €<br>kate ~-39 €<br>🟡 feikkiriski 40 | 2.53 | takki<br>- | 21.12. 23:08 |
 | <a href="https://www.sellpy.fi/item/pOheAXxJ1i"><img src="https://prod.images.sellpy.net/photoRobot-standard-4-k-2/EFzkVfK5fU-fa7a-0.jpg" width="90"></a> | ✅ DIILI<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/pOheAXxJ1i)**<br>New Balance Collegepaita | **33 €**<br>arvio ~80 € | 2.43 | huppari<br>MEN-INT-L | 21.12. 19:28 |
 | <a href="https://www.sellpy.fi/item/yWr9VC3Bot"><img src="https://prod.images.sellpy.net/photoRobot-hanging-8-k-2/Sg1H3FWsnz-b2d1-0.jpg" width="90"></a> | 🚨 INSANE<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/yWr9VC3Bot)**<br>New Balance Olohousut | **24 €**<br>arvio ~96 € | 4.02 | housut<br>MEN-INT-L | 21.12. 19:28 |
 | <a href="https://www.sellpy.fi/item/NutxmrKQW8"><img src="https://prod.images.sellpy.net/photoRobot-standard-6-k-6/NutxmrKQW8-2d28-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Marc Bellucci (haku: kashmir)](https://www.sellpy.fi/item/NutxmrKQW8)**<br>Marc Bellucci Kaulahuivi | **12 €**<br>arvio ~47 € | 3.91 | muu<br>- | 21.12. 19:28 |
@@ -110,4 +111,3 @@ Päivitetty 21.12.2026 19:28 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/X9f5eq19eh"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-10/X9f5eq19eh-9d2c-0.jpg" width="90"></a> | ✅ DIILI<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/X9f5eq19eh)**<br>New Balance Lenkkarit 997 | **49 €**<br>arvio ~100 €<br>🩹 kunto: kulunut | 2.04 | kengät<br>SHOES-EU-44 | 20.12. 05:38 |
 | <a href="https://www.sellpy.fi/item/ULKH0djrbY"><img src="https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/ULKH0djrbY-3f21-single.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Maison Margiela](https://www.sellpy.fi/item/ULKH0djrbY)**<br>Maison Margiela Rantakassi | **62 €** (oli 75)<br>arvio ~170 € | 2.74 | muu<br>- | 20.12. 05:38 |
 | <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478752845-balenciaga-speed-2-0-sneaker-schoenen"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7c85ba26-75ff-463a-a982-03e0b88dc226?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Balenciaga · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478752845-balenciaga-speed-2-0-sneaker-schoenen)**<br>Balenciaga speed 2.0 sneaker schoenen | **110 €**<br>arvio ~231 €<br>kate ~-26 €<br>⚠️ feikkiriski 56 | 2.1 | neule<br>- | 20.12. 01:34 |
-| <a href="https://www.2dehands.be/v/kleding-dames/schoenen/m2478571526-sneakers-balenciaga-track"><img src="https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/c824f200-46e8-4e0c-b28a-05a067a4b777?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Balenciaga · 2dehands 🇧🇪](https://www.2dehands.be/v/kleding-dames/schoenen/m2478571526-sneakers-balenciaga-track)**<br>Sneakers balenciaga track | **120 €**<br>arvio ~308 €<br>kate ~-80 €<br>⚠️ feikkiriski 52 | 2.57 | kengät<br>- | 20.12. 01:34 |
