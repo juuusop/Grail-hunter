@@ -1,5 +1,91 @@
 [
  {
+  "id": "emmy-8321686372474",
+  "brand": "Valentino · Emmy",
+  "title": "Alex Valentino Käsilaukku, koko Midi",
+  "price": 49.9,
+  "value": 162,
+  "score": 3.25,
+  "label": "🔥 KOVA DIILI",
+  "category": "laukku",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://emmy.fi/products/id3162648",
+  "image": "https://cdn.shopify.com/s/files/1/0749/8199/files/3162648-FAF3JS.jpg?v=1797820362",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 134 €",
+   "Japanissa myyty mediaani 27 € (n=42)",
+   "kate ~27 € (ROI 48%, myy vestiaire ~122 €; brändiarvio ~122 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "emmy",
+  "old_price": null,
+  "ts": 1797834600,
+  "resale": 122,
+  "profit": 27,
+  "roi": 0.48,
+  "exit": "vestiaire",
+  "resale_why": [
+   "brändiarvio ~122 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vestiaire ~122 € → käteen ~83 € kulujen ja tinkimisen jälkeen",
+   "osto 50 € + toimitus = 56 €"
+  ],
+  "risk": {
+   "fake": 32,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "Emmy tarkastaa tuotteet itse"
+   ]
+  }
+ },
+ {
+  "id": "tori-51483143",
+  "brand": "Chanel · Tori",
+  "title": "Chanel-lenkkarit – hopea/valkoinen, koko 43",
+  "price": 120.0,
+  "value": 532,
+  "score": 4.43,
+  "label": "🚨 INSANE",
+  "category": "kengät",
+  "condition": "-",
+  "size": "SHOES-EU-43",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51483143",
+  "image": "https://img.tori.net/dynamic/default/item/51483143/6f97cdc7-a09b-41a1-a57f-0acadff8cb1f",
+  "reasons": [
+   "taso S",
+   "Sellpyn mediaani tälle brändille 122 €",
+   "Japanissa myyty (kengät) mediaani 148 € (n=5)",
+   "⚠️ kate ~-61 € (ROI -48%, myy grailed ~94 €; Yahoo JP toteutuneet (kengät): mediaani 148 €, p25 99 € (n=5) → geneerinen ~124 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797834600,
+  "resale": 94,
+  "profit": -61,
+  "roi": -0.48,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 148 €, p25 99 € (n=5) → geneerinen ~124 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~94 € → käteen ~66 € kulujen ja tinkimisen jälkeen",
+   "osto 120 € + toimitus = 127 €"
+  ],
+  "risk": {
+   "fake": 65,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "PQHclccwjK",
   "brand": "Y-3",
   "title": "Y-3 T-paita",
@@ -59354,95 +59440,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "tori-50074609",
-  "brand": "Stone Island · Tori",
-  "title": "Stone Island Shadow Project -housut",
-  "price": 130.0,
-  "value": 192,
-  "score": 1.47,
-  "label": "💎 HARVINAINEN",
-  "category": "housut",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50074609",
-  "image": "https://img.tori.net/dynamic/default/item/50074609/edffab48-6e34-4619-9cf6-8c697bd5ad55",
-  "reasons": [
-   "taso B",
-   "shadow project ×1.6",
-   "harvinainen: shadow project",
-   "Sellpyn mediaani tälle brändille 118 €",
-   "⚠️ kate ~-67 € (ROI -49%, myy grailed ~101 €; brändiarvio ~144 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795096582,
-  "resale": 101,
-  "profit": -67,
-  "roi": -0.49,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~144 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~101 € → käteen ~70 € kulujen ja tinkimisen jälkeen",
-   "osto 130 € + toimitus = 137 €"
-  ],
-  "risk": {
-   "fake": 28,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tradera-761814329",
-  "brand": "Alexander McQueen · Tradera 🇸🇪",
-  "title": "Alexander McQueen sneakers",
-  "price": 93.87,
-  "value": 200,
-  "score": 2.13,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tradera.com/item/340303/761814329/alexander-mcqueen-sneakers",
-  "image": "https://img.tradera.net/images/606/668873606_8b0b0e5a-013d-409c-b2a8-6720a9686f00.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 124 €",
-   "Japanissa myyty (kengät) mediaani 56 € (n=5)",
-   "⚠️ kate ~-88 € (ROI -80%, myy grailed ~33 €; Yahoo JP toteutuneet (kengät): mediaani 56 €, p25 29 € (n=5) → geneerinen ~42 € × 1.15 EU-taso)",
-   "1079 SEK, Ruotsi: tarkista toimitus Suomeen"
-  ],
-  "source": "tradera",
-  "old_price": null,
-  "ts": 1795096582,
-  "resale": 33,
-  "profit": -88,
-  "roi": -0.8,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 56 €, p25 29 € (n=5) → geneerinen ~42 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~33 € → käteen ~22 € kulujen ja tinkimisen jälkeen",
-   "osto 94 € + toimitus = 110 €"
-  ],
-  "risk": {
-   "fake": 42,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "Traderan ostajansuoja kattaa 'ei vastaa kuvausta'",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
   }
  }
 ]
