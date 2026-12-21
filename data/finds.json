@@ -1,5 +1,49 @@
 [
  {
+  "id": "tori-42512541",
+  "brand": "Valentino · Tori",
+  "title": "Red Valentino 38 tennarit",
+  "price": 49.0,
+  "value": 200,
+  "score": 4.07,
+  "label": "🚨 INSANE",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/42512541",
+  "image": "https://img.tori.net/dynamic/default/item/42512541/8803bdb0-1e91-412e-b6c1-59b1d6072749",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 134 €",
+   "Japanissa myyty mediaani 27 € (n=42)",
+   "kate ~17 € (ROI 30%, myy grailed ~105 €; brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797814284,
+  "resale": 105,
+  "profit": 17,
+  "roi": 0.3,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~105 € → käteen ~73 € kulujen ja tinkimisen jälkeen",
+   "osto 49 € + toimitus = 56 €"
+  ],
+  "risk": {
+   "fake": 65,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "dba-27748408",
   "brand": "Acronym · DBA 🇩🇰",
   "title": "Nike ACRONYM Air Force 1 sneakers med lynlås, str. 44,5, sorte",
@@ -59420,43 +59464,6 @@
     "paljon väärennetty brändi",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
-  }
- },
- {
-  "id": "Z3gA33iq4F",
-  "brand": "Klättermusen",
-  "title": "Klättermusen Puhelinlaukku",
-  "price": 50.0,
-  "value": 144,
-  "score": 2.88,
-  "label": "🔥 KOVA DIILI",
-  "category": "laukku",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/Z3gA33iq4F",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-7/Z3gA33iq4F-74ad-0-timed-sequence.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 86 €",
-   "kate ~18 € (ROI 31%, myy vestiaire ~108 €; brändiarvio ~108 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795077484,
-  "resale": 108,
-  "profit": 18,
-  "roi": 0.31,
-  "exit": "vestiaire",
-  "resale_why": [
-   "brändiarvio ~108 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vestiaire ~108 € → käteen ~73 € kulujen ja tinkimisen jälkeen",
-   "osto 50 € + toimitus = 56 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]

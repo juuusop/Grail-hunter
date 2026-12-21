@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 20.12.2026 21:39 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 21.12.2026 00:51 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 20.12.2026 21:39 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.tori.fi/recommerce/forsale/item/42512541"><img src="https://img.tori.net/dynamic/default/item/42512541/8803bdb0-1e91-412e-b6c1-59b1d6072749" width="90"></a> | 🚨 INSANE<br>**[Valentino · Tori](https://www.tori.fi/recommerce/forsale/item/42512541)**<br>Red Valentino 38 tennarit | **49 €**<br>arvio ~200 €<br>kate ~17 €<br>⚠️ feikkiriski 65 | 4.07 | kengät<br>- | 21.12. 00:51 |
 | <a href="https://www.dba.dk/recommerce/forsale/item/27748408"><img src="https://images.dbastatic.dk/dynamic/default/item/27748408/e5f2368d-3842-4f9a-b03c-8f31a962a467" width="90"></a> | ✅ DIILI<br>**[Acronym · DBA 🇩🇰](https://www.dba.dk/recommerce/forsale/item/27748408)**<br>Nike ACRONYM Air Force 1 sneakers med lynlås, str. 44,5, sor | **352 €**<br>arvio ~798 €<br>kate ~-345 € | 2.26 | kengät<br>SHOES-EU-44 | 20.12. 21:39 |
 | <a href="https://www.sellpy.fi/item/dzQe58kuB0"><img src="https://prod.images.sellpy.net/photoRobot-fixed-22-l-4/dzQe58kuB0-03d5-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Maison Margiela](https://www.sellpy.fi/item/dzQe58kuB0)**<br>Maison Margiela Kangaslaukku Replica | **43 €**<br>arvio ~119 €<br>kate ~32 €<br>🟡 feikkiriski 29 · 🩹 kunto: kulunut | 2.77 | laukku<br>- | 20.12. 20:03 |
 | <a href="https://www.sellpy.fi/item/W0yiw1CPLR"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-21/W0yiw1CPLR-4697-0.jpg" width="90"></a> | ✅ DIILI<br>**[Roberto Cavalli](https://www.sellpy.fi/item/W0yiw1CPLR)**<br>Roberto Cavalli Paita | **23 €**<br>arvio ~56 €<br>kate ~0 €<br>🩹 kunto: kulunut | 2.43 | muu<br>MEN-INT-XXL | 20.12. 20:03 |
@@ -110,4 +111,3 @@ Päivitetty 20.12.2026 21:39 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/v3krtxmjtg"><img src="https://prod.images.sellpy.net/photoRobot-standard-4-k-15/v3krtxmjtg-808e-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Colombo](https://www.sellpy.fi/item/v3krtxmjtg)**<br>Colombo Neulepaita | **34 €**<br>arvio ~163 €<br>kate ~-7 € | 4.79 | neule<br>WMN-EU-46 | 18.12. 23:38 |
 | <a href="https://www.sellpy.fi/item/wCEsAxFV92"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/Kui8xdiMV3-63a2-single.jpg" width="90"></a> | ✅ DIILI<br>**[Gucci](https://www.sellpy.fi/item/wCEsAxFV92)**<br>Gucci Silmälasit GG2114 | **37 €**<br>arvio ~90 €<br>🟡 feikkiriski 27 · 🩹 kunto: kulunut | 2.42 | muu<br>- | 18.12. 23:38 |
 | <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478162086-loro-piana-sneakers-heren-louis-vuitton-tatic-dior-cd-2026"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c07a949e-3749-48d0-aeb5-b98e78787c10?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Louis Vuitton · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478162086-loro-piana-sneakers-heren-louis-vuitton-tatic-dior-cd-2026)**<br>Loro Piana Sneakers Heren Louis Vuitton Tatic Dior CD 2026 | **200 €**<br>arvio ~420 €<br>kate ~-129 €<br>⚠️ feikkiriski 52 | 2.1 | kengät<br>- | 18.12. 20:38 |
-| <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478133572-dior-b25-sneaker-grijs-maat-43"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ea651fbb-c2cb-4df7-8f35-97e51aa370c6?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Dior · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478133572-dior-b25-sneaker-grijs-maat-43)**<br>Dior B25 Sneaker Grijs maat 43 | **80 €**<br>arvio ~235 €<br>kate ~6 €<br>⚠️ feikkiriski 52 · 🩹 kunto: kulunut | 2.94 | kengät<br>SHOES-EU-43 | 18.12. 20:38 |
