@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 22.12.2026 15:49 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 22.12.2026 18:24 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,8 @@ Päivitetty 22.12.2026 15:49 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.tori.fi/recommerce/forsale/item/50908778"><img src="https://img.tori.net/dynamic/default/item/50908778/3dc2a1d7-c591-460b-ba0c-94d4e0c09f4a" width="90"></a> | ✅ DIILI<br>**[Helmut Lang · Tori](https://www.tori.fi/recommerce/forsale/item/50908778)**<br>Helmut Lang neule | **60 €**<br>arvio ~142 €<br>kate ~7 € | 2.38 | neule<br>- | 22.12. 18:24 |
+| <a href="https://www.tori.fi/recommerce/forsale/item/36842925"><img src="https://img.tori.net/dynamic/default/item/36842925/e080620e-e3c7-4bd1-8739-bf4a3a7020c3" width="90"></a> | 🚨 INSANE<br>**[Jean Paul Gaultier · Tori](https://www.tori.fi/recommerce/forsale/item/36842925)**<br>Jean Paul Gaultier puffer untuvatakki miesten koko 52 | **47 €**<br>arvio ~228 €<br>kate ~65 € | 4.85 | takki<br>MEN-EU-52 | 22.12. 18:24 |
 | <a href="https://www.sellpy.fi/item/hQzM8B2Zjy"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/hQzM8B2Zjy-2deb-single.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Roberto Cavalli](https://www.sellpy.fi/item/hQzM8B2Zjy)**<br>Roberto Cavalli Rannekello | **80 €**<br>arvio ~72 € | 0.9 | muu<br>- | 22.12. 15:49 |
 | <a href="https://www.sellpy.fi/item/ZCmNmkUnZn"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-16/EHHd2gkeJz-469f-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Nike (haku: sacai)](https://www.sellpy.fi/item/ZCmNmkUnZn)**<br>Nike Urheilukengät LDWaffle | **46 €**<br>arvio ~150 € | 3.26 | kengät<br>SHOES-EU-44 | 22.12. 15:49 |
 | <a href="https://www.sellpy.fi/item/DIvLnG0rHe"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-4/iLxdl8rFfy-f2fc-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Enfants Riches Déprimés](https://www.sellpy.fi/item/DIvLnG0rHe)**<br>Enfants Riches Déprimés Työtakki | **226 €**<br>arvio ~392 €<br>kate ~-27 €<br>🩹 kunto: kulunut | 1.73 | takki<br>MEN-INT-XL | 22.12. 15:49 |
@@ -109,5 +111,3 @@ Päivitetty 22.12.2026 15:49 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/TZpq02lz8R"><img src="https://prod.images.sellpy.net/photoRobot-manual-15-l-1/IRAEX36gpz-180c-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Max Mara](https://www.sellpy.fi/item/TZpq02lz8R)**<br>MaxMara Vyö | **19 €**<br>arvio ~57 €<br>kate ~5 € | 3.01 | asuste<br>BELTS-CM-75 | 21.12. 19:28 |
 | <a href="https://www.sellpy.fi/item/8F0lS5BgTF"><img src="https://prod.images.sellpy.net/photoRobot-fixed-22-l-6/8F0lS5BgTF-a3dc-0-timed-sequence.jpg" width="90"></a> | 🚨 INSANE<br>**[Totême](https://www.sellpy.fi/item/8F0lS5BgTF)**<br>Totême Pipo | **10 €**<br>arvio ~44 €<br>kate ~7 € | 4.4 | asuste<br>ONE SIZE | 21.12. 19:28 |
 | <a href="https://www.sellpy.fi/item/FkuR8ahlGH"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/ebFfKvsEja-1e2a-single.jpg" width="90"></a> | ✅ DIILI<br>**[Celine](https://www.sellpy.fi/item/FkuR8ahlGH)**<br>Celine Aurinkolasit CL40064F | **80 €**<br>arvio ~190 €<br>🟡 feikkiriski 27 | 2.38 | muu<br>- | 21.12. 19:28 |
-| <a href="https://www.sellpy.fi/item/z9ndUBhqdh"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-12/z9ndUBhqdh-ef47-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Diesel](https://www.sellpy.fi/item/z9ndUBhqdh)**<br>Diesel Pikeepaita | **15 €**<br>arvio ~54 €<br>kate ~5 € | 3.6 | nahkatakki<br>MEN-INT-L | 21.12. 19:28 |
-| <a href="https://www.sellpy.fi/item/zW7TgPrgNw"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-10/zW7TgPrgNw-d2aa-0-timed-sequence.jpg" width="90"></a> | ✅ DIILI<br>**[Norrøna](https://www.sellpy.fi/item/zW7TgPrgNw)**<br>Norrøna Lumisäärystimet | **22 €**<br>arvio ~50 €<br>🩹 kunto: kulunut | 2.29 | muu<br>- | 21.12. 19:28 |

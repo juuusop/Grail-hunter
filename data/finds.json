@@ -1,5 +1,85 @@
 [
  {
+  "id": "tori-50908778",
+  "brand": "Helmut Lang · Tori",
+  "title": "Helmut Lang neule",
+  "price": 60.0,
+  "value": 142,
+  "score": 2.38,
+  "label": "✅ DIILI",
+  "category": "neule",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/50908778",
+  "image": "https://img.tori.net/dynamic/default/item/50908778/3dc2a1d7-c591-460b-ba0c-94d4e0c09f4a",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 75 €",
+   "Japanissa myyty mediaani 86 € (n=71)",
+   "kate ~7 € (ROI 11%, myy grailed ~106 €; brändiarvio ~106 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797963846,
+  "resale": 106,
+  "profit": 7,
+  "roi": 0.11,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~106 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~106 € → käteen ~74 € kulujen ja tinkimisen jälkeen",
+   "osto 60 € + toimitus = 67 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "?",
+   "why": [
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-36842925",
+  "brand": "Jean Paul Gaultier · Tori",
+  "title": "Jean Paul Gaultier puffer untuvatakki miesten koko 52",
+  "price": 47.0,
+  "value": 228,
+  "score": 4.85,
+  "label": "🚨 INSANE",
+  "category": "takki",
+  "condition": "-",
+  "size": "MEN-EU-52",
+  "link": "https://www.tori.fi/recommerce/forsale/item/36842925",
+  "image": "https://img.tori.net/dynamic/default/item/36842925/e080620e-e3c7-4bd1-8739-bf4a3a7020c3",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 100 €",
+   "Japanissa myyty mediaani 48 € (n=81)",
+   "💰 kate ~65 € (ROI 121%, myy grailed ~171 €; brändiarvio ~171 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797963846,
+  "resale": 171,
+  "profit": 65,
+  "roi": 1.21,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~171 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~171 € → käteen ~119 € kulujen ja tinkimisen jälkeen",
+   "osto 47 € + toimitus = 54 €"
+  ],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "?",
+   "why": [
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "DIvLnG0rHe",
   "brand": "Enfants Riches Déprimés",
   "title": "Enfants Riches Déprimés Työtakki",
@@ -59351,81 +59431,6 @@
     "aurinkolasit: väärennetyimpiä tuotetyyppejä",
     "hinta vain 10% arvosta",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "WMMgn10UkI",
-  "brand": "Barbour",
-  "title": "Barbour Bucket hat",
-  "price": 26.0,
-  "value": 56,
-  "score": 2.15,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "HATS-INT-S",
-  "link": "https://www.sellpy.fi/item/WMMgn10UkI",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-4/QfoztJjgxZ-55f5-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 104 €",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795188104,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 8,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "BHVPE880PT",
-  "brand": "Chanel",
-  "title": "Chanel Aurinkolasit 4232",
-  "price": 69.0,
-  "value": 224,
-  "score": 3.25,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Hyväksyttävä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/BHVPE880PT",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/fZwRLPAfP0-8255-single.jpg",
-  "reasons": [
-   "taso S",
-   "Sellpyn mediaani tälle brändille 134 €",
-   "Japanissa myyty (muu) mediaani 54 € (n=5)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795188104,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "kulunut",
-   "why": [
-    "paljon väärennetty brändi",
-    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
-    "selviä käytön jälkiä/vikoja"
    ]
   }
  }
