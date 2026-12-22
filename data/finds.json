@@ -1,5 +1,90 @@
 [
  {
+  "id": "tori-48390367",
+  "brand": "Comme des Garçons · Tori",
+  "title": "Comme des Garcons takki",
+  "price": 110.0,
+  "value": 243,
+  "score": 2.21,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/48390367",
+  "image": "https://img.tori.net/dynamic/default/item/48390367/a2b3db94-d99c-4753-a8e0-1801f6876166",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 89 €",
+   "Japanissa myyty (takki) mediaani 204 € (n=5)",
+   "kate ~49 € (ROI 42%, myy grailed ~237 €; Yahoo JP toteutuneet (takki): mediaani 204 €, p25 153 € (n=5) → geneerinen ~178 € × 1.4 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797939364,
+  "resale": 237,
+  "profit": 49,
+  "roi": 0.42,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 204 €, p25 153 € (n=5) → geneerinen ~178 € × 1.4 EU-taso",
+   "myynti grailed ~237 € → käteen ~166 € kulujen ja tinkimisen jälkeen",
+   "osto 110 € + toimitus = 117 €"
+  ],
+  "risk": {
+   "fake": 18,
+   "fake_level": "matala",
+   "cond": "?",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-51517014",
+  "brand": "Prada · Tori",
+  "title": "Prada untuvatakki M musta",
+  "price": 85.0,
+  "value": 243,
+  "score": 2.86,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51517014",
+  "image": "https://img.tori.net/dynamic/default/item/51517014/05552790-1d1e-4dc6-9551-e06383344786",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 158 €",
+   "Japanissa myyty mediaani 106 € (n=82)",
+   "⚠️ kate ~-3 € (ROI -3%, myy grailed ~128 €; brändiarvio ~182 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1797939364,
+  "resale": 128,
+  "profit": -3,
+  "roi": -0.03,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~182 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~128 € → käteen ~89 € kulujen ja tinkimisen jälkeen",
+   "osto 85 € + toimitus = 92 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "3U9QuZutpo",
   "brand": "Aspesi",
   "title": "Aspesi Pikeepaita",
@@ -59344,89 +59429,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "LcbOPdr34D",
-  "brand": "Moncler",
-  "title": "Moncler Olkalaukku",
-  "price": 52.0,
-  "value": 238,
-  "score": 4.57,
-  "label": "🚨 INSANE",
-  "category": "laukku",
-  "condition": "Hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/LcbOPdr34D",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/LcbOPdr34D-a897-0-timed-sequence.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 138 €",
-   "Japanissa myyty mediaani 172 € (n=91)",
-   "💰 kate ~63 € (ROI 110%, myy vestiaire ~178 €; brändiarvio ~178 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795188104,
-  "resale": 178,
-  "profit": 63,
-  "roi": 1.1,
-  "exit": "vestiaire",
-  "resale_why": [
-   "brändiarvio ~178 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vestiaire ~178 € → käteen ~121 € kulujen ja tinkimisen jälkeen",
-   "osto 52 € + toimitus = 58 €"
-  ],
-  "risk": {
-   "fake": 36,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "laukku: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "Pmq6T7iRz4",
-  "brand": "The North Face",
-  "title": "The North Face Olkalaukku",
-  "price": 30.0,
-  "value": 60,
-  "score": 2.0,
-  "label": "✅ DIILI",
-  "category": "laukku",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/Pmq6T7iRz4",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-22-l-3/Pmq6T7iRz4-e6c0-single.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 46 €",
-   "⚠️ kate ~-8 € (ROI -21%, myy vinted ~31 €; brändiarvio ~45 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795188104,
-  "resale": 31,
-  "profit": -8,
-  "roi": -0.21,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~45 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~31 € → käteen ~28 € kulujen ja tinkimisen jälkeen",
-   "osto 30 € + toimitus = 36 €"
-  ],
-  "risk": {
-   "fake": 13,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "laukku: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
   }
  }
 ]
