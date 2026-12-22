@@ -9,9 +9,9 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1046 | 0% | 21% | 22% | 0% |
+| sellpy.fi | 1044 | 0% | 21% | 23% | 0% |
 | marktplaats.nl | 146 | 38% | 41% | 4% | 7% |
-| tori.fi | 118 | 43% | 49% | 0% | 100% |
+| tori.fi | 120 | 42% | 49% | 0% | 100% |
 | blocket.se | 38 | 37% | 61% | 0% | 100% |
 | 2dehands.be | 37 | 30% | 38% | 3% | 8% |
 | dba.dk | 19 | 42% | 42% | 0% | 100% |
@@ -23,15 +23,15 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 398 | 31% | 15% |
-| takki | 342 | 38% | 20% |
-| kengät | 184 | 56% | 26% |
-| neule | 135 | 17% | 10% |
-| asuste | 114 | 78% | 4% |
+| muu | 396 | 31% | 15% |
+| takki | 348 | 37% | 20% |
+| kengät | 185 | 56% | 26% |
+| neule | 134 | 17% | 10% |
+| asuste | 113 | 78% | 4% |
 | housut | 91 | 4% | 21% |
-| laukku | 80 | 59% | 11% |
+| laukku | 78 | 59% | 12% |
 | huppari | 30 | 20% | 27% |
-| t-paita | 28 | 29% | 39% |
+| t-paita | 27 | 30% | 37% |
 | kauluspaita | 19 | 11% | 11% |
 | korut | 8 | 88% | 12% |
 | nahkatakki | 2 | 0% | 0% |
@@ -47,24 +47,24 @@
 | Chrome Hearts | 3 | 100% | 0% |
 | Fendi | 4 | 100% | 25% |
 | Maison Margiela | 20 | 95% | 5% |
-| Canada Goose | 72 | 93% | 4% |
+| Canada Goose | 71 | 94% | 4% |
 | Arc'teryx | 101 | 92% | 1% |
-| Moncler | 83 | 90% | 8% |
-| Balenciaga | 25 | 88% | 8% |
+| Moncler | 81 | 91% | 9% |
+| Balenciaga | 26 | 88% | 12% |
 | Valentino | 24 | 88% | 4% |
-| Celine | 15 | 87% | 20% |
+| Prada | 22 | 86% | 23% |
+| Celine | 14 | 86% | 14% |
 | Saint Laurent | 14 | 86% | 7% |
 | Supreme | 14 | 86% | 57% |
-| Prada | 20 | 85% | 25% |
-| Dior | 42 | 83% | 7% |
 | Loewe | 6 | 83% | 0% |
+| Dior | 41 | 83% | 7% |
 | Gucci | 15 | 80% | 20% |
 | Hermès | 5 | 80% | 0% |
-| Givenchy | 9 | 78% | 33% |
+| Givenchy | 8 | 75% | 25% |
 | Rick Owens | 4 | 75% | 0% |
 | Louis Vuitton | 26 | 62% | 15% |
 | Yves Saint Laurent | 18 | 56% | 22% |
-| Acne Studios | 11 | 55% | 36% |
+| Stone Island | 11 | 55% | 45% |
 
 ## Riskisimmät löydöt
 
