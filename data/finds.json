@@ -1,5 +1,46 @@
 [
  {
+  "id": "blocket-29163834",
+  "brand": "The Row · Blocket 🇸🇪",
+  "title": "The shirt faktory  design Linnea Braun rutig bomullsskjorta S röd herr",
+  "price": 37.21,
+  "value": 228,
+  "score": 6.13,
+  "label": "🚨 INSANE",
+  "category": "kauluspaita",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.blocket.se/recommerce/forsale/item/29163834",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/29163834/19005023-d1d7-4ec5-90f9-9e660701d0bf",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 165 €",
+   "Japanissa myyty mediaani 150 € (n=100)",
+   "💰 kate ~82 € (ROI 220%, myy grailed ~171 €; brändiarvio ~171 € (ei mallivertailua eikä Yahoo-dataa))",
+   "250 SEK + ~15 € posti = 37 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1798023671,
+  "resale": 171,
+  "profit": 82,
+  "roi": 2.2,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~171 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~171 € → käteen ~119 € kulujen ja tinkimisen jälkeen",
+   "osto 37 € + toimitus = 37 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "?",
+   "why": [
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "gzCnhs30sK",
   "brand": "Hermès",
   "title": "Hermes Työshortsit",
@@ -59338,43 +59379,6 @@
   ],
   "risk": {
    "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "jT2Uo5HQ2V",
-  "brand": "Santoni",
-  "title": "Santoni Lenkkarit",
-  "price": 69.0,
-  "value": 151,
-  "score": 2.19,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "Hyvä",
-  "size": "SHOES-EU-44.5",
-  "link": "https://www.sellpy.fi/item/jT2Uo5HQ2V",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-7/Oc2MRJ3swE-c47c-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 104 €",
-   "kate ~4 € (ROI 5%, myy grailed ~113 €; brändiarvio ~113 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795213126,
-  "resale": 113,
-  "profit": 4,
-  "roi": 0.05,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~113 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~113 € → käteen ~79 € kulujen ja tinkimisen jälkeen",
-   "osto 69 € + toimitus = 75 €"
-  ],
-  "risk": {
-   "fake": 2,
    "fake_level": "matala",
    "cond": "ok",
    "why": []
