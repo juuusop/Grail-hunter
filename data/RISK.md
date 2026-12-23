@@ -1,22 +1,22 @@
 # Feikki- ja kuntoriski löydöissä
 
-1432 löytöä (data/finds.json). Heuristiikka: risk.py.
+1431 löytöä (data/finds.json). Heuristiikka: risk.py.
 
-- korkea feikkiriski: **10%**, keskitaso: 28%
+- korkea feikkiriski: **10%**, keskitaso: 27%
 - kulunut/huono kunto: **17%**, kunto ei tiedossa: 14%
 
 ## Alustoittain
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1051 | 0% | 21% | 22% | 0% |
-| marktplaats.nl | 144 | 39% | 40% | 4% | 7% |
-| tori.fi | 122 | 42% | 48% | 0% | 100% |
-| blocket.se | 38 | 37% | 61% | 0% | 100% |
+| sellpy.fi | 1055 | 0% | 21% | 22% | 0% |
+| marktplaats.nl | 143 | 39% | 41% | 4% | 7% |
+| tori.fi | 121 | 42% | 49% | 0% | 100% |
+| blocket.se | 36 | 36% | 61% | 0% | 100% |
 | 2dehands.be | 31 | 35% | 45% | 0% | 10% |
 | dba.dk | 19 | 42% | 42% | 0% | 100% |
 | emmy.fi | 17 | 0% | 24% | 0% | 0% |
-| finn.no | 8 | 12% | 75% | 0% | 100% |
+| finn.no | 7 | 14% | 71% | 0% | 100% |
 | huuto.net | 2 | 50% | 50% | 0% | 100% |
 
 ## Kategorioittain
@@ -24,13 +24,13 @@
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
 | muu | 393 | 31% | 14% |
-| takki | 348 | 37% | 20% |
-| kengät | 186 | 56% | 26% |
-| neule | 135 | 17% | 10% |
+| takki | 347 | 36% | 20% |
+| kengät | 186 | 55% | 26% |
+| neule | 136 | 17% | 10% |
 | asuste | 113 | 78% | 4% |
 | housut | 96 | 4% | 20% |
 | laukku | 76 | 61% | 12% |
-| huppari | 30 | 20% | 27% |
+| huppari | 29 | 21% | 28% |
 | t-paita | 27 | 30% | 37% |
 | kauluspaita | 18 | 11% | 11% |
 | korut | 8 | 88% | 12% |
@@ -46,8 +46,8 @@
 | Bottega Veneta | 9 | 100% | 11% |
 | Chrome Hearts | 3 | 100% | 0% |
 | Fendi | 4 | 100% | 25% |
-| Canada Goose | 68 | 96% | 4% |
-| Maison Margiela | 20 | 95% | 5% |
+| Canada Goose | 66 | 95% | 5% |
+| Maison Margiela | 19 | 95% | 5% |
 | Arc'teryx | 101 | 92% | 1% |
 | Moncler | 81 | 91% | 9% |
 | Balenciaga | 26 | 88% | 12% |
