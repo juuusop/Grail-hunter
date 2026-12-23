@@ -1,5 +1,81 @@
 [
  {
+  "id": "emmy-8322339668090",
+  "brand": "Patagonia · Emmy",
+  "title": "Patagonia Ostoskassi, koko Maxi",
+  "price": 19.9,
+  "value": 46,
+  "score": 2.29,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Käyttökuntoinen",
+  "size": "-",
+  "link": "https://emmy.fi/products/id3163534",
+  "image": "https://cdn.shopify.com/s/files/1/0749/8199/files/3163534-3F1VNI.jpg?v=1797993939",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 70 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "emmy",
+  "old_price": null,
+  "ts": 1797997668,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "marktplaats-m2479878291",
+  "brand": "Raf Simons · Marktplaats 🇳🇱",
+  "title": "Raf Simons Denim Overhemd met Gele RS Patch",
+  "price": 150.0,
+  "value": 280,
+  "score": 1.87,
+  "label": "💎 HARVINAINEN",
+  "category": "muu",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/overhemden/m2479878291-raf-simons-denim-overhemd-met-gele-rs-patch",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6bd11694-e6fa-4ff9-9ebe-a1521704269d?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "harvinainen brändi",
+   "taso S",
+   "Japanissa myyty (muu) mediaani 232 € (n=9)",
+   "⚠️ kate ~-2 € (ROI -1%, myy grailed ~213 €; Yahoo JP toteutuneet (muu): mediaani 232 €, p25 138 € (n=9) → geneerinen ~185 € × 1.15 EU-taso)",
+   "130 EUR + ~20 € posti = 150 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1797997668,
+  "resale": 213,
+  "profit": -2,
+  "roi": -0.01,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 232 €, p25 138 € (n=9) → geneerinen ~185 € × 1.15 EU-taso",
+   "myynti grailed ~213 € → käteen ~148 € kulujen ja tinkimisen jälkeen",
+   "osto 150 € + toimitus = 150 €"
+  ],
+  "risk": {
+   "fake": 18,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "dCpoyvsAEs",
   "brand": "Brunello Cucinelli",
   "title": "Brunello Cucinelli Bleiseri",
@@ -59282,88 +59358,6 @@
    "myynti grailed ~65 € → käteen ~45 € kulujen ja tinkimisen jälkeen",
    "osto 140 € + toimitus = 147 €",
    "t-paita: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 4,
-   "fake_level": "matala",
-   "cond": "?",
-   "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tori-50083623",
-  "brand": "Visvim · Tori",
-  "title": "Visvim MA-1 -untuvatakki, musta, keltainen vuori, koko L, käytetty 2 kertaa",
-  "price": 520.0,
-  "value": 532,
-  "score": 1.02,
-  "label": "💎 HARVINAINEN",
-  "category": "takki",
-  "condition": "-",
-  "size": "MEN-INT-L",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50083623",
-  "image": "https://img.tori.net/dynamic/default/item/50083623/2591549d-4524-4319-9ea2-740325093abf",
-  "reasons": [
-   "harvinainen brändi",
-   "taso S",
-   "Japanissa myyty (takki) mediaani 360 € (n=21)",
-   "⚠️ kate ~-292 € (ROI -55%, myy grailed ~336 €; Yahoo JP toteutuneet (takki): mediaani 360 €, p25 145 € (n=21) → geneerinen ~252 € × 1.4 EU-taso)"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795202416,
-  "resale": 336,
-  "profit": -292,
-  "roi": -0.55,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 360 €, p25 145 € (n=21) → geneerinen ~252 € × 1.4 EU-taso",
-   "myynti grailed ~336 € → käteen ~235 € kulujen ja tinkimisen jälkeen",
-   "osto 520 € + toimitus = 527 €"
-  ],
-  "risk": {
-   "fake": 3,
-   "fake_level": "matala",
-   "cond": "?",
-   "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tori-50136840",
-  "brand": "Yohji Yamamoto · Tori",
-  "title": "Yohji Yamamoto Pour Homme Logo x New Era Huppari",
-  "price": 115.0,
-  "value": 332,
-  "score": 2.89,
-  "label": "🔥 KOVA DIILI",
-  "category": "huppari",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50136840",
-  "image": "https://img.tori.net/dynamic/default/item/50136840/909c9f18-61c6-4610-8b97-85b8265984f9",
-  "reasons": [
-   "taso A",
-   "new era ×0.5",
-   "pour homme ×1.4",
-   "malli 'pour homme' ~350 €",
-   "Japanissa myyty mediaani 57 € (n=63)",
-   "💰 kate ~110 € (ROI 90%, myy grailed ~332 €; malli 'pour homme' ~350 € (taulukko))"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795202416,
-  "resale": 332,
-  "profit": 110,
-  "roi": 0.9,
-  "exit": "grailed",
-  "resale_why": [
-   "malli 'pour homme' ~350 € (taulukko)",
-   "myynti grailed ~332 € → käteen ~232 € kulujen ja tinkimisen jälkeen",
-   "osto 115 € + toimitus = 122 €"
   ],
   "risk": {
    "fake": 4,
