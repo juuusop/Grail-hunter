@@ -1,21 +1,21 @@
 # Feikki- ja kuntoriski löydöissä
 
-1431 löytöä (data/finds.json). Heuristiikka: risk.py.
+1433 löytöä (data/finds.json). Heuristiikka: risk.py.
 
-- korkea feikkiriski: **10%**, keskitaso: 27%
+- korkea feikkiriski: **10%**, keskitaso: 28%
 - kulunut/huono kunto: **17%**, kunto ei tiedossa: 14%
 
 ## Alustoittain
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1055 | 0% | 21% | 22% | 0% |
-| marktplaats.nl | 143 | 39% | 41% | 4% | 7% |
-| tori.fi | 121 | 42% | 49% | 0% | 100% |
+| sellpy.fi | 1058 | 0% | 21% | 22% | 0% |
+| marktplaats.nl | 144 | 39% | 40% | 4% | 7% |
+| tori.fi | 118 | 43% | 50% | 0% | 100% |
 | blocket.se | 36 | 36% | 61% | 0% | 100% |
 | 2dehands.be | 31 | 35% | 45% | 0% | 10% |
 | dba.dk | 19 | 42% | 42% | 0% | 100% |
-| emmy.fi | 17 | 0% | 24% | 0% | 0% |
+| emmy.fi | 18 | 0% | 22% | 0% | 0% |
 | finn.no | 7 | 14% | 71% | 0% | 100% |
 | huuto.net | 2 | 50% | 50% | 0% | 100% |
 
@@ -23,15 +23,15 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 393 | 31% | 14% |
+| muu | 396 | 31% | 14% |
 | takki | 347 | 36% | 20% |
 | kengät | 186 | 55% | 26% |
 | neule | 136 | 17% | 10% |
 | asuste | 113 | 78% | 4% |
-| housut | 96 | 4% | 20% |
+| housut | 97 | 5% | 20% |
 | laukku | 76 | 61% | 12% |
-| huppari | 29 | 21% | 28% |
-| t-paita | 27 | 30% | 37% |
+| huppari | 28 | 21% | 29% |
+| t-paita | 26 | 31% | 38% |
 | kauluspaita | 18 | 11% | 11% |
 | korut | 8 | 88% | 12% |
 | nahkatakki | 2 | 0% | 0% |
@@ -40,7 +40,7 @@
 
 | brändi | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| Chanel | 13 | 100% | 8% |
+| Chanel | 14 | 100% | 7% |
 | Goyard | 16 | 100% | 0% |
 | Loro Piana | 8 | 100% | 0% |
 | Bottega Veneta | 9 | 100% | 11% |
@@ -54,12 +54,12 @@
 | Valentino | 24 | 88% | 4% |
 | Celine | 15 | 87% | 13% |
 | Prada | 22 | 86% | 23% |
+| Hermès | 7 | 86% | 0% |
 | Saint Laurent | 14 | 86% | 7% |
 | Supreme | 14 | 86% | 57% |
 | Loewe | 6 | 83% | 0% |
 | Dior | 41 | 83% | 7% |
 | Gucci | 15 | 80% | 20% |
-| Hermès | 5 | 80% | 0% |
 | Givenchy | 8 | 75% | 25% |
 | Rick Owens | 4 | 75% | 0% |
 | Louis Vuitton | 26 | 62% | 15% |
