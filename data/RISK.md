@@ -1,6 +1,6 @@
 # Feikki- ja kuntoriski löydöissä
 
-1437 löytöä (data/finds.json). Heuristiikka: risk.py.
+1438 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **9%**, keskitaso: 29%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 13%
@@ -9,9 +9,9 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1084 | 0% | 23% | 21% | 0% |
-| marktplaats.nl | 133 | 37% | 41% | 5% | 8% |
-| tori.fi | 111 | 43% | 50% | 0% | 100% |
+| sellpy.fi | 1084 | 0% | 24% | 21% | 0% |
+| marktplaats.nl | 137 | 36% | 42% | 4% | 7% |
+| tori.fi | 108 | 44% | 49% | 0% | 100% |
 | blocket.se | 33 | 30% | 64% | 0% | 100% |
 | 2dehands.be | 30 | 33% | 47% | 0% | 10% |
 | dba.dk | 19 | 42% | 42% | 0% | 100% |
@@ -23,15 +23,15 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 398 | 31% | 13% |
-| takki | 335 | 36% | 20% |
-| kengät | 177 | 53% | 28% |
+| muu | 404 | 31% | 13% |
+| takki | 335 | 35% | 20% |
+| kengät | 176 | 53% | 28% |
 | asuste | 140 | 82% | 3% |
-| neule | 132 | 14% | 11% |
-| housut | 99 | 5% | 19% |
-| laukku | 72 | 62% | 12% |
+| neule | 131 | 15% | 11% |
+| housut | 98 | 4% | 19% |
+| laukku | 71 | 62% | 13% |
 | huppari | 28 | 21% | 29% |
-| t-paita | 27 | 33% | 41% |
+| t-paita | 26 | 35% | 42% |
 | kauluspaita | 19 | 11% | 11% |
 | korut | 8 | 88% | 12% |
 | nahkatakki | 2 | 0% | 0% |
@@ -50,12 +50,12 @@
 | Arc'teryx | 128 | 94% | 1% |
 | Canada Goose | 64 | 94% | 6% |
 | Moncler | 74 | 91% | 9% |
-| Balenciaga | 24 | 88% | 12% |
+| Balenciaga | 23 | 87% | 13% |
 | Valentino | 23 | 87% | 0% |
 | Saint Laurent | 15 | 87% | 13% |
-| Prada | 22 | 86% | 23% |
 | Hermès | 7 | 86% | 0% |
 | Celine | 14 | 86% | 14% |
+| Prada | 21 | 86% | 24% |
 | Supreme | 14 | 86% | 57% |
 | Gucci | 16 | 81% | 19% |
 | Dior | 35 | 80% | 9% |
@@ -64,7 +64,7 @@
 | Rick Owens | 4 | 75% | 0% |
 | Stone Island | 9 | 67% | 44% |
 | Louis Vuitton | 26 | 62% | 15% |
-| Yves Saint Laurent | 16 | 56% | 25% |
+| Tom Ford | 23 | 61% | 0% |
 
 ## Riskisimmät löydöt
 
