@@ -1,10 +1,10 @@
 # 🛒 Toivelista: nykyiset osumat
 
-Päivitetty 2026-12-24 03:45 UTC. Lisää asioita kommentoimalla issueen "🛒 Toivelista". Hinnat perillä Suomessa (Ruotsi + ~15 € posti).
+Päivitetty 2026-12-24 12:00 UTC. Lisää asioita kommentoimalla issueen "🛒 Toivelista". Hinnat perillä Suomessa (Ruotsi + ~15 € posti).
 
 ## Läppäriteline MacBookille
 
-80 osumaa · mediaani 20 € · hälytysraja 70 € · uutena 98 €
+81 osumaa · mediaani 20 € · hälytysraja 70 € · uutena 98 €
 
 - ⭐ **17 €** [Mozi AR-2 kannettavan teline kääntyvällä alustalla](https://www.tori.fi/recommerce/forsale/item/47929282) · Tori · −83 % uushinnasta 98 €; 15 % alle käytettyjen mediaanin 20 €
 - ⭐ **20 €** [Twelve South pöytäteline MacBookille](https://www.tori.fi/recommerce/forsale/item/50444790) · Tori · −80 % uushinnasta 98 €; 0 % alle käytettyjen mediaanin 20 €
@@ -58,6 +58,7 @@ Päivitetty 2026-12-24 03:45 UTC. Lisää asioita kommentoimalla issueen "🛒 T
 - **15 €** [Jysk läppäriteline](https://www.tori.fi/recommerce/forsale/item/46640714) · Tori · −85 % uushinnasta 98 €; 25 % alle käytettyjen mediaanin 20 €
 - **15 €** [Millenium Laptopstand Tripod](https://www.tori.fi/recommerce/forsale/item/51534468) · Tori · −85 % uushinnasta 98 €; 25 % alle käytettyjen mediaanin 20 €
 - **18 €** [Läppäriteline pähkinäpuuta, pysty](https://www.tori.fi/recommerce/forsale/item/50245110) · Tori · −82 % uushinnasta 98 €; 10 % alle käytettyjen mediaanin 20 €
+- **18 €** [Desire2 kannettavan tietokoneen teline, alumiinia, kuin uusi](https://www.tori.fi/recommerce/forsale/item/51562969) · Tori · −82 % uushinnasta 98 €; 10 % alle käytettyjen mediaanin 20 €
 - **19 €** [SAMDI:n puinen kannettavan tietokoneen teline](https://www.tori.fi/recommerce/forsale/item/46611958) · Tori · −81 % uushinnasta 98 €; 5 % alle käytettyjen mediaanin 20 €
 - **20 €** [Säädettävä läppäriteline, teräs (uusi)](https://www.tori.fi/recommerce/forsale/item/51529295) · Tori · −80 % uushinnasta 98 €; 0 % alle käytettyjen mediaanin 20 €
 - **20 €** [Alumiininen läppäriteline](https://www.tori.fi/recommerce/forsale/item/51504506) · Tori · −80 % uushinnasta 98 €; 0 % alle käytettyjen mediaanin 20 €
@@ -65,7 +66,6 @@ Päivitetty 2026-12-24 03:45 UTC. Lisää asioita kommentoimalla issueen "🛒 T
 - **20 €** [Kannettavan tietokoneen teline](https://www.tori.fi/recommerce/forsale/item/51313935) · Tori · −80 % uushinnasta 98 €; 0 % alle käytettyjen mediaanin 20 €
 - **20 €** [Quik Lok LPH/009 -läppäriteline / DJ-ständi (sis. pöytäkiinnikkeet)](https://www.tori.fi/recommerce/forsale/item/51424291) · Tori · −80 % uushinnasta 98 €; 0 % alle käytettyjen mediaanin 20 €
 - **20 €** [MacBook pöytäteline](https://www.tori.fi/recommerce/forsale/item/37164926) · Tori · −80 % uushinnasta 98 €; 0 % alle käytettyjen mediaanin 20 €
-- **24 €** [2-i-1 laptopställ – 3D-printat](https://www.blocket.se/recommerce/forsale/item/25689995) · Blocket 🇸🇪 · −76 % uushinnasta 98 €; 18 % yli käytettyjen mediaanin 20 €; 9 € + ~15 € posti, kysy lähettääkö Suomeen
 
 ## Näyttövarsi yhdelle näytölle
 
