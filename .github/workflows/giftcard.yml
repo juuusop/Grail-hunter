@@ -1,0 +1,15 @@
+name: Giftcard check
+on:
+  push:
+    branches: [claude/project-thread-4o69i0]
+    paths: [ops/giftcard_check.py, .github/workflows/giftcard.yml]
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: python ops/giftcard_check.py EG7ICwNOEK,75mPBdtMBz,heAvn3fwd8,dJBIYnuLKn,FdGab4VDDQ,vIBZK1IaMh,x6T0djRemH,aBBuBDfnFF,bWITyEFB6c,ENVBXHs2un,1PaeUP8LKe,Kzw8hHalDQ,vaBCuqwW7V,gzCnhs30sK,ucWaKFhqGN,mdVqhHGqjG,HGkYv3xJqz,zWiNsJtcB2,I73KBrspJt,mR6FWlZswp,u1arVCs4CR,fnD0bHCMKA,73UDQXBAbI,9JBONZU2FU,gyt2ykx168,96F0YQpsbV,8TFLe33A37,v9CYJSk8v6,3cBZMI1SCH,oup6Gv3dIb,Wu4CJ12TYQ,ifjPmMtXUV,C0TSIrwm7e,sefow6oUfR
