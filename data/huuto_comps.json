@@ -70,7 +70,7 @@
    "price": 1.4,
    "title": "Hajuvesinäyte  Givenchy Irresistible",
    "closed": "2026-11-08T14:38:56+0200",
-   "ts": 1797508349
+   "ts": 1798116256
   },
   "653190274": {
    "brand": "Givenchy",
@@ -78,7 +78,7 @@
    "price": 1.4,
    "title": "Hajuvesinäyte Givenchy L'Interdit",
    "closed": "2026-10-15T01:06:54+0300",
-   "ts": 1797508349
+   "ts": 1798116256
   },
   "654327343": {
    "brand": "Valentino",
@@ -86,7 +86,7 @@
    "price": 2.5,
    "title": "Purkkakuva Pnda CATERINA VALENTE/Oh Valentino",
    "closed": "2026-11-06T17:43:00+0200",
-   "ts": 1797508351
+   "ts": 1798116259
   },
   "653080452": {
    "brand": "Valentino",
@@ -102,7 +102,7 @@
    "price": 1.2,
    "title": "Hajuvesinäyte Valentino Born in Roma miehille",
    "closed": "2026-10-18T05:15:59+0300",
-   "ts": 1796937296
+   "ts": 1798116259
   },
   "654491922": {
    "brand": "Chloé",
@@ -158,7 +158,7 @@
    "price": 1.2,
    "title": "Hajuvesinäyte Valentino Born in Roma miehille",
    "closed": "2026-11-13T18:28:55+0200",
-   "ts": 1796937296
+   "ts": 1798116259
   },
   "654549615": {
    "brand": "Premiata",
@@ -239,9 +239,17 @@
    "title": "THE MAN WITH THE IRON HEART ( Jason Clarke )",
    "closed": "2026-12-13T10:50:14+0200",
    "ts": 1797508366
+  },
+  "655530387": {
+   "brand": "Valentino",
+   "cat": "muu",
+   "price": 1.0,
+   "title": "Rudolph Valentino ,2kpl",
+   "closed": "2026-12-19T11:41:00+0200",
+   "ts": 1798116259
   }
  },
- "i": 134,
+ "i": 174,
  "groups": {
   "Carpe Diem|muu": {
    "n": 1,
@@ -292,10 +300,10 @@
    "p75": 1.4
   },
   "Valentino|muu": {
-   "n": 4,
-   "median": 1.3,
+   "n": 5,
+   "median": 1.2,
    "p25": 1.2,
-   "p75": 2.5
+   "p75": 1.4
   },
   "Chloé|muu": {
    "n": 1,
@@ -370,5 +378,5 @@
    "p75": 2.0
   }
  },
- "generated": 1798029453
+ "generated": 1798116317
 }
