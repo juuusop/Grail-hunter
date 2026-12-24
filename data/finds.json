@@ -1,5 +1,49 @@
 [
  {
+  "id": "2dehands-m2480149732",
+  "brand": "Moncler · 2dehands 🇧🇪",
+  "title": "Moncler puffer jacket men",
+  "price": 170.0,
+  "value": 352,
+  "score": 2.07,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.2dehands.be/v/kleding-heren/jassen-winter/m2480149732-moncler-puffer-jacket-men",
+  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/f6c0f9fb-053a-4a8c-bfb4-978a13ed79ad?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty (takki) mediaani 240 € (n=56)",
+   "⚠️ kate ~-69 € (ROI -41%, myy grailed ~144 €; Yahoo JP toteutuneet (takki): mediaani 240 €, p25 119 € (n=56) → geneerinen ~180 € × 1.15 EU-taso)",
+   "150 EUR + ~20 € posti = 170 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "2dehands",
+  "old_price": null,
+  "ts": 1798107808,
+  "resale": 144,
+  "profit": -69,
+  "roi": -0.41,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 240 €, p25 119 € (n=56) → geneerinen ~180 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~144 € → käteen ~101 € kulujen ja tinkimisen jälkeen",
+   "osto 170 € + toimitus = 170 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "LSg81J40YK",
   "brand": "Deepti",
   "title": "Deepti S.C. Maxi-mekko",
@@ -59389,42 +59433,6 @@
    "myynti grailed ~105 € → käteen ~73 € kulujen ja tinkimisen jälkeen",
    "osto 35 € + toimitus = 35 €"
   ],
-  "risk": {
-   "fake": 3,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "marktplaats-m2468219256",
-  "brand": "Thierry Mugler · Marktplaats 🇳🇱",
-  "title": "Nieuwe lipgloss van Thierry Mugler.",
-  "price": 32.5,
-  "value": 294,
-  "score": 9.05,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/uiterlijk-cosmetica-en-make-up/m2468219256-nieuwe-lipgloss-van-thierry-mugler",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4059b88a-559d-41cd-96c8-340a43dc72d6?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "thierry ×1.4",
-   "Sellpyn mediaani tälle brändille 86 €",
-   "Japanissa myyty (muu) mediaani 130 € (n=56)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
-   "12 EUR + ~20 € posti = 32 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795405890,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
   "risk": {
    "fake": 3,
    "fake_level": "matala",
