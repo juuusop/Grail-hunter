@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 24.12.2026 17:35 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 24.12.2026 20:19 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,8 @@ Päivitetty 24.12.2026 17:35 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/381RGJiGSj"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-15/381RGJiGSj-dd24-0-timed-sequence.jpg" width="90"></a> | ✅ DIILI<br>**[Salomon](https://www.sellpy.fi/item/381RGJiGSj)**<br>Salomon Otsapanta | **18 €**<br>arvio ~40 € | 2.22 | muu<br>- | 24.12. 20:19 |
+| <a href="https://www.sellpy.fi/item/NzZbTHkyLi"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-l-5/NzZbTHkyLi-4f6f-0.jpg" width="90"></a> | ✅ DIILI<br>**[Barbour](https://www.sellpy.fi/item/NzZbTHkyLi)**<br>Barbour international T-paita International | **13 €**<br>arvio ~29 €<br>kate ~-5 €<br>🩹 kunto: kulunut | 2.26 | t-paita<br>MEN-INT-XL | 24.12. 20:19 |
 | <a href="https://www.marktplaats.nl/v/kleding-dames/jassen-winter/m2469942941-beeldschone-vintage-lammy-coat-met-christian-dior-label"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/40b2068a-53ca-4404-bcfa-73d1a63920c6?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Dior · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-dames/jassen-winter/m2469942941-beeldschone-vintage-lammy-coat-met-christian-dior-label)**<br>Beeldschone  vintage lammy coat met Christian Dior label | **119 €**<br>arvio ~320 €<br>kate ~-2 €<br>🟡 feikkiriski 40 | 2.69 | takki<br>- | 24.12. 17:35 |
 | <a href="https://www.sellpy.fi/item/B6eUgMHAeS"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-11/B6eUgMHAeS-4c7d-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Tuntematon (haku: kapital)](https://www.sellpy.fi/item/B6eUgMHAeS)**<br>Setti | **8 €**<br>arvio ~80 €<br>🩹 kunto: kulunut | 10.71 | housut<br>MEN-INT-XL | 24.12. 14:40 |
 | <a href="https://www.sellpy.fi/item/a6D7EwylGr"><img src="https://prod.images.sellpy.net/photoRobot-standard-13-l-3/a6D7EwylGr-8aaa-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Andrew James (haku: kashmir)](https://www.sellpy.fi/item/a6D7EwylGr)**<br>Andrew James Pullover | **4 €**<br>arvio ~59 € | 13.03 | neule<br>MEN-EU-54 | 24.12. 14:40 |
@@ -109,5 +111,3 @@ Päivitetty 24.12.2026 17:35 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/jlfpcFil50"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-9/jlfpcFil50-4d83-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/jlfpcFil50)**<br>Arc'teryx Pipo | **25 €**<br>arvio ~67 €<br>kate ~16 €<br>🟡 feikkiriski 27 | 2.69 | asuste<br>ONE SIZE | 23.12. 15:04 |
 | <a href="https://www.sellpy.fi/item/jX7pjAOX8k"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-9/jX7pjAOX8k-b50b-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/jX7pjAOX8k)**<br>Arc'teryx Pipo | **25 €**<br>arvio ~64 €<br>kate ~14 €<br>🟡 feikkiriski 27 | 2.56 | asuste<br>ONE SIZE | 23.12. 15:04 |
 | <a href="https://www.sellpy.fi/item/P2aYl4l2I8"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-9/P2aYl4l2I8-94dd-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/P2aYl4l2I8)**<br>Arc'teryx Pipo | **25 €**<br>arvio ~67 €<br>kate ~16 €<br>🟡 feikkiriski 27 | 2.69 | asuste<br>ONE SIZE | 23.12. 15:04 |
-| <a href="https://www.sellpy.fi/item/3Lx6DI5AJE"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-9/3Lx6DI5AJE-faee-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/3Lx6DI5AJE)**<br>Arc'teryx Pipo | **25 €**<br>arvio ~67 €<br>kate ~16 €<br>🟡 feikkiriski 27 | 2.69 | asuste<br>ONE SIZE | 23.12. 15:04 |
-| <a href="https://www.sellpy.fi/item/mFEltJaFTw"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-9/mFEltJaFTw-4e1f-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/mFEltJaFTw)**<br>Arc'teryx Pipo | **25 €**<br>arvio ~67 €<br>kate ~16 €<br>🟡 feikkiriski 27 | 2.69 | asuste<br>ONE SIZE | 23.12. 15:04 |

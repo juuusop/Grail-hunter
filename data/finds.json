@@ -1,5 +1,81 @@
 [
  {
+  "id": "381RGJiGSj",
+  "brand": "Salomon",
+  "title": "Salomon Otsapanta",
+  "price": 18.0,
+  "value": 40,
+  "score": 2.22,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/381RGJiGSj",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-15/381RGJiGSj-dd24-0-timed-sequence.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 50 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798143541,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "NzZbTHkyLi",
+  "brand": "Barbour",
+  "title": "Barbour international T-paita International",
+  "price": 13.0,
+  "value": 29,
+  "score": 2.26,
+  "label": "✅ DIILI",
+  "category": "t-paita",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-INT-XL",
+  "link": "https://www.sellpy.fi/item/NzZbTHkyLi",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-l-5/NzZbTHkyLi-4f6f-0.jpg",
+  "reasons": [
+   "taso C",
+   "international ×1.2",
+   "Sellpyn mediaani tälle brändille 98 €",
+   "⚠️ kate ~-5 € (ROI -27%, myy vinted ~15 €; brändiarvio ~22 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798143541,
+  "resale": 15,
+  "profit": -5,
+  "roi": -0.27,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~22 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~15 € → käteen ~14 € kulujen ja tinkimisen jälkeen",
+   "osto 13 € + toimitus = 19 €",
+   "t-paita: matala kate-kategoria, paljon tarjontaa"
+  ],
+  "risk": {
+   "fake": 10,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "marktplaats-m2469942941",
   "brand": "Dior · Marktplaats 🇳🇱",
   "title": "Beeldschone  vintage lammy coat met Christian Dior label",
@@ -59331,89 +59407,6 @@
     "paljon väärennetty brändi",
     "yksityismyyjä, ei tarkastusta",
     "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "dba-27034996",
-  "brand": "Canada Goose · DBA 🇩🇰",
-  "title": "Canada Goose HyBridge® Knit Jacket – Rød – Str. L KVINDE /s mænd – Helt ny",
-  "price": 98.27,
-  "value": 380,
-  "score": 3.87,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "MEN-INT-L",
-  "link": "https://www.dba.dk/recommerce/forsale/item/27034996",
-  "image": "https://images.dbastatic.dk/dynamic/default/item/27034996/7e7fdea7-4ecf-4a2f-bce6-ba5f6890fdf2",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 169 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=50)",
-   "kate ~37 € (ROI 38%, myy grailed ~194 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 201 € (n=50) → geneerinen ~254 € × 1.15 EU-taso)",
-   "600 DKK + ~18 € posti = 98 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "dba",
-  "old_price": null,
-  "ts": 1795405890,
-  "resale": 194,
-  "profit": 37,
-  "roi": 0.38,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 201 € (n=50) → geneerinen ~254 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~194 € → käteen ~135 € kulujen ja tinkimisen jälkeen",
-   "osto 98 € + toimitus = 98 €"
-  ],
-  "risk": {
-   "fake": 50,
-   "fake_level": "korkea",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2468721903",
-  "brand": "Tom Ford · Marktplaats 🇳🇱",
-  "title": "Tom Ford vanilla",
-  "price": 60.0,
-  "value": 200,
-  "score": 3.33,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/uiterlijk-parfum/m2468721903-tom-ford-vanilla",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c6ce45e2-a16e-41f8-8b41-bbaf4b53da14?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 128 €",
-   "Japanissa myyty (muu) mediaani 75 € (n=56)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
-   "40 EUR + ~20 € posti = 60 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795405890,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 18,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "yksityismyyjä, ei tarkastusta"
    ]
   }
  }
