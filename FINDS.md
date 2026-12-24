@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 23.12.2026 23:00 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 24.12.2026 00:49 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,8 @@ Päivitetty 23.12.2026 23:00 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/EpHoAXFBMf"><img src="https://prod.images.sellpy.net/photoRobot-standard-13-l-4/EpHoAXFBMf-fc40-0.jpg" width="90"></a> | ✅ DIILI<br>**[7 for All Mankind (haku: kashmir)](https://www.sellpy.fi/item/EpHoAXFBMf)**<br>7 for All Mankind Poolopaita | **29 €**<br>arvio ~59 € | 2.02 | neule<br>MEN-INT-L/XL | 24.12. 00:49 |
+| <a href="https://www.sellpy.fi/item/0xK86cmkVN"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-k-8/K87TGIu89d-27c3-0.jpg" width="90"></a> | ✅ DIILI<br>**[Acne Studios](https://www.sellpy.fi/item/0xK86cmkVN)**<br>Acne Studios T-paita | **15 €**<br>arvio ~36 €<br>kate ~-4 €<br>🟡 feikkiriski 22 | 2.4 | t-paita<br>MEN-INT-XL | 24.12. 00:49 |
 | <a href="https://www.finn.no/recommerce/forsale/item/483175949"><img src="https://images.finncdn.no/dynamic/default/item/483175949/e00bd24e-fdb7-46aa-aeaa-6a79adb5331e" width="90"></a> | ✅ DIILI<br>**[Canada Goose · Finn 🇳🇴](https://www.finn.no/recommerce/forsale/item/483175949)**<br>Canada Goose Trillium Parka | **177 €**<br>arvio ~380 €<br>kate ~-59 €<br>🟡 feikkiriski 40 | 2.14 | takki<br>- | 23.12. 23:00 |
 | <a href="https://www.blocket.se/recommerce/forsale/item/29149157"><img src="https://images.blocketcdn.se/dynamic/default/item/29149157/71788b8f-5064-406d-9362-2f97e1f98738" width="90"></a> | 🔥 KOVA DIILI<br>**[Canada Goose · Blocket 🇸🇪](https://www.blocket.se/recommerce/forsale/item/29149157)**<br>Canada Goose Constable Parka Svart Vintage | **122 €**<br>arvio ~380 €<br>kate ~-4 €<br>🟡 feikkiriski 40 | 3.12 | takki<br>- | 23.12. 23:00 |
 | <a href="https://www.blocket.se/recommerce/forsale/item/29144081"><img src="https://images.blocketcdn.se/dynamic/default/item/29144081/6f8dabb9-b005-402e-a10b-bc0ef3be1196" width="90"></a> | 🔥 KOVA DIILI<br>**[Canada Goose · Blocket 🇸🇪](https://www.blocket.se/recommerce/forsale/item/29144081)**<br>canada goose jacka | **122 €**<br>arvio ~380 €<br>kate ~-4 €<br>🟡 feikkiriski 40 | 3.12 | takki<br>- | 23.12. 23:00 |
@@ -109,5 +111,3 @@ Päivitetty 23.12.2026 23:00 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/ZBievOetpJ"><img src="https://prod.images.sellpy.net/photoRobot-standard-4-k-16/ekECeJw5ew-74b2-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Masnada](https://www.sellpy.fi/item/ZBievOetpJ)**<br>Masnada Mekko | **32 €**<br>arvio ~180 €<br>kate ~56 € | 5.62 | muu<br>WMN-INT-L/XL | 23.12. 15:04 |
 | <a href="https://www.sellpy.fi/item/0ECJoNrVMc"><img src="https://prod.images.sellpy.net/photoRobot-hanging-8-k-5/FPzpH4LWoN-0b35-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Eleventy](https://www.sellpy.fi/item/0ECJoNrVMc)**<br>Eleventy Reisitaskuhousut | **12 €**<br>arvio ~72 €<br>kate ~16 € | 6.0 | housut<br>WMN-EU-46 | 23.12. 15:04 |
 | <a href="https://www.sellpy.fi/item/Vsy60QBr7k"><img src="https://prod.images.sellpy.net/photoRobot-standard-16-k-6/UPHMObOpDj-82f9-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Max Mara](https://www.sellpy.fi/item/Vsy60QBr7k)**<br>MaxMara Mekko | **24 €**<br>arvio ~94 €<br>kate ~19 € | 3.9 | muu<br>WMN-INT-XL | 23.12. 15:04 |
-| <a href="https://www.sellpy.fi/item/vEa4M1pOsi"><img src="https://prod.images.sellpy.net/photoRobot-standard-4-k-10/Q1u7n2yEkN-ea70-0.jpg" width="90"></a> | ✅ DIILI<br>**[Etro](https://www.sellpy.fi/item/vEa4M1pOsi)**<br>Etro Pullover | **25 €**<br>arvio ~59 €<br>kate ~-3 €<br>🩹 kunto: kulunut | 2.35 | neule<br>MEN-INT-XXL | 23.12. 15:04 |
-| <a href="https://www.sellpy.fi/item/g8EKw3OfOJ"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-9/vTwKwkHbzH-4282-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Eytys](https://www.sellpy.fi/item/g8EKw3OfOJ)**<br>Eytys Paita | **11 €**<br>arvio ~63 €<br>kate ~13 € | 5.73 | neule<br>MEN-INT-XL | 23.12. 15:04 |
