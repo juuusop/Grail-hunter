@@ -1,5 +1,48 @@
 [
  {
+  "id": "marktplaats-m2480476820",
+  "brand": "Goyard · Marktplaats 🇳🇱",
+  "title": "Goyard Musette bag zwart unisex",
+  "price": 160.0,
+  "value": 378,
+  "score": 2.36,
+  "label": "✅ DIILI",
+  "category": "laukku",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-schoudertassen/m2480476820-goyard-musette-bag-zwart-unisex",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ce8f091a-82eb-46cd-b152-c76c879e142b?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Japanissa myyty (laukku) mediaani 434 € (n=27)",
+   "kate ~6 € (ROI 4%, myy vestiaire ~245 €; Yahoo JP toteutuneet (laukku): mediaani 434 €, p25 145 € (n=27) → geneerinen ~290 € × 1.15 EU-taso)",
+   "140 EUR + ~20 € posti = 160 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798217976,
+  "resale": 245,
+  "profit": 6,
+  "roi": 0.04,
+  "exit": "vestiaire",
+  "resale_why": [
+   "Yahoo JP toteutuneet (laukku): mediaani 434 €, p25 145 € (n=27) → geneerinen ~290 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti vestiaire ~245 € → käteen ~166 € kulujen ja tinkimisen jälkeen",
+   "osto 160 € + toimitus = 160 €"
+  ],
+  "risk": {
+   "fake": 64,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "bj0h4VAXBB",
   "brand": "Oscar Jacobson",
   "title": "Oscar Jacobson Bleiseri",
@@ -59358,43 +59401,6 @@
    "brändiarvio ~32 € (ei mallivertailua eikä Yahoo-dataa)",
    "myynti vinted ~23 € → käteen ~20 € kulujen ja tinkimisen jälkeen",
    "osto 11 € + toimitus = 17 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "qWgZE9QHOK",
-  "brand": "66 North",
-  "title": "66 North Pitkähihainen urheilupaita",
-  "price": 24.0,
-  "value": 86,
-  "score": 3.6,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Hyvä",
-  "size": "MEN-INT-XL",
-  "link": "https://www.sellpy.fi/item/qWgZE9QHOK",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-7-k-4/qWgZE9QHOK-00d1-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 46 €",
-   "kate ~15 € (ROI 49%, myy grailed ~64 €; brändiarvio ~64 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795456804,
-  "resale": 64,
-  "profit": 15,
-  "roi": 0.49,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~64 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~64 € → käteen ~45 € kulujen ja tinkimisen jälkeen",
-   "osto 24 € + toimitus = 30 €"
   ],
   "risk": {
    "fake": 1,
