@@ -1,5 +1,131 @@
 [
  {
+  "id": "marktplaats-m2480421502",
+  "brand": "Stone Island · Marktplaats 🇳🇱",
+  "title": "STONE ISLAND pet heren | Nylon Metal | One Size",
+  "price": 70.0,
+  "value": 146,
+  "score": 2.08,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/hoeden-en-petten/m2480421502-stone-island-pet-heren-nylon-metal-one-size",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/50280946-d899-453d-afe0-6d9e7e738078?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "nylon metal ×1.3",
+   "Sellpyn mediaani tälle brändille 115 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
+   "50 EUR + ~20 € posti = 70 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798191499,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2480421272",
+  "brand": "Moncler · Marktplaats 🇳🇱",
+  "title": "MONCLER winterjas heren | Maurienne Down | creme en zwart",
+  "price": 179.0,
+  "value": 370,
+  "score": 2.06,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2480421272-moncler-winterjas-heren-maurienne-down-creme-en-zwart",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/39f1dceb-9f7d-4baa-98c1-d68a0fa52294?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty (takki) mediaani 240 € (n=56)",
+   "⚠️ kate ~-73 € (ROI -41%, myy grailed ~152 €; Yahoo JP toteutuneet (takki): mediaani 240 €, p25 119 € (n=56) → geneerinen ~180 € × 1.15 EU-taso)",
+   "159 EUR + ~20 € posti = 179 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798191499,
+  "resale": 152,
+  "profit": -73,
+  "roi": -0.41,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 240 €, p25 119 € (n=56) → geneerinen ~180 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~152 € → käteen ~106 € kulujen ja tinkimisen jälkeen",
+   "osto 179 € + toimitus = 179 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
+  "id": "2dehands-m2480171245",
+  "brand": "Louis Vuitton · 2dehands 🇧🇪",
+  "title": "Louis Vuitton sneakers",
+  "price": 110.0,
+  "value": 420,
+  "score": 3.82,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.2dehands.be/v/kleding-heren/schoenen/m2480171245-louis-vuitton-sneakers",
+  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/3535eec4-5e11-4984-a03b-c632e0eec5db?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 190 €",
+   "Japanissa myyty mediaani 173 € (n=72)",
+   "kate ~44 € (ROI 40%, myy grailed ~220 €; brändiarvio ~315 € (ei mallivertailua eikä Yahoo-dataa))",
+   "90 EUR + ~20 € posti = 110 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "2dehands",
+  "old_price": null,
+  "ts": 1798191499,
+  "resale": 220,
+  "profit": 44,
+  "roi": 0.4,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~315 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~220 € → käteen ~154 € kulujen ja tinkimisen jälkeen",
+   "osto 110 € + toimitus = 110 €"
+  ],
+  "risk": {
+   "fake": 65,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "pmAWNJUYFd",
   "brand": "Oscar Jacobson",
   "title": "Oscar Jacobson Bleiseri Jack V Blazer",
@@ -59272,124 +59398,6 @@
    "cond": "kulunut",
    "why": [
     "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "oIbvx02Sf6",
-  "brand": "Tuntematon (haku: kashmir)",
-  "title": "Kaulahuivi",
-  "price": 4.5,
-  "value": 42,
-  "score": 9.38,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "Hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/oIbvx02Sf6",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-6-l-1/oIbvx02Sf6-d0c9-0.jpg",
-  "reasons": [
-   "tiedoissa 'kashmir', brändiksi listattu '-'",
-   "kashmir ×1.15"
-  ],
-  "source": "haku",
-  "old_price": null,
-  "ts": 1795456806,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "tori-50325756",
-  "brand": "Moncler · Tori",
-  "title": "Moncler musta hupullinen untuvatakki",
-  "price": 100.0,
-  "value": 334,
-  "score": 3.34,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50325756",
-  "image": "https://img.tori.net/dynamic/default/item/50325756/bb4a46f7-32d1-49c4-9ebb-54eda0bc4c93",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 138 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=57)",
-   "kate ~16 € (ROI 15%, myy grailed ~177 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso)"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795441823,
-  "resale": 177,
-  "profit": 16,
-  "roi": 0.15,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~177 € → käteen ~123 € kulujen ja tinkimisen jälkeen",
-   "osto 100 € + toimitus = 107 €"
-  ],
-  "risk": {
-   "fake": 50,
-   "fake_level": "korkea",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tori-50294701",
-  "brand": "Canada Goose · Tori",
-  "title": "Canada Goose Victoria parka",
-  "price": 175.0,
-  "value": 380,
-  "score": 2.17,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50294701",
-  "image": "https://img.tori.net/dynamic/default/item/50294701/8a858d33-70d0-4e4f-aa47-0bf7d4fef824",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 169 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=50)",
-   "⚠️ kate ~-47 € (ROI -26%, myy grailed ~194 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 201 € (n=50) → geneerinen ~254 € × 1.15 EU-taso)"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795405889,
-  "resale": 194,
-  "profit": -47,
-  "roi": -0.26,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 201 € (n=50) → geneerinen ~254 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~194 € → käteen ~135 € kulujen ja tinkimisen jälkeen",
-   "osto 175 € + toimitus = 182 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
    ]
   }
  }
