@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 25.12.2026 20:00 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 25.12.2026 22:05 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 25.12.2026 20:00 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.tori.fi/recommerce/forsale/item/51569206"><img src="https://img.tori.net/dynamic/default/item/51569206/e8cc20d6-41be-4b64-93f5-7ae6dc0866c9" width="90"></a> | 💎 HARVINAINEN<br>**[Balenciaga · Tori](https://www.tori.fi/recommerce/forsale/item/51569206)**<br>Balenciaga Runner -lenkkarit, EU 44, moniväriset mesh-kengät | **150 €**<br>arvio ~293 €<br>kate ~-50 €<br>⚠️ feikkiriski 52 | 1.95 | kengät<br>SHOES-EU-44 | 25.12. 22:05 |
 | <a href="https://www.sellpy.fi/item/m26cAhA6Us"><img src="https://prod.images.sellpy.net/photoRobot-hanging-9-k-8/m26cAhA6Us-c1c5-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Salomon](https://www.sellpy.fi/item/m26cAhA6Us)**<br>Salomon Urheilushortsit | **14 €**<br>arvio ~36 €<br>kate ~-3 € | 2.57 | muu<br>MEN-INT-L | 25.12. 20:00 |
 | <a href="https://www.sellpy.fi/item/MEha2CilqT"><img src="https://prod.images.sellpy.net/photoRobot-hanging-9-k-8/MEha2CilqT-5523-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Salomon](https://www.sellpy.fi/item/MEha2CilqT)**<br>Salomon Urheilushortsit | **14 €**<br>arvio ~36 €<br>kate ~-3 € | 2.57 | muu<br>MEN-INT-L | 25.12. 20:00 |
 | <a href="https://www.sellpy.fi/item/EJhCXho2EH"><img src="https://prod.images.sellpy.net/photoRobot-hanging-9-k-8/EJhCXho2EH-1466-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Salomon](https://www.sellpy.fi/item/EJhCXho2EH)**<br>Salomon Urheilushortsit | **14 €**<br>arvio ~36 €<br>kate ~-3 € | 2.57 | muu<br>MEN-INT-L | 25.12. 20:00 |
@@ -110,4 +111,3 @@ Päivitetty 25.12.2026 20:00 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/DXY6OidaOQ"><img src="https://prod.images.sellpy.net/photoRobot-manual-23-l-3/6WdniskJ4n-8c5c-single.jpg" width="90"></a> | ✅ DIILI<br>**[Dior](https://www.sellpy.fi/item/DXY6OidaOQ)**<br>Dior Aurinkolasit DiorStep | **69 €**<br>arvio ~160 €<br>kate ~-70 €<br>🟡 feikkiriski 27 | 2.32 | muu<br>- | 23.12. 15:04 |
 | <a href="https://www.sellpy.fi/item/LVFVJEjJ6P"><img src="https://prod.images.sellpy.net/photoRobot-case-6-k-21/LVFVJEjJ6P-e180-0.jpg" width="90"></a> | ✅ DIILI<br>**[Saint Laurent](https://www.sellpy.fi/item/LVFVJEjJ6P)**<br>Saint Laurent Lenkkarit Court Classic Sl 06 | **110 €**<br>arvio ~237 €<br>kate ~8 €<br>🩹 kunto: kulunut | 2.16 | kengät<br>SHOES-EU-44 | 23.12. 15:04 |
 | <a href="https://www.sellpy.fi/item/qYSIRmlTop"><img src="https://prod.images.sellpy.net/photoRobot-manual-23-l-2/4dLDTy4mzg-233b-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Jil Sander](https://www.sellpy.fi/item/qYSIRmlTop)**<br>Jil Sander Aurinkolasit | **39 €**<br>arvio ~115 € | 2.95 | muu<br>- | 23.12. 15:04 |
-| <a href="https://www.sellpy.fi/item/gR0v3zLUic"><img src="https://prod.images.sellpy.net/photoRobot-flexible-4-k-21/p2Icy3YOG0-fa6b-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Gucci](https://www.sellpy.fi/item/gR0v3zLUic)**<br>Gucci Vaatepussi | **17 €**<br>arvio ~128 €<br>🟡 feikkiriski 29 | 7.53 | muu<br>- | 23.12. 15:04 |

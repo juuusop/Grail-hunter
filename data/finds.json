@@ -1,5 +1,50 @@
 [
  {
+  "id": "tori-51569206",
+  "brand": "Balenciaga · Tori",
+  "title": "Balenciaga Runner -lenkkarit, EU 44, moniväriset mesh-kengät",
+  "price": 150.0,
+  "value": 293,
+  "score": 1.95,
+  "label": "💎 HARVINAINEN",
+  "category": "kengät",
+  "condition": "-",
+  "size": "SHOES-EU-44",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51569206",
+  "image": "https://img.tori.net/dynamic/default/item/51569206/e8cc20d6-41be-4b64-93f5-7ae6dc0866c9",
+  "reasons": [
+   "taso B",
+   "harvinainen: mesh",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty mediaani 104 € (n=87)",
+   "⚠️ kate ~-50 € (ROI -32%, myy grailed ~154 €; brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1798236319,
+  "resale": 154,
+  "profit": -50,
+  "roi": -0.32,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~154 € → käteen ~107 € kulujen ja tinkimisen jälkeen",
+   "osto 150 € + toimitus = 157 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "m26cAhA6Us",
   "brand": "Salomon",
   "title": "Salomon Urheilushortsit",
@@ -59331,52 +59376,6 @@
    "cond": "?",
    "why": [
     "jonkin verran väärennöksiä",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "dba-26994296",
-  "brand": "Balenciaga · DBA 🇩🇰",
-  "title": "Balenciaga Track mesh sneakers str 44",
-  "price": 218.69,
-  "value": 293,
-  "score": 1.34,
-  "label": "💎 HARVINAINEN",
-  "category": "kengät",
-  "condition": "-",
-  "size": "SHOES-EU-44",
-  "link": "https://www.dba.dk/recommerce/forsale/item/26994296",
-  "image": "https://images.dbastatic.dk/dynamic/default/item/26994296/f045ee66-863f-4df3-87d4-59fba29c9c20",
-  "reasons": [
-   "taso B",
-   "harvinainen: mesh",
-   "Sellpyn mediaani tälle brändille 159 €",
-   "Japanissa myyty mediaani 86 € (n=80)",
-   "⚠️ kate ~-112 € (ROI -51%, myy grailed ~154 €; brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa))",
-   "1500 DKK + ~18 € posti = 219 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "dba",
-  "old_price": null,
-  "ts": 1795468250,
-  "resale": 154,
-  "profit": -112,
-  "roi": -0.51,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~154 € → käteen ~107 € kulujen ja tinkimisen jälkeen",
-   "osto 219 € + toimitus = 219 €"
-  ],
-  "risk": {
-   "fake": 52,
-   "fake_level": "korkea",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
     "yksityismyyjä, ei tarkastusta",
     "kunto ei tiedossa, pyydä lisäkuvat"
    ]
