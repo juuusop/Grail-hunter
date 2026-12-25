@@ -1,5 +1,898 @@
 [
  {
+  "id": "6Hi2jvlAC1",
+  "raw_brand": "Sao Paulo",
+  "type": "Bleiseri",
+  "price": 18.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-8-l-5/6Hi2jvlAC1-6c4a-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-8-l-5/6Hi2jvlAC1-6c4a-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/6Hi2jvlAC1-abae.jpg",
+   "https://prod.images.sellpy.net/phone-images/6Hi2jvlAC1-b397.jpg"
+  ],
+  "text_score": 3.3,
+  "why": [
+   "materiaali: villa",
+   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Burberry",
+  "clip_sim": 0.187,
+  "prompt": "Burberry",
+  "prompt_sim": 0.142,
+  "combined": 6.77,
+  "link": "https://www.sellpy.fi/item/6Hi2jvlAC1",
+  "size": "WMN-EU-46",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "15OGZSTEQp",
+  "raw_brand": "Zalando Essentials",
+  "type": "Chelsea-saappaat",
+  "price": 22.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-case-14-k-12/15OGZSTEQp-31e3-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-case-14-k-12/15OGZSTEQp-31e3-90.jpg",
+   "https://prod.images.sellpy.net/photoRobot-case-14-k-12/15OGZSTEQp-31e3-270.jpg",
+   "https://prod.images.sellpy.net/phone-images/15OGZSTEQp-3596.jpg",
+   "https://prod.images.sellpy.net/phone-images/15OGZSTEQp-37fb.jpg",
+   "https://prod.images.sellpy.net/phone-images/15OGZSTEQp-3e31-cropped.jpg",
+   "https://prod.images.sellpy.net/phone-images/15OGZSTEQp-4371.jpg"
+  ],
+  "text_score": 3.3,
+  "why": [
+   "materiaali: nahka",
+   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Loro Piana",
+  "clip_sim": 0.198,
+  "prompt": "Maison Margiela",
+  "prompt_sim": 0.105,
+  "combined": 6.22,
+  "link": "https://www.sellpy.fi/item/15OGZSTEQp",
+  "size": "SHOES-EU-43",
+  "condition": "Hyvä"
+ },
+ {
+  "id": "DeB2Bxt5Vn",
+  "raw_brand": "Noir",
+  "type": "Maxi-mekko",
+  "price": 8.5,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-12-l-5/DeB2Bxt5Vn-5b8d-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-12-l-5/DeB2Bxt5Vn-5b8d-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/DeB2Bxt5Vn-0e8f.jpg",
+   "https://prod.images.sellpy.net/phone-images/DeB2Bxt5Vn-18c5.jpg",
+   "https://prod.images.sellpy.net/phone-images/DeB2Bxt5Vn-2184.jpg",
+   "https://prod.images.sellpy.net/phone-images/DeB2Bxt5Vn-260c.jpg",
+   "https://prod.images.sellpy.net/phone-images/DeB2Bxt5Vn-2f82.jpg"
+  ],
+  "text_score": 4.0,
+  "why": [
+   "muoto: pitkä",
+   "valmistettu: IT",
+   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Ann Demeulemeester",
+  "clip_sim": 0.178,
+  "prompt": "Rick Owens",
+  "prompt_sim": 0.115,
+  "combined": 6.16,
+  "link": "https://www.sellpy.fi/item/DeB2Bxt5Vn",
+  "size": "WMN-EU-44",
+  "condition": "Hyväksyttävä"
+ },
+ {
+  "id": "LBbn1ByYTv",
+  "raw_brand": "ESPRIT",
+  "type": "Palazzo-housut",
+  "price": 14.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-hanging-17-l-2/LBbn1ByYTv-684f-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-hanging-17-l-2/LBbn1ByYTv-684f-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/LBbn1ByYTv-2e6a.jpg",
+   "https://prod.images.sellpy.net/phone-images/LBbn1ByYTv-3711.jpg",
+   "https://prod.images.sellpy.net/phone-images/LBbn1ByYTv-399c.jpg",
+   "https://prod.images.sellpy.net/phone-images/LBbn1ByYTv-4951.jpg",
+   "https://prod.images.sellpy.net/phone-images/LBbn1ByYTv-5e24.jpg"
+  ],
+  "text_score": 3.5,
+  "why": [
+   "materiaali: villa",
+   "muoto: laskostettu",
+   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Lemaire",
+  "clip_sim": 0.187,
+  "prompt": "Issey Miyake",
+  "prompt_sim": 0.094,
+  "combined": 5.84,
+  "link": "https://www.sellpy.fi/item/LBbn1ByYTv",
+  "size": "WMN-EU-42/44",
+  "condition": "Hyvä"
+ },
+ {
+  "id": "PsTcbZsvHC",
+  "raw_brand": "Canda Premium",
+  "type": "Chinos-housut",
+  "price": 10.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-hanging-15-l-5/PsTcbZsvHC-bbf9-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-hanging-15-l-5/PsTcbZsvHC-bbf9-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/PsTcbZsvHC-a2ba.jpg",
+   "https://prod.images.sellpy.net/phone-images/PsTcbZsvHC-aa6f.jpg"
+  ],
+  "text_score": 2.5,
+  "why": [
+   "materiaali: pellava",
+   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Brunello Cucinelli",
+  "clip_sim": 0.182,
+  "prompt": "Issey Miyake",
+  "prompt_sim": 0.101,
+  "combined": 5.72,
+  "link": "https://www.sellpy.fi/item/PsTcbZsvHC",
+  "size": "WMN-EU-46",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "YnJGGvfUZs",
+  "raw_brand": "Guts & Gusto",
+  "type": "Neuletakki",
+  "price": 38.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-7-l-2/YnJGGvfUZs-90ed-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-7-l-2/YnJGGvfUZs-90ed-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/YnJGGvfUZs-c91d.jpg",
+   "https://prod.images.sellpy.net/phone-images/YnJGGvfUZs-ce85.jpg",
+   "https://prod.images.sellpy.net/phone-images/YnJGGvfUZs-d1f9.jpg"
+  ],
+  "text_score": 3.3,
+  "why": [
+   "materiaali: villa",
+   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Max Mara",
+  "clip_sim": 0.158,
+  "prompt": "Burberry",
+  "prompt_sim": 0.114,
+  "combined": 5.67,
+  "link": "https://www.sellpy.fi/item/YnJGGvfUZs",
+  "size": "ONE SIZE",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "S4TGRPHIzI",
+  "raw_brand": "C&A",
+  "type": "Naisten takki",
+  "price": 72.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-4-l-1/S4TGRPHIzI-2c67-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-4-l-1/S4TGRPHIzI-2c67-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/S4TGRPHIzI-df46.jpg",
+   "https://prod.images.sellpy.net/phone-images/S4TGRPHIzI-e538.jpg"
+  ],
+  "text_score": 3.3,
+  "why": [
+   "materiaali: villa",
+   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Barbour",
+  "clip_sim": 0.174,
+  "prompt": "Carhartt",
+  "prompt_sim": 0.085,
+  "combined": 5.39,
+  "link": "https://www.sellpy.fi/item/S4TGRPHIzI",
+  "size": "WMN-EU-46",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "1d9AcUgJdV",
+  "raw_brand": "Gentlemen's Corner",
+  "type": "Neuletakki",
+  "price": 31.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-9-k-2/1d9AcUgJdV-fa36-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-9-k-2/1d9AcUgJdV-fa36-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/1d9AcUgJdV-a47f.jpg",
+   "https://prod.images.sellpy.net/phone-images/1d9AcUgJdV-b3ba.jpg",
+   "https://prod.images.sellpy.net/phone-images/1d9AcUgJdV-c5f8.jpg"
+  ],
+  "text_score": 3.3,
+  "why": [
+   "materiaali: kashmir, villa, merino"
+  ],
+  "clip_guess": "Loro Piana",
+  "clip_sim": 0.159,
+  "prompt": "Comme des Garçons",
+  "prompt_sim": 0.096,
+  "combined": 5.34,
+  "link": "https://www.sellpy.fi/item/1d9AcUgJdV",
+  "size": "MEN-INT-XL",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "9qPitO98iK",
+  "raw_brand": "Mango",
+  "type": "Olkalaukku",
+  "price": 34.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-fixed-21-l-2/9qPitO98iK-a975-0-timed-sequence.jpg",
+   "https://prod.images.sellpy.net/photoRobot-fixed-21-l-2/9qPitO98iK-a975-1-timed-sequence.jpg",
+   "https://prod.images.sellpy.net/phone-images/9qPitO98iK-bc18.jpg",
+   "https://prod.images.sellpy.net/phone-images/9qPitO98iK-d8dd.jpg"
+  ],
+  "text_score": 3.3,
+  "why": [
+   "materiaali: nahka",
+   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Comme des Garçons",
+  "clip_sim": 0.173,
+  "prompt": "Rick Owens",
+  "prompt_sim": 0.074,
+  "combined": 5.15,
+  "link": "https://www.sellpy.fi/item/9qPitO98iK",
+  "size": "",
+  "condition": "Hyvä"
+ },
+ {
+  "id": "jA6QKNh8XA",
+  "raw_brand": "Sibin Linnebjerg",
+  "type": "Neuletakki",
+  "price": 51.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-16-k-4/jA6QKNh8XA-ec5a-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-16-k-4/jA6QKNh8XA-ec5a-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/jA6QKNh8XA-afa6.jpg",
+   "https://prod.images.sellpy.net/phone-images/jA6QKNh8XA-b341.jpg"
+  ],
+  "text_score": 2.8,
+  "why": [
+   "materiaali: villa, merino"
+  ],
+  "clip_guess": "Brunello Cucinelli",
+  "clip_sim": 0.161,
+  "prompt": "Kapital",
+  "prompt_sim": 0.088,
+  "combined": 5.13,
+  "link": "https://www.sellpy.fi/item/jA6QKNh8XA",
+  "size": "WMN-INT-XL",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "QHrIswtya7",
+  "raw_brand": "Geox",
+  "type": "Vyö",
+  "price": 8.5,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-manual-15-l-1/QHrIswtya7-9380-single.jpg",
+   "https://prod.images.sellpy.net/photoRobot-manual-15-l-1/QHrIswtya7-706a-single.jpg",
+   "https://prod.images.sellpy.net/phone-images/QHrIswtya7-d664.jpg",
+   "https://prod.images.sellpy.net/phone-images/QHrIswtya7-dbca.jpg",
+   "https://prod.images.sellpy.net/phone-images/QHrIswtya7-ecce.jpg",
+   "https://prod.images.sellpy.net/phone-images/QHrIswtya7-fa98.jpg"
+  ],
+  "text_score": 3.0,
+  "why": [
+   "valmistettu: IT",
+   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Hermès",
+  "clip_sim": 0.205,
+  "prompt": "Rick Owens",
+  "prompt_sim": 0.045,
+  "combined": 5.12,
+  "link": "https://www.sellpy.fi/item/QHrIswtya7",
+  "size": "BELTS-CM-95",
+  "condition": "Hyväksyttävä"
+ },
+ {
+  "id": "6NFgY2DWl7",
+  "raw_brand": "Waschbär",
+  "type": "T-paita",
+  "price": 25.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-4-l-6/6NFgY2DWl7-99bb-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-4-l-6/6NFgY2DWl7-99bb-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/6NFgY2DWl7-18bd.jpg",
+   "https://prod.images.sellpy.net/phone-images/6NFgY2DWl7-1fd9.jpg",
+   "https://prod.images.sellpy.net/phone-images/6NFgY2DWl7-2889.jpg"
+  ],
+  "text_score": 2.5,
+  "why": [
+   "materiaali: silkki",
+   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Rick Owens",
+  "clip_sim": 0.149,
+  "prompt": "Rick Owens",
+  "prompt_sim": 0.093,
+  "combined": 4.97,
+  "link": "https://www.sellpy.fi/item/6NFgY2DWl7",
+  "size": "WMN-EU-48/50",
+  "condition": "Hyvä"
+ },
+ {
+  "id": "Ehk28DMuP3",
+  "raw_brand": "Anne L",
+  "type": "Kellohattu",
+  "price": 16.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-case-21-l-7/Ehk28DMuP3-7028-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-case-21-l-7/Ehk28DMuP3-7028-90.jpg",
+   "https://prod.images.sellpy.net/photoRobot-case-21-l-7/Ehk28DMuP3-7028-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/Ehk28DMuP3-ef16.jpg",
+   "https://prod.images.sellpy.net/phone-images/Ehk28DMuP3-f372.jpg"
+  ],
+  "text_score": 2.5,
+  "why": [
+   "materiaali: villa",
+   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Hermès",
+  "clip_sim": 0.207,
+  "prompt": "Yohji Yamamoto",
+  "prompt_sim": 0.036,
+  "combined": 4.9,
+  "link": "https://www.sellpy.fi/item/Ehk28DMuP3",
+  "size": "ONE SIZE",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "JWYC4mdMaw",
+  "raw_brand": "Opus",
+  "type": "Pusero",
+  "price": 19.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-4-l-4/JWYC4mdMaw-5c4e-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-4-l-4/JWYC4mdMaw-5c4e-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/JWYC4mdMaw-6735.jpg",
+   "https://prod.images.sellpy.net/phone-images/JWYC4mdMaw-6b7f.jpg"
+  ],
+  "text_score": 2.5,
+  "why": [
+   "materiaali: pellava",
+   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Our Legacy",
+  "clip_sim": 0.188,
+  "prompt": "Barbour",
+  "prompt_sim": 0.052,
+  "combined": 4.88,
+  "link": "https://www.sellpy.fi/item/JWYC4mdMaw",
+  "size": "WMN-EU-44",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "OBKguhLBH9",
+  "raw_brand": "Primark",
+  "type": "Housut",
+  "price": 6.5,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-hanging-10-l-1/OBKguhLBH9-f87a-single.jpg",
+   "https://prod.images.sellpy.net/photoRobot-hanging-10-l-1/OBKguhLBH9-3391-single.jpg",
+   "https://prod.images.sellpy.net/phone-images/OBKguhLBH9-0e9a.jpg",
+   "https://prod.images.sellpy.net/phone-images/OBKguhLBH9-1b75.jpg"
+  ],
+  "text_score": 2.5,
+  "why": [
+   "materiaali: villa",
+   "Sellpyn hintaluokka 1/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Lemaire",
+  "clip_sim": 0.158,
+  "prompt": "Issey Miyake",
+  "prompt_sim": 0.079,
+  "combined": 4.86,
+  "link": "https://www.sellpy.fi/item/OBKguhLBH9",
+  "size": "WMN-EU-44",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "SDRtESyAwL",
+  "raw_brand": "",
+  "type": "Neuletakki",
+  "price": 6.5,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-3-l-1/SDRtESyAwL-da7b-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-3-l-1/SDRtESyAwL-da7b-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/SDRtESyAwL-25c1.jpg",
+   "https://prod.images.sellpy.net/phone-images/SDRtESyAwL-3c88.jpg"
+  ],
+  "text_score": 4.8,
+  "why": [
+   "muoto: pitkä",
+   "valmistettu: IT",
+   "brändi tuntematon"
+  ],
+  "clip_guess": "Ann Demeulemeester",
+  "clip_sim": 0.112,
+  "prompt": "Burberry",
+  "prompt_sim": 0.099,
+  "combined": 4.75,
+  "link": "https://www.sellpy.fi/item/SDRtESyAwL",
+  "size": "WMN-INT-L/XL",
+  "condition": "Hyvä"
+ },
+ {
+  "id": "WyWol7nA20",
+  "raw_brand": "",
+  "type": "Vyö",
+  "price": 14.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-manual-13-k-8/WyWol7nA20-9ab2-single.jpg",
+   "https://prod.images.sellpy.net/photoRobot-manual-13-k-8/WyWol7nA20-ccc1-single.jpg",
+   "https://prod.images.sellpy.net/phone-images/WyWol7nA20-127d.jpg"
+  ],
+  "text_score": 2.5,
+  "why": [
+   "materiaali: nahka",
+   "brändi tuntematon"
+  ],
+  "clip_guess": "Hermès",
+  "clip_sim": 0.195,
+  "prompt": "Rick Owens",
+  "prompt_sim": 0.036,
+  "combined": 4.69,
+  "link": "https://www.sellpy.fi/item/WyWol7nA20",
+  "size": "BELTS-CM-100",
+  "condition": "Hyväksyttävä"
+ },
+ {
+  "id": "5l9GUi1IYH",
+  "raw_brand": "Joules",
+  "type": "Flat cap -lippis",
+  "price": 35.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-case-14-k-7/5l9GUi1IYH-66e2-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-case-14-k-7/5l9GUi1IYH-66e2-90.jpg",
+   "https://prod.images.sellpy.net/photoRobot-case-14-k-7/5l9GUi1IYH-66e2-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/5l9GUi1IYH-580e.jpg",
+   "https://prod.images.sellpy.net/phone-images/5l9GUi1IYH-5ad3.jpg"
+  ],
+  "text_score": 2.5,
+  "why": [
+   "materiaali: villa",
+   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "C.P. Company",
+  "clip_sim": 0.158,
+  "prompt": "Carhartt",
+  "prompt_sim": 0.065,
+  "combined": 4.57,
+  "link": "https://www.sellpy.fi/item/5l9GUi1IYH",
+  "size": "ONE SIZE",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "qsDizzMg28",
+  "raw_brand": "Sence Copenhagen",
+  "type": "Vyötärövyö",
+  "price": 22.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-manual-23-l-5/qsDizzMg28-987c-single.jpg",
+   "https://prod.images.sellpy.net/photoRobot-manual-23-l-5/qsDizzMg28-5351-single.jpg",
+   "https://prod.images.sellpy.net/phone-images/qsDizzMg28-74fc.jpg"
+  ],
+  "text_score": 2.5,
+  "why": [
+   "materiaali: nahka",
+   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Hermès",
+  "clip_sim": 0.167,
+  "prompt": "Guidi",
+  "prompt_sim": 0.056,
+  "combined": 4.57,
+  "link": "https://www.sellpy.fi/item/qsDizzMg28",
+  "size": "BELTS-CM-100",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "PRFjg16tKp",
+  "raw_brand": "",
+  "type": "Poncho",
+  "price": 9.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-4-l-4/CcEwMO7f9W-d771-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-4-l-4/CcEwMO7f9W-d771-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/CcEwMO7f9W-5755.jpg"
+  ],
+  "text_score": 3.0,
+  "why": [
+   "valmistettu: IT",
+   "brändi tuntematon"
+  ],
+  "clip_guess": "Rick Owens",
+  "clip_sim": 0.151,
+  "prompt": "Rick Owens",
+  "prompt_sim": 0.067,
+  "combined": 4.55,
+  "link": "https://www.sellpy.fi/item/PRFjg16tKp",
+  "size": "WMN-INT-L/XL",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "L7l89AJCHV",
+  "raw_brand": "Marc Fisher",
+  "type": "Kiilat",
+  "price": 6.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-case-14-k-10/VlnJUdNh3w-f17d-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-case-14-k-10/VlnJUdNh3w-f17d-90.jpg",
+   "https://prod.images.sellpy.net/photoRobot-case-14-k-10/VlnJUdNh3w-f17d-180.jpg",
+   "https://prod.images.sellpy.net/photoRobot-case-14-k-10/VlnJUdNh3w-f17d-270.jpg",
+   "https://prod.images.sellpy.net/phone-images/VlnJUdNh3w-d044.jpg",
+   "https://prod.images.sellpy.net/phone-images/VlnJUdNh3w-d85a.jpg"
+  ],
+  "text_score": 2.5,
+  "why": [
+   "materiaali: nahka",
+   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Prada",
+  "clip_sim": 0.181,
+  "prompt": "Maison Margiela",
+  "prompt_sim": 0.041,
+  "combined": 4.53,
+  "link": "https://www.sellpy.fi/item/L7l89AJCHV",
+  "size": "SHOES-EU-43",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "wugbAOONJO",
+  "raw_brand": "In April 1986",
+  "type": "Neuletakki",
+  "price": 12.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-4-l-3/wugbAOONJO-27ca-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-4-l-3/wugbAOONJO-27ca-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/wugbAOONJO-8a42.jpg",
+   "https://prod.images.sellpy.net/phone-images/wugbAOONJO-92e9.jpg",
+   "https://prod.images.sellpy.net/phone-images/wugbAOONJO-9933.jpg"
+  ],
+  "text_score": 3.3,
+  "why": [
+   "materiaali: villa",
+   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Helmut Lang",
+  "clip_sim": 0.139,
+  "prompt": "Burberry",
+  "prompt_sim": 0.074,
+  "combined": 4.52,
+  "link": "https://www.sellpy.fi/item/wugbAOONJO",
+  "size": "ONE SIZE",
+  "condition": "Hyväksyttävä"
+ },
+ {
+  "id": "DVQNfjUrCg",
+  "raw_brand": "Backstage",
+  "type": "Maxi-hame",
+  "price": 22.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-hanging-9-k-6/DVQNfjUrCg-6112-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-hanging-9-k-6/DVQNfjUrCg-6112-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/DVQNfjUrCg-6759.jpg",
+   "https://prod.images.sellpy.net/phone-images/DVQNfjUrCg-6887.jpg",
+   "https://prod.images.sellpy.net/phone-images/DVQNfjUrCg-70cd.jpg",
+   "https://prod.images.sellpy.net/phone-images/DVQNfjUrCg-7a4c.jpg"
+  ],
+  "text_score": 2.5,
+  "why": [
+   "materiaali: villa",
+   "muoto: pitkä"
+  ],
+  "clip_guess": "Maison Margiela",
+  "clip_sim": 0.159,
+  "prompt": "Issey Miyake",
+  "prompt_sim": 0.052,
+  "combined": 4.34,
+  "link": "https://www.sellpy.fi/item/DVQNfjUrCg",
+  "size": "WMN-INT-XL",
+  "condition": "Hyvä"
+ },
+ {
+  "id": "CJFFjEg1DL",
+  "raw_brand": "",
+  "type": "Neulepaita",
+  "price": 40.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-3-l-6/CJFFjEg1DL-78a1-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-3-l-6/CJFFjEg1DL-78a1-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/CJFFjEg1DL-4717.jpg",
+   "https://prod.images.sellpy.net/phone-images/CJFFjEg1DL-5669.jpg"
+  ],
+  "text_score": 2.5,
+  "why": [
+   "materiaali: kashmir",
+   "brändi tuntematon"
+  ],
+  "clip_guess": "Loro Piana",
+  "clip_sim": 0.134,
+  "prompt": "Burberry",
+  "prompt_sim": 0.067,
+  "combined": 4.17,
+  "link": "https://www.sellpy.fi/item/CJFFjEg1DL",
+  "size": "WMN-EU-44",
+  "condition": "Hyvä"
+ },
+ {
+  "id": "ps76uhx2C6",
+  "raw_brand": "",
+  "type": "Turkisponcho",
+  "price": 24.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-4-l-6/WZXelrMt7p-3df4-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-4-l-6/WZXelrMt7p-3df4-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/WZXelrMt7p-c269.jpg"
+  ],
+  "text_score": 3.0,
+  "why": [
+   "valmistettu: IT",
+   "brändi tuntematon"
+  ],
+  "clip_guess": "Prada",
+  "clip_sim": 0.131,
+  "prompt": "Rick Owens",
+  "prompt_sim": 0.064,
+  "combined": 4.14,
+  "link": "https://www.sellpy.fi/item/ps76uhx2C6",
+  "size": "ONE SIZE",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "751mGXbGz4",
+  "raw_brand": "H&M",
+  "type": "Kaulanlämmitin",
+  "price": 17.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-7-k-6/751mGXbGz4-4335-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-7-k-6/751mGXbGz4-4335-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/751mGXbGz4-8502.jpg",
+   "https://prod.images.sellpy.net/phone-images/751mGXbGz4-870d.jpg"
+  ],
+  "text_score": 2.5,
+  "why": [
+   "materiaali: villa",
+   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Issey Miyake",
+  "clip_sim": 0.13,
+  "prompt": "Rick Owens",
+  "prompt_sim": 0.068,
+  "combined": 4.13,
+  "link": "https://www.sellpy.fi/item/751mGXbGz4",
+  "size": "",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "SYx6oFDCuG",
+  "raw_brand": "",
+  "type": "Kaulaliina",
+  "price": 23.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-fixed-11-k-2/SYx6oFDCuG-29f2-single.jpg",
+   "https://prod.images.sellpy.net/photoRobot-fixed-11-k-2/SYx6oFDCuG-5e9f-single.jpg",
+   "https://prod.images.sellpy.net/phone-images/SYx6oFDCuG-e1db.jpg"
+  ],
+  "text_score": 2.5,
+  "why": [
+   "materiaali: silkki",
+   "brändi tuntematon"
+  ],
+  "clip_guess": "Hermès",
+  "clip_sim": 0.176,
+  "prompt": "Stone Island",
+  "prompt_sim": 0.025,
+  "combined": 4.11,
+  "link": "https://www.sellpy.fi/item/SYx6oFDCuG",
+  "size": "",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "X4ULGwGDLK",
+  "raw_brand": "Tara Jarmon",
+  "type": "Vyö",
+  "price": 25.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-manual-23-l-5/X4ULGwGDLK-cc21-single.jpg",
+   "https://prod.images.sellpy.net/photoRobot-manual-23-l-5/X4ULGwGDLK-c262-single.jpg",
+   "https://prod.images.sellpy.net/phone-images/X4ULGwGDLK-0242.jpg"
+  ],
+  "text_score": 2.7,
+  "why": [
+   "materiaali: nahka",
+   "valmistettu: FR"
+  ],
+  "clip_guess": "Hermès",
+  "clip_sim": 0.162,
+  "prompt": "Rick Owens",
+  "prompt_sim": 0.032,
+  "combined": 4.01,
+  "link": "https://www.sellpy.fi/item/X4ULGwGDLK",
+  "size": "BELTS-CM-90",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "G4z1FfLwVx",
+  "raw_brand": "JS Millenium",
+  "type": "Neuletakki",
+  "price": 13.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-11-l-5/G4z1FfLwVx-a6ba-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-11-l-5/G4z1FfLwVx-a6ba-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/G4z1FfLwVx-24b3.jpg",
+   "https://prod.images.sellpy.net/phone-images/G4z1FfLwVx-28ed.jpg"
+  ],
+  "text_score": 4.3,
+  "why": [
+   "materiaali: villa",
+   "muoto: pitkä",
+   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Issey Miyake",
+  "clip_sim": 0.12,
+  "prompt": "Burberry",
+  "prompt_sim": 0.052,
+  "combined": 3.89,
+  "link": "https://www.sellpy.fi/item/G4z1FfLwVx",
+  "size": "ONE SIZE",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "RS8hHtlFMv",
+  "raw_brand": "",
+  "type": "Vyö",
+  "price": 7.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-manual-23-l-6/RS8hHtlFMv-46a3-single.jpg",
+   "https://prod.images.sellpy.net/photoRobot-manual-23-l-6/RS8hHtlFMv-bc20-single.jpg",
+   "https://prod.images.sellpy.net/photoRobot-manual-23-l-6/RS8hHtlFMv-3f45-single.jpg",
+   "https://prod.images.sellpy.net/photoRobot-manual-23-l-6/RS8hHtlFMv-62e1-single.jpg",
+   "https://prod.images.sellpy.net/phone-images/RS8hHtlFMv-8083.jpg"
+  ],
+  "text_score": 2.5,
+  "why": [
+   "materiaali: nahka",
+   "brändi tuntematon"
+  ],
+  "clip_guess": "Undercover",
+  "clip_sim": 0.167,
+  "prompt": "Guidi",
+  "prompt_sim": 0.018,
+  "combined": 3.81,
+  "link": "https://www.sellpy.fi/item/RS8hHtlFMv",
+  "size": "BELTS-CM-100",
+  "condition": "Hyvä"
+ },
+ {
+  "id": "Cu7i70wOS7",
+  "raw_brand": "",
+  "type": "Kaulahuivi",
+  "price": 15.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-2-k-6/Cu7i70wOS7-9cf2-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-2-k-6/Cu7i70wOS7-9cf2-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/Cu7i70wOS7-4613.jpg"
+  ],
+  "text_score": 3.5,
+  "why": [
+   "materiaali: silkki",
+   "muoto: kerroksellinen",
+   "brändi tuntematon"
+  ],
+  "clip_guess": "Dries Van Noten",
+  "clip_sim": 0.142,
+  "prompt": "Jean Paul Gaultier",
+  "prompt_sim": 0.031,
+  "combined": 3.77,
+  "link": "https://www.sellpy.fi/item/Cu7i70wOS7",
+  "size": "",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "lggTL36PAX",
+  "raw_brand": "",
+  "type": "Neulepaita",
+  "price": 9.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-11-l-5/lggTL36PAX-6c76-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-11-l-5/lggTL36PAX-6c76-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/lggTL36PAX-d27c.jpg"
+  ],
+  "text_score": 4.0,
+  "why": [
+   "muoto: pitkä",
+   "valmistettu: IT",
+   "brändi tuntematon"
+  ],
+  "clip_guess": "Jean Paul Gaultier",
+  "clip_sim": 0.09,
+  "prompt": "Jean Paul Gaultier",
+  "prompt_sim": 0.072,
+  "combined": 3.69,
+  "link": "https://www.sellpy.fi/item/lggTL36PAX",
+  "size": "WMN-INT-XL/XXL",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "Y6A4CO2WYE",
+  "raw_brand": "",
+  "type": "Kaulahuivi",
+  "price": 15.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-2-k-6/Y6A4CO2WYE-c635-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-2-k-6/Y6A4CO2WYE-c635-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/Y6A4CO2WYE-860f.jpg"
+  ],
+  "text_score": 3.5,
+  "why": [
+   "materiaali: silkki",
+   "muoto: kerroksellinen",
+   "brändi tuntematon"
+  ],
+  "clip_guess": "Dries Van Noten",
+  "clip_sim": 0.114,
+  "prompt": "Rick Owens",
+  "prompt_sim": 0.021,
+  "combined": 3.03,
+  "link": "https://www.sellpy.fi/item/Y6A4CO2WYE",
+  "size": "",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "SlHuXyuyAm",
+  "raw_brand": "Divided by H&M",
+  "type": "Olkalaukku",
+  "price": 14.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-case-14-k-7/SlHuXyuyAm-17e4-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-case-14-k-7/SlHuXyuyAm-17e4-90.jpg",
+   "https://prod.images.sellpy.net/photoRobot-case-14-k-7/SlHuXyuyAm-17e4-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/SlHuXyuyAm-b898.jpg",
+   "https://prod.images.sellpy.net/phone-images/SlHuXyuyAm-bc9b.jpg"
+  ],
+  "text_score": 3.3,
+  "why": [
+   "materiaali: nahka",
+   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Hermès",
+  "clip_sim": 0.063,
+  "prompt": "Rick Owens",
+  "prompt_sim": 0.058,
+  "combined": 2.83,
+  "link": "https://www.sellpy.fi/item/SlHuXyuyAm",
+  "size": "ONE SIZE",
+  "condition": "Uusi"
+ },
+ {
+  "id": "hIJzF2AQxC",
+  "raw_brand": "",
+  "type": "Käsilaukku",
+  "price": 16.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-fixed-22-l-3/hIJzF2AQxC-c0b1-single.jpg",
+   "https://prod.images.sellpy.net/photoRobot-fixed-22-l-3/hIJzF2AQxC-6600-single.jpg",
+   "https://prod.images.sellpy.net/phone-images/hIJzF2AQxC-88a8.jpg"
+  ],
+  "text_score": 3.0,
+  "why": [
+   "valmistettu: IT",
+   "brändi tuntematon"
+  ],
+  "clip_guess": "Comme des Garçons",
+  "clip_sim": 0.105,
+  "prompt": "Maison Margiela",
+  "prompt_sim": 0.022,
+  "combined": 2.83,
+  "link": "https://www.sellpy.fi/item/hIJzF2AQxC",
+  "size": "",
+  "condition": "Erittäin hyvä"
+ },
+ {
   "id": "qjI2WsmVic",
   "raw_brand": "Anna Field",
   "type": "Naisten takki",
@@ -9380,920 +10273,5 @@
   "link": "https://www.sellpy.fi/item/YY0TV8RWxs",
   "size": "MEN-INT-L",
   "condition": "Erittäin hyvä"
- },
- {
-  "id": "uWhP9gzhmv",
-  "raw_brand": "",
-  "type": "Kaulahuivi",
-  "price": 24.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-1-k-3/uWhP9gzhmv-c5c2-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-1-k-3/uWhP9gzhmv-c5c2-180.jpg"
-  ],
-  "text_score": 3.5,
-  "why": [
-   "materiaali: villa",
-   "muoto: pitkä",
-   "brändi tuntematon"
-  ],
-  "clip_guess": "Vivienne Westwood",
-  "clip_sim": 0.116,
-  "prompt": "Rick Owens",
-  "prompt_sim": 0.068,
-  "combined": 4.59,
-  "link": "https://www.sellpy.fi/item/uWhP9gzhmv",
-  "size": "",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "QQqMvvaJ6n",
-  "raw_brand": "H&M",
-  "type": "Kaulahuivi",
-  "price": 12.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-fixed-11-k-4/QQqMvvaJ6n-8988-0-timed-sequence.jpg",
-   "https://prod.images.sellpy.net/photoRobot-fixed-11-k-4/QQqMvvaJ6n-8988-1-timed-sequence.jpg",
-   "https://prod.images.sellpy.net/phone-images/QQqMvvaJ6n-85b2.jpg",
-   "https://prod.images.sellpy.net/phone-images/QQqMvvaJ6n-8b42.jpg",
-   "https://prod.images.sellpy.net/phone-images/QQqMvvaJ6n-a08b.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: villa",
-   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Hermès",
-  "clip_sim": 0.133,
-  "prompt": "Burberry",
-  "prompt_sim": 0.053,
-  "combined": 4.52,
-  "link": "https://www.sellpy.fi/item/QQqMvvaJ6n",
-  "size": "",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "4JlYwX8Oia",
-  "raw_brand": "",
-  "type": "Nahkahanskat",
-  "price": 34.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-fixed-11-k-4/4JlYwX8Oia-4b52-0-timed-sequence.jpg",
-   "https://prod.images.sellpy.net/photoRobot-fixed-11-k-4/4JlYwX8Oia-4b52-1-timed-sequence.jpg",
-   "https://prod.images.sellpy.net/phone-images/4JlYwX8Oia-da91.jpg",
-   "https://prod.images.sellpy.net/phone-images/4JlYwX8Oia-e54a.jpg",
-   "https://prod.images.sellpy.net/phone-images/4JlYwX8Oia-eb84.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: nahka",
-   "brändi tuntematon"
-  ],
-  "clip_guess": "Undercover",
-  "clip_sim": 0.139,
-  "prompt": "Rick Owens",
-  "prompt_sim": 0.045,
-  "combined": 4.51,
-  "link": "https://www.sellpy.fi/item/4JlYwX8Oia",
-  "size": "GLOVES-INT-L",
-  "condition": "Hyvä"
- },
- {
-  "id": "9SiEDfx7yP",
-  "raw_brand": "",
-  "type": "Kaulahuivi",
-  "price": 15.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-7-l-2/9SiEDfx7yP-7aba-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-7-l-2/9SiEDfx7yP-7aba-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/9SiEDfx7yP-1105.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: villa",
-   "brändi tuntematon"
-  ],
-  "clip_guess": "Dries Van Noten",
-  "clip_sim": 0.122,
-  "prompt": "Burberry",
-  "prompt_sim": 0.054,
-  "combined": 4.3,
-  "link": "https://www.sellpy.fi/item/9SiEDfx7yP",
-  "size": "",
-  "condition": "Uusi"
- },
- {
-  "id": "7UGRL8Pktt",
-  "raw_brand": "Zwillingsherz",
-  "type": "Päällyspaita",
-  "price": 63.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-5-k-10/7UGRL8Pktt-c3cd-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-5-k-10/7UGRL8Pktt-c3cd-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/7UGRL8Pktt-50d5.jpg",
-   "https://prod.images.sellpy.net/phone-images/7UGRL8Pktt-565f.jpg"
-  ],
-  "text_score": 3.0,
-  "why": [
-   "valmistettu: IT",
-   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Comme des Garçons",
-  "clip_sim": 0.105,
-  "prompt": "Jean Paul Gaultier",
-  "prompt_sim": 0.059,
-  "combined": 4.08,
-  "link": "https://www.sellpy.fi/item/7UGRL8Pktt",
-  "size": "WMN-INT-XL",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "Fsg377MTVH",
-  "raw_brand": "",
-  "type": "Nahkahanskat",
-  "price": 10.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-fixed-11-k-8/Fsg377MTVH-c906-0-timed-sequence.jpg",
-   "https://prod.images.sellpy.net/photoRobot-fixed-11-k-8/Fsg377MTVH-c906-1-timed-sequence.jpg",
-   "https://prod.images.sellpy.net/phone-images/Fsg377MTVH-4f99.jpg",
-   "https://prod.images.sellpy.net/phone-images/Fsg377MTVH-5617.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: nahka",
-   "brändi tuntematon"
-  ],
-  "clip_guess": "Undercover",
-  "clip_sim": 0.121,
-  "prompt": "Carol Christian Poell",
-  "prompt_sim": 0.041,
-  "combined": 4.01,
-  "link": "https://www.sellpy.fi/item/Fsg377MTVH",
-  "size": "GLOVES-INCH-7.5",
-  "condition": "Hyväksyttävä"
- },
- {
-  "id": "NpKUPYo3vE",
-  "raw_brand": "Marc O'Polo",
-  "type": "Kaulahuivi",
-  "price": 54.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-4-k-11/NpKUPYo3vE-4df4-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-4-k-11/NpKUPYo3vE-4df4-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/NpKUPYo3vE-3979.jpg",
-   "https://prod.images.sellpy.net/phone-images/NpKUPYo3vE-3b99.jpg"
-  ],
-  "text_score": 3.0,
-  "why": [
-   "materiaali: villa, mohair",
-   "muoto: pitkä"
-  ],
-  "clip_guess": "Dries Van Noten",
-  "clip_sim": 0.13,
-  "prompt": "Burberry",
-  "prompt_sim": 0.013,
-  "combined": 3.72,
-  "link": "https://www.sellpy.fi/item/NpKUPYo3vE",
-  "size": "",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "8g9FUefXzM",
-  "raw_brand": "",
-  "type": "Kaulanlämmitin",
-  "price": 38.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-fixed-13-l-1/8g9FUefXzM-8754-single.jpg",
-   "https://prod.images.sellpy.net/photoRobot-fixed-13-l-1/8g9FUefXzM-8b4f-single.jpg",
-   "https://prod.images.sellpy.net/phone-images/8g9FUefXzM-e0af.jpg",
-   "https://prod.images.sellpy.net/phone-images/8g9FUefXzM-e22e.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: kashmir",
-   "brändi tuntematon"
-  ],
-  "clip_guess": "Hermès",
-  "clip_sim": 0.113,
-  "prompt": "Maison Margiela",
-  "prompt_sim": 0.022,
-  "combined": 3.43,
-  "link": "https://www.sellpy.fi/item/8g9FUefXzM",
-  "size": "",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "beD7RkeHrd",
-  "raw_brand": "",
-  "type": "Baskeri",
-  "price": 9.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-case-22-l-2/beD7RkeHrd-2caf-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-case-22-l-2/beD7RkeHrd-2caf-90.jpg",
-   "https://prod.images.sellpy.net/photoRobot-case-22-l-2/beD7RkeHrd-2caf-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/beD7RkeHrd-e6d1.jpg",
-   "https://prod.images.sellpy.net/phone-images/beD7RkeHrd-e93d.jpg",
-   "https://prod.images.sellpy.net/phone-images/beD7RkeHrd-f407.jpg",
-   "https://prod.images.sellpy.net/phone-images/beD7RkeHrd-19e9.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: villa",
-   "brändi tuntematon"
-  ],
-  "clip_guess": "Hermès",
-  "clip_sim": 0.076,
-  "prompt": "Maison Margiela",
-  "prompt_sim": 0.041,
-  "combined": 2.97,
-  "link": "https://www.sellpy.fi/item/beD7RkeHrd",
-  "size": "ONE SIZE",
-  "condition": "Hyvä"
- },
- {
-  "id": "ajuwTnNQ5J",
-  "raw_brand": "Lager 157",
-  "type": "Bleiseri",
-  "price": 64.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-8-k-22/oQmFKZq0PX-b998-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-8-k-22/oQmFKZq0PX-b998-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/oQmFKZq0PX-1450.jpg",
-   "https://prod.images.sellpy.net/phone-images/oQmFKZq0PX-19e5.jpg",
-   "https://prod.images.sellpy.net/phone-images/oQmFKZq0PX-21cc.jpg",
-   "https://prod.images.sellpy.net/phone-images/oQmFKZq0PX-f38e.jpg"
-  ],
-  "text_score": 3.3,
-  "why": [
-   "materiaali: villa",
-   "Sellpyn hintaluokka 1/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Burberry",
-  "clip_sim": 0.203,
-  "prompt": "Burberry",
-  "prompt_sim": 0.113,
-  "combined": 5.69,
-  "link": "https://www.sellpy.fi/item/ajuwTnNQ5J",
-  "size": "MEN-EU-56",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "Fbz3qDgE4F",
-  "raw_brand": "Westbury C&A",
-  "type": "Naisten takki",
-  "price": 49.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-3-l-6/Fbz3qDgE4F-110f-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-3-l-6/Fbz3qDgE4F-110f-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/Fbz3qDgE4F-cc41.jpg",
-   "https://prod.images.sellpy.net/phone-images/Fbz3qDgE4F-d09b.jpg",
-   "https://prod.images.sellpy.net/phone-images/Fbz3qDgE4F-f43b.jpg"
-  ],
-  "text_score": 4.3,
-  "why": [
-   "materiaali: villa",
-   "muoto: pitkä",
-   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Burberry",
-  "clip_sim": 0.188,
-  "prompt": "Burberry",
-  "prompt_sim": 0.103,
-  "combined": 5.44,
-  "link": "https://www.sellpy.fi/item/Fbz3qDgE4F",
-  "size": "WMN-EU-52",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "p9CJZOBLAE",
-  "raw_brand": "",
-  "type": "Derby-kengät",
-  "price": 60.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-case-14-k-3/p9CJZOBLAE-9432-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-case-14-k-3/p9CJZOBLAE-9432-90.jpg",
-   "https://prod.images.sellpy.net/photoRobot-case-14-k-3/p9CJZOBLAE-9432-270.jpg",
-   "https://prod.images.sellpy.net/phone-images/p9CJZOBLAE-2dac.jpg",
-   "https://prod.images.sellpy.net/phone-images/p9CJZOBLAE-3149-cropped.jpg",
-   "https://prod.images.sellpy.net/phone-images/p9CJZOBLAE-39d3.jpg"
-  ],
-  "text_score": 5.3,
-  "why": [
-   "materiaali: nahka",
-   "valmistettu: IT",
-   "brändi tuntematon"
-  ],
-  "clip_guess": "Alden",
-  "clip_sim": 0.213,
-  "prompt": "Guidi",
-  "prompt_sim": 0.058,
-  "combined": 5.1,
-  "link": "https://www.sellpy.fi/item/p9CJZOBLAE",
-  "size": "SHOES-EU-43",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "O96JoBIYmP",
-  "raw_brand": "Monki",
-  "type": "Neuletakki",
-  "price": 15.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-6-l-6/O96JoBIYmP-954f-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-6-l-6/O96JoBIYmP-954f-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/O96JoBIYmP-a90c.jpg",
-   "https://prod.images.sellpy.net/phone-images/O96JoBIYmP-af2a.jpg",
-   "https://prod.images.sellpy.net/phone-images/O96JoBIYmP-b7ba.jpg"
-  ],
-  "text_score": 4.3,
-  "why": [
-   "materiaali: villa",
-   "muoto: pitkä",
-   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Max Mara",
-  "clip_sim": 0.147,
-  "prompt": "Burberry",
-  "prompt_sim": 0.117,
-  "combined": 5.09,
-  "link": "https://www.sellpy.fi/item/O96JoBIYmP",
-  "size": "WMN-INT-XL",
-  "condition": "Hyvä"
- },
- {
-  "id": "b4pDVQw0xx",
-  "raw_brand": "Ellos",
-  "type": "Kietaisuneule",
-  "price": 9.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-2-k-4/b4pDVQw0xx-faef-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-2-k-4/b4pDVQw0xx-faef-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/b4pDVQw0xx-e39e.jpg",
-   "https://prod.images.sellpy.net/phone-images/b4pDVQw0xx-e955.jpg",
-   "https://prod.images.sellpy.net/phone-images/b4pDVQw0xx-eab0.jpg",
-   "https://prod.images.sellpy.net/phone-images/b4pDVQw0xx-f01e.jpg"
-  ],
-  "text_score": 3.3,
-  "why": [
-   "materiaali: villa",
-   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Rick Owens",
-  "clip_sim": 0.162,
-  "prompt": "Rick Owens",
-  "prompt_sim": 0.112,
-  "combined": 5.07,
-  "link": "https://www.sellpy.fi/item/b4pDVQw0xx",
-  "size": "WMN-EU-44/46",
-  "condition": "Hyväksyttävä"
- },
- {
-  "id": "cyd1WMO978",
-  "raw_brand": "",
-  "type": "Kietaisuneule",
-  "price": 10.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-7-l-5/cyd1WMO978-ebf0-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-7-l-5/cyd1WMO978-ebf0-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/cyd1WMO978-b16a.jpg"
-  ],
-  "text_score": 2.8,
-  "why": [
-   "muoto: pitkä",
-   "brändi tuntematon"
-  ],
-  "clip_guess": "Burberry",
-  "clip_sim": 0.157,
-  "prompt": "Burberry",
-  "prompt_sim": 0.115,
-  "combined": 4.98,
-  "link": "https://www.sellpy.fi/item/cyd1WMO978",
-  "size": "WMN-INT-5XL",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "jlaEO5HzWl",
-  "raw_brand": "Zara Man",
-  "type": "Bleiseri",
-  "price": 21.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-1-l-3/OPAqV2lJUA-c5f9-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-1-l-3/OPAqV2lJUA-c5f9-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/OPAqV2lJUA-0860.jpg",
-   "https://prod.images.sellpy.net/phone-images/OPAqV2lJUA-1fb6.jpg"
-  ],
-  "text_score": 3.3,
-  "why": [
-   "materiaali: pellava",
-   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Maison Margiela",
-  "clip_sim": 0.158,
-  "prompt": "Carhartt",
-  "prompt_sim": 0.107,
-  "combined": 4.92,
-  "link": "https://www.sellpy.fi/item/jlaEO5HzWl",
-  "size": "MEN-EU-56",
-  "condition": "Uusi"
- },
- {
-  "id": "bg1DjvdcQV",
-  "raw_brand": "I Santi",
-  "type": "Puvunhousut",
-  "price": 9.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-hanging-8-k-10/bg1DjvdcQV-d434-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-hanging-8-k-10/bg1DjvdcQV-d434-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/bg1DjvdcQV-78f2.jpg",
-   "https://prod.images.sellpy.net/phone-images/bg1DjvdcQV-877a.jpg"
-  ],
-  "text_score": 3.5,
-  "why": [
-   "materiaali: villa",
-   "valmistettu: IT"
-  ],
-  "clip_guess": "Loro Piana",
-  "clip_sim": 0.185,
-  "prompt": "Issey Miyake",
-  "prompt_sim": 0.082,
-  "combined": 4.86,
-  "link": "https://www.sellpy.fi/item/bg1DjvdcQV",
-  "size": "MEN-EU-52",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "G5wCZ3G6qD",
-  "raw_brand": "Moheda Toffeln",
-  "type": "Puukengät",
-  "price": 26.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-case-14-k-3/QAKBlCbqGP-6a7d-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-case-14-k-3/QAKBlCbqGP-6a7d-90.jpg",
-   "https://prod.images.sellpy.net/photoRobot-case-14-k-3/QAKBlCbqGP-6a7d-270.jpg",
-   "https://prod.images.sellpy.net/phone-images/QAKBlCbqGP-9bb6.jpg",
-   "https://prod.images.sellpy.net/phone-images/QAKBlCbqGP-9e59.jpg",
-   "https://prod.images.sellpy.net/phone-images/QAKBlCbqGP-a378-cropped.jpg",
-   "https://prod.images.sellpy.net/phone-images/QAKBlCbqGP-adbc.jpg"
-  ],
-  "text_score": 3.3,
-  "why": [
-   "materiaali: nahka",
-   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Paraboot",
-  "clip_sim": 0.203,
-  "prompt": "Guidi",
-  "prompt_sim": 0.065,
-  "combined": 4.79,
-  "link": "https://www.sellpy.fi/item/G5wCZ3G6qD",
-  "size": "SHOES-EU-44",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "XGTm3wV7U8",
-  "raw_brand": "Geox",
-  "type": "Safari-takki",
-  "price": 27.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-2-k-9/XGTm3wV7U8-7bcd-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-2-k-9/XGTm3wV7U8-7bcd-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/XGTm3wV7U8-c0a8.jpg",
-   "https://prod.images.sellpy.net/phone-images/XGTm3wV7U8-c2f1.jpg"
-  ],
-  "text_score": 3.8,
-  "why": [
-   "valmistettu: IT",
-   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Arc'teryx",
-  "clip_sim": 0.173,
-  "prompt": "Stone Island",
-  "prompt_sim": 0.083,
-  "combined": 4.75,
-  "link": "https://www.sellpy.fi/item/XGTm3wV7U8",
-  "size": "MEN-EU-56",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "5rDSPzEh5m",
-  "raw_brand": "Massimo Dutti",
-  "type": "Paita",
-  "price": 40.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-2-k-4/5rDSPzEh5m-7032-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-2-k-4/5rDSPzEh5m-7032-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/5rDSPzEh5m-4390.jpg",
-   "https://prod.images.sellpy.net/phone-images/5rDSPzEh5m-4a2f.jpg",
-   "https://prod.images.sellpy.net/phone-images/5rDSPzEh5m-4d50.jpg",
-   "https://prod.images.sellpy.net/phone-images/5rDSPzEh5m-562b.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: pellava",
-   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Our Legacy",
-  "clip_sim": 0.163,
-  "prompt": "Carhartt",
-  "prompt_sim": 0.098,
-  "combined": 4.7,
-  "link": "https://www.sellpy.fi/item/5rDSPzEh5m",
-  "size": "MEN-INT-L",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "CrNIh9SK9p",
-  "raw_brand": "",
-  "type": "Tunika",
-  "price": 9.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-3-k-7/CrNIh9SK9p-217a-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-3-k-7/CrNIh9SK9p-217a-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/CrNIh9SK9p-876d.jpg",
-   "https://prod.images.sellpy.net/phone-images/CrNIh9SK9p-927e.jpg"
-  ],
-  "text_score": 4.5,
-  "why": [
-   "materiaali: pellava",
-   "valmistettu: IT",
-   "brändi tuntematon"
-  ],
-  "clip_guess": "Burberry",
-  "clip_sim": 0.142,
-  "prompt": "Kapital",
-  "prompt_sim": 0.098,
-  "combined": 4.66,
-  "link": "https://www.sellpy.fi/item/CrNIh9SK9p",
-  "size": "ONE SIZE",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "9SbXpP71Yr",
-  "raw_brand": "Lager 157",
-  "type": "Paita",
-  "price": 13.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-1-k-14/9SbXpP71Yr-b5b3-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-1-k-14/9SbXpP71Yr-b5b3-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/9SbXpP71Yr-34e6.jpg",
-   "https://prod.images.sellpy.net/phone-images/9SbXpP71Yr-3d1b.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: pellava",
-   "Sellpyn hintaluokka 1/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Our Legacy",
-  "clip_sim": 0.158,
-  "prompt": "Carhartt",
-  "prompt_sim": 0.1,
-  "combined": 4.66,
-  "link": "https://www.sellpy.fi/item/9SbXpP71Yr",
-  "size": "MEN-INT-XL",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "M138DaKlpj",
-  "raw_brand": "H&M",
-  "type": "Housut",
-  "price": 31.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-hanging-8-k-9/M138DaKlpj-63e7-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-hanging-8-k-9/M138DaKlpj-63e7-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/M138DaKlpj-0442.jpg",
-   "https://prod.images.sellpy.net/phone-images/M138DaKlpj-089e.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: pellava",
-   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Lemaire",
-  "clip_sim": 0.164,
-  "prompt": "Issey Miyake",
-  "prompt_sim": 0.093,
-  "combined": 4.62,
-  "link": "https://www.sellpy.fi/item/M138DaKlpj",
-  "size": "PANTS-INCH-36",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "IBzoml0j4Z",
-  "raw_brand": "Mango Man",
-  "type": "Paita",
-  "price": 8.5,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-1-k-9/pe606xJ5L3-bba8-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-1-k-9/pe606xJ5L3-bba8-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/pe606xJ5L3-4310.jpg",
-   "https://prod.images.sellpy.net/phone-images/pe606xJ5L3-4e93.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: pellava",
-   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Vivienne Westwood",
-  "clip_sim": 0.162,
-  "prompt": "Kapital",
-  "prompt_sim": 0.094,
-  "combined": 4.6,
-  "link": "https://www.sellpy.fi/item/IBzoml0j4Z",
-  "size": "MEN-INT-XL",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "NCd4wD9vQK",
-  "raw_brand": "H&M",
-  "type": "Housut",
-  "price": 9.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-hanging-8-k-5/NCd4wD9vQK-56d8-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-hanging-8-k-5/NCd4wD9vQK-56d8-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/NCd4wD9vQK-063a.jpg",
-   "https://prod.images.sellpy.net/phone-images/NCd4wD9vQK-0d22.jpg",
-   "https://prod.images.sellpy.net/phone-images/NCd4wD9vQK-13cd.jpg",
-   "https://prod.images.sellpy.net/phone-images/NCd4wD9vQK-18f4.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: pellava",
-   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Stone Island",
-  "clip_sim": 0.179,
-  "prompt": "Issey Miyake",
-  "prompt_sim": 0.08,
-  "combined": 4.59,
-  "link": "https://www.sellpy.fi/item/NCd4wD9vQK",
-  "size": "MEN-EU-54",
-  "condition": "Hyvä"
- },
- {
-  "id": "Na7fFnH5Br",
-  "raw_brand": "Perssons",
-  "type": "Puukengät",
-  "price": 21.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-case-22-l-2/Na7fFnH5Br-d02d-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-case-22-l-2/Na7fFnH5Br-d02d-90.jpg",
-   "https://prod.images.sellpy.net/photoRobot-case-22-l-2/Na7fFnH5Br-d02d-270.jpg",
-   "https://prod.images.sellpy.net/phone-images/Na7fFnH5Br-c0a2.jpg",
-   "https://prod.images.sellpy.net/phone-images/Na7fFnH5Br-cd83-cropped.jpg",
-   "https://prod.images.sellpy.net/phone-images/Na7fFnH5Br-d283.jpg",
-   "https://prod.images.sellpy.net/phone-images/Na7fFnH5Br-e699.jpg",
-   "https://prod.images.sellpy.net/phone-images/Na7fFnH5Br-ecad.jpg",
-   "https://prod.images.sellpy.net/phone-images/Na7fFnH5Br-f67b.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: nahka",
-   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Paraboot",
-  "clip_sim": 0.169,
-  "prompt": "Maison Margiela",
-  "prompt_sim": 0.083,
-  "combined": 4.5,
-  "link": "https://www.sellpy.fi/item/Na7fFnH5Br",
-  "size": "SHOES-EU-43",
-  "condition": "Hyväksyttävä"
- },
- {
-  "id": "FlnJ0lF8cV",
-  "raw_brand": "H&M",
-  "type": "Palazzo-housut",
-  "price": 13.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-hanging-16-k-10/FlnJ0lF8cV-1b01-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-hanging-16-k-10/FlnJ0lF8cV-1b01-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/FlnJ0lF8cV-8762.jpg",
-   "https://prod.images.sellpy.net/phone-images/FlnJ0lF8cV-8b2b.jpg",
-   "https://prod.images.sellpy.net/phone-images/FlnJ0lF8cV-9401.jpg",
-   "https://prod.images.sellpy.net/phone-images/FlnJ0lF8cV-9844.jpg",
-   "https://prod.images.sellpy.net/phone-images/FlnJ0lF8cV-9d63.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: pellava",
-   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Lemaire",
-  "clip_sim": 0.18,
-  "prompt": "Issey Miyake",
-  "prompt_sim": 0.074,
-  "combined": 4.48,
-  "link": "https://www.sellpy.fi/item/FlnJ0lF8cV",
-  "size": "WMN-EU-44",
-  "condition": "Hyväksyttävä"
- },
- {
-  "id": "7VODIbfKM2",
-  "raw_brand": "Vero Moda Curve",
-  "type": "Hame",
-  "price": 17.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-hanging-9-k-4/7VODIbfKM2-cc88-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-hanging-9-k-4/7VODIbfKM2-cc88-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/7VODIbfKM2-1507.jpg",
-   "https://prod.images.sellpy.net/phone-images/7VODIbfKM2-1ff9.jpg",
-   "https://prod.images.sellpy.net/phone-images/7VODIbfKM2-276e.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: pellava",
-   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Jean Paul Gaultier",
-  "clip_sim": 0.164,
-  "prompt": "Issey Miyake",
-  "prompt_sim": 0.085,
-  "combined": 4.47,
-  "link": "https://www.sellpy.fi/item/7VODIbfKM2",
-  "size": "WMN-EU-50",
-  "condition": "Hyvä"
- },
- {
-  "id": "K8BKISbi1G",
-  "raw_brand": "Sanitallight",
-  "type": "Mokkasiinit",
-  "price": 38.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-case-14-k-7/K8BKISbi1G-5028-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-case-14-k-7/K8BKISbi1G-5028-90.jpg",
-   "https://prod.images.sellpy.net/photoRobot-case-14-k-7/K8BKISbi1G-5028-270.jpg",
-   "https://prod.images.sellpy.net/phone-images/K8BKISbi1G-7ed7.jpg",
-   "https://prod.images.sellpy.net/phone-images/K8BKISbi1G-822e.jpg",
-   "https://prod.images.sellpy.net/phone-images/K8BKISbi1G-85e4-cropped.jpg"
-  ],
-  "text_score": 5.8,
-  "why": [
-   "materiaali: nahka, mokka",
-   "valmistettu: IT",
-   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Loro Piana",
-  "clip_sim": 0.2,
-  "prompt": "Rick Owens",
-  "prompt_sim": 0.03,
-  "combined": 4.46,
-  "link": "https://www.sellpy.fi/item/K8BKISbi1G",
-  "size": "SHOES-EU-43",
-  "condition": "Uusi"
- },
- {
-  "id": "TpRlFB0PTM",
-  "raw_brand": "JJXX",
-  "type": "Neuletakki",
-  "price": 17.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-2-k-14/TpRlFB0PTM-465a-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-2-k-14/TpRlFB0PTM-465a-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/TpRlFB0PTM-e2db.jpg",
-   "https://prod.images.sellpy.net/phone-images/TpRlFB0PTM-e89b.jpg",
-   "https://prod.images.sellpy.net/phone-images/TpRlFB0PTM-ec07.jpg",
-   "https://prod.images.sellpy.net/phone-images/TpRlFB0PTM-f52b.jpg"
-  ],
-  "text_score": 3.8,
-  "why": [
-   "materiaali: villa, alpakka",
-   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Burberry",
-  "clip_sim": 0.137,
-  "prompt": "Burberry",
-  "prompt_sim": 0.09,
-  "combined": 4.35,
-  "link": "https://www.sellpy.fi/item/TpRlFB0PTM",
-  "size": "WMN-INT-XL",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "KCAPhl4CAc",
-  "raw_brand": "Ellos",
-  "type": "Paita",
-  "price": 19.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-7-k-12/KCAPhl4CAc-3572-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-7-k-12/KCAPhl4CAc-3572-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/KCAPhl4CAc-90cf.jpg",
-   "https://prod.images.sellpy.net/phone-images/KCAPhl4CAc-974e.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: pellava",
-   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Lemaire",
-  "clip_sim": 0.149,
-  "prompt": "Kapital",
-  "prompt_sim": 0.091,
-  "combined": 4.35,
-  "link": "https://www.sellpy.fi/item/KCAPhl4CAc",
-  "size": "WMN-EU-48",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "FUil4c9xSt",
-  "raw_brand": "",
-  "type": "Vyö",
-  "price": 5.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-manual-13-k-2/FUil4c9xSt-e5c9-single.jpg",
-   "https://prod.images.sellpy.net/photoRobot-manual-13-k-2/FUil4c9xSt-2602-single.jpg",
-   "https://prod.images.sellpy.net/phone-images/FUil4c9xSt-b874.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: nahka",
-   "brändi tuntematon"
-  ],
-  "clip_guess": "Hermès",
-  "clip_sim": 0.194,
-  "prompt": "Guidi",
-  "prompt_sim": 0.053,
-  "combined": 4.3,
-  "link": "https://www.sellpy.fi/item/FUil4c9xSt",
-  "size": "BELTS-CM-105",
-  "condition": "Hyväksyttävä"
- },
- {
-  "id": "yQipdqJuYb",
-  "raw_brand": "H&M Premium Quality",
-  "type": "Paitamekko",
-  "price": 22.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-3-k-14/yQipdqJuYb-8498-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-3-k-14/yQipdqJuYb-8498-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/yQipdqJuYb-50c3.jpg",
-   "https://prod.images.sellpy.net/phone-images/yQipdqJuYb-5a33.jpg",
-   "https://prod.images.sellpy.net/phone-images/yQipdqJuYb-619d.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: pellava",
-   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Burberry",
-  "clip_sim": 0.156,
-  "prompt": "Kapital",
-  "prompt_sim": 0.079,
-  "combined": 4.23,
-  "link": "https://www.sellpy.fi/item/yQipdqJuYb",
-  "size": "WMN-INT-XL",
-  "condition": "Hyvä"
- },
- {
-  "id": "CkSumGu9o8",
-  "raw_brand": "B.B",
-  "type": "Pusero",
-  "price": 14.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-7-k-12/CkSumGu9o8-619d-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-7-k-12/CkSumGu9o8-619d-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/CkSumGu9o8-abca.jpg",
-   "https://prod.images.sellpy.net/phone-images/CkSumGu9o8-af4c.jpg",
-   "https://prod.images.sellpy.net/phone-images/CkSumGu9o8-b6a5.jpg",
-   "https://prod.images.sellpy.net/phone-images/CkSumGu9o8-bdbb.jpg",
-   "https://prod.images.sellpy.net/phone-images/CkSumGu9o8-c47e.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: pellava",
-   "Sellpyn hintaluokka 2/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Our Legacy",
-  "clip_sim": 0.158,
-  "prompt": "Burberry",
-  "prompt_sim": 0.077,
-  "combined": 4.22,
-  "link": "https://www.sellpy.fi/item/CkSumGu9o8",
-  "size": "WMN-INT-2XL",
-  "condition": "Hyväksyttävä"
- },
- {
-  "id": "GQdHnT8N1A",
-  "raw_brand": "",
-  "type": "Vyö",
-  "price": 13.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-manual-13-k-6/GQdHnT8N1A-a7b2-single.jpg",
-   "https://prod.images.sellpy.net/photoRobot-manual-13-k-6/GQdHnT8N1A-e164-single.jpg",
-   "https://prod.images.sellpy.net/phone-images/GQdHnT8N1A-7c8f.jpg",
-   "https://prod.images.sellpy.net/phone-images/GQdHnT8N1A-7e7f.jpg",
-   "https://prod.images.sellpy.net/phone-images/GQdHnT8N1A-847d.jpg",
-   "https://prod.images.sellpy.net/phone-images/GQdHnT8N1A-89d8.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: nahka",
-   "brändi tuntematon"
-  ],
-  "clip_guess": "Issey Miyake",
-  "clip_sim": 0.161,
-  "prompt": "Rick Owens",
-  "prompt_sim": 0.068,
-  "combined": 4.08,
-  "link": "https://www.sellpy.fi/item/GQdHnT8N1A",
-  "size": "BELTS-CM-85",
-  "condition": "Hyvä"
  }
 ]
