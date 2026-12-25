@@ -1,5 +1,75 @@
 [
  {
+  "id": "pmAWNJUYFd",
+  "brand": "Oscar Jacobson",
+  "title": "Oscar Jacobson Bleiseri Jack V Blazer",
+  "price": 20.0,
+  "value": 86,
+  "score": 4.32,
+  "label": "🚨 INSANE",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "MEN-EU-58",
+  "link": "https://www.sellpy.fi/item/pmAWNJUYFd",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-2/pmAWNJUYFd-3489-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 44 €",
+   "kate ~15 € (ROI 57%, myy vinted ~45 €; brändiarvio ~64 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798158267,
+  "resale": 45,
+  "profit": 15,
+  "roi": 0.57,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~64 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~45 € → käteen ~41 € kulujen ja tinkimisen jälkeen",
+   "osto 20 € + toimitus = 26 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "gGR9dXDnXC",
+  "brand": "New Balance (haku: made in usa new balance)",
+  "title": "New Balance Urheilukengät 993",
+  "price": 62.5,
+  "value": 129,
+  "score": 2.06,
+  "label": "📉 ✅ DIILI",
+  "category": "kengät",
+  "condition": "Hyvä",
+  "size": "SHOES-EU-44",
+  "link": "https://www.sellpy.fi/item/gGR9dXDnXC",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-l-1/gGR9dXDnXC-0e7f-0.jpg",
+  "reasons": [
+   "hinta laski 64 → 62 €",
+   "tiedoissa 'made in usa', brändiksi listattu 'New Balance'",
+   "harvinainen: verkko"
+  ],
+  "source": "haku",
+  "old_price": 64.0,
+  "ts": 1798158269,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "381RGJiGSj",
   "brand": "Salomon",
   "title": "Salomon Otsapanta",
@@ -59311,93 +59381,6 @@
    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
    "myynti grailed ~194 € → käteen ~135 € kulujen ja tinkimisen jälkeen",
    "osto 175 € + toimitus = 182 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tori-50220592",
-  "brand": "Canada Goose · Tori",
-  "title": "Canada Goose Expedition Parka",
-  "price": 80.0,
-  "value": 380,
-  "score": 4.75,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50220592",
-  "image": "https://img.tori.net/dynamic/default/item/50220592/05ab31fb-7069-42a6-988c-1a4f58c6b4f1",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 169 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=50)",
-   "kate ~48 € (ROI 55%, myy grailed ~194 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 201 € (n=50) → geneerinen ~254 € × 1.15 EU-taso)"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795405889,
-  "resale": 194,
-  "profit": 48,
-  "roi": 0.55,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 201 € (n=50) → geneerinen ~254 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~194 € → käteen ~135 € kulujen ja tinkimisen jälkeen",
-   "osto 80 € + toimitus = 87 €"
-  ],
-  "risk": {
-   "fake": 50,
-   "fake_level": "korkea",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "blocket-28437096",
-  "brand": "Arc'teryx · Blocket 🇸🇪",
-  "title": "Arcteryx jacka i small",
-  "price": 104.19,
-  "value": 243,
-  "score": 2.33,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.blocket.se/recommerce/forsale/item/28437096",
-  "image": "https://images.blocketcdn.se/dynamic/default/item/28437096/7449069c-dee2-490b-b148-2c567345a5d4",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 95 €",
-   "Japanissa myyty (takki) mediaani 321 € (n=28)",
-   "kate ~38 € (ROI 36%, myy grailed ~204 €; Yahoo JP toteutuneet (takki): mediaani 321 €, p25 212 € (n=28) → geneerinen ~266 € × 1.15 EU-taso)",
-   "1000 SEK + ~15 € posti = 104 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "blocket",
-  "old_price": null,
-  "ts": 1795405890,
-  "resale": 204,
-  "profit": 38,
-  "roi": 0.36,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 321 €, p25 212 € (n=28) → geneerinen ~266 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~204 € → käteen ~142 € kulujen ja tinkimisen jälkeen",
-   "osto 104 € + toimitus = 104 €"
   ],
   "risk": {
    "fake": 40,
