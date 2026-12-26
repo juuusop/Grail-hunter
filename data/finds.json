@@ -1,5 +1,48 @@
 [
  {
+  "id": "tori-51588051",
+  "brand": "Arc'teryx · Tori",
+  "title": "Arcteryx takki",
+  "price": 60.0,
+  "value": 243,
+  "score": 4.05,
+  "label": "🚨 INSANE",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51588051",
+  "image": "https://img.tori.net/dynamic/default/item/51588051/e64972d4-60e7-4baf-81da-34677ab0c924",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 86 €",
+   "Japanissa myyty (takki) mediaani 255 € (n=30)",
+   "kate ~47 € (ROI 69%, myy grailed ~163 €; Yahoo JP toteutuneet (takki): mediaani 255 €, p25 171 € (n=30) → geneerinen ~213 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1798276209,
+  "resale": 163,
+  "profit": 47,
+  "roi": 0.69,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 255 €, p25 171 € (n=30) → geneerinen ~213 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~163 € → käteen ~114 € kulujen ja tinkimisen jälkeen",
+   "osto 60 € + toimitus = 67 €"
+  ],
+  "risk": {
+   "fake": 50,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "marktplaats-m2480324938",
   "brand": "Thierry Mugler · Marktplaats 🇳🇱",
   "title": "Heren portemonnee thierry mugler zwart 3,50 euro",
@@ -59332,54 +59375,6 @@
     "paljon väärennetty brändi",
     "yksityismyyjä, ei tarkastusta",
     "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2469294128",
-  "brand": "Dior · Marktplaats 🇳🇱",
-  "title": "Dior saddle bag",
-  "price": 99.99,
-  "value": 1575,
-  "score": 15.75,
-  "label": "🚨 INSANE",
-  "category": "laukku",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-schoudertassen/m2469294128-dior-saddle-bag",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d7eda96d-dae2-45e6-9f0f-377cbb32bf47?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "saddle ×1.8",
-   "malli 'saddle' ~1500 €",
-   "Sellpyn mediaani tälle brändille 145 €",
-   "Japanissa myyty (laukku) mediaani 63 € (n=19)",
-   "💰 kate ~650 € (ROI 650%, myy vestiaire ~1102 €; malli 'saddle' ~1500 € (taulukko: Saddle: Y2K-buumi, galliano-ajan vintage erityisesti))",
-   "80 EUR + ~20 € posti = 100 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795469105,
-  "resale": 1102,
-  "profit": 650,
-  "roi": 6.5,
-  "exit": "vestiaire",
-  "resale_why": [
-   "malli 'saddle' ~1500 € (taulukko: Saddle: Y2K-buumi, galliano-ajan vintage erityisesti)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti vestiaire ~1102 € → käteen ~750 € kulujen ja tinkimisen jälkeen",
-   "osto 100 € + toimitus = 100 €"
-  ],
-  "risk": {
-   "fake": 100,
-   "fake_level": "korkea",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "laukku: väärennetyimpiä tuotetyyppejä",
-    "hinta vain 6% arvosta",
-    "yksityismyyjä, ei tarkastusta"
    ]
   }
  }

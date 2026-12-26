@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 26.12.2026 02:25 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 26.12.2026 09:10 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 26.12.2026 02:25 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.tori.fi/recommerce/forsale/item/51588051"><img src="https://img.tori.net/dynamic/default/item/51588051/e64972d4-60e7-4baf-81da-34677ab0c924" width="90"></a> | 🚨 INSANE<br>**[Arc'teryx · Tori](https://www.tori.fi/recommerce/forsale/item/51588051)**<br>Arcteryx takki | **60 €**<br>arvio ~243 €<br>kate ~47 €<br>⚠️ feikkiriski 50 | 4.05 | takki<br>- | 26.12. 09:10 |
 | <a href="https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/portemonnees/m2480324938-heren-portemonnee-thierry-mugler-zwart-3-50-euro"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/854248ae-555c-4d39-bb40-990a671d65ad?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🚨 INSANE<br>**[Thierry Mugler · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/portemonnees/m2480324938-heren-portemonnee-thierry-mugler-zwart-3-50-euro)**<br>Heren portemonnee thierry mugler zwart 3,50 euro | **24 €**<br>arvio ~196 €<br>kate ~15 €<br>🩹 kunto: kulunut | 8.34 | muu<br>- | 26.12. 02:25 |
 | <a href="https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-damestassen/m2480582830-celine-rode-handtas-ruim-model"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3f08a5b2-5164-45c2-a87e-53d58fa304a8?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Celine · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-damestassen/m2480582830-celine-rode-handtas-ruim-model)**<br>Celine rode handtas ruim model | **95 €**<br>arvio ~211 €<br>kate ~-18 €<br>🟡 feikkiriski 40 | 2.22 | muu<br>- | 26.12. 02:25 |
 | <a href="https://www.sellpy.fi/item/ULKH0djrbY"><img src="https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/ULKH0djrbY-3f21-single.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Maison Margiela](https://www.sellpy.fi/item/ULKH0djrbY)**<br>Maison Margiela Rantakassi | **49 €** (oli 62)<br>arvio ~170 €<br>🟡 feikkiriski 22 | 3.47 | muu<br>- | 25.12. 23:54 |
@@ -110,4 +111,3 @@ Päivitetty 26.12.2026 02:25 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/qoA7lSBPHc"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-8/qoA7lSBPHc-24e2-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Caruso](https://www.sellpy.fi/item/qoA7lSBPHc)**<br>Caruso Bleiseri Asm1Jm202F S008AZ | **43 €** (oli 46)<br>arvio ~160 €<br>kate ~35 € | 3.72 | takki<br>MEN-EU-56 | 23.12. 15:04 |
 | <a href="https://www.sellpy.fi/item/DasHFKwQu6"><img src="https://prod.images.sellpy.net/photoRobot-standard-7-k-9/DasHFKwQu6-d040-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Dirk Bikkembergs](https://www.sellpy.fi/item/DasHFKwQu6)**<br>Bikkembergs Paita | **12 €** (oli 13)<br>arvio ~43 €<br>kate ~2 € | 3.6 | muu<br>MEN-EU_COLLAR-41 | 23.12. 15:04 |
 | <a href="https://www.sellpy.fi/item/CmUlwFEpxO"><img src="https://prod.images.sellpy.net/photoRobot-standard-8-l-2/ld0J3wAwgl-2e37-0.jpg" width="90"></a> | 📉 💎 HARVINAINEN<br>**[Helmut Lang](https://www.sellpy.fi/item/CmUlwFEpxO)**<br>Helmut Lang Huppari | **116 €** (oli 122)<br>arvio ~189 €<br>kate ~-23 € | 1.63 | huppari<br>MEN-INT-XXL | 23.12. 15:04 |
-| <a href="https://www.sellpy.fi/item/6ZGbQUkDHf"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-21/6ZGbQUkDHf-a5f5-0.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Comme des Garçons Homme](https://www.sellpy.fi/item/6ZGbQUkDHf)**<br>Comme des Garçons Homme Lyhythihainen pusero | **71 €** (oli 82)<br>arvio ~150 €<br>kate ~-34 € | 2.11 | neule<br>MEN-INT-M/L | 23.12. 15:04 |
