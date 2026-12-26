@@ -1,6 +1,6 @@
 # Feikki- ja kuntoriski löydöissä
 
-1433 löytöä (data/finds.json). Heuristiikka: risk.py.
+1431 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **8%**, keskitaso: 29%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
@@ -9,11 +9,11 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1092 | 0% | 23% | 21% | 0% |
-| marktplaats.nl | 133 | 35% | 44% | 5% | 8% |
+| sellpy.fi | 1087 | 0% | 23% | 21% | 0% |
+| marktplaats.nl | 134 | 36% | 43% | 4% | 7% |
 | tori.fi | 98 | 42% | 50% | 0% | 100% |
-| blocket.se | 34 | 29% | 65% | 0% | 100% |
-| 2dehands.be | 32 | 31% | 50% | 0% | 12% |
+| blocket.se | 35 | 31% | 63% | 0% | 100% |
+| 2dehands.be | 33 | 30% | 52% | 0% | 12% |
 | emmy.fi | 18 | 0% | 22% | 0% | 0% |
 | dba.dk | 16 | 38% | 44% | 0% | 100% |
 | finn.no | 8 | 12% | 75% | 0% | 100% |
@@ -25,13 +25,13 @@
 |---|---|---|---|
 | muu | 411 | 31% | 13% |
 | takki | 336 | 34% | 20% |
-| kengät | 173 | 52% | 28% |
+| kengät | 174 | 52% | 27% |
 | asuste | 139 | 83% | 3% |
-| neule | 129 | 16% | 10% |
-| housut | 99 | 4% | 19% |
+| neule | 128 | 16% | 10% |
+| housut | 98 | 4% | 19% |
 | laukku | 64 | 58% | 14% |
 | huppari | 27 | 19% | 30% |
-| t-paita | 26 | 31% | 38% |
+| t-paita | 25 | 32% | 40% |
 | kauluspaita | 19 | 11% | 11% |
 | korut | 8 | 88% | 12% |
 | nahkatakki | 2 | 0% | 0% |
@@ -49,16 +49,16 @@
 | Canada Goose | 65 | 94% | 6% |
 | Arc'teryx | 125 | 94% | 1% |
 | Celine | 15 | 93% | 13% |
-| Moncler | 73 | 92% | 10% |
+| Moncler | 72 | 93% | 8% |
 | Saint Laurent | 15 | 87% | 13% |
 | Balenciaga | 22 | 86% | 14% |
-| Prada | 21 | 86% | 24% |
 | Valentino | 20 | 85% | 0% |
+| Prada | 19 | 84% | 21% |
 | Loewe | 6 | 83% | 0% |
 | Hermès | 6 | 83% | 0% |
 | Supreme | 12 | 83% | 50% |
 | Gucci | 16 | 81% | 19% |
-| Dior | 34 | 79% | 9% |
+| Dior | 37 | 81% | 8% |
 | Givenchy | 7 | 71% | 29% |
 | Stone Island | 10 | 70% | 40% |
 | Rick Owens | 3 | 67% | 0% |

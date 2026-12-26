@@ -1,5 +1,196 @@
 [
  {
+  "id": "z3C5HdDCxj",
+  "brand": "Salomon",
+  "title": "Salomon Urheilutoppi",
+  "price": 17.0,
+  "value": 40,
+  "score": 2.35,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "MEN-INT-L",
+  "link": "https://www.sellpy.fi/item/z3C5HdDCxj",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-8/z3C5HdDCxj-a51e-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 50 €",
+   "⚠️ kate ~-4 € (ROI -17%, myy vinted ~21 €; brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798304258,
+  "resale": 21,
+  "profit": -4,
+  "roi": -0.17,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~21 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
+   "osto 17 € + toimitus = 23 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "ZOFKGyMc2Z",
+  "brand": "Tiger of Sweden",
+  "title": "Tiger of Sweden Bleiseri",
+  "price": 14.0,
+  "value": 50,
+  "score": 3.6,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-EU-52",
+  "link": "https://www.sellpy.fi/item/ZOFKGyMc2Z",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-1/ZOFKGyMc2Z-0f75-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 28 €",
+   "kate ~4 € (ROI 19%, myy vinted ~26 €; brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798304258,
+  "resale": 26,
+  "profit": 4,
+  "roi": 0.19,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~26 € → käteen ~24 € kulujen ja tinkimisen jälkeen",
+   "osto 14 € + toimitus = 20 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
+  "id": "jGzL4jpu68",
+  "brand": "Jean Paul Gaultier",
+  "title": "Jean Paul Gaultier Kirjekuorilaukku",
+  "price": 50.5,
+  "value": 162,
+  "score": 3.21,
+  "label": "📉 🔥 KOVA DIILI",
+  "category": "laukku",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/jGzL4jpu68",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-6-k-21/9gqZV0YToZ-edfd-0.jpg",
+  "reasons": [
+   "hinta laski 53 → 50 €",
+   "taso A",
+   "Sellpyn mediaani tälle brändille 100 €",
+   "Japanissa myyty (laukku) mediaani 61 € (n=13)",
+   "⚠️ kate ~-19 € (ROI -33%, myy vestiaire ~55 €; Yahoo JP toteutuneet (laukku): mediaani 61 €, p25 46 € (n=13) → geneerinen ~54 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": 53.0,
+  "ts": 1798304259,
+  "resale": 55,
+  "profit": -19,
+  "roi": -0.33,
+  "exit": "vestiaire",
+  "resale_why": [
+   "Yahoo JP toteutuneet (laukku): mediaani 61 €, p25 46 € (n=13) → geneerinen ~54 € × 1.15 EU-taso",
+   "myynti vestiaire ~55 € → käteen ~38 € kulujen ja tinkimisen jälkeen",
+   "osto 50 € + toimitus = 56 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "WIdqvWACOr",
+  "brand": "Enfants Riches Déprimés",
+  "title": "Enfants Riches Déprimés Baseball-lakki",
+  "price": 186.0,
+  "value": 252,
+  "score": 1.35,
+  "label": "📉 💎 HARVINAINEN",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "ONE SIZE",
+  "link": "https://www.sellpy.fi/item/WIdqvWACOr",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-5/WIdqvWACOr-1f55-0.jpg",
+  "reasons": [
+   "hinta laski 188 → 186 €",
+   "harvinainen brändi",
+   "taso A",
+   "Japanissa myyty mediaani 226 € (n=18)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": 188.0,
+  "ts": 1798304259,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 18,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "a6XHYLSAPS",
+  "brand": "Acne Studios",
+  "title": "Acne Studios Aurinkolasit",
+  "price": 21.0,
+  "value": 58,
+  "score": 2.74,
+  "label": "📉 🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/a6XHYLSAPS",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-13-k-9/DT79tidCGo-8b8b-single.jpg",
+  "reasons": [
+   "hinta laski 22 → 21 €",
+   "taso B",
+   "Sellpyn mediaani tälle brändille 75 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": 22.0,
+  "ts": 1798304260,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 27,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "blocket-29178286",
   "brand": "Dior · Blocket 🇸🇪",
   "title": "Dior sneakers svart/silver EU 44",
@@ -59137,206 +59328,6 @@
     "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
-  }
- },
- {
-  "id": "prPXWYsf6d",
-  "brand": "Prada",
-  "title": "Prada Linea Rossa Lenkkarit",
-  "price": 82.0,
-  "value": 204,
-  "score": 2.49,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "Hyväksyttävä",
-  "size": "SHOES-EU-43",
-  "link": "https://www.sellpy.fi/item/prPXWYsf6d",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-l-1/prPXWYsf6d-55a3-0.jpg",
-  "reasons": [
-   "taso A",
-   "linea rossa ×1.3",
-   "harvinainen: verkko",
-   "Sellpyn mediaani tälle brändille 171 €",
-   "Japanissa myyty (kengät) mediaani 98 € (n=7)",
-   "⚠️ kate ~-44 € (ROI -51%, myy grailed ~63 €; Yahoo JP toteutuneet (kengät): mediaani 98 €, p25 58 € (n=7) → geneerinen ~78 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795531157,
-  "resale": 63,
-  "profit": -44,
-  "roi": -0.51,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 98 €, p25 58 € (n=7) → geneerinen ~78 € × 1.15 EU-taso",
-   "myynti grailed ~63 € → käteen ~43 € kulujen ja tinkimisen jälkeen",
-   "osto 82 € + toimitus = 88 €"
-  ],
-  "risk": {
-   "fake": 23,
-   "fake_level": "keski",
-   "cond": "kulunut",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
-    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
-   ]
-  }
- },
- {
-  "id": "tvYmDujSej",
-  "brand": "Prada",
-  "title": "Prada Silmälasit VPS04A",
-  "price": 44.0,
-  "value": 128,
-  "score": 2.91,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/tvYmDujSej",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/nn66DXrO3p-bd12-single.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 171 €",
-   "Japanissa myyty mediaani 106 € (n=83)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795531157,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "UZYqutDD49",
-  "brand": "Salomon",
-  "title": "Salomon Pitkähihainen urheilupaita",
-  "price": 19.0,
-  "value": 40,
-  "score": 2.11,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/UZYqutDD49",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-4/UZYqutDD49-7e05-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 57 €",
-   "⚠️ kate ~-6 € (ROI -24%, myy vinted ~21 €; brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795531157,
-  "resale": 21,
-  "profit": -6,
-  "roi": -0.24,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~21 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 19 € + toimitus = 25 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "hwp5vz5UQd",
-  "brand": "Moncler",
-  "title": "Moncler Takki Leopold Giacca",
-  "price": 113.0,
-  "value": 246,
-  "score": 2.18,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-EU-56",
-  "link": "https://www.sellpy.fi/item/hwp5vz5UQd",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/hwp5vz5UQd-e0de-0.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=57)",
-   "kate ~11 € (ROI 9%, myy grailed ~186 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795531157,
-  "resale": 186,
-  "profit": 11,
-  "roi": 0.09,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso",
-   "myynti grailed ~186 € → käteen ~130 € kulujen ja tinkimisen jälkeen",
-   "osto 113 € + toimitus = 119 €"
-  ],
-  "risk": {
-   "fake": 18,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "Apgk2J4jHw",
-  "brand": "Eytys",
-  "title": "Eytys T-paita SMITH",
-  "price": 12.0,
-  "value": 32,
-  "score": 2.62,
-  "label": "🔥 KOVA DIILI",
-  "category": "t-paita",
-  "condition": "Hyvä",
-  "size": "MEN-INT-XL",
-  "link": "https://www.sellpy.fi/item/Apgk2J4jHw",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-14/PBiG0Jr8nL-0ecc-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 68 €",
-   "⚠️ kate ~-3 € (ROI -16%, myy vinted ~17 €; brändiarvio ~24 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795531157,
-  "resale": 17,
-  "profit": -3,
-  "roi": -0.16,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~24 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~17 € → käteen ~15 € kulujen ja tinkimisen jälkeen",
-   "osto 12 € + toimitus = 18 €",
-   "t-paita: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
