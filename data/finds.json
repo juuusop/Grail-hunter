@@ -1,5 +1,91 @@
 [
  {
+  "id": "marktplaats-m2480324938",
+  "brand": "Thierry Mugler · Marktplaats 🇳🇱",
+  "title": "Heren portemonnee thierry mugler zwart 3,50 euro",
+  "price": 23.5,
+  "value": 196,
+  "score": 8.34,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "Gebruikt",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/portemonnees/m2480324938-heren-portemonnee-thierry-mugler-zwart-3-50-euro",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/854248ae-555c-4d39-bb40-990a671d65ad?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "thierry ×1.4",
+   "Sellpyn mediaani tälle brändille 95 €",
+   "Japanissa myyty (muu) mediaani 99 € (n=49)",
+   "kate ~15 € (ROI 63%, myy grailed ~56 €; Yahoo JP toteutuneet (muu): mediaani 99 €, p25 39 € (n=49) → geneerinen ~69 € × 1.15 EU-taso)",
+   "4 EUR + ~20 € posti = 24 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798251945,
+  "resale": 56,
+  "profit": 15,
+  "roi": 0.63,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 99 €, p25 39 € (n=49) → geneerinen ~69 € × 1.15 EU-taso",
+   "myynti grailed ~56 € → käteen ~38 € kulujen ja tinkimisen jälkeen",
+   "osto 24 € + toimitus = 24 €"
+  ],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2480582830",
+  "brand": "Celine · Marktplaats 🇳🇱",
+  "title": "Celine rode handtas ruim model",
+  "price": 95.0,
+  "value": 211,
+  "score": 2.22,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-damestassen/m2480582830-celine-rode-handtas-ruim-model",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3f08a5b2-5164-45c2-a87e-53d58fa304a8?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "céline ×1.2",
+   "Sellpyn mediaani tälle brändille 158 €",
+   "Japanissa myyty mediaani 84 € (n=82)",
+   "⚠️ kate ~-18 € (ROI -19%, myy grailed ~111 €; brändiarvio ~158 € (ei mallivertailua eikä Yahoo-dataa))",
+   "75 EUR + ~20 € posti = 95 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798251945,
+  "resale": 111,
+  "profit": -18,
+  "roi": -0.19,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~158 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~111 € → käteen ~77 € kulujen ja tinkimisen jälkeen",
+   "osto 95 € + toimitus = 95 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "ULKH0djrbY",
   "brand": "Maison Margiela",
   "title": "Maison Margiela Rantakassi",
@@ -59294,89 +59380,6 @@
     "laukku: väärennetyimpiä tuotetyyppejä",
     "hinta vain 6% arvosta",
     "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "2dehands-m2468841210",
-  "brand": "Dior · 2dehands 🇧🇪",
-  "title": "Dior b22",
-  "price": 80.0,
-  "value": 160,
-  "score": 2.0,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kinderen-en-baby-s/babykleding-schoentjes-en-sokjes/m2468841210-dior-b22",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/8522eac3-0a46-4161-8578-a7b87e40d14f?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 145 €",
-   "Japanissa myyty (muu) mediaani 44 € (n=5)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
-   "60 EUR + ~20 € posti = 80 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1795469105,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "tori-50349242",
-  "brand": "Issey Miyake · Tori",
-  "title": "Iittala x Issey Miyake laukku",
-  "price": 15.0,
-  "value": 205,
-  "score": 13.68,
-  "label": "🚨 INSANE",
-  "category": "laukku",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50349242",
-  "image": "https://img.tori.net/dynamic/default/item/50349242/1e8d11b0-b13b-4216-a6de-f235ea99495c",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 78 €",
-   "Japanissa myyty mediaani 97 € (n=59)",
-   "💰 kate ~83 € (ROI 375%, myy vestiaire ~154 €; brändiarvio ~154 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795468250,
-  "resale": 154,
-  "profit": 83,
-  "roi": 3.75,
-  "exit": "vestiaire",
-  "resale_why": [
-   "brändiarvio ~154 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vestiaire ~154 € → käteen ~105 € kulujen ja tinkimisen jälkeen",
-   "osto 15 € + toimitus = 22 €"
-  ],
-  "risk": {
-   "fake": 46,
-   "fake_level": "korkea",
-   "cond": "?",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "laukku: väärennetyimpiä tuotetyyppejä",
-    "hinta vain 7% arvosta",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
    ]
   }
  }
