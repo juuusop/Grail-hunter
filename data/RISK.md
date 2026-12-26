@@ -10,10 +10,10 @@
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
 | sellpy.fi | 1087 | 0% | 23% | 21% | 0% |
-| marktplaats.nl | 134 | 37% | 43% | 4% | 7% |
-| tori.fi | 102 | 43% | 49% | 0% | 100% |
+| marktplaats.nl | 136 | 36% | 43% | 4% | 7% |
+| tori.fi | 101 | 43% | 50% | 0% | 100% |
 | blocket.se | 34 | 29% | 65% | 0% | 100% |
-| 2dehands.be | 33 | 30% | 52% | 0% | 12% |
+| 2dehands.be | 32 | 31% | 50% | 0% | 12% |
 | emmy.fi | 18 | 0% | 22% | 0% | 0% |
 | dba.dk | 17 | 35% | 47% | 0% | 100% |
 | finn.no | 8 | 12% | 75% | 0% | 100% |
@@ -23,13 +23,13 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 408 | 32% | 12% |
+| muu | 409 | 32% | 13% |
 | takki | 337 | 34% | 20% |
 | kengät | 173 | 53% | 28% |
 | asuste | 139 | 83% | 3% |
 | neule | 128 | 16% | 10% |
 | housut | 99 | 4% | 19% |
-| laukku | 69 | 61% | 13% |
+| laukku | 68 | 60% | 13% |
 | huppari | 27 | 19% | 30% |
 | t-paita | 26 | 31% | 38% |
 | kauluspaita | 19 | 11% | 11% |
@@ -50,8 +50,8 @@
 | Canada Goose | 65 | 94% | 6% |
 | Arc'teryx | 126 | 94% | 1% |
 | Moncler | 73 | 92% | 10% |
+| Celine | 16 | 88% | 12% |
 | Valentino | 23 | 87% | 0% |
-| Celine | 15 | 87% | 13% |
 | Saint Laurent | 15 | 87% | 13% |
 | Balenciaga | 22 | 86% | 14% |
 | Hermès | 7 | 86% | 0% |
@@ -59,7 +59,7 @@
 | Loewe | 6 | 83% | 0% |
 | Supreme | 12 | 83% | 50% |
 | Gucci | 16 | 81% | 19% |
-| Dior | 36 | 81% | 8% |
+| Dior | 35 | 80% | 9% |
 | Givenchy | 7 | 71% | 29% |
 | Stone Island | 10 | 70% | 40% |
 | Rick Owens | 3 | 67% | 0% |
