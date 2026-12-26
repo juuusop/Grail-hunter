@@ -1,6 +1,6 @@
 # Feikki- ja kuntoriski löydöissä
 
-1431 löytöä (data/finds.json). Heuristiikka: risk.py.
+1430 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **8%**, keskitaso: 29%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
@@ -9,7 +9,7 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1087 | 0% | 23% | 21% | 0% |
+| sellpy.fi | 1086 | 0% | 23% | 21% | 0% |
 | marktplaats.nl | 134 | 36% | 43% | 4% | 7% |
 | tori.fi | 98 | 42% | 50% | 0% | 100% |
 | blocket.se | 35 | 31% | 63% | 0% | 100% |
@@ -31,7 +31,7 @@
 | housut | 98 | 4% | 19% |
 | laukku | 64 | 58% | 14% |
 | huppari | 27 | 19% | 30% |
-| t-paita | 25 | 32% | 40% |
+| t-paita | 24 | 33% | 42% |
 | kauluspaita | 19 | 11% | 11% |
 | korut | 8 | 88% | 12% |
 | nahkatakki | 2 | 0% | 0% |

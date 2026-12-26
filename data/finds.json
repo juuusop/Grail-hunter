@@ -1,5 +1,44 @@
 [
  {
+  "id": "zfv6Phpo3w",
+  "brand": "Number (N)ine",
+  "title": "Number Nine Paitamekko",
+  "price": 121.0,
+  "value": 280,
+  "score": 2.31,
+  "label": "📉 ✅ DIILI",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "WMN-INT-XL",
+  "link": "https://www.sellpy.fi/item/zfv6Phpo3w",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-21/zfv6Phpo3w-3046-0.jpg",
+  "reasons": [
+   "hinta laski 125 → 121 €",
+   "harvinainen brändi",
+   "taso S",
+   "Japanissa myyty (muu) mediaani 107 € (n=18)",
+   "⚠️ kate ~-45 € (ROI -36%, myy grailed ~118 €; Yahoo JP toteutuneet (muu): mediaani 107 €, p25 61 € (n=18) → geneerinen ~84 € × 1.4 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": 125.0,
+  "ts": 1798317809,
+  "resale": 118,
+  "profit": -45,
+  "roi": -0.36,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 107 €, p25 61 € (n=18) → geneerinen ~84 € × 1.4 EU-taso",
+   "myynti grailed ~118 € → käteen ~82 € kulujen ja tinkimisen jälkeen",
+   "osto 121 € + toimitus = 127 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "z3C5HdDCxj",
   "brand": "Salomon",
   "title": "Salomon Urheilutoppi",
@@ -59287,47 +59326,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "N5MtKXcgVl",
-  "brand": "Giorgio Armani",
-  "title": "Giorgio Armani T-paita",
-  "price": 22.0,
-  "value": 54,
-  "score": 2.45,
-  "label": "✅ DIILI",
-  "category": "t-paita",
-  "condition": "Hyvä",
-  "size": "MEN-EU-58",
-  "link": "https://www.sellpy.fi/item/N5MtKXcgVl",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-l-1/N5MtKXcgVl-ec0d-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 57 €",
-   "kate ~0 € (ROI -0%, myy grailed ~40 €; brändiarvio ~40 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795531157,
-  "resale": 40,
-  "profit": 0,
-  "roi": -0.0,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~40 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~40 € → käteen ~28 € kulujen ja tinkimisen jälkeen",
-   "osto 22 € + toimitus = 28 €",
-   "t-paita: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 10,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
   }
  }
 ]
