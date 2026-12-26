@@ -1,5 +1,52 @@
 [
  {
+  "id": "finn-483340382",
+  "brand": "Chanel · Finn 🇳🇴",
+  "title": "NYDELIGE RUNWAY CHANEL SKO SNEAKERS 36",
+  "price": 565.18,
+  "value": 745,
+  "score": 1.32,
+  "label": "💎 HARVINAINEN",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.finn.no/recommerce/forsale/item/483340382",
+  "image": "https://images.finncdn.no/dynamic/default/item/483340382/1b31ee8b-6e32-42fc-8607-3fabcd6ab87e",
+  "reasons": [
+   "taso S",
+   "runway ×1.4",
+   "harvinainen: runway",
+   "Sellpyn mediaani tälle brändille 124 €",
+   "Japanissa myyty (kengät) mediaani 148 € (n=5)",
+   "⚠️ kate ~-500 € (ROI -88%, myy grailed ~94 €; Yahoo JP toteutuneet (kengät): mediaani 148 €, p25 99 € (n=5) → geneerinen ~124 € × 1.15 EU-taso)",
+   "4500 NOK + ~22 € posti + ALV 25.5 % + 8 € tullaus (Norja ei EU) = 565 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "finn",
+  "old_price": null,
+  "ts": 1798326629,
+  "resale": 94,
+  "profit": -500,
+  "roi": -0.88,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 148 €, p25 99 € (n=5) → geneerinen ~124 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~94 € → käteen ~66 € kulujen ja tinkimisen jälkeen",
+   "osto 565 € + toimitus = 565 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "zfv6Phpo3w",
   "brand": "Number (N)ine",
   "title": "Number Nine Paitamekko",
@@ -59282,47 +59329,6 @@
   ],
   "risk": {
    "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "Fwpl0dH1n3",
-  "brand": "Han Kjøbenhavn",
-  "title": "Han Kjøbenhavn T-paita Tee",
-  "price": 23.0,
-  "value": 45,
-  "score": 1.97,
-  "label": "💎 HARVINAINEN",
-  "category": "t-paita",
-  "condition": "Hyvä",
-  "size": "MEN-INT-XL",
-  "link": "https://www.sellpy.fi/item/Fwpl0dH1n3",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-4/ZNfttPcUmz-edc6-0.jpg",
-  "reasons": [
-   "taso D",
-   "archive ×1.2",
-   "runway ×1.4",
-   "harvinainen: runway",
-   "Sellpyn mediaani tälle brändille 21 €",
-   "⚠️ kate ~-8 € (ROI -26%, myy vinted ~24 €; brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795531157,
-  "resale": 24,
-  "profit": -8,
-  "roi": -0.26,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~24 € → käteen ~21 € kulujen ja tinkimisen jälkeen",
-   "osto 23 € + toimitus = 29 €",
-   "t-paita: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 2,
    "fake_level": "matala",
    "cond": "ok",
    "why": []
