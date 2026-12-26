@@ -1,5 +1,137 @@
 [
  {
+  "id": "blocket-29178286",
+  "brand": "Dior · Blocket 🇸🇪",
+  "title": "Dior sneakers svart/silver EU 44",
+  "price": 90.54,
+  "value": 266,
+  "score": 2.94,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "SHOES-EU-44",
+  "link": "https://www.blocket.se/recommerce/forsale/item/29178286",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/29178286/1d0ca7d0-85c6-4aab-8cdf-e0fc1516e807",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 130 €",
+   "Japanissa myyty mediaani 21 € (n=81)",
+   "kate ~7 € (ROI 7%, myy grailed ~140 €; brändiarvio ~200 € (ei mallivertailua eikä Yahoo-dataa))",
+   "849 SEK + ~15 € posti = 91 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1798300123,
+  "resale": 140,
+  "profit": 7,
+  "roi": 0.07,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~200 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~140 € → käteen ~97 € kulujen ja tinkimisen jälkeen",
+   "osto 91 € + toimitus = 91 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2481001591",
+  "brand": "Dior · Marktplaats 🇳🇱",
+  "title": "Dior Sneakers Wit/Grijs",
+  "price": 120.0,
+  "value": 294,
+  "score": 2.45,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2481001591-dior-sneakers-wit-grijs",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c1b360a2-cd2e-4770-a21f-88204634d6c6?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 130 €",
+   "Japanissa myyty mediaani 21 € (n=81)",
+   "⚠️ kate ~-12 € (ROI -10%, myy grailed ~154 €; brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa))",
+   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798300123,
+  "resale": 154,
+  "profit": -12,
+  "roi": -0.1,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~154 € → käteen ~108 € kulujen ja tinkimisen jälkeen",
+   "osto 120 € + toimitus = 120 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
+  "id": "2dehands-m2480970538",
+  "brand": "Dior · 2dehands 🇧🇪",
+  "title": "Christian Dior vintagesjaal",
+  "price": 80.0,
+  "value": 160,
+  "score": 2.0,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.2dehands.be/v/kleding-dames/mutsen-sjaals-en-handschoenen/m2480970538-christian-dior-vintagesjaal",
+  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/6a73a553-1f8e-4d26-9b6f-47fdf5a5d4a9?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 130 €",
+   "Japanissa myyty (muu) mediaani 11 € (n=11)",
+   "⚠️ kate ~-76 € (ROI -96%, myy vinted ~4 €; Yahoo JP toteutuneet (muu): mediaani 11 €, p25 3 € (n=11) → geneerinen ~7 € × 1.15 EU-taso)",
+   "60 EUR + ~20 € posti = 80 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "2dehands",
+  "old_price": null,
+  "ts": 1798300123,
+  "resale": 4,
+  "profit": -76,
+  "roi": -0.96,
+  "exit": "vinted",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 11 €, p25 3 € (n=11) → geneerinen ~7 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti vinted ~4 € → käteen ~4 € kulujen ja tinkimisen jälkeen",
+   "osto 80 € + toimitus = 80 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "m91TigdW2G",
   "brand": "Salomon",
   "title": "Salomon Urheilutoppi",
@@ -59205,121 +59337,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "ydDieudNoE",
-  "brand": "Oscar Jacobson",
-  "title": "Oscar Jacobson Neulepaita",
-  "price": 17.0,
-  "value": 54,
-  "score": 3.18,
-  "label": "🔥 KOVA DIILI",
-  "category": "neule",
-  "condition": "Hyvä",
-  "size": "MEN-INT-XXL",
-  "link": "https://www.sellpy.fi/item/ydDieudNoE",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-6-k-15/ydDieudNoE-4bec-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 43 €",
-   "kate ~3 € (ROI 11%, myy vinted ~28 €; brändiarvio ~40 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795531157,
-  "resale": 28,
-  "profit": 3,
-  "roi": 0.11,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~40 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~28 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
-   "osto 17 € + toimitus = 23 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "SlEyKpNK2Z",
-  "brand": "Oscar Jacobson",
-  "title": "Oscar Jacobson Shortsit Bermuda",
-  "price": 16.0,
-  "value": 49,
-  "score": 3.04,
-  "label": "🔥 KOVA DIILI",
-  "category": "housut",
-  "condition": "Hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/SlEyKpNK2Z",
-  "image": "https://prod.images.sellpy.net/photoRobot-hanging-9-k-1/SlEyKpNK2Z-cb98-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 43 €",
-   "kate ~1 € (ROI 6%, myy vinted ~26 €; brändiarvio ~37 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795531157,
-  "resale": 26,
-  "profit": 1,
-  "roi": 0.06,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~37 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~26 € → käteen ~23 € kulujen ja tinkimisen jälkeen",
-   "osto 16 € + toimitus = 22 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "qDp5SDYdPe",
-  "brand": "Chanel",
-  "title": "Chanel Laukkutarvikkeet Le Teint Ultra",
-  "price": 54.0,
-  "value": 336,
-  "score": 6.22,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "Uusi",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/qDp5SDYdPe",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-23-l-4/qDp5SDYdPe-491e-single.jpg",
-  "reasons": [
-   "taso S",
-   "Sellpyn mediaani tälle brändille 132 €",
-   "Japanissa myyty (muu) mediaani 19 € (n=14)",
-   "⚠️ kate ~-50 € (ROI -83%, myy grailed ~15 €; Yahoo JP toteutuneet (muu): mediaani 19 €, p25 6 € (n=14) → geneerinen ~12 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795531157,
-  "resale": 15,
-  "profit": -50,
-  "roi": -0.83,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (muu): mediaani 19 €, p25 6 € (n=14) → geneerinen ~12 € × 1.15 EU-taso",
-   "myynti grailed ~15 € → käteen ~10 € kulujen ja tinkimisen jälkeen",
-   "osto 54 € + toimitus = 60 €"
-  ],
-  "risk": {
-   "fake": 22,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
   }
  }
 ]
