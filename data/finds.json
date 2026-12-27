@@ -1,5 +1,93 @@
 [
  {
+  "id": "tori-51579360",
+  "brand": "Louis Vuitton · Tori",
+  "title": "Louis vuitton black suede kengät",
+  "price": 150.0,
+  "value": 399,
+  "score": 2.66,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51579360",
+  "image": "https://img.tori.net/dynamic/default/item/51579360/296bcc4e-05a5-43ea-9929-11f788aef356",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 190 €",
+   "Japanissa myyty mediaani 173 € (n=72)",
+   "⚠️ kate ~-11 € (ROI -7%, myy grailed ~209 €; brändiarvio ~299 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1798339141,
+  "resale": 209,
+  "profit": -11,
+  "roi": -0.07,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~299 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~209 € → käteen ~146 € kulujen ja tinkimisen jälkeen",
+   "osto 150 € + toimitus = 157 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2480867654",
+  "brand": "Loro Piana · Marktplaats 🇳🇱",
+  "title": "Loro piana week end walk sneaker",
+  "price": 140.0,
+  "value": 514,
+  "score": 3.67,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2480867654-loro-piana-week-end-walk-sneaker",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6fc5c038-7b71-4241-b8ee-8169fa08b155?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 152 €",
+   "Japanissa myyty mediaani 111 € (n=100)",
+   "💰 kate ~129 € (ROI 92%, myy grailed ~386 €; brändiarvio ~386 € (ei mallivertailua eikä Yahoo-dataa))",
+   "120 EUR + ~20 € posti = 140 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798339141,
+  "resale": 386,
+  "profit": 129,
+  "roi": 0.92,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~386 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~386 € → käteen ~269 € kulujen ja tinkimisen jälkeen",
+   "osto 140 € + toimitus = 140 €"
+  ],
+  "risk": {
+   "fake": 65,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "finn-483340382",
   "brand": "Chanel · Finn 🇳🇴",
   "title": "NYDELIGE RUNWAY CHANEL SKO SNEAKERS 36",
@@ -59258,80 +59346,6 @@
     "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
-  }
- },
- {
-  "id": "na6m2Kv3AE",
-  "brand": "Salomon",
-  "title": "Salomon Pitkähihainen urheilupaita",
-  "price": 17.0,
-  "value": 40,
-  "score": 2.35,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "MEN-INT-XL",
-  "link": "https://www.sellpy.fi/item/na6m2Kv3AE",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-l-5/na6m2Kv3AE-5490-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 57 €",
-   "⚠️ kate ~-4 € (ROI -17%, myy vinted ~21 €; brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795531156,
-  "resale": 21,
-  "profit": -4,
-  "roi": -0.17,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~21 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 17 € + toimitus = 23 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "McKujzPeQQ",
-  "brand": "Max Mara",
-  "title": "MaxMara Neulepaita A6.MMF.MGL.20B",
-  "price": 44.0,
-  "value": 117,
-  "score": 2.66,
-  "label": "🔥 KOVA DIILI",
-  "category": "neule",
-  "condition": "Hyvä",
-  "size": "WMN-INT-2XL",
-  "link": "https://www.sellpy.fi/item/McKujzPeQQ",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-6-l-2/McKujzPeQQ-7563-0.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 99 €",
-   "kate ~11 € (ROI 22%, myy grailed ~88 €; brändiarvio ~88 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795531157,
-  "resale": 88,
-  "profit": 11,
-  "roi": 0.22,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~88 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~88 € → käteen ~61 € kulujen ja tinkimisen jälkeen",
-   "osto 44 € + toimitus = 50 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
