@@ -1,5 +1,40 @@
 [
  {
+  "id": "E3J5v8lZZ8",
+  "brand": "New Balance (haku: made in usa new balance)",
+  "title": "New Balance Urheilukengät 990v3",
+  "price": 38.0,
+  "value": 100,
+  "score": 2.63,
+  "label": "📉 🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Hyväksyttävä",
+  "size": "SHOES-EU-43",
+  "link": "https://www.sellpy.fi/item/E3J5v8lZZ8",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-1/E3J5v8lZZ8-856d-0.jpg",
+  "reasons": [
+   "hinta laski 43 → 38 €",
+   "tiedoissa 'made in usa', brändiksi listattu 'New Balance'",
+   "harvinainen: verkko"
+  ],
+  "source": "haku",
+  "old_price": 43.0,
+  "ts": 1798373421,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
+   ]
+  }
+ },
+ {
   "id": "marktplaats-m2480739328",
   "brand": "Goyard · Marktplaats 🇳🇱",
   "title": "Goyard portemonnee blue",
@@ -59306,46 +59341,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "DnhaXNFyWI",
-  "brand": "The North Face",
-  "title": "The North Face Fleece-takki",
-  "price": 21.0,
-  "value": 72,
-  "score": 3.43,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/DnhaXNFyWI",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-6-k-9/Renqk8WDNg-4e80-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 41 €",
-   "kate ~7 € (ROI 26%, myy vinted ~38 €; brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795531156,
-  "resale": 38,
-  "profit": 7,
-  "roi": 0.26,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~38 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
-   "osto 21 € + toimitus = 27 €"
-  ],
-  "risk": {
-   "fake": 10,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
   }
  }
 ]

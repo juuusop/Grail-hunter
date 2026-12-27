@@ -1,6 +1,6 @@
 # Feikki- ja kuntoriski löydöissä
 
-1429 löytöä (data/finds.json). Heuristiikka: risk.py.
+1428 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **8%**, keskitaso: 29%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
@@ -9,8 +9,8 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1082 | 0% | 23% | 21% | 0% |
-| marktplaats.nl | 135 | 36% | 43% | 4% | 7% |
+| sellpy.fi | 1080 | 0% | 23% | 21% | 0% |
+| marktplaats.nl | 136 | 36% | 43% | 4% | 7% |
 | tori.fi | 99 | 42% | 49% | 0% | 100% |
 | blocket.se | 35 | 31% | 63% | 0% | 100% |
 | 2dehands.be | 33 | 30% | 52% | 0% | 12% |
@@ -23,8 +23,8 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 410 | 31% | 13% |
-| takki | 335 | 34% | 20% |
+| muu | 410 | 32% | 13% |
+| takki | 334 | 34% | 20% |
 | kengät | 177 | 53% | 27% |
 | asuste | 139 | 83% | 3% |
 | neule | 127 | 16% | 10% |
@@ -40,10 +40,10 @@
 
 | brändi | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
+| Goyard | 17 | 100% | 0% |
 | Loro Piana | 9 | 100% | 0% |
 | Chanel | 15 | 100% | 7% |
 | Maison Margiela | 17 | 100% | 6% |
-| Goyard | 16 | 100% | 0% |
 | Bottega Veneta | 9 | 100% | 11% |
 | Fendi | 4 | 100% | 25% |
 | Canada Goose | 65 | 94% | 6% |
