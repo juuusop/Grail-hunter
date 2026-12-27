@@ -1,5 +1,48 @@
 [
  {
+  "id": "gzCnhs30sK",
+  "brand": "Hermès",
+  "title": "Hermes Työshortsit",
+  "price": 12.0,
+  "value": 360,
+  "score": 30.0,
+  "label": "📉 🚨 INSANE",
+  "category": "housut",
+  "condition": "Erittäin hyvä",
+  "size": "MEN-INT-L",
+  "link": "https://www.sellpy.fi/item/gzCnhs30sK",
+  "image": "https://prod.images.sellpy.net/photoRobot-hanging-27-l-4/gzCnhs30sK-8cbf-0.jpg",
+  "reasons": [
+   "hinta laski 21 → 12 €",
+   "taso S",
+   "Sellpyn mediaani tälle brändille 140 €",
+   "Japanissa myyty mediaani 96 € (n=87)",
+   "💰 kate ~171 € (ROI 953%, myy grailed ~270 €; brändiarvio ~270 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": 21.0,
+  "ts": 1798409363,
+  "resale": 270,
+  "profit": 171,
+  "roi": 9.53,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~270 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~270 € → käteen ~188 € kulujen ja tinkimisen jälkeen",
+   "osto 12 € + toimitus = 18 €"
+  ],
+  "risk": {
+   "fake": 20,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "hinta vain 3% arvosta",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "blocket-29199112",
   "brand": "Canada Goose · Blocket 🇸🇪",
   "title": "Dunjacka Canada Goose",
@@ -59319,43 +59362,6 @@
   "roi": null,
   "exit": "",
   "resale_why": [],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "EsK94WAHWu",
-  "brand": "Oscar Jacobson",
-  "title": "Oscar Jacobson Bleiseri Edmund Suit",
-  "price": 23.0,
-  "value": 86,
-  "score": 3.76,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Hyvä",
-  "size": "MEN-EU-56",
-  "link": "https://www.sellpy.fi/item/EsK94WAHWu",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-9-k-2/RYPvplHgJ2-bebc-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 43 €",
-   "kate ~12 € (ROI 41%, myy vinted ~45 €; brändiarvio ~64 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795563520,
-  "resale": 45,
-  "profit": 12,
-  "roi": 0.41,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~64 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~45 € → käteen ~41 € kulujen ja tinkimisen jälkeen",
-   "osto 23 € + toimitus = 29 €"
-  ],
   "risk": {
    "fake": 1,
    "fake_level": "matala",
