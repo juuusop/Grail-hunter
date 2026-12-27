@@ -190,7 +190,7 @@
    "price": 2.05,
    "title": "War Of Ages – Supreme Chaos",
    "closed": "2026-11-26T19:20:00+0200",
-   "ts": 1797764618
+   "ts": 1798372733
   },
   "655063530": {
    "brand": "Celine",
@@ -222,7 +222,7 @@
    "price": 5.0,
    "title": "OKK Ukrainalainen sijoitussertifikaatti ATON Group",
    "closed": "2026-11-29T16:50:46+0200",
-   "ts": 1797764616
+   "ts": 1798372731
   },
   "654525144": {
    "brand": "Supreme",
@@ -247,9 +247,17 @@
    "title": "Rudolph Valentino ,2kpl",
    "closed": "2026-12-19T11:41:00+0200",
    "ts": 1798116259
+  },
+  "655253934": {
+   "brand": "Burberry",
+   "cat": "muu",
+   "price": 12.25,
+   "title": "Burberry Tank 1854 ranne kello käytetty!",
+   "closed": "2026-12-23T09:39:50+0200",
+   "ts": 1798372747
   }
  },
- "i": 254,
+ "i": 294,
  "groups": {
   "Carpe Diem|muu": {
    "n": 1,
@@ -376,7 +384,13 @@
    "median": 2.0,
    "p25": 2.0,
    "p75": 2.0
+  },
+  "Burberry|muu": {
+   "n": 1,
+   "median": 12.2,
+   "p25": 12.2,
+   "p75": 12.2
   }
  },
- "generated": 1798286018
+ "generated": 1798372796
 }
