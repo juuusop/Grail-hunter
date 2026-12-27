@@ -1,5 +1,39 @@
 [
  {
+  "id": "X9f5eq19eh",
+  "brand": "New Balance (haku: made in usa new balance)",
+  "title": "New Balance Lenkkarit 997",
+  "price": 46.0,
+  "value": 100,
+  "score": 2.17,
+  "label": "📉 ✅ DIILI",
+  "category": "kengät",
+  "condition": "Hyväksyttävä",
+  "size": "SHOES-EU-44",
+  "link": "https://www.sellpy.fi/item/X9f5eq19eh",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-10/X9f5eq19eh-9d2c-0.jpg",
+  "reasons": [
+   "hinta laski 49 → 46 €",
+   "tiedoissa 'made in usa', brändiksi listattu 'New Balance'"
+  ],
+  "source": "haku",
+  "old_price": 49.0,
+  "ts": 1798350303,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
+   ]
+  }
+ },
+ {
   "id": "tori-51579360",
   "brand": "Louis Vuitton · Tori",
   "title": "Louis vuitton black suede kengät",
@@ -59306,46 +59340,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "FjGqbuxRsr",
-  "brand": "The North Face",
-  "title": "The North Face Fleece-takki",
-  "price": 18.0,
-  "value": 72,
-  "score": 4.0,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "Hyvä",
-  "size": "WMN-INT-XL",
-  "link": "https://www.sellpy.fi/item/FjGqbuxRsr",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-13/dpxXYGwHJt-171b-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 41 €",
-   "kate ~10 € (ROI 42%, myy vinted ~38 €; brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795531156,
-  "resale": 38,
-  "profit": 10,
-  "roi": 0.42,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~38 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
-   "osto 18 € + toimitus = 24 €"
-  ],
-  "risk": {
-   "fake": 10,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
   }
  }
 ]
