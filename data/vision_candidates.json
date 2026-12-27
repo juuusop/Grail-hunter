@@ -1,5 +1,56 @@
 [
  {
+  "id": "cVhLWkmEB0",
+  "raw_brand": "INTI",
+  "type": "Kaulahuivi",
+  "price": 67.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-7-l-2/cVhLWkmEB0-8f90-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-7-l-2/cVhLWkmEB0-8f90-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/cVhLWkmEB0-a41d.jpg",
+   "https://prod.images.sellpy.net/phone-images/cVhLWkmEB0-a77c.jpg",
+   "https://prod.images.sellpy.net/phone-images/cVhLWkmEB0-c044.jpg"
+  ],
+  "text_score": 4.0,
+  "why": [
+   "materiaali: villa, alpakka",
+   "muoto: pitkä",
+   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Rick Owens",
+  "clip_sim": 0.081,
+  "prompt": "Rick Owens",
+  "prompt_sim": 0.084,
+  "combined": 6.71,
+  "link": "https://www.sellpy.fi/item/cVhLWkmEB0",
+  "size": "",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "vWA9GCJvgk",
+  "raw_brand": "",
+  "type": "Pipo",
+  "price": 9.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-fixed-22-l-5/vWA9GCJvgk-f30e-0-timed-sequence.jpg",
+   "https://prod.images.sellpy.net/photoRobot-fixed-22-l-5/vWA9GCJvgk-f30e-1-timed-sequence.jpg",
+   "https://prod.images.sellpy.net/phone-images/vWA9GCJvgk-bd53.jpg"
+  ],
+  "text_score": 2.5,
+  "why": [
+   "materiaali: villa",
+   "brändi tuntematon"
+  ],
+  "clip_guess": "C.P. Company",
+  "clip_sim": 0.102,
+  "prompt": "Carhartt",
+  "prompt_sim": 0.014,
+  "combined": 6.49,
+  "link": "https://www.sellpy.fi/item/vWA9GCJvgk",
+  "size": "ONE SIZE",
+  "condition": "Erittäin hyvä"
+ },
+ {
   "id": "9IKiQygEut",
   "raw_brand": "Printex",
   "type": "Puvunhousut",
@@ -10260,55 +10311,5 @@
   "link": "https://www.sellpy.fi/item/dxSegACu1E",
   "size": "",
   "condition": "Hyvä"
- },
- {
-  "id": "QqRG8jMXTC",
-  "raw_brand": "",
-  "type": "Smokkipaita",
-  "price": 40.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-5-k-2/QqRG8jMXTC-e011-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-5-k-2/QqRG8jMXTC-e011-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/QqRG8jMXTC-0ba2.jpg",
-   "https://prod.images.sellpy.net/phone-images/QqRG8jMXTC-12d8.jpg"
-  ],
-  "text_score": 3.0,
-  "why": [
-   "valmistettu: IT",
-   "brändi tuntematon"
-  ],
-  "clip_guess": "Loro Piana",
-  "clip_sim": 0.143,
-  "prompt": "Rick Owens",
-  "prompt_sim": 0.093,
-  "combined": 5.95,
-  "link": "https://www.sellpy.fi/item/QqRG8jMXTC",
-  "size": "MEN-INT-XL",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "NoOOXazNAH",
-  "raw_brand": "1902 by Jan Paulsen",
-  "type": "Neuletakki",
-  "price": 7.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-5-k-13/NoOOXazNAH-dcb0-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-5-k-13/NoOOXazNAH-dcb0-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/NoOOXazNAH-7da4.jpg",
-   "https://prod.images.sellpy.net/phone-images/NoOOXazNAH-8165.jpg",
-   "https://prod.images.sellpy.net/phone-images/NoOOXazNAH-895a.jpg"
-  ],
-  "text_score": 2.8,
-  "why": [
-   "materiaali: villa, merino"
-  ],
-  "clip_guess": "Our Legacy",
-  "clip_sim": 0.142,
-  "prompt": "Rick Owens",
-  "prompt_sim": 0.092,
-  "combined": 5.87,
-  "link": "https://www.sellpy.fi/item/NoOOXazNAH",
-  "size": "WMN-INT-XL",
-  "condition": "Hyväksyttävä"
  }
 ]
