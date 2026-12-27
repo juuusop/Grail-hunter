@@ -1,11 +1,12 @@
 # 🛒 Toivelista: nykyiset osumat
 
-Päivitetty 2026-12-27 06:20 UTC. Lisää asioita kommentoimalla issueen "🛒 Toivelista". Hinnat perillä Suomessa (Ruotsi + ~15 € posti).
+Päivitetty 2026-12-27 13:57 UTC. Lisää asioita kommentoimalla issueen "🛒 Toivelista". Hinnat perillä Suomessa (Ruotsi + ~15 € posti).
 
 ## Läppäriteline MacBookille
 
-80 osumaa · mediaani 20 € · hälytysraja 70 € · uutena 98 €
+81 osumaa · mediaani 20 € · hälytysraja 70 € · uutena 98 €
 
+- ⭐ **10 €** [Satechi ja Neomounts kannettavan tietokonetelineet, harmaa metalli](https://www.tori.fi/recommerce/forsale/item/51624535) · Tori · −90 % uushinnasta 98 €; 50 % alle käytettyjen mediaanin 20 €
 - ⭐ **17 €** [Mozi AR-2 kannettavan teline kääntyvällä alustalla](https://www.tori.fi/recommerce/forsale/item/47929282) · Tori · −83 % uushinnasta 98 €; 15 % alle käytettyjen mediaanin 20 €
 - ⭐ **20 €** [Twelve South pöytäteline MacBookille](https://www.tori.fi/recommerce/forsale/item/50444790) · Tori · −80 % uushinnasta 98 €; 0 % alle käytettyjen mediaanin 20 €
 - ⭐ **20 €** [Mozi läppäriteline alumiinia](https://www.tori.fi/recommerce/forsale/item/49903741) · Tori · −80 % uushinnasta 98 €; 0 % alle käytettyjen mediaanin 20 €
@@ -65,11 +66,10 @@ Päivitetty 2026-12-27 06:20 UTC. Lisää asioita kommentoimalla issueen "🛒 T
 - **20 €** [Quik Lok LPH/009 -läppäriteline / DJ-ständi (sis. pöytäkiinnikkeet)](https://www.tori.fi/recommerce/forsale/item/51424291) · Tori · −80 % uushinnasta 98 €; 0 % alle käytettyjen mediaanin 20 €
 - **20 €** [MacBook pöytäteline](https://www.tori.fi/recommerce/forsale/item/37164926) · Tori · −80 % uushinnasta 98 €; 0 % alle käytettyjen mediaanin 20 €
 - **24 €** [2-i-1 laptopställ – 3D-printat](https://www.blocket.se/recommerce/forsale/item/25689995) · Blocket 🇸🇪 · −76 % uushinnasta 98 €; 18 % yli käytettyjen mediaanin 20 €; 9 € + ~15 € posti, kysy lähettääkö Suomeen
-- **24 €** [Kensington laptopställ justerbart](https://www.blocket.se/recommerce/forsale/item/22222772) · Blocket 🇸🇪 · −76 % uushinnasta 98 €; 19 % yli käytettyjen mediaanin 20 €; 9 € + ~15 € posti, kysy lähettääkö Suomeen
 
 ## Näyttövarsi yhdelle näytölle
 
-65 osumaa · mediaani 49 € · hälytysraja 90 € · uutena 130 €
+64 osumaa · mediaani 49 € · hälytysraja 90 € · uutena 130 €
 
 - ⭐ **15 €** [Ergotron MX näyttövarsi.](https://www.tori.fi/recommerce/forsale/item/46317082) · Tori · −88 % uushinnasta 130 €; 69 % alle käytettyjen mediaanin 49 €
 - ⭐ **20 €** [Ergotron Monitorin kiinnike säädettävällä varrella](https://www.tori.fi/recommerce/forsale/item/34378118) · Tori · −85 % uushinnasta 130 €; 59 % alle käytettyjen mediaanin 49 €
@@ -80,7 +80,7 @@ Päivitetty 2026-12-27 06:20 UTC. Lisää asioita kommentoimalla issueen "🛒 T
 - ⭐ **45 €** [Invision MX450 Skärmarm 24–49 tum – Nyskick](https://www.blocket.se/recommerce/forsale/item/28123748) · Blocket 🇸🇪 · −65 % uushinnasta 130 €; 7 % alle käytettyjen mediaanin 49 €; 30 € + ~15 € posti, kysy lähettääkö Suomeen
 - ⭐ **48 €** [Ergotron Neo-Flex monitorivarsi (hopea)](https://www.tori.fi/recommerce/forsale/item/46401494) · Tori · −63 % uushinnasta 130 €; 2 % alle käytettyjen mediaanin 49 €
 - ⭐ **49 €** [Monitorarm med gasfjäder och bordsklämma, svart](https://www.blocket.se/recommerce/forsale/item/27532060) · Blocket 🇸🇪 · −62 % uushinnasta 130 €; 0 % alle käytettyjen mediaanin 49 €; 34 € + ~15 € posti, kysy lähettääkö Suomeen
-- ⭐ **60 €** [Mozi Infinity Line näyttövarsi, valkoinen (LDT69-C012)](https://www.tori.fi/recommerce/forsale/item/51607415) · Tori · −54 % uushinnasta 130 €; 23 % yli käytettyjen mediaanin 49 €
+- ⭐ **60 €** [(Varattu) Mozi Infinity Line näyttövarsi, valkoinen (LDT69-C012)](https://www.tori.fi/recommerce/forsale/item/51607415) · Tori · −54 % uushinnasta 130 €; 23 % yli käytettyjen mediaanin 49 €
 - ⭐ **60 €** [Hyvä Dellin näyttö 32", kaasujousivarsi ja näytön jalka](https://www.tori.fi/recommerce/forsale/item/38969723) · Tori · −54 % uushinnasta 130 €; 23 % yli käytettyjen mediaanin 49 €
 - ⭐ **70 €** [Mozi Infinity Line -näyttövarsi 17–49"](https://www.tori.fi/recommerce/forsale/item/51469187) · Tori · −46 % uushinnasta 130 €; 43 % yli käytettyjen mediaanin 49 €
 - ⭐ **75 €** [Vogel’s premium-monitorivarsi, hopeinen – 1 jäljellä, läpivientikiinnitys](https://www.tori.fi/recommerce/forsale/item/50086787) · Tori · −42 % uushinnasta 130 €; 53 % yli käytettyjen mediaanin 49 €
@@ -88,11 +88,10 @@ Päivitetty 2026-12-27 06:20 UTC. Lisää asioita kommentoimalla issueen "🛒 T
 - ⭐ **100 €** [Vogel's PFD 8522 monitorivarsi](https://www.tori.fi/recommerce/forsale/item/45714878) · Tori · −23 % uushinnasta 130 €; 104 % yli käytettyjen mediaanin 49 €
 - ⭐ **106 €** [Ergotron skärmarm, vit, med bordsklämma](https://www.blocket.se/recommerce/forsale/item/27532923) · Blocket 🇸🇪 · −18 % uushinnasta 130 €; 117 % yli käytettyjen mediaanin 49 €; 91 € + ~15 € posti, kysy lähettääkö Suomeen
 - ⭐ **110 €** [Ergotron LX näyttövarsi, valkoinen](https://www.tori.fi/recommerce/forsale/item/51194425) · Tori · −15 % uushinnasta 130 €; 125 % yli käytettyjen mediaanin 49 €
-- ⭐ **172 €** [Ergotron hx desk monitor arm hd pivot](https://www.blocket.se/recommerce/forsale/item/26849000) · Blocket 🇸🇪 · −-32 % uushinnasta 130 €; 251 % yli käytettyjen mediaanin 49 €; 157 € + ~15 € posti, kysy lähettääkö Suomeen
+- ⭐ **172 €** [Ergotron hx desk monitor arm hd pivot](https://www.blocket.se/recommerce/forsale/item/26849000) · Blocket 🇸🇪 · −-32 % uushinnasta 130 €; 250 % yli käytettyjen mediaanin 49 €; 157 € + ~15 € posti, kysy lähettääkö Suomeen
 - ⭐ **180 €** [Ergotron LX Desk Mount – Monitorarm](https://www.blocket.se/recommerce/forsale/item/28218161) · Blocket 🇸🇪 · −-39 % uushinnasta 130 €; 268 % yli käytettyjen mediaanin 49 €; 165 € + ~15 € posti, kysy lähettääkö Suomeen
 - ⭐ **276 €** [Ergotron LX Stacking Arm för 2 skärmar](https://www.blocket.se/recommerce/forsale/item/23049442) · Blocket 🇸🇪 · −-112 % uushinnasta 130 €; 464 % yli käytettyjen mediaanin 49 €; 261 € + ~15 € posti, kysy lähettääkö Suomeen
 - ⭐ **300 €** [Myydään humanscale m8.1 double monitor arm](https://www.tori.fi/recommerce/forsale/item/51081578) · Tori · −-131 % uushinnasta 130 €; 513 % yli käytettyjen mediaanin 49 €
-- **10 €** [Monitorivarsi](https://www.tori.fi/recommerce/forsale/item/51570676) · Tori · −92 % uushinnasta 130 €; 80 % alle käytettyjen mediaanin 49 €
 - **10 €** [Näytön pöytäteline / monitorivarsi](https://www.tori.fi/recommerce/forsale/item/47823822) · Tori · −92 % uushinnasta 130 €; 80 % alle käytettyjen mediaanin 49 €
 - **10 €** [Minifocus ”arm” ulkoiselle monitorille](https://www.tori.fi/recommerce/forsale/item/43714709) · Tori · −92 % uushinnasta 130 €; 80 % alle käytettyjen mediaanin 49 €
 - **15 €** [Näyttövarsi](https://www.tori.fi/recommerce/forsale/item/45743538) · Tori · −88 % uushinnasta 130 €; 69 % alle käytettyjen mediaanin 49 €
@@ -112,8 +111,8 @@ Päivitetty 2026-12-27 06:20 UTC. Lisää asioita kommentoimalla issueen "🛒 T
 - **30 €** [Monitorivarsi läppäritelineellä](https://www.tori.fi/recommerce/forsale/item/48336932) · Tori · −77 % uushinnasta 130 €; 39 % alle käytettyjen mediaanin 49 €
 - **30 €** [Essentials monitor VESA arm](https://www.tori.fi/recommerce/forsale/item/51523772) · Tori · −77 % uushinnasta 130 €; 39 % alle käytettyjen mediaanin 49 €
 - **31 €** [Monitorstativ för acer skärm](https://www.blocket.se/recommerce/forsale/item/28586811) · Blocket 🇸🇪 · −76 % uushinnasta 130 €; 38 % alle käytettyjen mediaanin 49 €; 16 € + ~15 € posti, kysy lähettääkö Suomeen
-- **35 €** [Deltaco näytön varsi](https://www.tori.fi/recommerce/forsale/item/51190405) · Tori · −73 % uushinnasta 130 €; 28 % alle käytettyjen mediaanin 49 €
-- **35 €** [Monitorivarsi - Multibrackets](https://www.tori.fi/recommerce/forsale/item/45046764) · Tori · −73 % uushinnasta 130 €; 28 % alle käytettyjen mediaanin 49 €
+- **35 €** [Deltaco näytön varsi](https://www.tori.fi/recommerce/forsale/item/51190405) · Tori · −73 % uushinnasta 130 €; 29 % alle käytettyjen mediaanin 49 €
+- **35 €** [Monitorivarsi - Multibrackets](https://www.tori.fi/recommerce/forsale/item/45046764) · Tori · −73 % uushinnasta 130 €; 29 % alle käytettyjen mediaanin 49 €
 - **37 €** [Monitor arm](https://www.blocket.se/recommerce/forsale/item/28095295) · Blocket 🇸🇪 · −72 % uushinnasta 130 €; 25 % alle käytettyjen mediaanin 49 €; 22 € + ~15 € posti, kysy lähettääkö Suomeen
 - **45 €** [Dataflex ViewMate Plus Monitorivarsi / Säädettävä näyttöteline työpöytään](https://www.tori.fi/recommerce/forsale/item/51434673) · Tori · −65 % uushinnasta 130 €; 8 % alle käytettyjen mediaanin 49 €
 - **49 €** [Uusi monitorivarsi näytölle ja lisävarusteille](https://www.tori.fi/recommerce/forsale/item/19060948) · Tori · −62 % uushinnasta 130 €; 0 % yli käytettyjen mediaanin 49 €
@@ -125,9 +124,10 @@ Päivitetty 2026-12-27 06:20 UTC. Lisää asioita kommentoimalla issueen "🛒 T
 - **50 €** [Näytön varsi Dell MSA 14](https://www.tori.fi/recommerce/forsale/item/3507267) · Tori · −62 % uushinnasta 130 €; 2 % yli käytettyjen mediaanin 49 €
 - **50 €** [Arctic Desk Monitor Arm](https://www.tori.fi/recommerce/forsale/item/45557942) · Tori · −62 % uushinnasta 130 €; 2 % yli käytettyjen mediaanin 49 €
 - **55 €** [AOC AM402 valkoinen näyttövarsi](https://www.tori.fi/recommerce/forsale/item/51227569) · Tori · −58 % uushinnasta 130 €; 12 % yli käytettyjen mediaanin 49 €
-- **58 €** [ICY BOX IB-MS504-T monitorarm för 2 skärmar](https://www.blocket.se/recommerce/forsale/item/27997349) · Blocket 🇸🇪 · −55 % uushinnasta 130 €; 20 % yli käytettyjen mediaanin 49 €; 44 € + ~15 € posti, kysy lähettääkö Suomeen
-- **58 €** [Skärmfäste / monitorarm för skrivbord](https://www.blocket.se/recommerce/forsale/item/24642329) · Blocket 🇸🇪 · −55 % uushinnasta 130 €; 20 % yli käytettyjen mediaanin 49 €; 44 € + ~15 € posti, kysy lähettääkö Suomeen
+- **58 €** [ICY BOX IB-MS504-T monitorarm för 2 skärmar](https://www.blocket.se/recommerce/forsale/item/27997349) · Blocket 🇸🇪 · −55 % uushinnasta 130 €; 19 % yli käytettyjen mediaanin 49 €; 44 € + ~15 € posti, kysy lähettääkö Suomeen
+- **58 €** [Skärmfäste / monitorarm för skrivbord](https://www.blocket.se/recommerce/forsale/item/24642329) · Blocket 🇸🇪 · −55 % uushinnasta 130 €; 19 % yli käytettyjen mediaanin 49 €; 44 € + ~15 € posti, kysy lähettääkö Suomeen
 - **70 €** [Ergo Space näyttöjen Muunneltava Monitorivarsi/ pöytäteline](https://www.tori.fi/recommerce/forsale/item/51095775) · Tori · −46 % uushinnasta 130 €; 43 % yli käytettyjen mediaanin 49 €
 - **75 €** [Dell MSA20 näyttövarsi pöytäkiinnityksellä](https://www.tori.fi/recommerce/forsale/item/43207219) · Tori · −42 % uushinnasta 130 €; 53 % yli käytettyjen mediaanin 49 €
 - **76 €** [Svart skärmfäste / monitorarm för skrivbord](https://www.blocket.se/recommerce/forsale/item/27099092) · Blocket 🇸🇪 · −42 % uushinnasta 130 €; 55 % yli käytettyjen mediaanin 49 €; 61 € + ~15 € posti, kysy lähettääkö Suomeen
 - **76 €** [Monitorarm med bordsfäste, Hold Monitor Arm 15](https://www.blocket.se/recommerce/forsale/item/28173024) · Blocket 🇸🇪 · −42 % uushinnasta 130 €; 55 % yli käytettyjen mediaanin 49 €; 61 € + ~15 € posti, kysy lähettääkö Suomeen
+- **93 €** [monitor arm med bordsfäste inkl BENQ monitor 24tum](https://www.blocket.se/recommerce/forsale/item/18681000) · Blocket 🇸🇪 · −28 % uushinnasta 130 €; 91 % yli käytettyjen mediaanin 49 €; 78 € + ~15 € posti, kysy lähettääkö Suomeen
