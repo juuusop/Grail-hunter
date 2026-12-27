@@ -1,5 +1,48 @@
 [
  {
+  "id": "marktplaats-m2480739328",
+  "brand": "Goyard · Marktplaats 🇳🇱",
+  "title": "Goyard portemonnee blue",
+  "price": 115.0,
+  "value": 240,
+  "score": 2.09,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/portemonnees/m2480739328-goyard-portemonnee-blue",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/feeb1483-5ba1-4ee8-8378-70b7d59cd695?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Japanissa myyty (muu) mediaani 722 € (n=50)",
+   "💰 kate ~154 € (ROI 134%, myy grailed ~386 €; Yahoo JP toteutuneet (muu): mediaani 722 €, p25 236 € (n=50) → geneerinen ~479 € × 1.15 EU-taso)",
+   "95 EUR + ~20 € posti = 115 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798364015,
+  "resale": 386,
+  "profit": 154,
+  "roi": 1.34,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 722 €, p25 236 € (n=50) → geneerinen ~479 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~386 € → käteen ~269 € kulujen ja tinkimisen jälkeen",
+   "osto 115 € + toimitus = 115 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "X9f5eq19eh",
   "brand": "New Balance (haku: made in usa new balance)",
   "title": "New Balance Lenkkarit 997",
@@ -59303,43 +59346,6 @@
     "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
-  }
- },
- {
-  "id": "frShB7S6C5",
-  "brand": "Salomon",
-  "title": "Salomon Nesteytysvyö",
-  "price": 17.0,
-  "value": 40,
-  "score": 2.35,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/frShB7S6C5",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-14/frShB7S6C5-b773-0-timed-sequence.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 57 €",
-   "⚠️ kate ~-4 € (ROI -17%, myy vinted ~21 €; brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795531156,
-  "resale": 21,
-  "profit": -4,
-  "roi": -0.17,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~21 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 17 € + toimitus = 23 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
