@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 28.12.2026 01:07 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 28.12.2026 02:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 28.12.2026 01:07 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/qhErnS6scy"><img src="https://prod.images.sellpy.net/photoRobot-case-6-k-21/qhErnS6scy-e8b2-0.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Nike x Off-White (haku: virgil abloh)](https://www.sellpy.fi/item/qhErnS6scy)**<br>Nike x Off-White Lenkkitossut Zoom Fly Mercurial | **56 €** (oli 59)<br>arvio ~125 €<br>🩹 kunto: kulunut | 2.23 | kengät<br>SHOES-EU-44 | 28.12. 02:08 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/12126388"><img src="https://img.tori.net/dynamic/default/2024/8/vertical-0/13/8/121/263/88_5c47057d-7ffc-44f4-95e6-3d18d96fd383.jpg" width="90"></a> | 🚨 INSANE<br>**[Prada · Tori](https://www.tori.fi/recommerce/forsale/item/12126388)**<br>Prada kengät 39.5 contrast stich platform | **50 €**<br>arvio ~213 €<br>kate ~-34 €<br>⚠️ feikkiriski 65 | 4.26 | kengät<br>- | 28.12. 01:07 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/51542313"><img src="https://img.tori.net/dynamic/default/item/51542313/95929e3c-283a-4180-8aa4-30698b91a78a" width="90"></a> | ✅ DIILI<br>**[Gucci · Tori](https://www.tori.fi/recommerce/forsale/item/51542313)**<br>Gucci farkut | **55 €**<br>arvio ~137 €<br>kate ~-12 €<br>🟡 feikkiriski 28 | 2.49 | housut<br>- | 28.12. 01:07 |
 | <a href="https://www.blocket.se/recommerce/forsale/item/29224308"><img src="https://images.blocketcdn.se/dynamic/default/item/29224308/4c92ecc2-3230-4bf7-9d0f-41824587a1cc" width="90"></a> | ✅ DIILI<br>**[Balenciaga · Blocket 🇸🇪](https://www.blocket.se/recommerce/forsale/item/29224308)**<br>Balenciaga Skor | **122 €**<br>arvio ~293 €<br>kate ~-15 €<br>⚠️ feikkiriski 52 | 2.4 | kengät<br>- | 28.12. 01:07 |
@@ -110,4 +111,3 @@ Päivitetty 28.12.2026 01:07 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-schoudertassen/m2480476820-goyard-musette-bag-zwart-unisex"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ce8f091a-82eb-46cd-b152-c76c879e142b?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Goyard · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-schoudertassen/m2480476820-goyard-musette-bag-zwart-unisex)**<br>Goyard Musette bag zwart unisex | **160 €**<br>arvio ~378 €<br>kate ~6 €<br>⚠️ feikkiriski 64 | 2.36 | laukku<br>- | 25.12. 16:59 |
 | <a href="https://www.sellpy.fi/item/bj0h4VAXBB"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-12/bj0h4VAXBB-e32c-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Oscar Jacobson](https://www.sellpy.fi/item/bj0h4VAXBB)**<br>Oscar Jacobson Bleiseri | **18 €**<br>arvio ~67 €<br>kate ~8 €<br>🩹 kunto: kulunut | 3.73 | takki<br>MEN-EU-56 | 25.12. 14:21 |
 | <a href="https://www.sellpy.fi/item/FrFOF0Dote"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-12/FrFOF0Dote-ae63-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Oscar Jacobson](https://www.sellpy.fi/item/FrFOF0Dote)**<br>Oscar Jacobson Bleiseri Super 100's | **22 €**<br>arvio ~67 €<br>kate ~4 €<br>🩹 kunto: kulunut | 3.05 | takki<br>MEN-INT-XL | 25.12. 14:21 |
-| <a href="https://www.sellpy.fi/item/Q2TyYPczUQ"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-12/Q2TyYPczUQ-c516-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Oscar Jacobson](https://www.sellpy.fi/item/Q2TyYPczUQ)**<br>Oscar Jacobson Bleiseri Joel | **15 €**<br>arvio ~67 €<br>kate ~11 €<br>🩹 kunto: kulunut | 4.48 | takki<br>MEN-EU-56 | 25.12. 14:21 |
