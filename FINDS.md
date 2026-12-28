@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 28.12.2026 08:09 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 28.12.2026 09:46 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 28.12.2026 08:09 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/FyWB4r4AWK"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-3/FyWB4r4AWK-8c43-0.jpg" width="90"></a> | 📉 💎 HARVINAINEN<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/FyWB4r4AWK)**<br>New Balance Urheilukengät 990v5 | **79 €** (oli 83)<br>arvio ~129 € | 1.63 | kengät<br>SHOES-EU-43 | 28.12. 09:46 |
 | <a href="https://www.2dehands.be/v/kleding-heren/schoenen/m2481328472-dior-b30"><img src="https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/64264514-808a-4e11-9b2f-0e134b77f6ae?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Dior · 2dehands 🇧🇪](https://www.2dehands.be/v/kleding-heren/schoenen/m2481328472-dior-b30)**<br>Dior B30 | **80 €**<br>arvio ~168 €<br>🟡 feikkiriski 40 | 2.1 | muu<br>- | 28.12. 08:09 |
 | <a href="https://www.2dehands.be/v/kleding-heren/schoenen/m2481422032-dior-b30-sneakers"><img src="https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/991b41c5-286f-4937-956a-d34999ad94a6?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Dior · 2dehands 🇧🇪](https://www.2dehands.be/v/kleding-heren/schoenen/m2481422032-dior-b30-sneakers)**<br>Dior b30 sneakers | **140 €**<br>arvio ~280 €<br>kate ~-38 €<br>⚠️ feikkiriski 52 | 2.0 | kengät<br>- | 28.12. 08:09 |
 | <a href="https://www.sellpy.fi/item/qhErnS6scy"><img src="https://prod.images.sellpy.net/photoRobot-case-6-k-21/qhErnS6scy-e8b2-0.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Nike x Off-White (haku: virgil abloh)](https://www.sellpy.fi/item/qhErnS6scy)**<br>Nike x Off-White Lenkkitossut Zoom Fly Mercurial | **56 €** (oli 59)<br>arvio ~125 €<br>🩹 kunto: kulunut | 2.23 | kengät<br>SHOES-EU-44 | 28.12. 02:08 |
@@ -110,4 +111,3 @@ Päivitetty 28.12.2026 08:09 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/FiQ0dGvb2p"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-7/FiQ0dGvb2p-9f94-0.jpg" width="90"></a> | ✅ DIILI<br>**[Salomon](https://www.sellpy.fi/item/FiQ0dGvb2p)**<br>Salomon Baseball-lakki | **16 €**<br>arvio ~36 €<br>kate ~-5 € | 2.25 | muu<br>ONE SIZE | 25.12. 20:00 |
 | <a href="https://www.sellpy.fi/item/48MNV2cADB"><img src="https://prod.images.sellpy.net/photoRobot-standard-15-k-1/48MNV2cADB-cf05-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Paul Smith](https://www.sellpy.fi/item/48MNV2cADB)**<br>Paul Smith Paita | **15 €**<br>arvio ~50 €<br>kate ~3 € | 3.36 | muu<br>MEN-EU_COLLAR-42 | 25.12. 20:00 |
 | <a href="https://www.sellpy.fi/item/0w5nDeiFhu"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-11/0w5nDeiFhu-263e-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Stenströms](https://www.sellpy.fi/item/0w5nDeiFhu)**<br>Stenströms Paita Fitted Body | **11 €**<br>arvio ~36 €<br>kate ~0 € | 3.27 | muu<br>MEN-EU_COLLAR-41 | 25.12. 20:00 |
-| <a href="https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-schoudertassen/m2480476820-goyard-musette-bag-zwart-unisex"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ce8f091a-82eb-46cd-b152-c76c879e142b?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Goyard · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-schoudertassen/m2480476820-goyard-musette-bag-zwart-unisex)**<br>Goyard Musette bag zwart unisex | **160 €**<br>arvio ~378 €<br>kate ~6 €<br>⚠️ feikkiriski 64 | 2.36 | laukku<br>- | 25.12. 16:59 |
