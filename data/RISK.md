@@ -56,9 +56,9 @@
 | Prada | 21 | 86% | 19% |
 | Saint Laurent | 14 | 86% | 14% |
 | Loewe | 6 | 83% | 0% |
-| Supreme | 12 | 83% | 50% |
 | Dior | 38 | 82% | 5% |
 | Gucci | 16 | 81% | 19% |
+| Supreme | 13 | 77% | 46% |
 | Stone Island | 10 | 70% | 40% |
 | Givenchy | 6 | 67% | 33% |
 | Rick Owens | 3 | 67% | 0% |

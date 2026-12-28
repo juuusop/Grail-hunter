@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 28.12.2026 20:16 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 28.12.2026 21:16 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 28.12.2026 20:16 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/oH2X6HtH10"><img src="https://prod.images.sellpy.net/photoRobot-case-21-l-4/oH2X6HtH10-6fad-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Supreme](https://www.sellpy.fi/item/oH2X6HtH10)**<br>Supreme Baseball-lakki | **67 €**<br>arvio ~72 € | 1.07 | muu<br>HATS-CM-40 | 28.12. 21:16 |
 | <a href="https://www.sellpy.fi/item/6nlrE3t77O"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-14/6nlrE3t77O-51c0-0-timed-sequence.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Tuntematon (haku: kapital)](https://www.sellpy.fi/item/6nlrE3t77O)**<br>Kangaslaukku | **5 €** (oli 6)<br>arvio ~55 € | 11.02 | laukku<br>- | 28.12. 20:16 |
 | <a href="https://www.sellpy.fi/item/rfHXW8UdSk"><img src="https://prod.images.sellpy.net/photoRobot-manual-23-l-4/rfHXW8UdSk-f726-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Hermès](https://www.sellpy.fi/item/rfHXW8UdSk)**<br>Hermès Lisätarvikkeet Cartes A Nouer Knotting Cards | **50 €**<br>arvio ~320 €<br>kate ~-9 €<br>🟡 feikkiriski 22 | 6.4 | muu<br>- | 28.12. 20:16 |
 | <a href="https://www.sellpy.fi/item/mJgqgag2TG"><img src="https://prod.images.sellpy.net/photoRobot-flexible-4-k-21/mJgqgag2TG-8808-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Gucci](https://www.sellpy.fi/item/mJgqgag2TG)**<br>Gucci Vaatepussi | **45 €**<br>arvio ~128 € | 2.84 | muu<br>- | 28.12. 20:16 |
@@ -110,4 +111,3 @@ Päivitetty 28.12.2026 20:16 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/FyWB4r4AWK"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-3/FyWB4r4AWK-8c43-0.jpg" width="90"></a> | 📉 💎 HARVINAINEN<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/FyWB4r4AWK)**<br>New Balance Urheilukengät 990v5 | **79 €** (oli 83)<br>arvio ~129 € | 1.63 | kengät<br>SHOES-EU-43 | 28.12. 09:46 |
 | <a href="https://www.2dehands.be/v/kleding-heren/schoenen/m2481328472-dior-b30"><img src="https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/64264514-808a-4e11-9b2f-0e134b77f6ae?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Dior · 2dehands 🇧🇪](https://www.2dehands.be/v/kleding-heren/schoenen/m2481328472-dior-b30)**<br>Dior B30 | **80 €**<br>arvio ~168 €<br>🟡 feikkiriski 40 | 2.1 | muu<br>- | 28.12. 08:09 |
 | <a href="https://www.2dehands.be/v/kleding-heren/schoenen/m2481422032-dior-b30-sneakers"><img src="https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/991b41c5-286f-4937-956a-d34999ad94a6?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Dior · 2dehands 🇧🇪](https://www.2dehands.be/v/kleding-heren/schoenen/m2481422032-dior-b30-sneakers)**<br>Dior b30 sneakers | **140 €**<br>arvio ~280 €<br>kate ~-38 €<br>⚠️ feikkiriski 52 | 2.0 | kengät<br>- | 28.12. 08:09 |
-| <a href="https://www.sellpy.fi/item/qhErnS6scy"><img src="https://prod.images.sellpy.net/photoRobot-case-6-k-21/qhErnS6scy-e8b2-0.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Nike x Off-White (haku: virgil abloh)](https://www.sellpy.fi/item/qhErnS6scy)**<br>Nike x Off-White Lenkkitossut Zoom Fly Mercurial | **56 €** (oli 59)<br>arvio ~125 €<br>🩹 kunto: kulunut | 2.23 | kengät<br>SHOES-EU-44 | 28.12. 02:08 |
