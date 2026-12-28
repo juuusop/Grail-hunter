@@ -1,5 +1,315 @@
 [
  {
+  "id": "tori-51623475",
+  "brand": "Prada · Tori",
+  "title": "Prada crossbody-laukku, musta mesh",
+  "price": 50.0,
+  "value": 182,
+  "score": 3.65,
+  "label": "🔥 KOVA DIILI",
+  "category": "laukku",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51623475",
+  "image": "https://img.tori.net/dynamic/default/item/51623475/b72baf2b-575f-4ea9-bbff-35b260f4bb57",
+  "reasons": [
+   "taso A",
+   "harvinainen: mesh",
+   "Sellpyn mediaani tälle brändille 158 €",
+   "Japanissa myyty (laukku) mediaani 113 € (n=46)",
+   "⚠️ kate ~-4 € (ROI -6%, myy vestiaire ~78 €; Yahoo JP toteutuneet (laukku): mediaani 113 €, p25 92 € (n=46) → geneerinen ~102 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1798420019,
+  "resale": 78,
+  "profit": -4,
+  "roi": -0.06,
+  "exit": "vestiaire",
+  "resale_why": [
+   "Yahoo JP toteutuneet (laukku): mediaani 113 €, p25 92 € (n=46) → geneerinen ~102 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti vestiaire ~78 € → käteen ~53 € kulujen ja tinkimisen jälkeen",
+   "osto 50 € + toimitus = 57 €"
+  ],
+  "risk": {
+   "fake": 80,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-12126388",
+  "brand": "Prada · Tori",
+  "title": "Prada kengät 39.5 contrast stich platform",
+  "price": 50.0,
+  "value": 213,
+  "score": 4.26,
+  "label": "🚨 INSANE",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/12126388",
+  "image": "https://img.tori.net/dynamic/default/2024/8/vertical-0/13/8/121/263/88_5c47057d-7ffc-44f4-95e6-3d18d96fd383.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 158 €",
+   "Japanissa myyty (kengät) mediaani 63 € (n=6)",
+   "⚠️ kate ~-34 € (ROI -60%, myy grailed ~33 €; Yahoo JP toteutuneet (kengät): mediaani 63 €, p25 24 € (n=6) → geneerinen ~44 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1798420020,
+  "resale": 33,
+  "profit": -34,
+  "roi": -0.6,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 63 €, p25 24 € (n=6) → geneerinen ~44 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~33 € → käteen ~23 € kulujen ja tinkimisen jälkeen",
+   "osto 50 € + toimitus = 57 €"
+  ],
+  "risk": {
+   "fake": 65,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-51542313",
+  "brand": "Gucci · Tori",
+  "title": "Gucci farkut",
+  "price": 55.0,
+  "value": 137,
+  "score": 2.49,
+  "label": "✅ DIILI",
+  "category": "housut",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51542313",
+  "image": "https://img.tori.net/dynamic/default/item/51542313/95929e3c-283a-4180-8aa4-30698b91a78a",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 151 €",
+   "Japanissa myyty mediaani 73 € (n=83)",
+   "⚠️ kate ~-12 € (ROI -20%, myy grailed ~72 €; brändiarvio ~103 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1798420020,
+  "resale": 72,
+  "profit": -12,
+  "roi": -0.2,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~103 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~72 € → käteen ~50 € kulujen ja tinkimisen jälkeen",
+   "osto 55 € + toimitus = 62 €"
+  ],
+  "risk": {
+   "fake": 28,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "blocket-29224308",
+  "brand": "Balenciaga · Blocket 🇸🇪",
+  "title": "Balenciaga Skor",
+  "price": 121.78,
+  "value": 293,
+  "score": 2.4,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.blocket.se/recommerce/forsale/item/29224308",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/29224308/4c92ecc2-3230-4bf7-9d0f-41824587a1cc",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty mediaani 90 € (n=71)",
+   "⚠️ kate ~-15 € (ROI -12%, myy grailed ~154 €; brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa))",
+   "1200 SEK + ~15 € posti = 122 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1798420020,
+  "resale": 154,
+  "profit": -15,
+  "roi": -0.12,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~154 € → käteen ~107 € kulujen ja tinkimisen jälkeen",
+   "osto 122 € + toimitus = 122 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "blocket-29207091",
+  "brand": "Moncler · Blocket 🇸🇪",
+  "title": "Moncler dunjacka med huva, svart och blank",
+  "price": 148.47,
+  "value": 334,
+  "score": 2.25,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.blocket.se/recommerce/forsale/item/29207091",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/29207091/163d7354-600a-4cd7-982f-1d83e864071c",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty (takki) mediaani 318 € (n=65)",
+   "⚠️ kate ~-7 € (ROI -5%, myy grailed ~203 €; Yahoo JP toteutuneet (takki): mediaani 318 €, p25 212 € (n=65) → geneerinen ~265 € × 1.15 EU-taso)",
+   "1500 SEK + ~15 € posti = 148 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1798420020,
+  "resale": 203,
+  "profit": -7,
+  "roi": -0.05,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 318 €, p25 212 € (n=65) → geneerinen ~265 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~203 € → käteen ~141 € kulujen ja tinkimisen jälkeen",
+   "osto 148 € + toimitus = 148 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "blocket-29203416",
+  "brand": "Moncler · Blocket 🇸🇪",
+  "title": "Moncler cardigan",
+  "price": 90.54,
+  "value": 209,
+  "score": 2.31,
+  "label": "✅ DIILI",
+  "category": "neule",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.blocket.se/recommerce/forsale/item/29203416",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/29203416/f449562b-6181-41c4-b973-c1a4891b1fa2",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty mediaani 260 € (n=89)",
+   "⚠️ kate ~-14 € (ROI -16%, myy grailed ~110 €; brändiarvio ~157 € (ei mallivertailua eikä Yahoo-dataa))",
+   "849 SEK + ~15 € posti = 91 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1798420020,
+  "resale": 110,
+  "profit": -14,
+  "roi": -0.16,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~157 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~110 € → käteen ~76 € kulujen ja tinkimisen jälkeen",
+   "osto 91 € + toimitus = 91 €"
+  ],
+  "risk": {
+   "fake": 28,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2481275505",
+  "brand": "Balenciaga · Marktplaats 🇳🇱",
+  "title": "Balenciaga Sneakers",
+  "price": 140.0,
+  "value": 323,
+  "score": 2.31,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2481275505-balenciaga-sneakers",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/aecea009-08b6-4689-a694-331114c106c2?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty mediaani 90 € (n=71)",
+   "⚠️ kate ~-22 € (ROI -16%, myy grailed ~170 €; brändiarvio ~242 € (ei mallivertailua eikä Yahoo-dataa))",
+   "120 EUR + ~20 € posti = 140 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798420020,
+  "resale": 170,
+  "profit": -22,
+  "roi": -0.16,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~242 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~170 € → käteen ~118 € kulujen ja tinkimisen jälkeen",
+   "osto 140 € + toimitus = 140 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "gzCnhs30sK",
   "brand": "Hermès",
   "title": "Hermes Työshortsit",
@@ -59096,272 +59406,6 @@
    "myynti vinted ~38 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
    "osto 24 € + toimitus = 30 €"
   ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "7vpBP9Bmlb",
-  "brand": "Oscar Jacobson",
-  "title": "Oscar Jacobson Miesten takki",
-  "price": 27.0,
-  "value": 96,
-  "score": 3.56,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Erittäin hyvä",
-  "size": "MEN-INT-2XL",
-  "link": "https://www.sellpy.fi/item/7vpBP9Bmlb",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-6-k-5/G9wB01CkhS-fb5c-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 43 €",
-   "kate ~12 € (ROI 38%, myy vinted ~50 €; brändiarvio ~72 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795563520,
-  "resale": 50,
-  "profit": 12,
-  "roi": 0.38,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~72 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~50 € → käteen ~45 € kulujen ja tinkimisen jälkeen",
-   "osto 27 € + toimitus = 33 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "veGugLFsCJ",
-  "brand": "Oscar Jacobson",
-  "title": "Oscar Jacobson Pikeepaita",
-  "price": 12.0,
-  "value": 43,
-  "score": 3.6,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/veGugLFsCJ",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-1/k4wTxHrGEZ-0ef4-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 43 €",
-   "kate ~2 € (ROI 14%, myy vinted ~23 €; brändiarvio ~32 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795563520,
-  "resale": 23,
-  "profit": 2,
-  "roi": 0.14,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~32 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~23 € → käteen ~20 € kulujen ja tinkimisen jälkeen",
-   "osto 12 € + toimitus = 18 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "QO03rNID5z",
-  "brand": "Louis Vuitton",
-  "title": "Louis Vuitton Laukkutarvikkeet",
-  "price": 106.0,
-  "value": 240,
-  "score": 2.26,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/QO03rNID5z",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/QO03rNID5z-ed91-single.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 190 €",
-   "Japanissa myyty (muu) mediaani 34 € (n=6)",
-   "⚠️ kate ~-93 € (ROI -83%, myy grailed ~28 €; Yahoo JP toteutuneet (muu): mediaani 34 €, p25 15 € (n=6) → geneerinen ~24 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795563520,
-  "resale": 28,
-  "profit": -93,
-  "roi": -0.83,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (muu): mediaani 34 €, p25 15 € (n=6) → geneerinen ~24 € × 1.15 EU-taso",
-   "myynti grailed ~28 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 106 € + toimitus = 112 €"
-  ],
-  "risk": {
-   "fake": 18,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "CpPCJCRDz6",
-  "brand": "Gianfranco Ferré",
-  "title": "Gianfranco Ferré Paita",
-  "price": 14.0,
-  "value": 39,
-  "score": 2.8,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-EU_COLLAR-41",
-  "link": "https://www.sellpy.fi/item/CpPCJCRDz6",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-6-k-16/GCvn4hsWBr-c21d-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 30 €",
-   "⚠️ kate ~-1 € (ROI -7%, myy vinted ~20 €; brändiarvio ~29 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795563520,
-  "resale": 20,
-  "profit": -1,
-  "roi": -0.07,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~29 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~20 € → käteen ~18 € kulujen ja tinkimisen jälkeen",
-   "osto 14 € + toimitus = 20 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "EnwIpn5OWR",
-  "brand": "The North Face",
-  "title": "The North Face T-paita",
-  "price": 11.0,
-  "value": 22,
-  "score": 2.05,
-  "label": "✅ DIILI",
-  "category": "t-paita",
-  "condition": "Hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/EnwIpn5OWR",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-10/YQzLar6GJL-8ec4-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 41 €",
-   "⚠️ kate ~-7 € (ROI -38%, myy vinted ~12 €; brändiarvio ~16 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795563520,
-  "resale": 12,
-  "profit": -7,
-  "roi": -0.38,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~16 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~12 € → käteen ~10 € kulujen ja tinkimisen jälkeen",
-   "osto 11 € + toimitus = 17 €",
-   "t-paita: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 10,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "tCKoQZ9zZC",
-  "brand": "Max Mara",
-  "title": "MaxMara Neuletakki",
-  "price": 12.0,
-  "value": 130,
-  "score": 10.83,
-  "label": "🚨 INSANE",
-  "category": "neule",
-  "condition": "Erittäin hyvä",
-  "size": "WMN-EU-44",
-  "link": "https://www.sellpy.fi/item/tCKoQZ9zZC",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-10/pEyi9RzGYa-06fd-0.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 99 €",
-   "kate ~50 € (ROI 278%, myy grailed ~98 €; brändiarvio ~98 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795563520,
-  "resale": 98,
-  "profit": 50,
-  "roi": 2.78,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~98 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~98 € → käteen ~68 € kulujen ja tinkimisen jälkeen",
-   "osto 12 € + toimitus = 18 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "1P87e8rHPj",
-  "brand": "Max Mara",
-  "title": "MaxMara Otsapanta",
-  "price": 54.0,
-  "value": 109,
-  "score": 2.02,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/1P87e8rHPj",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-21-l-2/1P87e8rHPj-d0f3-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "silkki ×1.05",
-   "Sellpyn mediaani tälle brändille 99 €",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795563520,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
   "risk": {
    "fake": 1,
    "fake_level": "matala",
