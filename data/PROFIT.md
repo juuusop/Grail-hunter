@@ -1,6 +1,6 @@
 # 💰 Kate-ranking
 
-6472 löytöä arvioitu, 86 joissa odotettu kate ≥ 60 €. Paras myyntikanava: grailed 78, vestiaire 8.
+6481 löytöä arvioitu, 86 joissa odotettu kate ≥ 60 €. Paras myyntikanava: grailed 78, vestiaire 8.
 
 Kate = arvioitu myyntihinta parhaassa kanavassa × likviditeetti − palkkiot − (ostohinta + toimitus). Lähde näkyy perusteluissa: *malli* = käsin koottu vertailutaulukko, *Yahoo JP* = Japanin toteutuneet kaupat × EU-kerroin, *Huudon toteutuneet* = oikeat kaupat, *brändiarvio* = karkein. Tuote voi olla jo myyty.
 
