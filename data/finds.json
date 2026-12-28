@@ -1,5 +1,37 @@
 [
  {
+  "id": "wtweQ6uEX8",
+  "brand": "Mei Mei (haku: tabi)",
+  "title": "Mei Mei Tossut",
+  "price": 12.0,
+  "value": 238,
+  "score": 19.83,
+  "label": "📉 🚨 INSANE",
+  "category": "kengät",
+  "condition": "Erittäin hyvä",
+  "size": "SHOES-EU-44",
+  "link": "https://www.sellpy.fi/item/wtweQ6uEX8",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-5/wtweQ6uEX8-cecd-0.jpg",
+  "reasons": [
+   "hinta laski 13 → 12 €",
+   "tiedoissa 'tabi', brändiksi listattu 'Mei Mei'"
+  ],
+  "source": "haku",
+  "old_price": 13.0,
+  "ts": 1798495004,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "bdhwViQaxX",
   "brand": "Arc'teryx",
   "title": "Arc'teryx Pipo",
@@ -59455,47 +59487,6 @@
    "Yahoo JP toteutuneet (takki): mediaani 28 €, p25 10 € (n=5) → geneerinen ~19 € × 1.15 EU-taso",
    "myynti grailed ~22 € → käteen ~15 € kulujen ja tinkimisen jälkeen",
    "osto 566 € + toimitus = 572 €"
-  ],
-  "risk": {
-   "fake": 18,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "ct3EVAscCf",
-  "brand": "Moncler",
-  "title": "Moncler Bomber-takki Thym",
-  "price": 129.0,
-  "value": 317,
-  "score": 2.46,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "Hyvä",
-  "size": "MEN-INT-3XL",
-  "link": "https://www.sellpy.fi/item/ct3EVAscCf",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-21/ct3EVAscCf-b9a3-0.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=57)",
-   "kate ~32 € (ROI 24%, myy grailed ~240 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795652480,
-  "resale": 240,
-  "profit": 32,
-  "roi": 0.24,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso",
-   "myynti grailed ~240 € → käteen ~167 € kulujen ja tinkimisen jälkeen",
-   "osto 129 € + toimitus = 135 €"
   ],
   "risk": {
    "fake": 18,
