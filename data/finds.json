@@ -1,5 +1,89 @@
 [
  {
+  "id": "2dehands-m2481328472",
+  "brand": "Dior · 2dehands 🇧🇪",
+  "title": "Dior B30",
+  "price": 80.0,
+  "value": 168,
+  "score": 2.1,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.2dehands.be/v/kleding-heren/schoenen/m2481328472-dior-b30",
+  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/64264514-808a-4e11-9b2f-0e134b77f6ae?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 130 €",
+   "Japanissa myyty (muu) mediaani 9 € (n=8)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
+   "60 EUR + ~20 € posti = 80 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "2dehands",
+  "old_price": null,
+  "ts": 1798445341,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
+  "id": "2dehands-m2481422032",
+  "brand": "Dior · 2dehands 🇧🇪",
+  "title": "Dior b30 sneakers",
+  "price": 140.0,
+  "value": 280,
+  "score": 2.0,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.2dehands.be/v/kleding-heren/schoenen/m2481422032-dior-b30-sneakers",
+  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/991b41c5-286f-4937-956a-d34999ad94a6?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 130 €",
+   "Japanissa myyty mediaani 19 € (n=81)",
+   "⚠️ kate ~-38 € (ROI -27%, myy grailed ~147 €; brändiarvio ~210 € (ei mallivertailua eikä Yahoo-dataa))",
+   "120 EUR + ~20 € posti = 140 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "2dehands",
+  "old_price": null,
+  "ts": 1798445341,
+  "resale": 147,
+  "profit": -38,
+  "roi": -0.27,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~210 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~147 € → käteen ~102 € kulujen ja tinkimisen jälkeen",
+   "osto 140 € + toimitus = 140 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "qhErnS6scy",
   "brand": "Nike x Off-White (haku: virgil abloh)",
   "title": "Nike x Off-White Lenkkitossut Zoom Fly Mercurial",
@@ -59332,82 +59416,6 @@
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
     "selviä käytön jälkiä/vikoja"
    ]
-  }
- },
- {
-  "id": "yNmqkKOjAm",
-  "brand": "Album di Famiglia",
-  "title": "Album di Famiglia Neulepaita",
-  "price": 25.0,
-  "value": 79,
-  "score": 3.15,
-  "label": "🔥 KOVA DIILI",
-  "category": "huppari",
-  "condition": "Hyväksyttävä",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/yNmqkKOjAm",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-l-4/yNmqkKOjAm-44ae-0.jpg",
-  "reasons": [
-   "taso C",
-   "Japanissa myyty mediaani 87 € (n=32)",
-   "kate ~10 € (ROI 33%, myy grailed ~59 €; brändiarvio ~59 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795563520,
-  "resale": 59,
-  "profit": 10,
-  "roi": 0.33,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~59 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~59 € → käteen ~41 € kulujen ja tinkimisen jälkeen",
-   "osto 25 € + toimitus = 31 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "E88Dvyx5SJ",
-  "brand": "Tiger of Sweden",
-  "title": "Tiger of Sweden Naisten takki",
-  "price": 12.0,
-  "value": 72,
-  "score": 6.0,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "Erittäin hyvä",
-  "size": "WMN-EU-50",
-  "link": "https://www.sellpy.fi/item/E88Dvyx5SJ",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-6/wEK8yorsAV-0e0f-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 24 €",
-   "kate ~16 € (ROI 90%, myy vinted ~38 €; brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795563520,
-  "resale": 38,
-  "profit": 16,
-  "roi": 0.9,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~38 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
-   "osto 12 € + toimitus = 18 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
