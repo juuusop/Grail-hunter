@@ -8,6 +8,7 @@ on:
     - cron: "7 * * * *"
   workflow_dispatch:
   push:                      # run right away when settings or code change
+    branches: [claude/designer-thrift-scraper-KF3Wi]   # not thread branches: the loop would chain there
     paths: [brands.yaml, brand_guide.yaml, config.yaml, sniper.py, risk.py, .github/workflows/sniper.yml]
 
 permissions:
