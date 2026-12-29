@@ -1,8 +1,8 @@
 # Feikki- ja kuntoriski löydöissä
 
-1391 löytöä (data/finds.json). Heuristiikka: risk.py.
+1390 löytöä (data/finds.json). Heuristiikka: risk.py.
 
-- korkea feikkiriski: **9%**, keskitaso: 30%
+- korkea feikkiriski: **9%**, keskitaso: 31%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
 
 ## Alustoittain
@@ -11,7 +11,7 @@
 |---|---|---|---|---|---|
 | sellpy.fi | 1052 | 0% | 26% | 20% | 0% |
 | marktplaats.nl | 132 | 34% | 42% | 8% | 8% |
-| tori.fi | 97 | 44% | 45% | 0% | 99% |
+| tori.fi | 96 | 44% | 46% | 0% | 99% |
 | blocket.se | 36 | 36% | 58% | 0% | 100% |
 | 2dehands.be | 31 | 32% | 48% | 0% | 10% |
 | emmy.fi | 19 | 0% | 21% | 0% | 0% |
@@ -29,7 +29,7 @@
 | asuste | 158 | 85% | 3% |
 | neule | 112 | 15% | 9% |
 | housut | 103 | 5% | 19% |
-| laukku | 65 | 57% | 12% |
+| laukku | 64 | 56% | 12% |
 | t-paita | 28 | 43% | 50% |
 | huppari | 25 | 20% | 24% |
 | kauluspaita | 20 | 10% | 10% |
@@ -53,7 +53,7 @@
 | Saint Laurent | 13 | 92% | 15% |
 | Hermès | 8 | 88% | 0% |
 | Balenciaga | 23 | 87% | 13% |
-| Valentino | 21 | 86% | 5% |
+| Valentino | 20 | 85% | 5% |
 | Loewe | 6 | 83% | 0% |
 | Stone Island | 11 | 82% | 45% |
 | Dior | 38 | 82% | 5% |
@@ -76,7 +76,6 @@
 - 80 · [Valentino uusi laukku](https://www.tori.fi/recommerce/forsale/item/50965486) 50 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Käyttämätön Valentino tum.sininen medium laukku käsilaukku](https://www.tori.fi/recommerce/forsale/item/50696302) 50 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Valentino musta hobo-olkalaukku kultaisilla yksityiskohdilla](https://www.tori.fi/recommerce/forsale/item/50671808) 49 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
-- 80 · [Valentino olkalaukku](https://www.tori.fi/recommerce/forsale/item/50390553) 47 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Chanel kengät](https://www.tori.fi/recommerce/forsale/item/51556734) 130 € (arvio 532 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Prada kengät 39.5 contrast stich platform](https://www.tori.fi/recommerce/forsale/item/12126388) 50 € (arvio 213 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Loro piana week end walk sneaker](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2480867654-loro-piana-week-end-walk-sneaker) 140 € (arvio 514 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
@@ -88,3 +87,4 @@
 - 65 · [Salomon Cross Dust MM6 x Maison Margiela LimitedEdition 40,5](https://www.marktplaats.nl/v/kleding-dames/schoenen/m2477647147-salomon-cross-dust-mm6-x-maison-margiela-limitededition-40-5) 95 € (arvio 368 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
 - 65 · [Aldo Bruè sneakers 42 (valt als 42.5)Loro Piana stijl](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478109587-aldo-brue-sneakers-42-valt-als-42-5-loro-piana-stijl) 140 € (arvio 490 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
 - 65 · [Aldo Bruè sneakers 42 (valt als 42.5)Loro Piana stijl](https://www.2dehands.be/v/kleding-heren/schoenen/m2478108276-aldo-brue-sneakers-42-valt-als-42-5-loro-piana-stijl) 140 € (arvio 490 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
+- 65 · [🖤🤍ClaCCic  BOOTS KÄNGOR SKOR STÖVLETTER Chanel design🖤🤍37 CC](https://www.blocket.se/recommerce/forsale/item/28860886) 85 € (arvio 351 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat

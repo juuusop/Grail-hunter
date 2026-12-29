@@ -1,5 +1,45 @@
 [
  {
+  "id": "TZpq02lz8R",
+  "brand": "Max Mara",
+  "title": "MaxMara Vyö",
+  "price": 18.0,
+  "value": 57,
+  "score": 3.18,
+  "label": "📉 🔥 KOVA DIILI",
+  "category": "asuste",
+  "condition": "Erittäin hyvä",
+  "size": "BELTS-CM-75",
+  "link": "https://www.sellpy.fi/item/TZpq02lz8R",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-15-l-1/IRAEX36gpz-180c-single.jpg",
+  "reasons": [
+   "hinta laski 19 → 18 €",
+   "taso B",
+   "leather ×1.1",
+   "Sellpyn mediaani tälle brändille 94 €",
+   "kate ~6 € (ROI 23%, myy grailed ~43 €; brändiarvio ~43 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": 19.0,
+  "ts": 1798582189,
+  "resale": 43,
+  "profit": 6,
+  "roi": 0.23,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~43 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~43 € → käteen ~29 € kulujen ja tinkimisen jälkeen",
+   "osto 18 € + toimitus = 24 €",
+   "asuste: matala kate-kategoria, paljon tarjontaa"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "H0sFn8PhD4",
   "brand": "Stenströms",
   "title": "Stenströms Paita",
@@ -59457,50 +59497,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "tori-50390553",
-  "brand": "Valentino · Tori",
-  "title": "Valentino olkalaukku",
-  "price": 47.0,
-  "value": 171,
-  "score": 3.64,
-  "label": "🔥 KOVA DIILI",
-  "category": "laukku",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50390553",
-  "image": "https://img.tori.net/dynamic/default/item/50390553/fadd7c01-bb89-47d1-b442-cd7e6505f91b",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 136 €",
-   "Japanissa myyty mediaani 17 € (n=43)",
-   "kate ~7 € (ROI 13%, myy vestiaire ~90 €; brändiarvio ~128 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795740127,
-  "resale": 90,
-  "profit": 7,
-  "roi": 0.13,
-  "exit": "vestiaire",
-  "resale_why": [
-   "brändiarvio ~128 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti vestiaire ~90 € → käteen ~61 € kulujen ja tinkimisen jälkeen",
-   "osto 47 € + toimitus = 54 €"
-  ],
-  "risk": {
-   "fake": 80,
-   "fake_level": "korkea",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "laukku: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
   }
  }
 ]
