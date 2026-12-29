@@ -2,7 +2,7 @@
 
 1392 löytöä (data/finds.json). Heuristiikka: risk.py.
 
-- korkea feikkiriski: **8%**, keskitaso: 31%
+- korkea feikkiriski: **8%**, keskitaso: 30%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
 
 ## Alustoittain
@@ -23,12 +23,12 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 398 | 31% | 12% |
+| muu | 397 | 31% | 12% |
 | takki | 296 | 34% | 21% |
 | kengät | 180 | 55% | 28% |
 | asuste | 159 | 86% | 3% |
 | neule | 113 | 15% | 10% |
-| housut | 101 | 5% | 19% |
+| housut | 102 | 5% | 19% |
 | laukku | 65 | 57% | 14% |
 | t-paita | 26 | 42% | 50% |
 | huppari | 24 | 21% | 25% |

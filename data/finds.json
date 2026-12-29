@@ -1,5 +1,43 @@
 [
  {
+  "id": "tpKlhPJkBq",
+  "brand": "Our Legacy",
+  "title": "Our Legacy Shortsit 1980-81",
+  "price": 29.0,
+  "value": 99,
+  "score": 3.41,
+  "label": "📉 🔥 KOVA DIILI",
+  "category": "housut",
+  "condition": "Erittäin hyvä",
+  "size": "MEN-EU-52",
+  "link": "https://www.sellpy.fi/item/tpKlhPJkBq",
+  "image": "https://prod.images.sellpy.net/photoRobot-hanging-9-k-6/tpKlhPJkBq-e9cd-0.jpg",
+  "reasons": [
+   "hinta laski 89 → 29 €",
+   "taso B",
+   "Sellpyn mediaani tälle brändille 75 €",
+   "kate ~17 € (ROI 47%, myy grailed ~74 €; brändiarvio ~74 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": 89.0,
+  "ts": 1798561765,
+  "resale": 74,
+  "profit": 17,
+  "roi": 0.47,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~74 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~74 € → käteen ~51 € kulujen ja tinkimisen jälkeen",
+   "osto 29 € + toimitus = 35 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "kJmjMdcCHH",
   "brand": "Moncler",
   "title": "Moncler T-paita Maglia T-Shirt",
@@ -59436,43 +59474,6 @@
    "why": [
     "paljon väärennetty brändi",
     "korut: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "KAHJDdsaXE",
-  "brand": "Brunello Cucinelli",
-  "title": "Brunello Cucinelli Vaatepussi",
-  "price": 55.0,
-  "value": 200,
-  "score": 3.64,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/KAHJDdsaXE",
-  "image": "https://prod.images.sellpy.net/photoRobot-flexible-16-l-1/KAHJDdsaXE-a269-single.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 130 €",
-   "Japanissa myyty (muu) mediaani 196 € (n=41)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795718456,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 22,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
   }

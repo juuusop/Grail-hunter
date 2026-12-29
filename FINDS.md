@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 29.12.2026 16:09 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 29.12.2026 16:29 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 29.12.2026 16:09 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/tpKlhPJkBq"><img src="https://prod.images.sellpy.net/photoRobot-hanging-9-k-6/tpKlhPJkBq-e9cd-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Our Legacy](https://www.sellpy.fi/item/tpKlhPJkBq)**<br>Our Legacy Shortsit 1980-81 | **29 €** (oli 89)<br>arvio ~99 €<br>kate ~17 € | 3.41 | housut<br>MEN-EU-52 | 29.12. 16:29 |
 | <a href="https://www.sellpy.fi/item/kJmjMdcCHH"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-21/kJmjMdcCHH-8ccc-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Moncler](https://www.sellpy.fi/item/kJmjMdcCHH)**<br>Moncler T-paita Maglia T-Shirt | **27 €**<br>arvio ~77 €<br>kate ~7 €<br>🟡 feikkiriski 22 · 🩹 kunto: kulunut | 2.85 | t-paita<br>MEN-INT-3XL | 29.12. 16:09 |
 | <a href="https://www.sellpy.fi/item/MctHXwB5lF"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-21/MctHXwB5lF-880e-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Moncler](https://www.sellpy.fi/item/MctHXwB5lF)**<br>Moncler Pikeepaita Ss Polo | **27 €**<br>arvio ~77 €<br>kate ~7 €<br>🟡 feikkiriski 22 · 🩹 kunto: kulunut | 2.85 | t-paita<br>MEN-INT-XXXL | 29.12. 16:09 |
 | <a href="https://www.sellpy.fi/item/asnCcWHIvr"><img src="https://prod.images.sellpy.net/photoRobot-standard-25-l-4/asnCcWHIvr-b24c-0.jpg" width="90"></a> | ✅ DIILI<br>**[Stone Island](https://www.sellpy.fi/item/asnCcWHIvr)**<br>Stone Island T-paita | **20 €**<br>arvio ~49 €<br>kate ~-1 €<br>🟡 feikkiriski 22 · 🩹 kunto: kulunut | 2.45 | t-paita<br>MEN-INT-XL | 29.12. 16:09 |
@@ -110,4 +111,3 @@ Päivitetty 29.12.2026 16:09 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/mJgqgag2TG"><img src="https://prod.images.sellpy.net/photoRobot-flexible-4-k-21/mJgqgag2TG-8808-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Gucci](https://www.sellpy.fi/item/mJgqgag2TG)**<br>Gucci Vaatepussi | **45 €**<br>arvio ~128 € | 2.84 | muu<br>- | 28.12. 20:16 |
 | <a href="https://www.sellpy.fi/item/EqYuV65qGr"><img src="https://prod.images.sellpy.net/photoRobot-flexible-4-k-21/EqYuV65qGr-78bb-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Dior](https://www.sellpy.fi/item/EqYuV65qGr)**<br>Dior Vaatepussi | **45 €**<br>arvio ~160 €<br>🟡 feikkiriski 22 | 3.56 | muu<br>- | 28.12. 20:16 |
 | <a href="https://www.sellpy.fi/item/hXDxZj97mv"><img src="https://prod.images.sellpy.net/photoRobot-standard-16-k-4/hXDxZj97mv-9758-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/hXDxZj97mv)**<br>Arc'teryx Urheilupaita | **47 €**<br>arvio ~128 €<br>kate ~14 € | 2.72 | muu<br>WMN-INT-2XL | 28.12. 20:16 |
-| <a href="https://www.sellpy.fi/item/dVMOt8CV3B"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-9/dVMOt8CV3B-2a04-0.jpg" width="90"></a> | ✅ DIILI<br>**[Salomon](https://www.sellpy.fi/item/dVMOt8CV3B)**<br>Salomon Baseball-lakki | **14 €**<br>arvio ~28 €<br>🩹 kunto: kulunut | 2.0 | muu<br>ONE SIZE | 28.12. 20:16 |
