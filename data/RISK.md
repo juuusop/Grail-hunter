@@ -63,8 +63,8 @@
 | Yves Saint Laurent | 15 | 67% | 27% |
 | Givenchy | 6 | 67% | 33% |
 | Louis Vuitton | 25 | 64% | 12% |
-| Tom Ford | 22 | 55% | 0% |
 | Acne Studios | 15 | 53% | 33% |
+| Tom Ford | 23 | 52% | 0% |
 
 ## Riskisimmät löydöt
 

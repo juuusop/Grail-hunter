@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 29.12.2026 14:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 29.12.2026 14:18 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -43,14 +43,15 @@ Päivitetty 29.12.2026 14:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.tori.fi/recommerce/forsale/item/36842925"><img src="https://img.tori.net/dynamic/default/item/36842925/e080620e-e3c7-4bd1-8739-bf4a3a7020c3" width="90"></a> | 🚨 INSANE<br>**[Jean Paul Gaultier · Tori](https://www.tori.fi/recommerce/forsale/item/36842925)**<br>Jean Paul Gaultier puffer untuvatakki miesten koko 52 | **47 €**<br>arvio ~228 €<br>kate ~65 € | 4.85 | takki<br>MEN-EU-52 | 22.12. 18:24 |
 | <a href="https://www.sellpy.fi/item/nGBYYHDi4v"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-21/dwEnE8va3D-2c7f-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Brunello Cucinelli](https://www.sellpy.fi/item/nGBYYHDi4v)**<br>Brunello Cucinelli Hihaton toppi | **19 €**<br>arvio ~92 €<br>kate ~23 €<br>🟡 feikkiriski 27 · 🩹 kunto: kulunut | 4.84 | t-paita<br>WMN-INT-L/XL | 23.12. 15:04 |
 | <a href="https://www.sellpy.fi/item/uZ21I9IZuW"><img src="https://prod.images.sellpy.net/photoRobot-standard-4-k-16/Pp7xBDCeim-6a87-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Oscar Jacobson](https://www.sellpy.fi/item/uZ21I9IZuW)**<br>Oscar Jacobson Puku Joel Blazer | **18 €**<br>arvio ~86 €<br>kate ~17 € | 4.8 | takki<br>MEN-EU-54 | 23.12. 15:04 |
+| <a href="https://www.sellpy.fi/item/Tvjr1FdE59"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/OKwhwKquxf-18c8-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Tom Ford](https://www.sellpy.fi/item/Tvjr1FdE59)**<br>Tom Ford Silmälasit TF 5209 | **42 €**<br>arvio ~200 € | 4.76 | muu<br>- | 29.12. 14:18 |
 | <a href="https://www.sellpy.fi/item/1ElXmkwRCf"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-6/kheZYvu0gZ-c917-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Tiger of Sweden](https://www.sellpy.fi/item/1ElXmkwRCf)**<br>Tiger of Sweden Bleiseri | **14 €**<br>arvio ~65 €<br>kate ~11 € | 4.63 | takki<br>MEN-EU-54 | 29.12. 13:48 |
 | <a href="https://www.sellpy.fi/item/Q2TyYPczUQ"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-12/Q2TyYPczUQ-c516-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Oscar Jacobson](https://www.sellpy.fi/item/Q2TyYPczUQ)**<br>Oscar Jacobson Bleiseri Joel | **15 €**<br>arvio ~67 €<br>kate ~11 €<br>🩹 kunto: kulunut | 4.48 | takki<br>MEN-EU-56 | 25.12. 14:21 |
-| <a href="https://www.sellpy.fi/item/9soSpNE8l7"><img src="https://prod.images.sellpy.net/photoRobot-manual-12-k-14/X6GvPGhgPU-087c-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Diesel](https://www.sellpy.fi/item/9soSpNE8l7)**<br>Diesel Vyötärövyö | **12 €**<br>arvio ~52 €<br>kate ~7 € | 4.36 | takki<br>BELTS-CM-100 | 22.12. 15:49 |
 
 ## 🕒 Uusimmat
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/Tvjr1FdE59"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/OKwhwKquxf-18c8-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Tom Ford](https://www.sellpy.fi/item/Tvjr1FdE59)**<br>Tom Ford Silmälasit TF 5209 | **42 €**<br>arvio ~200 € | 4.76 | muu<br>- | 29.12. 14:18 |
 | <a href="https://www.sellpy.fi/item/VBcgFQ6zLH"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-3/v2RQqxUomf-71e5-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Salomon](https://www.sellpy.fi/item/VBcgFQ6zLH)**<br>Salomon Selkäsuoja | **39 €**<br>arvio ~36 €<br>kate ~-28 € | 0.92 | muu<br>- | 29.12. 14:08 |
 | <a href="https://www.sellpy.fi/item/3drPNQITgy"><img src="https://prod.images.sellpy.net/photoRobot-hanging-10-k-3/kk1iEILDJL-772a-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Totême](https://www.sellpy.fi/item/3drPNQITgy)**<br>Totême Maxi-hame | **21 €**<br>arvio ~88 €<br>kate ~19 € | 4.19 | muu<br>ONE SIZE | 29.12. 13:48 |
 | <a href="https://www.sellpy.fi/item/1ElXmkwRCf"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-6/kheZYvu0gZ-c917-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Tiger of Sweden](https://www.sellpy.fi/item/1ElXmkwRCf)**<br>Tiger of Sweden Bleiseri | **14 €**<br>arvio ~65 €<br>kate ~11 € | 4.63 | takki<br>MEN-EU-54 | 29.12. 13:48 |
@@ -110,4 +111,3 @@ Päivitetty 29.12.2026 14:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/HHDtfqXV0h"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-7/HHDtfqXV0h-6787-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/HHDtfqXV0h)**<br>Arc'teryx Pipo Word Head | **25 €**<br>arvio ~67 €<br>kate ~-6 €<br>🟡 feikkiriski 27 | 2.69 | asuste<br>ONE SIZE | 28.12. 20:16 |
 | <a href="https://www.sellpy.fi/item/TZ53DD7xi0"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-7/TZ53DD7xi0-95d1-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/TZ53DD7xi0)**<br>Arc'teryx Pipo | **25 €**<br>arvio ~67 €<br>kate ~-6 €<br>🟡 feikkiriski 27 | 2.69 | asuste<br>ONE SIZE | 28.12. 20:16 |
 | <a href="https://www.sellpy.fi/item/IMHa9IjDhy"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-7/IMHa9IjDhy-81e2-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/IMHa9IjDhy)**<br>Arc'teryx Pipo | **25 €**<br>arvio ~67 €<br>kate ~-6 €<br>🟡 feikkiriski 27 | 2.69 | asuste<br>ONE SIZE | 28.12. 20:16 |
-| <a href="https://www.sellpy.fi/item/REHl0tGzCP"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-7/REHl0tGzCP-1498-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/REHl0tGzCP)**<br>Arc'teryx Pipo | **25 €**<br>arvio ~67 €<br>kate ~-6 €<br>🟡 feikkiriski 27 | 2.69 | asuste<br>HATS-INT-S | 28.12. 20:16 |
