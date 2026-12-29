@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 29.12.2026 06:18 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 29.12.2026 07:18 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 29.12.2026 06:18 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/t2yR6lvMKI"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-7/R4wm7CnocZ-a277-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Haglöfs](https://www.sellpy.fi/item/t2yR6lvMKI)**<br>Haglöfs Lyhythihainen pusero | **16 €**<br>arvio ~50 €<br>kate ~2 € | 3.12 | neule<br>MEN-INT-XXL | 29.12. 07:18 |
 | <a href="https://www.sellpy.fi/item/jAymDW0yoO"><img src="https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/jAymDW0yoO-56c4-0-timed-sequence.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Muji (haku: tabi)](https://www.sellpy.fi/item/jAymDW0yoO)**<br>Muji Sukat | **10 €** (oli 11)<br>arvio ~71 € | 7.52 | asuste<br>SOCKS-EU-42/44 | 29.12. 06:18 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/51556734"><img src="https://img.tori.net/dynamic/default/item/51556734/979a0f46-3775-4311-ac6d-53fdff05dbb4" width="90"></a> | 🚨 INSANE<br>**[Chanel · Tori](https://www.tori.fi/recommerce/forsale/item/51556734)**<br>Chanel kengät | **130 €**<br>arvio ~532 €<br>kate ~-104 €<br>⚠️ feikkiriski 65 | 4.09 | kengät<br>- | 29.12. 02:29 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/51647608"><img src="https://img.tori.net/dynamic/default/item/51647608/0c76a079-a236-47fa-a1fb-11dea58337a7" width="90"></a> | 🔥 KOVA DIILI<br>**[Visvim · Tori](https://www.tori.fi/recommerce/forsale/item/51647608)**<br>Visvim Skagway Hi -tennarit, musta denim/mokka, koko US 11 ( | **155 €**<br>arvio ~465 €<br>kate ~-18 € | 3.0 | kengät<br>- | 29.12. 02:29 |
@@ -110,4 +111,3 @@ Päivitetty 29.12.2026 06:18 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/n4LoZ84VIu"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-8/n4LoZ84VIu-64e9-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Oscar Jacobson](https://www.sellpy.fi/item/n4LoZ84VIu)**<br>Oscar Jacobson Kauluspaita | **13 €**<br>arvio ~43 €<br>kate ~1 € | 3.32 | kauluspaita<br>MEN-EU_COLLAR-41/42 | 28.12. 20:12 |
 | <a href="https://www.sellpy.fi/item/bdhwViQaxX"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-7/bdhwViQaxX-b986-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/bdhwViQaxX)**<br>Arc'teryx Pipo | **25 €**<br>arvio ~67 €<br>kate ~-6 €<br>🟡 feikkiriski 27 | 2.69 | asuste<br>ONE SIZE | 28.12. 20:12 |
 | <a href="https://www.sellpy.fi/item/WMoGX1Zgf2"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-7/WMoGX1Zgf2-0f33-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/WMoGX1Zgf2)**<br>Arc'teryx Pipo Word Head | **25 €**<br>arvio ~67 €<br>kate ~-6 €<br>🟡 feikkiriski 27 | 2.69 | asuste<br>ONE SIZE | 28.12. 20:12 |
-| <a href="https://www.sellpy.fi/item/6qMda2gavp"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-7/6qMda2gavp-9d5b-1-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/6qMda2gavp)**<br>Arc'teryx Pipo | **25 €**<br>arvio ~67 €<br>kate ~-6 €<br>🟡 feikkiriski 27 | 2.69 | asuste<br>ONE SIZE | 28.12. 20:12 |

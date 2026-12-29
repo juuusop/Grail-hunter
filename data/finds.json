@@ -1,5 +1,42 @@
 [
  {
+  "id": "t2yR6lvMKI",
+  "brand": "Haglöfs",
+  "title": "Haglöfs Lyhythihainen pusero",
+  "price": 16.0,
+  "value": 50,
+  "score": 3.12,
+  "label": "🔥 KOVA DIILI",
+  "category": "neule",
+  "condition": "Erittäin hyvä",
+  "size": "MEN-INT-XXL",
+  "link": "https://www.sellpy.fi/item/t2yR6lvMKI",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-7/R4wm7CnocZ-a277-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 66 €",
+   "kate ~2 € (ROI 8%, myy vinted ~26 €; brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798528690,
+  "resale": 26,
+  "profit": 2,
+  "roi": 0.08,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~26 € → käteen ~24 € kulujen ja tinkimisen jälkeen",
+   "osto 16 € + toimitus = 22 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "jAymDW0yoO",
   "brand": "Muji (haku: tabi)",
   "title": "Muji Sukat",
@@ -59441,46 +59478,6 @@
    "why": [
     "paljon väärennetty brändi",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "RyntbRFDC1",
-  "brand": "Ermenegildo Zegna",
-  "title": "Ermenegildo Zegna Paita",
-  "price": 21.0,
-  "value": 66,
-  "score": 3.12,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-EU_COLLAR-42",
-  "link": "https://www.sellpy.fi/item/RyntbRFDC1",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-21/RyntbRFDC1-4761-0.jpg",
-  "reasons": [
-   "taso C",
-   "couture ×1.3",
-   "Sellpyn mediaani tälle brändille 68 €",
-   "kate ~7 € (ROI 27%, myy grailed ~50 €; brändiarvio ~50 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795652480,
-  "resale": 50,
-  "profit": 7,
-  "roi": 0.27,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~50 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~50 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
-   "osto 21 € + toimitus = 27 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
    ]
   }
  }
