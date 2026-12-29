@@ -1,5 +1,47 @@
 [
  {
+  "id": "Xp2qmVdnea",
+  "brand": "Tod's",
+  "title": "Tod's Lenkkarit",
+  "price": 47.0,
+  "value": 118,
+  "score": 2.5,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Hyväksyttävä",
+  "size": "SHOES-EU-43",
+  "link": "https://www.sellpy.fi/item/Xp2qmVdnea",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-16/10yCCAqINE-dd18-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 107 €",
+   "kate ~9 € (ROI 16%, myy grailed ~88 €; brändiarvio ~88 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798548534,
+  "resale": 88,
+  "profit": 9,
+  "roi": 0.16,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~88 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~88 € → käteen ~61 € kulujen ja tinkimisen jälkeen",
+   "osto 47 € + toimitus = 53 €"
+  ],
+  "risk": {
+   "fake": 11,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
+   ]
+  }
+ },
+ {
   "id": "JTcFE7jKT1",
   "brand": "Rick Owens",
   "title": "Rick Owens Kangaslaukku",
@@ -59398,50 +59440,6 @@
    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
    "myynti grailed ~177 € → käteen ~123 € kulujen ja tinkimisen jälkeen",
    "osto 157 € + toimitus = 157 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "blocket-28460337",
-  "brand": "Moncler · Blocket 🇸🇪",
-  "title": "Moncler jacka S svart",
-  "price": 121.78,
-  "value": 334,
-  "score": 2.75,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.blocket.se/recommerce/forsale/item/28460337",
-  "image": "https://images.blocketcdn.se/dynamic/default/item/28460337/55ceb5ce-cafc-437d-874f-e27591b1a891",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=57)",
-   "kate ~2 € (ROI 1%, myy grailed ~177 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso)",
-   "1200 SEK + ~15 € posti = 122 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "blocket",
-  "old_price": null,
-  "ts": 1795671321,
-  "resale": 177,
-  "profit": 2,
-  "roi": 0.01,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~177 € → käteen ~123 € kulujen ja tinkimisen jälkeen",
-   "osto 122 € + toimitus = 122 €"
   ],
   "risk": {
    "fake": 40,
