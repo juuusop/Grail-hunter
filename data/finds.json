@@ -1,5 +1,42 @@
 [
  {
+  "id": "JQSqbhB1KJ",
+  "brand": "Tiger of Sweden",
+  "title": "Tiger of Sweden Puvunhousut Patcher",
+  "price": 12.0,
+  "value": 36,
+  "score": 3.04,
+  "label": "🔥 KOVA DIILI",
+  "category": "housut",
+  "condition": "Hyvä",
+  "size": "MEN-EU-52",
+  "link": "https://www.sellpy.fi/item/JQSqbhB1KJ",
+  "image": "https://prod.images.sellpy.net/photoRobot-hanging-8-k-10/nRwTnUsgsf-b5c5-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 27 €",
+   "⚠️ kate ~-1 € (ROI -5%, myy vinted ~19 €; brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798531086,
+  "resale": 19,
+  "profit": -1,
+  "roi": -0.05,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
+   "osto 12 € + toimitus = 18 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "t2yR6lvMKI",
   "brand": "Haglöfs",
   "title": "Haglöfs Lyhythihainen pusero",
@@ -59438,47 +59475,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "V7wE2SfYok",
-  "brand": "Brunello Cucinelli",
-  "title": "Brunello Cucinelli Pikeepaita",
-  "price": 83.0,
-  "value": 225,
-  "score": 2.71,
-  "label": "🔥 KOVA DIILI",
-  "category": "neule",
-  "condition": "Hyvä",
-  "size": "MEN-EU-56",
-  "link": "https://www.sellpy.fi/item/V7wE2SfYok",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-6-l-4/S1nqCw1FVG-15a5-0.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 130 €",
-   "Japanissa myyty (neule) mediaani 128 € (n=10)",
-   "kate ~0 € (ROI -0%, myy grailed ~127 €; Yahoo JP toteutuneet (neule): mediaani 128 €, p25 118 € (n=10) → geneerinen ~123 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795652480,
-  "resale": 127,
-  "profit": 0,
-  "roi": -0.0,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (neule): mediaani 128 €, p25 118 € (n=10) → geneerinen ~123 € × 1.15 EU-taso",
-   "myynti grailed ~127 € → käteen ~89 € kulujen ja tinkimisen jälkeen",
-   "osto 83 € + toimitus = 89 €"
-  ],
-  "risk": {
-   "fake": 13,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
   }
  }
 ]
