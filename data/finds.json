@@ -1,5 +1,48 @@
 [
  {
+  "id": "7vHZclTQ85",
+  "brand": "Dolce & Gabbana",
+  "title": "Dolce & Gabbana Derby-kengät",
+  "price": 41.0,
+  "value": 137,
+  "score": 3.35,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Hyvä",
+  "size": "SHOES-EU-43",
+  "link": "https://www.sellpy.fi/item/7vHZclTQ85",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-6-k-21/oGjOPj6gkA-e7e7-0.jpg",
+  "reasons": [
+   "taso C",
+   "nahka ×1.1",
+   "leather ×1.1",
+   "Sellpyn mediaani tälle brändille 103 €",
+   "kate ~25 € (ROI 52%, myy grailed ~103 €; brändiarvio ~103 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798570167,
+  "resale": 103,
+  "profit": 25,
+  "roi": 0.52,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~103 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~103 € → käteen ~71 € kulujen ja tinkimisen jälkeen",
+   "osto 41 € + toimitus = 47 €"
+  ],
+  "risk": {
+   "fake": 29,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "6JyVG0w3Tv",
   "brand": "Salomon",
   "title": "Salomon Näyttö",
@@ -59444,84 +59487,6 @@
     "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
     "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "v4Diro7uRR",
-  "brand": "Azzedine Alaïa",
-  "title": "Alaïa Paris Kirjekuorilaukku",
-  "price": 27.0,
-  "value": 210,
-  "score": 7.78,
-  "label": "🚨 INSANE",
-  "category": "laukku",
-  "condition": "Hyväksyttävä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/v4Diro7uRR",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-9/xjT2ToWKvA-5b1a-0-timed-sequence.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 220 €",
-   "💰 kate ~74 € (ROI 226%, myy vestiaire ~158 €; brändiarvio ~158 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795718456,
-  "resale": 158,
-  "profit": 74,
-  "roi": 2.26,
-  "exit": "vestiaire",
-  "resale_why": [
-   "brändiarvio ~158 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vestiaire ~158 € → käteen ~107 € kulujen ja tinkimisen jälkeen",
-   "osto 27 € + toimitus = 33 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
-   ]
-  }
- },
- {
-  "id": "0owL3uufKQ",
-  "brand": "Bally",
-  "title": "Bally Lesti",
-  "price": 21.0,
-  "value": 98,
-  "score": 4.67,
-  "label": "🚨 INSANE",
-  "category": "kengät",
-  "condition": "Hyväksyttävä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/0owL3uufKQ",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-13-k-1/0owL3uufKQ-721e-single.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 83 €",
-   "kate ~24 € (ROI 89%, myy grailed ~74 €; brändiarvio ~74 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795718456,
-  "resale": 74,
-  "profit": 24,
-  "roi": 0.89,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~74 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~74 € → käteen ~51 € kulujen ja tinkimisen jälkeen",
-   "osto 21 € + toimitus = 27 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
    ]
   }
  }

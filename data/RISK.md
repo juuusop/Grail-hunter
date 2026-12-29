@@ -2,21 +2,21 @@
 
 1391 löytöä (data/finds.json). Heuristiikka: risk.py.
 
-- korkea feikkiriski: **8%**, keskitaso: 30%
+- korkea feikkiriski: **9%**, keskitaso: 30%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
 
 ## Alustoittain
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1056 | 0% | 26% | 20% | 0% |
+| sellpy.fi | 1052 | 0% | 26% | 20% | 0% |
 | marktplaats.nl | 132 | 34% | 42% | 8% | 8% |
-| tori.fi | 95 | 45% | 45% | 0% | 100% |
-| blocket.se | 35 | 34% | 60% | 0% | 100% |
+| tori.fi | 97 | 44% | 45% | 0% | 99% |
+| blocket.se | 36 | 36% | 58% | 0% | 100% |
 | 2dehands.be | 31 | 32% | 48% | 0% | 10% |
 | emmy.fi | 19 | 0% | 21% | 0% | 0% |
 | dba.dk | 12 | 42% | 33% | 0% | 100% |
-| finn.no | 9 | 22% | 67% | 0% | 100% |
+| finn.no | 10 | 30% | 60% | 0% | 100% |
 | huuto.net | 2 | 50% | 50% | 0% | 100% |
 
 ## Kategorioittain
@@ -25,12 +25,12 @@
 |---|---|---|---|
 | muu | 399 | 31% | 12% |
 | takki | 292 | 34% | 21% |
-| kengät | 179 | 55% | 27% |
+| kengät | 181 | 56% | 27% |
 | asuste | 159 | 86% | 3% |
 | neule | 112 | 15% | 10% |
 | housut | 103 | 5% | 19% |
-| laukku | 66 | 56% | 14% |
-| t-paita | 28 | 43% | 46% |
+| laukku | 65 | 57% | 12% |
+| t-paita | 27 | 41% | 48% |
 | huppari | 24 | 21% | 25% |
 | kauluspaita | 20 | 10% | 10% |
 | korut | 7 | 86% | 14% |
@@ -51,8 +51,8 @@
 | Canada Goose | 59 | 95% | 8% |
 | Arc'teryx | 144 | 94% | 1% |
 | Saint Laurent | 13 | 92% | 15% |
-| Prada | 22 | 86% | 23% |
-| Balenciaga | 22 | 86% | 14% |
+| Balenciaga | 23 | 87% | 13% |
+| Prada | 21 | 86% | 24% |
 | Valentino | 21 | 86% | 5% |
 | Hermès | 7 | 86% | 0% |
 | Loewe | 6 | 83% | 0% |
@@ -60,11 +60,11 @@
 | Gucci | 15 | 80% | 20% |
 | Supreme | 14 | 79% | 43% |
 | Stone Island | 11 | 73% | 45% |
+| Dolce & Gabbana | 6 | 67% | 33% |
 | Yves Saint Laurent | 15 | 67% | 27% |
 | Givenchy | 6 | 67% | 33% |
-| Louis Vuitton | 25 | 64% | 12% |
-| Acne Studios | 16 | 56% | 31% |
-| Tom Ford | 23 | 52% | 0% |
+| Louis Vuitton | 26 | 65% | 12% |
+| Rick Owens | 5 | 60% | 0% |
 
 ## Riskisimmät löydöt
 
