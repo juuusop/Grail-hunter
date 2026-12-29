@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 29.12.2026 13:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 29.12.2026 13:38 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 29.12.2026 13:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/yWr9VC3Bot"><img src="https://prod.images.sellpy.net/photoRobot-hanging-8-k-2/Sg1H3FWsnz-b2d1-0.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/yWr9VC3Bot)**<br>New Balance Olohousut | **22 €** (oli 24)<br>arvio ~96 € | 4.28 | housut<br>MEN-INT-L | 29.12. 13:38 |
 | <a href="https://www.sellpy.fi/item/RJzEgQEPJD"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-k-16/VFzeRCUEN7-281e-0.jpg" width="90"></a> | ✅ DIILI<br>**[Hannes Roether](https://www.sellpy.fi/item/RJzEgQEPJD)**<br>Hannes Roether Pullover | **31 €**<br>arvio ~72 €<br>kate ~0 € | 2.32 | muu<br>MEN-INT-XL | 29.12. 13:08 |
 | <a href="https://www.sellpy.fi/item/7DUKCDDBrr"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/b55maZiqUC-8b8f-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Giorgio Armani](https://www.sellpy.fi/item/7DUKCDDBrr)**<br>Giorgio Armani Aurinkolasit GA 553/S | **20 €**<br>arvio ~130 €<br>kate ~40 € | 6.48 | laukku<br>- | 29.12. 13:08 |
 | <a href="https://www.sellpy.fi/item/Xp2qmVdnea"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-16/10yCCAqINE-dd18-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Tod's](https://www.sellpy.fi/item/Xp2qmVdnea)**<br>Tod's Lenkkarit | **47 €**<br>arvio ~118 €<br>kate ~9 €<br>🩹 kunto: kulunut | 2.5 | kengät<br>SHOES-EU-43 | 29.12. 12:48 |
@@ -110,4 +111,3 @@ Päivitetty 29.12.2026 13:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/ZRlD5miAjn"><img src="https://prod.images.sellpy.net/photoRobot-standard-7-k-7/ZRlD5miAjn-f307-0.jpg" width="90"></a> | ✅ DIILI<br>**[Salomon](https://www.sellpy.fi/item/ZRlD5miAjn)**<br>Salomon Urheilupaita | **19 €**<br>arvio ~40 €<br>kate ~-6 € | 2.11 | muu<br>MEN-INT-L | 28.12. 20:16 |
 | <a href="https://www.sellpy.fi/item/9cPZzQnTUZ"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-7/9cPZzQnTUZ-b0ec-0.jpg" width="90"></a> | ✅ DIILI<br>**[Salomon](https://www.sellpy.fi/item/9cPZzQnTUZ)**<br>Salomon Urheilutakki | **40 €**<br>arvio ~80 €<br>kate ~-8 € | 2.0 | takki<br>MEN-INT-L | 28.12. 20:16 |
 | <a href="https://www.sellpy.fi/item/pP6BaLpTwP"><img src="https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/pP6BaLpTwP-e360-0-timed-sequence.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Comme des Garçons](https://www.sellpy.fi/item/pP6BaLpTwP)**<br>Comme des Garçons Kirjekuorilaukku | **79 €** (oli 92)<br>arvio ~190 €<br>kate ~12 € | 2.41 | laukku<br>- | 28.12. 20:16 |
-| <a href="https://www.sellpy.fi/item/6ZGbQUkDHf"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-21/6ZGbQUkDHf-a5f5-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Comme des Garçons Homme](https://www.sellpy.fi/item/6ZGbQUkDHf)**<br>Comme des Garçons Homme Lyhythihainen pusero | **59 €** (oli 71)<br>arvio ~150 €<br>kate ~27 € | 2.54 | neule<br>MEN-INT-M/L | 28.12. 20:16 |

@@ -1,5 +1,37 @@
 [
  {
+  "id": "yWr9VC3Bot",
+  "brand": "New Balance (haku: made in usa new balance)",
+  "title": "New Balance Olohousut",
+  "price": 22.5,
+  "value": 96,
+  "score": 4.28,
+  "label": "📉 🚨 INSANE",
+  "category": "housut",
+  "condition": "Uusi",
+  "size": "MEN-INT-L",
+  "link": "https://www.sellpy.fi/item/yWr9VC3Bot",
+  "image": "https://prod.images.sellpy.net/photoRobot-hanging-8-k-2/Sg1H3FWsnz-b2d1-0.jpg",
+  "reasons": [
+   "hinta laski 24 → 22 €",
+   "tiedoissa 'made in usa', brändiksi listattu 'New Balance'"
+  ],
+  "source": "haku",
+  "old_price": 24.0,
+  "ts": 1798551533,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "RJzEgQEPJD",
   "brand": "Hannes Roether",
   "title": "Hannes Roether Pullover",
@@ -59386,50 +59418,6 @@
    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
    "myynti grailed ~204 € → käteen ~142 € kulujen ja tinkimisen jälkeen",
    "osto 120 € + toimitus = 127 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "blocket-28542685",
-  "brand": "Moncler · Blocket 🇸🇪",
-  "title": "Vit Moncler dunjacka",
-  "price": 121.78,
-  "value": 334,
-  "score": 2.75,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.blocket.se/recommerce/forsale/item/28542685",
-  "image": "https://images.blocketcdn.se/dynamic/default/item/28542685/0d4a9ecc-2e67-499e-b876-800aacae4394",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=57)",
-   "kate ~2 € (ROI 1%, myy grailed ~177 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso)",
-   "1200 SEK + ~15 € posti = 122 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "blocket",
-  "old_price": null,
-  "ts": 1795671321,
-  "resale": 177,
-  "profit": 2,
-  "roi": 0.01,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~177 € → käteen ~123 € kulujen ja tinkimisen jälkeen",
-   "osto 122 € + toimitus = 122 €"
   ],
   "risk": {
    "fake": 40,
