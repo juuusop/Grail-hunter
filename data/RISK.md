@@ -23,14 +23,14 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 397 | 31% | 12% |
-| takki | 295 | 34% | 21% |
+| muu | 399 | 31% | 12% |
+| takki | 293 | 34% | 21% |
 | kengät | 179 | 55% | 27% |
 | asuste | 159 | 86% | 3% |
-| neule | 113 | 15% | 10% |
+| neule | 112 | 15% | 10% |
 | housut | 103 | 5% | 19% |
 | laukku | 66 | 56% | 14% |
-| t-paita | 26 | 42% | 50% |
+| t-paita | 27 | 44% | 48% |
 | huppari | 24 | 21% | 25% |
 | kauluspaita | 20 | 10% | 10% |
 | korut | 7 | 86% | 14% |
@@ -47,12 +47,12 @@
 | Celine | 14 | 100% | 7% |
 | Bottega Veneta | 9 | 100% | 11% |
 | Fendi | 4 | 100% | 25% |
-| Moncler | 61 | 95% | 11% |
+| Moncler | 60 | 95% | 10% |
 | Canada Goose | 59 | 95% | 8% |
 | Arc'teryx | 144 | 94% | 1% |
 | Saint Laurent | 13 | 92% | 15% |
+| Prada | 22 | 86% | 23% |
 | Balenciaga | 22 | 86% | 14% |
-| Prada | 21 | 86% | 24% |
 | Valentino | 21 | 86% | 5% |
 | Hermès | 7 | 86% | 0% |
 | Loewe | 6 | 83% | 0% |
@@ -63,8 +63,8 @@
 | Yves Saint Laurent | 15 | 67% | 27% |
 | Givenchy | 6 | 67% | 33% |
 | Louis Vuitton | 25 | 64% | 12% |
-| Dolce & Gabbana | 5 | 60% | 40% |
 | Acne Studios | 16 | 56% | 31% |
+| Tom Ford | 23 | 52% | 0% |
 
 ## Riskisimmät löydöt
 
