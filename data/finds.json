@@ -1,5 +1,47 @@
 [
  {
+  "id": "hWDv7jkRp2",
+  "brand": "The North Face",
+  "title": "The North Face Huppari Steep Tech",
+  "price": 54.0,
+  "value": 61,
+  "score": 1.12,
+  "label": "💎 HARVINAINEN",
+  "category": "huppari",
+  "condition": "Hyvä",
+  "size": "MEN-INT-L",
+  "link": "https://www.sellpy.fi/item/hWDv7jkRp2",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-13/hWDv7jkRp2-5a43-0.jpg",
+  "reasons": [
+   "taso C",
+   "steep tech ×1.8",
+   "harvinainen: steep tech",
+   "Sellpyn mediaani tälle brändille 42 €",
+   "⚠️ kate ~-31 € (ROI -52%, myy vinted ~32 €; brändiarvio ~46 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798573761,
+  "resale": 32,
+  "profit": -31,
+  "roi": -0.52,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~46 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~32 € → käteen ~29 € kulujen ja tinkimisen jälkeen",
+   "osto 54 € + toimitus = 60 €"
+  ],
+  "risk": {
+   "fake": 10,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "qcxI59jeY4",
   "brand": "Hermès",
   "title": "Hermès Joulukoriste",
@@ -59447,48 +59489,6 @@
     "aurinkolasit: väärennetyimpiä tuotetyyppejä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
     "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "gDTzjTGcZv",
-  "brand": "Alexander McQueen",
-  "title": "Alexander McQueen Mekko",
-  "price": 44.0,
-  "value": 113,
-  "score": 2.58,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Hyvä",
-  "size": "WMN-EU-46",
-  "link": "https://www.sellpy.fi/item/gDTzjTGcZv",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-7-l-1/lWgullZ22T-d905-0.jpg",
-  "reasons": [
-   "taso B",
-   "silkki ×1.05",
-   "Sellpyn mediaani tälle brändille 123 €",
-   "Japanissa myyty (muu) mediaani 54 € (n=56)",
-   "⚠️ kate ~-23 € (ROI -46%, myy grailed ~39 €; Yahoo JP toteutuneet (muu): mediaani 54 €, p25 22 € (n=56) → geneerinen ~38 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795718456,
-  "resale": 39,
-  "profit": -23,
-  "roi": -0.46,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (muu): mediaani 54 €, p25 22 € (n=56) → geneerinen ~38 € × 1.15 EU-taso",
-   "myynti grailed ~39 € → käteen ~27 € kulujen ja tinkimisen jälkeen",
-   "osto 44 € + toimitus = 50 €"
-  ],
-  "risk": {
-   "fake": 18,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
   }
  }
