@@ -1,5 +1,79 @@
 [
  {
+  "id": "HMDsT8Mvza",
+  "brand": "Max Mara",
+  "title": "MaxMara Pusero",
+  "price": 48.0,
+  "value": 117,
+  "score": 2.44,
+  "label": "✅ DIILI",
+  "category": "neule",
+  "condition": "Hyvä",
+  "size": "WMN-INT-XL",
+  "link": "https://www.sellpy.fi/item/HMDsT8Mvza",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-11/UrDyWDn6Qy-062a-0.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 94 €",
+   "kate ~7 € (ROI 13%, myy grailed ~88 €; brändiarvio ~88 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798556931,
+  "resale": 88,
+  "profit": 7,
+  "roi": 0.13,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~88 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~88 € → käteen ~61 € kulujen ja tinkimisen jälkeen",
+   "osto 48 € + toimitus = 54 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "eR1iWaz0Gj",
+  "brand": "Stenströms",
+  "title": "Stenströms Paita Fitted Body",
+  "price": 12.0,
+  "value": 36,
+  "score": 3.0,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "MEN-EU_COLLAR-41",
+  "link": "https://www.sellpy.fi/item/eR1iWaz0Gj",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-10/eR1iWaz0Gj-2598-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 32 €",
+   "⚠️ kate ~-1 € (ROI -5%, myy vinted ~19 €; brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798556931,
+  "resale": 19,
+  "profit": -1,
+  "roi": -0.05,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
+   "osto 12 € + toimitus = 18 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "SJML9oESJF",
   "brand": "Kenzo",
   "title": "Kenzo Homme Bleiseri",
@@ -59363,80 +59437,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "GBiAj7d85T",
-  "brand": "Ermenegildo Zegna",
-  "title": "Ermenegildo Zegna Paita Portofino Comfort",
-  "price": 26.0,
-  "value": 72,
-  "score": 2.77,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "MEN-EU_COLLAR-41",
-  "link": "https://www.sellpy.fi/item/GBiAj7d85T",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-l-4/IafWd1TyQ5-94ad-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 68 €",
-   "kate ~5 € (ROI 17%, myy grailed ~54 €; brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795682720,
-  "resale": 54,
-  "profit": 5,
-  "roi": 0.17,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~54 € → käteen ~37 € kulujen ja tinkimisen jälkeen",
-   "osto 26 € + toimitus = 32 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "U7IORxJMKR",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Lakki",
-  "price": 29.0,
-  "value": 115,
-  "score": 3.97,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Hyvä",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/U7IORxJMKR",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-10/eiLexWuDh5-9aa9-0.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty mediaani 99 € (n=68)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795682720,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 22,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
   }
  }
 ]
