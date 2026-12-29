@@ -1,5 +1,51 @@
 [
  {
+  "id": "brjUB8pecr",
+  "brand": "Dsquared2",
+  "title": "Dsquared2 Vyö Icon",
+  "price": 33.0,
+  "value": 37,
+  "score": 1.11,
+  "label": "💎 HARVINAINEN",
+  "category": "asuste",
+  "condition": "Hyvä",
+  "size": "BELTS-CM-75",
+  "link": "https://www.sellpy.fi/item/brjUB8pecr",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-23-l-4/KFf9FYCQak-826f-single.jpg",
+  "reasons": [
+   "taso D",
+   "runway ×1.4",
+   "nahka ×1.1",
+   "leather ×1.1",
+   "harvinainen: runway",
+   "Sellpyn mediaani tälle brändille 75 €",
+   "⚠️ kate ~-21 € (ROI -55%, myy vinted ~19 €; brändiarvio ~28 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798546732,
+  "resale": 19,
+  "profit": -21,
+  "roi": -0.55,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~28 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
+   "osto 33 € + toimitus = 39 €",
+   "asuste: matala kate-kategoria, paljon tarjontaa"
+  ],
+  "risk": {
+   "fake": 27,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "asuste: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "QdQZNTqoZd",
   "brand": "Valentino",
   "title": "Valentino Olkahihna",
@@ -59419,50 +59465,6 @@
     "paljon väärennetty brändi",
     "yksityismyyjä, ei tarkastusta",
     "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2469835301",
-  "brand": "Balenciaga · Marktplaats 🇳🇱",
-  "title": "Balenciaga Runner Sneakers dames schoenen 39",
-  "price": 135.0,
-  "value": 323,
-  "score": 2.4,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-dames/schoenen/m2469835301-balenciaga-runner-sneakers-dames-schoenen-39",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e948bed8-05e6-4556-b042-b3a0af88acea?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 159 €",
-   "Japanissa myyty mediaani 86 € (n=80)",
-   "⚠️ kate ~-17 € (ROI -12%, myy grailed ~170 €; brändiarvio ~242 € (ei mallivertailua eikä Yahoo-dataa))",
-   "115 EUR + ~20 € posti = 135 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795671321,
-  "resale": 170,
-  "profit": -17,
-  "roi": -0.12,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~242 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~170 € → käteen ~118 € kulujen ja tinkimisen jälkeen",
-   "osto 135 € + toimitus = 135 €"
-  ],
-  "risk": {
-   "fake": 52,
-   "fake_level": "korkea",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta"
    ]
   }
  }

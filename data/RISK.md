@@ -2,15 +2,15 @@
 
 1391 löytöä (data/finds.json). Heuristiikka: risk.py.
 
-- korkea feikkiriski: **9%**, keskitaso: 31%
+- korkea feikkiriski: **8%**, keskitaso: 31%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 13%
 
 ## Alustoittain
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1047 | 0% | 26% | 20% | 0% |
-| marktplaats.nl | 133 | 35% | 42% | 8% | 8% |
+| sellpy.fi | 1048 | 0% | 26% | 20% | 0% |
+| marktplaats.nl | 132 | 34% | 42% | 8% | 8% |
 | tori.fi | 96 | 45% | 46% | 0% | 100% |
 | blocket.se | 39 | 31% | 64% | 0% | 100% |
 | 2dehands.be | 31 | 32% | 48% | 0% | 10% |
@@ -25,8 +25,8 @@
 |---|---|---|---|
 | muu | 397 | 32% | 12% |
 | takki | 301 | 35% | 21% |
-| kengät | 179 | 55% | 27% |
-| asuste | 158 | 85% | 3% |
+| kengät | 178 | 55% | 27% |
+| asuste | 159 | 86% | 3% |
 | neule | 116 | 16% | 9% |
 | housut | 100 | 5% | 19% |
 | laukku | 62 | 56% | 15% |
@@ -51,7 +51,7 @@
 | Canada Goose | 59 | 95% | 8% |
 | Arc'teryx | 145 | 94% | 1% |
 | Saint Laurent | 13 | 92% | 15% |
-| Balenciaga | 23 | 87% | 13% |
+| Balenciaga | 22 | 86% | 14% |
 | Valentino | 21 | 86% | 5% |
 | Hermès | 7 | 86% | 0% |
 | Prada | 20 | 85% | 20% |
