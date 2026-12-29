@@ -1,5 +1,49 @@
 [
  {
+  "id": "Y1eBbNDSUJ",
+  "brand": "Stone Island",
+  "title": "Stone Island T-paita",
+  "price": 16.0,
+  "value": 69,
+  "score": 4.29,
+  "label": "🚨 INSANE",
+  "category": "t-paita",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-INT-XL",
+  "link": "https://www.sellpy.fi/item/Y1eBbNDSUJ",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/Vsdm3KtdwF-892e-0.jpg",
+  "reasons": [
+   "taso B",
+   "runway ×1.4",
+   "harvinainen: runway",
+   "Sellpyn mediaani tälle brändille 116 €",
+   "kate ~14 € (ROI 63%, myy grailed ~52 €; brändiarvio ~52 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798577385,
+  "resale": 52,
+  "profit": 14,
+  "roi": 0.63,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~52 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~52 € → käteen ~36 € kulujen ja tinkimisen jälkeen",
+   "osto 16 € + toimitus = 22 €",
+   "t-paita: matala kate-kategoria, paljon tarjontaa"
+  ],
+  "risk": {
+   "fake": 27,
+   "fake_level": "keski",
+   "cond": "kulunut",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "NDDC2t9Lpv",
   "brand": "Etro",
   "title": "Etro Bleiseri 10892",
@@ -59460,39 +59504,6 @@
     "asuste: väärennetyimpiä tuotetyyppejä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
-  }
- },
- {
-  "id": "zr6CT4Gnnr",
-  "brand": "Stutterheim",
-  "title": "Stutterheim Koiran takki",
-  "price": 38.0,
-  "value": 101,
-  "score": 2.65,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/zr6CT4Gnnr",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-4/zr6CT4Gnnr-911b-0-timed-sequence.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 58 €",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795718456,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
