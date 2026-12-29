@@ -1,5 +1,79 @@
 [
  {
+  "id": "3drPNQITgy",
+  "brand": "Totême",
+  "title": "Totême Maxi-hame",
+  "price": 21.0,
+  "value": 88,
+  "score": 4.19,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "ONE SIZE",
+  "link": "https://www.sellpy.fi/item/3drPNQITgy",
+  "image": "https://prod.images.sellpy.net/photoRobot-hanging-10-k-3/kk1iEILDJL-772a-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 131 €",
+   "kate ~19 € (ROI 70%, myy grailed ~66 €; brändiarvio ~66 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798552129,
+  "resale": 66,
+  "profit": 19,
+  "roi": 0.7,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~66 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~66 € → käteen ~46 € kulujen ja tinkimisen jälkeen",
+   "osto 21 € + toimitus = 27 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "1ElXmkwRCf",
+  "brand": "Tiger of Sweden",
+  "title": "Tiger of Sweden Bleiseri",
+  "price": 14.0,
+  "value": 65,
+  "score": 4.63,
+  "label": "🚨 INSANE",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "MEN-EU-54",
+  "link": "https://www.sellpy.fi/item/1ElXmkwRCf",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-6/kheZYvu0gZ-c917-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 27 €",
+   "kate ~11 € (ROI 54%, myy vinted ~34 €; brändiarvio ~49 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798552129,
+  "resale": 34,
+  "profit": 11,
+  "roi": 0.54,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~49 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~34 € → käteen ~31 € kulujen ja tinkimisen jälkeen",
+   "osto 14 € + toimitus = 20 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "yWr9VC3Bot",
   "brand": "New Balance (haku: made in usa new balance)",
   "title": "New Balance Olohousut",
@@ -59353,81 +59427,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "MgD5RCaoQy",
-  "brand": "Franco Callegari (haku: kashmir)",
-  "title": "Franco Callegari Poolopaita",
-  "price": 20.0,
-  "value": 59,
-  "score": 2.93,
-  "label": "🔥 KOVA DIILI",
-  "category": "neule",
-  "condition": "Erittäin hyvä",
-  "size": "WMN-EU-48",
-  "link": "https://www.sellpy.fi/item/MgD5RCaoQy",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-14/dZHHgXYGua-5c95-0.jpg",
-  "reasons": [
-   "tiedoissa 'kashmir', brändiksi listattu 'Franco Callegari'",
-   "kashmir ×1.15"
-  ],
-  "source": "haku",
-  "old_price": null,
-  "ts": 1795682722,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "tori-50410869",
-  "brand": "Arc'teryx · Tori",
-  "title": "Arc'teryx Squamish takki",
-  "price": 120.0,
-  "value": 243,
-  "score": 2.03,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50410869",
-  "image": "https://img.tori.net/dynamic/default/item/50410869/d4d233b0-d0ae-425d-be8e-fff8da9f1fef",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (takki) mediaani 321 € (n=28)",
-   "kate ~15 € (ROI 12%, myy grailed ~204 €; Yahoo JP toteutuneet (takki): mediaani 321 €, p25 212 € (n=28) → geneerinen ~266 € × 1.15 EU-taso)"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795671321,
-  "resale": 204,
-  "profit": 15,
-  "roi": 0.12,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 321 €, p25 212 € (n=28) → geneerinen ~266 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~204 € → käteen ~142 € kulujen ja tinkimisen jälkeen",
-   "osto 120 € + toimitus = 127 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
   }
  }
 ]
