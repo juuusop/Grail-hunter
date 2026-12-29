@@ -1,5 +1,46 @@
 [
  {
+  "id": "avi1oEIM4A",
+  "brand": "Prada",
+  "title": "Prada Bleiseri",
+  "price": 77.0,
+  "value": 230,
+  "score": 2.99,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "MEN-EU_REGULAR-52R",
+  "link": "https://www.sellpy.fi/item/avi1oEIM4A",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/639umB6UQx-e6c5-0.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty (takki) mediaani 321 € (n=5)",
+   "💰 kate ~79 € (ROI 96%, myy grailed ~232 €; Yahoo JP toteutuneet (takki): mediaani 321 €, p25 128 € (n=5) → geneerinen ~224 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798574364,
+  "resale": 232,
+  "profit": 79,
+  "roi": 0.96,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 321 €, p25 128 € (n=5) → geneerinen ~224 € × 1.15 EU-taso",
+   "myynti grailed ~232 € → käteen ~162 € kulujen ja tinkimisen jälkeen",
+   "osto 77 € + toimitus = 83 €"
+  ],
+  "risk": {
+   "fake": 18,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "hWDv7jkRp2",
   "brand": "The North Face",
   "title": "The North Face Huppari Steep Tech",
@@ -59451,45 +59492,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "909slji2Et",
-  "brand": "Prada",
-  "title": "Prada Silmälasit VPR 18H 2AU-1O1",
-  "price": 39.0,
-  "value": 90,
-  "score": 2.3,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Hyväksyttävä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/909slji2Et",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/BvNas4WDls-edd7-single.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 171 €",
-   "Japanissa myyty mediaani 106 € (n=83)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795718456,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "kulunut",
-   "why": [
-    "paljon väärennetty brändi",
-    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
-    "selviä käytön jälkiä/vikoja"
-   ]
   }
  }
 ]

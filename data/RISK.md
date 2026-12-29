@@ -2,7 +2,7 @@
 
 1391 löytöä (data/finds.json). Heuristiikka: risk.py.
 
-- korkea feikkiriski: **9%**, keskitaso: 31%
+- korkea feikkiriski: **9%**, keskitaso: 30%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
 
 ## Alustoittain
@@ -23,8 +23,8 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 398 | 31% | 12% |
-| takki | 291 | 34% | 21% |
+| muu | 397 | 31% | 12% |
+| takki | 292 | 34% | 21% |
 | kengät | 182 | 56% | 27% |
 | asuste | 159 | 86% | 3% |
 | neule | 112 | 15% | 9% |
@@ -53,10 +53,10 @@
 | Saint Laurent | 13 | 92% | 15% |
 | Hermès | 8 | 88% | 0% |
 | Balenciaga | 23 | 87% | 13% |
-| Prada | 21 | 86% | 24% |
 | Valentino | 21 | 86% | 5% |
 | Loewe | 6 | 83% | 0% |
 | Dior | 38 | 82% | 5% |
+| Prada | 21 | 81% | 19% |
 | Stone Island | 10 | 80% | 40% |
 | Gucci | 15 | 80% | 20% |
 | Supreme | 14 | 79% | 43% |
