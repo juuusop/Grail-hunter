@@ -1,5 +1,86 @@
 [
  {
+  "id": "Nbyljyg5yB",
+  "brand": "Jil Sander",
+  "title": "Jil Sander Lyhythihainen pusero",
+  "price": 17.0,
+  "value": 144,
+  "score": 8.47,
+  "label": "🚨 INSANE",
+  "category": "neule",
+  "condition": "Hyvä",
+  "size": "MEN-EU_COLLAR-41",
+  "link": "https://www.sellpy.fi/item/Nbyljyg5yB",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-l-1/DLVpiye5hD-65e7-0.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 113 €",
+   "Japanissa myyty mediaani 23 € (n=51)",
+   "kate ~52 € (ROI 228%, myy grailed ~108 €; brändiarvio ~108 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798570761,
+  "resale": 108,
+  "profit": 52,
+  "roi": 2.28,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~108 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~108 € → käteen ~75 € kulujen ja tinkimisen jälkeen",
+   "osto 17 € + toimitus = 23 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "aitoustodiste mainittu ('sarjanumero')"
+   ]
+  }
+ },
+ {
+  "id": "pBZrPLEDF5",
+  "brand": "Moncler",
+  "title": "Moncler Rintaliivien hihnat",
+  "price": 72.0,
+  "value": 176,
+  "score": 2.44,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/pBZrPLEDF5",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-23-l-2/KfV3aeCA8F-368f-single.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 158 €",
+   "Japanissa myyty (muu) mediaani 145 € (n=15)",
+   "kate ~11 € (ROI 14%, myy grailed ~127 €; Yahoo JP toteutuneet (muu): mediaani 145 €, p25 76 € (n=15) → geneerinen ~110 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798570761,
+  "resale": 127,
+  "profit": 11,
+  "roi": 0.14,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 145 €, p25 76 € (n=15) → geneerinen ~110 € × 1.15 EU-taso",
+   "myynti grailed ~127 € → käteen ~88 € kulujen ja tinkimisen jälkeen",
+   "osto 72 € + toimitus = 78 €"
+  ],
+  "risk": {
+   "fake": 18,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "7vHZclTQ85",
   "brand": "Dolce & Gabbana",
   "title": "Dolce & Gabbana Derby-kengät",
@@ -59408,83 +59489,6 @@
    "cond": "kulunut",
    "why": [
     "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "6Cq5B4Tuxd",
-  "brand": "The North Face",
-  "title": "The North Face Baseball-lakki",
-  "price": 20.0,
-  "value": 40,
-  "score": 2.0,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/6Cq5B4Tuxd",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-2/iaagsQjGQg-cfd7-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 41 €",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795718456,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 8,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "huyfJ8nXNJ",
-  "brand": "The North Face",
-  "title": "The North Face Fleece-takki",
-  "price": 12.0,
-  "value": 56,
-  "score": 4.67,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/huyfJ8nXNJ",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-6-k-16/AQPaXDxpC7-e2bb-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 41 €",
-   "kate ~9 € (ROI 48%, myy vinted ~29 €; brändiarvio ~42 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795718456,
-  "resale": 29,
-  "profit": 9,
-  "roi": 0.48,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~42 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~29 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
-   "osto 12 € + toimitus = 18 €"
-  ],
-  "risk": {
-   "fake": 10,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
     "selviä käytön jälkiä/vikoja"
    ]

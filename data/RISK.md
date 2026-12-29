@@ -24,10 +24,10 @@
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
 | muu | 399 | 31% | 12% |
-| takki | 292 | 34% | 21% |
+| takki | 291 | 34% | 21% |
 | kengät | 181 | 56% | 27% |
 | asuste | 159 | 86% | 3% |
-| neule | 112 | 15% | 10% |
+| neule | 113 | 15% | 10% |
 | housut | 103 | 5% | 19% |
 | laukku | 65 | 57% | 12% |
 | t-paita | 27 | 41% | 48% |
@@ -47,9 +47,9 @@
 | Celine | 14 | 100% | 7% |
 | Bottega Veneta | 9 | 100% | 11% |
 | Fendi | 4 | 100% | 25% |
-| Moncler | 60 | 95% | 10% |
 | Canada Goose | 59 | 95% | 8% |
 | Arc'teryx | 144 | 94% | 1% |
+| Moncler | 61 | 93% | 10% |
 | Saint Laurent | 13 | 92% | 15% |
 | Balenciaga | 23 | 87% | 13% |
 | Prada | 21 | 86% | 24% |
