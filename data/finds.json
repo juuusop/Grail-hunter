@@ -1,5 +1,45 @@
 [
  {
+  "id": "SJML9oESJF",
+  "brand": "Kenzo",
+  "title": "Kenzo Homme Bleiseri",
+  "price": 18.0,
+  "value": 72,
+  "score": 4.0,
+  "label": "🚨 INSANE",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "MEN-EU-52",
+  "link": "https://www.sellpy.fi/item/SJML9oESJF",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/v8YU3b3J1f-43e2-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 55 €",
+   "kate ~10 € (ROI 42%, myy vinted ~38 €; brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798555730,
+  "resale": 38,
+  "profit": 10,
+  "roi": 0.42,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~38 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
+   "osto 18 € + toimitus = 24 €"
+  ],
+  "risk": {
+   "fake": 10,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "qfKpA9vjNF",
   "brand": "The North Face",
   "title": "The North Face Fleece-paita",
@@ -59395,46 +59435,6 @@
    "cond": "ok",
    "why": [
     "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "ytprfLCrSc",
-  "brand": "The North Face",
-  "title": "The North Face Kevyttoppatakki",
-  "price": 15.0,
-  "value": 72,
-  "score": 4.8,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "Hyvä",
-  "size": "MEN-INT-XXL",
-  "link": "https://www.sellpy.fi/item/ytprfLCrSc",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-3/nYBRy63vF7-1e33-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 41 €",
-   "kate ~13 € (ROI 63%, myy vinted ~38 €; brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795682720,
-  "resale": 38,
-  "profit": 13,
-  "roi": 0.63,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~38 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
-   "osto 15 € + toimitus = 21 €"
-  ],
-  "risk": {
-   "fake": 10,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
   }
