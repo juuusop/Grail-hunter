@@ -1,6 +1,6 @@
 # Feikki- ja kuntoriski löydöissä
 
-1392 löytöä (data/finds.json). Heuristiikka: risk.py.
+1391 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **8%**, keskitaso: 30%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
@@ -9,7 +9,7 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1057 | 0% | 26% | 20% | 0% |
+| sellpy.fi | 1056 | 0% | 26% | 20% | 0% |
 | marktplaats.nl | 132 | 34% | 42% | 8% | 8% |
 | tori.fi | 95 | 45% | 45% | 0% | 100% |
 | blocket.se | 35 | 34% | 60% | 0% | 100% |
@@ -25,15 +25,15 @@
 |---|---|---|---|
 | muu | 397 | 31% | 12% |
 | takki | 296 | 34% | 21% |
-| kengät | 180 | 55% | 28% |
+| kengät | 179 | 55% | 27% |
 | asuste | 159 | 86% | 3% |
 | neule | 113 | 15% | 10% |
 | housut | 102 | 5% | 19% |
-| laukku | 65 | 57% | 14% |
+| laukku | 66 | 56% | 14% |
 | t-paita | 26 | 42% | 50% |
 | huppari | 24 | 21% | 25% |
 | kauluspaita | 20 | 10% | 10% |
-| korut | 8 | 88% | 12% |
+| korut | 7 | 86% | 14% |
 | nahkatakki | 2 | 0% | 0% |
 
 ## Brändit, joissa eniten feikkiriskiä (n ≥ 3)
@@ -41,7 +41,7 @@
 | brändi | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
 | Chanel | 16 | 100% | 6% |
-| Maison Margiela | 15 | 100% | 13% |
+| Maison Margiela | 14 | 100% | 14% |
 | Goyard | 15 | 100% | 0% |
 | Loro Piana | 8 | 100% | 0% |
 | Celine | 14 | 100% | 7% |
