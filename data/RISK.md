@@ -9,8 +9,8 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1046 | 0% | 26% | 20% | 0% |
-| marktplaats.nl | 134 | 34% | 43% | 7% | 7% |
+| sellpy.fi | 1047 | 0% | 26% | 20% | 0% |
+| marktplaats.nl | 133 | 35% | 42% | 8% | 8% |
 | tori.fi | 96 | 45% | 46% | 0% | 100% |
 | blocket.se | 39 | 31% | 64% | 0% | 100% |
 | 2dehands.be | 31 | 32% | 48% | 0% | 10% |
@@ -23,8 +23,8 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 396 | 32% | 12% |
-| takki | 302 | 35% | 21% |
+| muu | 397 | 32% | 12% |
+| takki | 301 | 35% | 21% |
 | kengät | 179 | 55% | 27% |
 | asuste | 158 | 85% | 3% |
 | neule | 116 | 16% | 9% |
@@ -47,13 +47,13 @@
 | Celine | 14 | 100% | 7% |
 | Bottega Veneta | 9 | 100% | 11% |
 | Fendi | 4 | 100% | 25% |
-| Moncler | 67 | 96% | 7% |
+| Moncler | 66 | 95% | 8% |
 | Canada Goose | 59 | 95% | 8% |
 | Arc'teryx | 145 | 94% | 1% |
 | Saint Laurent | 13 | 92% | 15% |
 | Balenciaga | 23 | 87% | 13% |
+| Valentino | 21 | 86% | 5% |
 | Hermès | 7 | 86% | 0% |
-| Valentino | 20 | 85% | 5% |
 | Prada | 20 | 85% | 20% |
 | Loewe | 6 | 83% | 0% |
 | Dior | 38 | 82% | 5% |

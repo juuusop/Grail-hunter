@@ -1,5 +1,47 @@
 [
  {
+  "id": "QdQZNTqoZd",
+  "brand": "Valentino",
+  "title": "Valentino Olkahihna",
+  "price": 18.0,
+  "value": 120,
+  "score": 6.67,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/QdQZNTqoZd",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/ESfJU9smag-204d-single.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 138 €",
+   "Japanissa myyty (muu) mediaani 22 € (n=39)",
+   "⚠️ kate ~-11 € (ROI -47%, myy grailed ~19 €; Yahoo JP toteutuneet (muu): mediaani 22 €, p25 11 € (n=39) → geneerinen ~16 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798544930,
+  "resale": 19,
+  "profit": -11,
+  "roi": -0.47,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 22 €, p25 11 € (n=39) → geneerinen ~16 € × 1.15 EU-taso",
+   "myynti grailed ~19 € → käteen ~13 € kulujen ja tinkimisen jälkeen",
+   "osto 18 € + toimitus = 24 €"
+  ],
+  "risk": {
+   "fake": 68,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "tekonahkaa ('keinonahka'): aidot ovat nahkaa/pinnoitettua canvasia",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "emmy-8323561554042",
   "brand": "Porter · Emmy",
   "title": "Freeman T. Porter Farkut, koko W25",
@@ -59420,49 +59462,6 @@
    "why": [
     "paljon väärennetty brändi",
     "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2470144189",
-  "brand": "Moncler · Marktplaats 🇳🇱",
-  "title": "Moncler Luserna Short Down Jacket Midnight Blue",
-  "price": 160.0,
-  "value": 352,
-  "score": 2.2,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2470144189-moncler-luserna-short-down-jacket-midnight-blue",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0f5e1a83-2d73-4ec5-bc41-bc9c37754663?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=57)",
-   "⚠️ kate ~-30 € (ROI -19%, myy grailed ~186 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso)",
-   "140 EUR + ~20 € posti = 160 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795671321,
-  "resale": 186,
-  "profit": -30,
-  "roi": -0.19,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~186 € → käteen ~130 € kulujen ja tinkimisen jälkeen",
-   "osto 160 € + toimitus = 160 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
     "yksityismyyjä, ei tarkastusta"
    ]
   }
