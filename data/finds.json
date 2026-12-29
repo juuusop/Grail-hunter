@@ -1,5 +1,86 @@
 [
  {
+  "id": "emmy-8323561554042",
+  "brand": "Porter · Emmy",
+  "title": "Freeman T. Porter Farkut, koko W25",
+  "price": 29.9,
+  "value": 62,
+  "score": 2.09,
+  "label": "✅ DIILI",
+  "category": "housut",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://emmy.fi/products/id3167469",
+  "image": "https://cdn.shopify.com/s/files/1/0749/8199/files/3167469-VE0E7A.jpg?v=1798513877",
+  "reasons": [
+   "taso C",
+   "leather ×1.1",
+   "⚠️ kate ~-7 € (ROI -18%, myy vinted ~33 €; brändiarvio ~46 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "emmy",
+  "old_price": null,
+  "ts": 1798538906,
+  "resale": 33,
+  "profit": -7,
+  "roi": -0.18,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~46 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~33 € → käteen ~29 € kulujen ja tinkimisen jälkeen",
+   "osto 30 € + toimitus = 36 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "tori-51680984",
+  "brand": "Louis Vuitton · Tori",
+  "title": "Louis Vuitton black suede kengät",
+  "price": 160.0,
+  "value": 399,
+  "score": 2.49,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51680984",
+  "image": "https://img.tori.net/dynamic/default/item/51680984/30da09cc-3d98-4a49-8946-4ba71313a77a",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 188 €",
+   "Japanissa myyty (kengät) mediaani 208 € (n=7)",
+   "⚠️ kate ~-86 € (ROI -51%, myy grailed ~117 €; Yahoo JP toteutuneet (kengät): mediaani 208 €, p25 98 € (n=7) → geneerinen ~153 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1798538906,
+  "resale": 117,
+  "profit": -86,
+  "roi": -0.51,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 208 €, p25 98 € (n=7) → geneerinen ~153 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~117 € → käteen ~81 € kulujen ja tinkimisen jälkeen",
+   "osto 160 € + toimitus = 167 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "QU60hO0exu",
   "brand": "Mulberry",
   "title": "Mulberry Korttikotelo",
@@ -59378,93 +59459,6 @@
   ],
   "risk": {
    "fake": 40,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2470143811",
-  "brand": "Moncler · Marktplaats 🇳🇱",
-  "title": "Moncler Luserna Short Down Jacket Beige",
-  "price": 160.0,
-  "value": 370,
-  "score": 2.31,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2470143811-moncler-luserna-short-down-jacket-beige",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/dc20be9e-ad22-4bc0-ac65-b92df51e2131?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=57)",
-   "⚠️ kate ~-24 € (ROI -15%, myy grailed ~196 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso)",
-   "140 EUR + ~20 € posti = 160 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795671321,
-  "resale": 196,
-  "profit": -24,
-  "roi": -0.15,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~196 € → käteen ~136 € kulujen ja tinkimisen jälkeen",
-   "osto 160 € + toimitus = 160 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "2dehands-m2469332260",
-  "brand": "Balenciaga · 2dehands 🇧🇪",
-  "title": "Balenciaga speed knit 1/1",
-  "price": 109.99,
-  "value": 220,
-  "score": 2.0,
-  "label": "✅ DIILI",
-  "category": "neule",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.2dehands.be/v/kleding-heren/schoenen/m2469332260-balenciaga-speed-knit-1-1",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/d4691fbb-497d-429e-9103-8aa76edd8bd5?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 159 €",
-   "Japanissa myyty mediaani 86 € (n=80)",
-   "⚠️ kate ~-30 € (ROI -27%, myy grailed ~115 €; brändiarvio ~165 € (ei mallivertailua eikä Yahoo-dataa))",
-   "90 EUR + ~20 € posti = 110 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "2dehands",
-  "old_price": null,
-  "ts": 1795671321,
-  "resale": 115,
-  "profit": -30,
-  "roi": -0.27,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~165 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~115 € → käteen ~80 € kulujen ja tinkimisen jälkeen",
-   "osto 110 € + toimitus = 110 €"
-  ],
-  "risk": {
-   "fake": 28,
    "fake_level": "keski",
    "cond": "ok",
    "why": [

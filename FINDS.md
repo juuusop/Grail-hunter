@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 29.12.2026 08:28 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 29.12.2026 10:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,8 @@ Päivitetty 29.12.2026 08:28 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://emmy.fi/products/id3167469"><img src="https://cdn.shopify.com/s/files/1/0749/8199/files/3167469-VE0E7A.jpg?v=1798513877" width="90"></a> | ✅ DIILI<br>**[Porter · Emmy](https://emmy.fi/products/id3167469)**<br>Freeman T. Porter Farkut, koko W25 | **30 €**<br>arvio ~62 €<br>kate ~-7 € | 2.09 | housut<br>- | 29.12. 10:08 |
+| <a href="https://www.tori.fi/recommerce/forsale/item/51680984"><img src="https://img.tori.net/dynamic/default/item/51680984/30da09cc-3d98-4a49-8946-4ba71313a77a" width="90"></a> | ✅ DIILI<br>**[Louis Vuitton · Tori](https://www.tori.fi/recommerce/forsale/item/51680984)**<br>Louis Vuitton black suede kengät | **160 €**<br>arvio ~399 €<br>kate ~-86 €<br>⚠️ feikkiriski 52 | 2.49 | kengät<br>- | 29.12. 10:08 |
 | <a href="https://www.sellpy.fi/item/QU60hO0exu"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-1/QU60hO0exu-7804-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Mulberry](https://www.sellpy.fi/item/QU60hO0exu)**<br>Mulberry Korttikotelo | **38 €**<br>arvio ~106 € | 2.78 | muu<br>- | 29.12. 08:28 |
 | <a href="https://www.sellpy.fi/item/WC6JBSIrqM"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-1/WC6JBSIrqM-72f5-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Mulberry](https://www.sellpy.fi/item/WC6JBSIrqM)**<br>Mulberry Korttikotelo | **29 €**<br>arvio ~106 € | 3.64 | muu<br>- | 29.12. 08:28 |
 | <a href="https://www.sellpy.fi/item/cJZ3WT2fQK"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-1/hfBXJ18KvB-339c-0.jpg" width="90"></a> | ✅ DIILI<br>**[The North Face](https://www.sellpy.fi/item/cJZ3WT2fQK)**<br>The North Face T-paita | **11 €**<br>arvio ~25 €<br>kate ~-5 € | 2.27 | t-paita<br>MEN-INT-L | 29.12. 08:08 |
@@ -109,5 +111,3 @@ Päivitetty 29.12.2026 08:28 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/dVMOt8CV3B"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-9/dVMOt8CV3B-2a04-0.jpg" width="90"></a> | ✅ DIILI<br>**[Salomon](https://www.sellpy.fi/item/dVMOt8CV3B)**<br>Salomon Baseball-lakki | **14 €**<br>arvio ~28 €<br>🩹 kunto: kulunut | 2.0 | muu<br>ONE SIZE | 28.12. 20:12 |
 | <a href="https://www.sellpy.fi/item/GDBVrwbEHy"><img src="https://prod.images.sellpy.net/photoRobot-case-21-l-4/GDBVrwbEHy-4b84-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Off-White](https://www.sellpy.fi/item/GDBVrwbEHy)**<br>Off-White Lenkkarit Off Court | **48 €**<br>arvio ~125 €<br>🟡 feikkiriski 23 | 2.6 | kengät<br>SHOES-EU-43 | 28.12. 20:12 |
 | <a href="https://www.sellpy.fi/item/ZeqOZ9azTd"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-10/eG4893VRJM-1940-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Acne Studios](https://www.sellpy.fi/item/ZeqOZ9azTd)**<br>Acne Studios Päällyspaita | **14 €**<br>arvio ~90 €<br>kate ~23 €<br>🟡 feikkiriski 22 · 🩹 kunto: kulunut | 6.4 | takki<br>WMN-EU-44 | 28.12. 20:12 |
-| <a href="https://www.sellpy.fi/item/gVgB9yEOxg"><img src="https://prod.images.sellpy.net/photoRobot-case-6-k-21/gVgB9yEOxg-e4df-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Valentino](https://www.sellpy.fi/item/gVgB9yEOxg)**<br>Valentino Garavani Lenkkarit Rockrunner | **161 €**<br>arvio ~147 €<br>kate ~-90 €<br>🟡 feikkiriski 23 · 🩹 kunto: kulunut | 0.91 | kengät<br>SHOES-EU-43 | 28.12. 20:12 |
-| <a href="https://www.sellpy.fi/item/ceWjheeWrn"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-9/ceWjheeWrn-b95e-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Max Mara](https://www.sellpy.fi/item/ceWjheeWrn)**<br>MaxMara Hiusklipsi | **19 €**<br>arvio ~104 € | 5.47 | muu<br>- | 28.12. 20:12 |
