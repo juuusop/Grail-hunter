@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 29.12.2026 15:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 29.12.2026 15:18 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 29.12.2026 15:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/IBL8WfB4Jb"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-14/KlTGZdkgiz-582e-0-timed-sequence.jpg" width="90"></a> | ✅ DIILI<br>**[Acne Studios](https://www.sellpy.fi/item/IBL8WfB4Jb)**<br>Acne Studios Kangaslaukku House Of Acne Paper | **16 €**<br>arvio ~35 €<br>kate ~-5 €<br>🟡 feikkiriski 29 | 2.16 | laukku<br>- | 29.12. 15:18 |
 | <a href="https://www.sellpy.fi/item/HMDsT8Mvza"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-k-11/UrDyWDn6Qy-062a-0.jpg" width="90"></a> | ✅ DIILI<br>**[Max Mara](https://www.sellpy.fi/item/HMDsT8Mvza)**<br>MaxMara Pusero | **48 €**<br>arvio ~117 €<br>kate ~7 € | 2.44 | neule<br>WMN-INT-XL | 29.12. 15:08 |
 | <a href="https://www.sellpy.fi/item/eR1iWaz0Gj"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-10/eR1iWaz0Gj-2598-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Stenströms](https://www.sellpy.fi/item/eR1iWaz0Gj)**<br>Stenströms Paita Fitted Body | **12 €**<br>arvio ~36 €<br>kate ~-1 € | 3.0 | muu<br>MEN-EU_COLLAR-41 | 29.12. 15:08 |
 | <a href="https://www.sellpy.fi/item/SJML9oESJF"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-21/v8YU3b3J1f-43e2-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Kenzo](https://www.sellpy.fi/item/SJML9oESJF)**<br>Kenzo Homme Bleiseri | **18 €**<br>arvio ~72 €<br>kate ~10 € | 4.0 | takki<br>MEN-EU-52 | 29.12. 14:48 |
@@ -110,4 +111,3 @@ Päivitetty 29.12.2026 15:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/ZeqOZ9azTd"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-10/eG4893VRJM-1940-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Acne Studios](https://www.sellpy.fi/item/ZeqOZ9azTd)**<br>Acne Studios Päällyspaita | **14 €**<br>arvio ~90 €<br>kate ~23 €<br>🟡 feikkiriski 22 · 🩹 kunto: kulunut | 6.4 | takki<br>WMN-EU-44 | 28.12. 20:16 |
 | <a href="https://www.sellpy.fi/item/Iz0hBmEYPp"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-14/BhvZVmNw39-cd1d-0.jpg" width="90"></a> | ✅ DIILI<br>**[John Smedley](https://www.sellpy.fi/item/Iz0hBmEYPp)**<br>John Smedley Neulepaita | **21 €**<br>arvio ~42 €<br>kate ~-7 €<br>🩹 kunto: kulunut | 2.0 | neule<br>MEN-INT-XL | 28.12. 20:16 |
 | <a href="https://www.sellpy.fi/item/gVgB9yEOxg"><img src="https://prod.images.sellpy.net/photoRobot-case-6-k-21/gVgB9yEOxg-e4df-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Valentino](https://www.sellpy.fi/item/gVgB9yEOxg)**<br>Valentino Garavani Lenkkarit Rockrunner | **161 €**<br>arvio ~147 €<br>kate ~-90 €<br>🟡 feikkiriski 23 · 🩹 kunto: kulunut | 0.91 | kengät<br>SHOES-EU-43 | 28.12. 20:16 |
-| <a href="https://www.sellpy.fi/item/ceWjheeWrn"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-9/ceWjheeWrn-b95e-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Max Mara](https://www.sellpy.fi/item/ceWjheeWrn)**<br>MaxMara Hiusklipsi | **19 €**<br>arvio ~104 € | 5.47 | muu<br>- | 28.12. 20:16 |

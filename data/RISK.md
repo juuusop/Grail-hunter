@@ -29,8 +29,8 @@
 | asuste | 159 | 86% | 3% |
 | neule | 115 | 15% | 10% |
 | housut | 101 | 5% | 19% |
-| laukku | 64 | 56% | 14% |
-| huppari | 25 | 20% | 24% |
+| laukku | 65 | 57% | 14% |
+| huppari | 24 | 21% | 25% |
 | t-paita | 23 | 35% | 43% |
 | kauluspaita | 20 | 10% | 10% |
 | korut | 8 | 88% | 12% |
@@ -63,7 +63,7 @@
 | Yves Saint Laurent | 15 | 67% | 27% |
 | Givenchy | 6 | 67% | 33% |
 | Louis Vuitton | 25 | 64% | 12% |
-| Acne Studios | 15 | 53% | 33% |
+| Acne Studios | 16 | 56% | 31% |
 | Tom Ford | 23 | 52% | 0% |
 
 ## Riskisimmät löydöt

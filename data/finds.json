@@ -1,5 +1,47 @@
 [
  {
+  "id": "IBL8WfB4Jb",
+  "brand": "Acne Studios",
+  "title": "Acne Studios Kangaslaukku House Of Acne Paper",
+  "price": 16.0,
+  "value": 35,
+  "score": 2.16,
+  "label": "✅ DIILI",
+  "category": "laukku",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/IBL8WfB4Jb",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-14/KlTGZdkgiz-582e-0-timed-sequence.jpg",
+  "reasons": [
+   "taso B",
+   "kangaslaukku ×0.4",
+   "Sellpyn mediaani tälle brändille 82 €",
+   "⚠️ kate ~-5 € (ROI -24%, myy vinted ~18 €; brändiarvio ~26 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798557530,
+  "resale": 18,
+  "profit": -5,
+  "roi": -0.24,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~26 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~18 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
+   "osto 16 € + toimitus = 22 €"
+  ],
+  "risk": {
+   "fake": 29,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "HMDsT8Mvza",
   "brand": "Max Mara",
   "title": "MaxMara Pusero",
@@ -59395,45 +59437,6 @@
   "resale_why": [],
   "risk": {
    "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "MoAQY3Gs13",
-  "brand": "Y-3",
-  "title": "Y-3 Huppari",
-  "price": 38.0,
-  "value": 74,
-  "score": 1.93,
-  "label": "💎 HARVINAINEN",
-  "category": "huppari",
-  "condition": "Erittäin hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/MoAQY3Gs13",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-l-4/YakDP8pYQU-fd16-0.jpg",
-  "reasons": [
-   "taso C",
-   "runway ×1.4",
-   "harvinainen: runway",
-   "Sellpyn mediaani tälle brändille 54 €",
-   "⚠️ kate ~-9 € (ROI -20%, myy vinted ~39 €; brändiarvio ~56 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795682720,
-  "resale": 39,
-  "profit": -9,
-  "roi": -0.2,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~56 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~39 € → käteen ~35 € kulujen ja tinkimisen jälkeen",
-   "osto 38 € + toimitus = 44 €"
-  ],
-  "risk": {
-   "fake": 2,
    "fake_level": "matala",
    "cond": "ok",
    "why": []
