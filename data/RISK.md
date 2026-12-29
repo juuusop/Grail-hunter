@@ -2,7 +2,7 @@
 
 1391 löytöä (data/finds.json). Heuristiikka: risk.py.
 
-- korkea feikkiriski: **9%**, keskitaso: 31%
+- korkea feikkiriski: **9%**, keskitaso: 30%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
 
 ## Alustoittain
@@ -23,10 +23,10 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 396 | 31% | 12% |
+| muu | 397 | 31% | 12% |
 | takki | 292 | 34% | 21% |
 | kengät | 182 | 56% | 27% |
-| asuste | 159 | 86% | 3% |
+| asuste | 158 | 85% | 3% |
 | neule | 112 | 15% | 9% |
 | housut | 103 | 5% | 19% |
 | laukku | 65 | 57% | 12% |
@@ -44,7 +44,7 @@
 | Maison Margiela | 14 | 100% | 14% |
 | Goyard | 15 | 100% | 0% |
 | Loro Piana | 8 | 100% | 0% |
-| Celine | 14 | 100% | 7% |
+| Celine | 13 | 100% | 8% |
 | Bottega Veneta | 9 | 100% | 11% |
 | Fendi | 4 | 100% | 25% |
 | Canada Goose | 59 | 95% | 8% |

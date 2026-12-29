@@ -1,5 +1,42 @@
 [
  {
+  "id": "H0sFn8PhD4",
+  "brand": "Stenströms",
+  "title": "Stenströms Paita",
+  "price": 11.0,
+  "value": 36,
+  "score": 3.27,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "MEN-EU_COLLAR-44",
+  "link": "https://www.sellpy.fi/item/H0sFn8PhD4",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-15-k-10/P85mimIYlS-9df2-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 32 €",
+   "kate ~0 € (ROI 1%, myy vinted ~19 €; brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798579184,
+  "resale": 19,
+  "profit": 0,
+  "roi": 0.01,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
+   "osto 11 € + toimitus = 17 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "Y1eBbNDSUJ",
   "brand": "Stone Island",
   "title": "Stone Island T-paita",
@@ -59463,46 +59500,6 @@
     "laukku: väärennetyimpiä tuotetyyppejä",
     "yksityismyyjä, ei tarkastusta",
     "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "Pi5a1eicIk",
-  "brand": "Celine",
-  "title": "Celine Solmio",
-  "price": 43.0,
-  "value": 111,
-  "score": 2.58,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/Pi5a1eicIk",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/Pi5a1eicIk-3703-single.jpg",
-  "reasons": [
-   "taso A",
-   "silkki ×1.05",
-   "céline ×1.2",
-   "Sellpyn mediaani tälle brändille 158 €",
-   "Japanissa myyty (asuste) mediaani 11 € (n=25)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795718455,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
   }
  }
