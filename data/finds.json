@@ -1,5 +1,45 @@
 [
  {
+  "id": "jYx1ReoFQI",
+  "brand": "Bally",
+  "title": "Bally Loafers TARA 2A",
+  "price": 23.0,
+  "value": 108,
+  "score": 4.69,
+  "label": "🚨 INSANE",
+  "category": "kengät",
+  "condition": "Hyväksyttävä",
+  "size": "SHOES-EU-44",
+  "link": "https://www.sellpy.fi/item/jYx1ReoFQI",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-10/n9OHAgNBa4-0c70-0.jpg",
+  "reasons": [
+   "taso C",
+   "leather ×1.1",
+   "Sellpyn mediaani tälle brändille 102 €",
+   "kate ~27 € (ROI 94%, myy grailed ~81 €; brändiarvio ~81 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798571362,
+  "resale": 81,
+  "profit": 27,
+  "roi": 0.94,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~81 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~81 € → käteen ~56 € kulujen ja tinkimisen jälkeen",
+   "osto 23 € + toimitus = 29 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
+   ]
+  }
+ },
+ {
   "id": "Nbyljyg5yB",
   "brand": "Jil Sander",
   "title": "Jil Sander Lyhythihainen pusero",
@@ -59449,49 +59489,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "ELBTnuQBJz",
-  "brand": "Stone Island",
-  "title": "Stone Island Lyhythihainen pusero",
-  "price": 90.0,
-  "value": 157,
-  "score": 1.74,
-  "label": "💎 HARVINAINEN",
-  "category": "neule",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/ELBTnuQBJz",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-21/ELBTnuQBJz-ef84-0.jpg",
-  "reasons": [
-   "taso B",
-   "shadow project ×1.6",
-   "harvinainen: shadow project",
-   "Sellpyn mediaani tälle brändille 115 €",
-   "⚠️ kate ~-14 € (ROI -15%, myy grailed ~118 €; brändiarvio ~118 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795718456,
-  "resale": 118,
-  "profit": -14,
-  "roi": -0.15,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~118 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~118 € → käteen ~82 € kulujen ja tinkimisen jälkeen",
-   "osto 90 € + toimitus = 96 €"
-  ],
-  "risk": {
-   "fake": 13,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
-    "selviä käytön jälkiä/vikoja"
-   ]
   }
  }
 ]

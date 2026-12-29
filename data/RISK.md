@@ -25,9 +25,9 @@
 |---|---|---|---|
 | muu | 399 | 31% | 12% |
 | takki | 291 | 34% | 21% |
-| kengät | 181 | 56% | 27% |
+| kengät | 182 | 56% | 27% |
 | asuste | 159 | 86% | 3% |
-| neule | 113 | 15% | 10% |
+| neule | 112 | 15% | 9% |
 | housut | 103 | 5% | 19% |
 | laukku | 65 | 57% | 12% |
 | t-paita | 27 | 41% | 48% |
@@ -57,9 +57,9 @@
 | Hermès | 7 | 86% | 0% |
 | Loewe | 6 | 83% | 0% |
 | Dior | 38 | 82% | 5% |
+| Stone Island | 10 | 80% | 40% |
 | Gucci | 15 | 80% | 20% |
 | Supreme | 14 | 79% | 43% |
-| Stone Island | 11 | 73% | 45% |
 | Dolce & Gabbana | 6 | 67% | 33% |
 | Yves Saint Laurent | 15 | 67% | 27% |
 | Givenchy | 6 | 67% | 33% |
