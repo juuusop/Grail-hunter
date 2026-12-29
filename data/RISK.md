@@ -2,19 +2,19 @@
 
 1391 löytöä (data/finds.json). Heuristiikka: risk.py.
 
-- korkea feikkiriski: **8%**, keskitaso: 31%
-- kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
+- korkea feikkiriski: **9%**, keskitaso: 31%
+- kulunut/huono kunto: **16%**, kunto ei tiedossa: 13%
 
 ## Alustoittain
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
 | sellpy.fi | 1046 | 0% | 26% | 20% | 0% |
-| marktplaats.nl | 135 | 34% | 43% | 7% | 7% |
-| tori.fi | 95 | 44% | 46% | 0% | 100% |
+| marktplaats.nl | 134 | 34% | 43% | 7% | 7% |
+| tori.fi | 96 | 45% | 46% | 0% | 100% |
 | blocket.se | 39 | 31% | 64% | 0% | 100% |
-| 2dehands.be | 32 | 31% | 50% | 0% | 9% |
-| emmy.fi | 18 | 0% | 22% | 0% | 0% |
+| 2dehands.be | 31 | 32% | 48% | 0% | 10% |
+| emmy.fi | 19 | 0% | 21% | 0% | 0% |
 | dba.dk | 15 | 33% | 47% | 0% | 100% |
 | finn.no | 9 | 22% | 67% | 0% | 100% |
 | huuto.net | 2 | 50% | 50% | 0% | 100% |
@@ -24,11 +24,11 @@
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
 | muu | 396 | 32% | 12% |
-| takki | 303 | 35% | 21% |
-| kengät | 178 | 55% | 27% |
+| takki | 302 | 35% | 21% |
+| kengät | 179 | 55% | 27% |
 | asuste | 158 | 85% | 3% |
-| neule | 117 | 17% | 9% |
-| housut | 99 | 5% | 19% |
+| neule | 116 | 16% | 9% |
+| housut | 100 | 5% | 19% |
 | laukku | 62 | 56% | 15% |
 | huppari | 25 | 20% | 24% |
 | t-paita | 23 | 35% | 43% |
@@ -47,11 +47,11 @@
 | Celine | 14 | 100% | 7% |
 | Bottega Veneta | 9 | 100% | 11% |
 | Fendi | 4 | 100% | 25% |
-| Moncler | 68 | 96% | 7% |
+| Moncler | 67 | 96% | 7% |
 | Canada Goose | 59 | 95% | 8% |
 | Arc'teryx | 145 | 94% | 1% |
 | Saint Laurent | 13 | 92% | 15% |
-| Balenciaga | 24 | 88% | 12% |
+| Balenciaga | 23 | 87% | 13% |
 | Hermès | 7 | 86% | 0% |
 | Valentino | 20 | 85% | 5% |
 | Prada | 20 | 85% | 20% |
@@ -63,7 +63,7 @@
 | Yves Saint Laurent | 15 | 67% | 27% |
 | Givenchy | 6 | 67% | 33% |
 | Rick Owens | 3 | 67% | 0% |
-| Louis Vuitton | 24 | 62% | 12% |
+| Louis Vuitton | 25 | 64% | 12% |
 | Tom Ford | 22 | 55% | 0% |
 
 ## Riskisimmät löydöt
