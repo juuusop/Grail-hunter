@@ -1,5 +1,83 @@
 [
  {
+  "id": "RJzEgQEPJD",
+  "brand": "Hannes Roether",
+  "title": "Hannes Roether Pullover",
+  "price": 31.0,
+  "value": 72,
+  "score": 2.32,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "MEN-INT-XL",
+  "link": "https://www.sellpy.fi/item/RJzEgQEPJD",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-16/VFzeRCUEN7-281e-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 65 €",
+   "kate ~0 € (ROI 1%, myy grailed ~54 €; brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798549731,
+  "resale": 54,
+  "profit": 0,
+  "roi": 0.01,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~54 € → käteen ~37 € kulujen ja tinkimisen jälkeen",
+   "osto 31 € + toimitus = 37 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "7DUKCDDBrr",
+  "brand": "Giorgio Armani",
+  "title": "Giorgio Armani Aurinkolasit GA 553/S",
+  "price": 20.0,
+  "value": 130,
+  "score": 6.48,
+  "label": "🚨 INSANE",
+  "category": "laukku",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/7DUKCDDBrr",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/b55maZiqUC-8b8f-single.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 56 €",
+   "kate ~40 € (ROI 156%, myy vestiaire ~98 €; brändiarvio ~98 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798549731,
+  "resale": 98,
+  "profit": 40,
+  "roi": 1.56,
+  "exit": "vestiaire",
+  "resale_why": [
+   "brändiarvio ~98 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vestiaire ~98 € → käteen ~66 € kulujen ja tinkimisen jälkeen",
+   "osto 20 € + toimitus = 26 €"
+  ],
+  "risk": {
+   "fake": 15,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "Xp2qmVdnea",
   "brand": "Tod's",
   "title": "Tod's Lenkkarit",
@@ -59352,94 +59430,6 @@
    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
    "myynti grailed ~177 € → käteen ~123 € kulujen ja tinkimisen jälkeen",
    "osto 122 € + toimitus = 122 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "blocket-28537734",
-  "brand": "Moncler · Blocket 🇸🇪",
-  "title": "Moncler jacka",
-  "price": 121.78,
-  "value": 334,
-  "score": 2.75,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.blocket.se/recommerce/forsale/item/28537734",
-  "image": "https://images.blocketcdn.se/dynamic/default/item/28537734/3c88a321-66e8-4e33-8d48-2c5d9a7c4457",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=57)",
-   "kate ~2 € (ROI 1%, myy grailed ~177 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso)",
-   "1200 SEK + ~15 € posti = 122 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "blocket",
-  "old_price": null,
-  "ts": 1795671321,
-  "resale": 177,
-  "profit": 2,
-  "roi": 0.01,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~177 € → käteen ~123 € kulujen ja tinkimisen jälkeen",
-   "osto 122 € + toimitus = 122 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "blocket-18183305",
-  "brand": "Moncler · Blocket 🇸🇪",
-  "title": "Moncler Hendaye Jacka",
-  "price": 157.37,
-  "value": 334,
-  "score": 2.12,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.blocket.se/recommerce/forsale/item/18183305",
-  "image": "https://images.blocketcdn.se/dynamic/default/item/18183305/55efe91d-4f01-4207-99f1-22946a4901b2",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=57)",
-   "⚠️ kate ~-34 € (ROI -22%, myy grailed ~177 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso)",
-   "1600 SEK + ~15 € posti = 157 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "blocket",
-  "old_price": null,
-  "ts": 1795671321,
-  "resale": 177,
-  "profit": -34,
-  "roi": -0.22,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~177 € → käteen ~123 € kulujen ja tinkimisen jälkeen",
-   "osto 157 € + toimitus = 157 €"
   ],
   "risk": {
    "fake": 40,
