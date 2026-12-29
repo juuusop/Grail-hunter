@@ -1,14 +1,85 @@
 [
  {
-  "id": "tori-51673127",
-  "brand": "Canada Goose · Tori",
-  "title": "Canada Goose Lodge Hoody – miesten untuvatakki",
-  "price": 180.0,
-  "value": 380,
-  "score": 2.11,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
+  "id": "6JyVG0w3Tv",
+  "brand": "Salomon",
+  "title": "Salomon Näyttö",
+  "price": 16.0,
+  "value": 40,
+  "score": 2.5,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "ONE SIZE",
+  "link": "https://www.sellpy.fi/item/6JyVG0w3Tv",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-7/6JyVG0w3Tv-f680-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 45 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798569561,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "HixRkIDw8v",
+  "brand": "Salomon",
+  "title": "Salomon Urheilupaita",
+  "price": 10.0,
+  "value": 25,
+  "score": 2.5,
+  "label": "🔥 KOVA DIILI",
+  "category": "t-paita",
+  "condition": "Erittäin hyvä",
+  "size": "WMN-INT-XL",
+  "link": "https://www.sellpy.fi/item/HixRkIDw8v",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-j-1/VOhJ5BoUWZ-bc5e-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 45 €",
+   "⚠️ kate ~-4 € (ROI -26%, myy vinted ~13 €; brändiarvio ~19 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798569561,
+  "resale": 13,
+  "profit": -4,
+  "roi": -0.26,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~19 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~13 € → käteen ~12 € kulujen ja tinkimisen jälkeen",
+   "osto 10 € + toimitus = 16 €",
+   "t-paita: matala kate-kategoria, paljon tarjontaa"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "5LqDojAVz6",
+  "brand": "Jean Paul Gaultier",
+  "title": "Jean Paul Gaultier Kalvosinnapit",
+  "price": 47.0,
+  "value": 120,
+  "score": 2.55,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
   "size": "-",
   "link": "https://www.tori.fi/recommerce/forsale/item/51673127",
   "image": "https://img.tori.net/dynamic/default/item/51673127/8593e390-3680-498b-bb97-fdec6f519e87",
@@ -59451,43 +59522,6 @@
    "cond": "kulunut",
    "why": [
     "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
-   ]
-  }
- },
- {
-  "id": "Ekgo0EeeL7",
-  "brand": "Giorgio Armani",
-  "title": "Giorgio Armani Rannekello AR11053",
-  "price": 80.0,
-  "value": 86,
-  "score": 1.08,
-  "label": "💎 HARVINAINEN",
-  "category": "muu",
-  "condition": "Hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/Ekgo0EeeL7",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/Ekgo0EeeL7-7f44-single.jpg",
-  "reasons": [
-   "taso C",
-   "harvinainen: mesh",
-   "Sellpyn mediaani tälle brändille 57 €",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795718456,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 8,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
   }
  }
