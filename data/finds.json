@@ -1,5 +1,131 @@
 [
  {
+  "id": "tori-51556734",
+  "brand": "Chanel · Tori",
+  "title": "Chanel kengät",
+  "price": 130.0,
+  "value": 532,
+  "score": 4.09,
+  "label": "🚨 INSANE",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51556734",
+  "image": "https://img.tori.net/dynamic/default/item/51556734/979a0f46-3775-4311-ac6d-53fdff05dbb4",
+  "reasons": [
+   "taso S",
+   "Sellpyn mediaani tälle brändille 124 €",
+   "Japanissa myyty (kengät) mediaani 74 € (n=10)",
+   "⚠️ kate ~-104 € (ROI -76%, myy grailed ~48 €; Yahoo JP toteutuneet (kengät): mediaani 74 €, p25 51 € (n=10) → geneerinen ~62 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1798511397,
+  "resale": 48,
+  "profit": -104,
+  "roi": -0.76,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 74 €, p25 51 € (n=10) → geneerinen ~62 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~48 € → käteen ~33 € kulujen ja tinkimisen jälkeen",
+   "osto 130 € + toimitus = 137 €"
+  ],
+  "risk": {
+   "fake": 65,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "tori-51647608",
+  "brand": "Visvim · Tori",
+  "title": "Visvim Skagway Hi -tennarit, musta denim/mokka, koko US 11 (n. 45)",
+  "price": 155.0,
+  "value": 465,
+  "score": 3.0,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51647608",
+  "image": "https://img.tori.net/dynamic/default/item/51647608/0c76a079-a236-47fa-a1fb-11dea58337a7",
+  "reasons": [
+   "harvinainen brändi",
+   "taso S",
+   "Japanissa myyty (kengät) mediaani 260 € (n=7)",
+   "⚠️ kate ~-18 € (ROI -11%, myy grailed ~207 €; Yahoo JP toteutuneet (kengät): mediaani 260 €, p25 51 € (n=7) → geneerinen ~156 € × 1.4 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1798511397,
+  "resale": 207,
+  "profit": -18,
+  "roi": -0.11,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 260 €, p25 51 € (n=7) → geneerinen ~156 € × 1.4 EU-taso",
+   "myynti grailed ~207 € → käteen ~144 € kulujen ja tinkimisen jälkeen",
+   "osto 155 € + toimitus = 162 €"
+  ],
+  "risk": {
+   "fake": 4,
+   "fake_level": "matala",
+   "cond": "?",
+   "why": [
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2481897397",
+  "brand": "Acronym · Marktplaats 🇳🇱",
+  "title": "OG NIKELAB ACG RESPONDER RUGZAK ACRONYM SHADOW PROJECT",
+  "price": 370.0,
+  "value": 336,
+  "score": 0.91,
+  "label": "💎 HARVINAINEN",
+  "category": "muu",
+  "condition": "Gebruikt",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-rugtassen/m2481897397-og-nikelab-acg-responder-rugzak-acronym-shadow-project",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7daf8595-0f1a-4e8f-a5a8-3cba6d965f00?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "harvinainen brändi",
+   "taso S",
+   "harvinainen: shadow project",
+   "Japanissa myyty mediaani 228 € (n=100)",
+   "⚠️ kate ~-194 € (ROI -52%, myy grailed ~252 €; brändiarvio ~252 € (ei mallivertailua eikä Yahoo-dataa))",
+   "350 EUR + ~20 € posti = 370 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798511397,
+  "resale": 252,
+  "profit": -194,
+  "roi": -0.52,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~252 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~252 € → käteen ~176 € kulujen ja tinkimisen jälkeen",
+   "osto 370 € + toimitus = 370 €"
+  ],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "iKAt2Mawu5",
   "brand": "Tuntematon (haku: tabi)",
   "title": "Sukat",
@@ -59367,122 +59493,6 @@
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
     "selviä käytön jälkiä/vikoja"
    ]
-  }
- },
- {
-  "id": "lwFCJEPmZg",
-  "brand": "Valentino",
-  "title": "Valentino Reppu",
-  "price": 53.0,
-  "value": 162,
-  "score": 3.06,
-  "label": "🔥 KOVA DIILI",
-  "category": "laukku",
-  "condition": "Hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/lwFCJEPmZg",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-6-k-21/NCSVQH2Dxd-eb62-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 136 €",
-   "Japanissa myyty mediaani 17 € (n=43)",
-   "kate ~24 € (ROI 40%, myy vestiaire ~122 €; brändiarvio ~122 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795652480,
-  "resale": 122,
-  "profit": 24,
-  "roi": 0.4,
-  "exit": "vestiaire",
-  "resale_why": [
-   "brändiarvio ~122 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vestiaire ~122 € → käteen ~83 € kulujen ja tinkimisen jälkeen",
-   "osto 53 € + toimitus = 59 €"
-  ],
-  "risk": {
-   "fake": 29,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "laukku: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "x6T0djRemH",
-  "brand": "Private White V.C.",
-  "title": "Private White Lyhythihainen pusero",
-  "price": 39.0,
-  "value": 200,
-  "score": 5.13,
-  "label": "🚨 INSANE",
-  "category": "neule",
-  "condition": "Erittäin hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/x6T0djRemH",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-7-k-2/Ni6FzVUXCd-083d-0.jpg",
-  "reasons": [
-   "taso B",
-   "Japanissa myyty mediaani 104 € (n=7)",
-   "💰 kate ~60 € (ROI 133%, myy grailed ~150 €; brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795652480,
-  "resale": 150,
-  "profit": 60,
-  "roi": 1.33,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~150 € → käteen ~104 € kulujen ja tinkimisen jälkeen",
-   "osto 39 € + toimitus = 45 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "DKTenXXdlq",
-  "brand": "Norse Projects",
-  "title": "Norse Projects Paita",
-  "price": 15.0,
-  "value": 48,
-  "score": 3.2,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/DKTenXXdlq",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-3/WHTvMGaV1V-9ebc-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 28 €",
-   "kate ~2 € (ROI 9%, myy vinted ~25 €; brändiarvio ~36 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795652480,
-  "resale": 25,
-  "profit": 2,
-  "roi": 0.09,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~36 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~25 € → käteen ~23 € kulujen ja tinkimisen jälkeen",
-   "osto 15 € + toimitus = 21 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
