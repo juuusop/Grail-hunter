@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 29.12.2026 23:19 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 29.12.2026 23:38 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 29.12.2026 23:19 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/portemonnees/m2482105555-goyard-bag-green-blue"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4b0e6450-623e-4b87-83c8-43e670b84a9d?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Goyard · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/portemonnees/m2482105555-goyard-bag-green-blue)**<br>Goyard Bag Green blue | **110 €**<br>arvio ~378 €<br>kate ~37 €<br>⚠️ feikkiriski 80 | 3.44 | laukku<br>- | 29.12. 23:38 |
 | <a href="https://www.sellpy.fi/item/S4YWzcItiq"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-14/5JL9LxHpn6-8891-0.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Our Legacy](https://www.sellpy.fi/item/S4YWzcItiq)**<br>Our Legacy Paita 1980-81 | **26 €** (oli 27)<br>arvio ~62 €<br>kate ~0 €<br>🩹 kunto: kulunut | 2.37 | muu<br>MEN-EU-52 | 29.12. 23:19 |
 | <a href="https://www.sellpy.fi/item/TZpq02lz8R"><img src="https://prod.images.sellpy.net/photoRobot-manual-15-l-1/IRAEX36gpz-180c-single.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Max Mara](https://www.sellpy.fi/item/TZpq02lz8R)**<br>MaxMara Vyö | **18 €** (oli 19)<br>arvio ~57 €<br>kate ~6 € | 3.18 | asuste<br>BELTS-CM-75 | 29.12. 22:09 |
 | <a href="https://www.sellpy.fi/item/H0sFn8PhD4"><img src="https://prod.images.sellpy.net/photoRobot-standard-15-k-10/P85mimIYlS-9df2-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Stenströms](https://www.sellpy.fi/item/H0sFn8PhD4)**<br>Stenströms Paita | **11 €**<br>arvio ~36 €<br>kate ~0 € | 3.27 | muu<br>MEN-EU_COLLAR-44 | 29.12. 21:19 |
@@ -110,4 +111,3 @@ Päivitetty 29.12.2026 23:19 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-rugtassen/m2481897397-og-nikelab-acg-responder-rugzak-acronym-shadow-project"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7daf8595-0f1a-4e8f-a5a8-3cba6d965f00?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Acronym · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-rugtassen/m2481897397-og-nikelab-acg-responder-rugzak-acronym-shadow-project)**<br>OG NIKELAB ACG RESPONDER RUGZAK ACRONYM SHADOW PROJECT | **370 €**<br>arvio ~336 €<br>kate ~-194 €<br>🩹 kunto: kulunut | 0.91 | muu<br>- | 29.12. 02:29 |
 | <a href="https://www.sellpy.fi/item/iKAt2Mawu5"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-1/iKAt2Mawu5-8ea6-0-timed-sequence.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Tuntematon (haku: tabi)](https://www.sellpy.fi/item/iKAt2Mawu5)**<br>Sukat | **11 €** (oli 13)<br>arvio ~71 € | 6.49 | asuste<br>SOCKS-EU-38/42 | 29.12. 01:06 |
 | <a href="https://www.sellpy.fi/item/wtweQ6uEX8"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-5/wtweQ6uEX8-cecd-0.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Mei Mei (haku: tabi)](https://www.sellpy.fi/item/wtweQ6uEX8)**<br>Mei Mei Tossut | **12 €** (oli 13)<br>arvio ~238 € | 19.83 | kengät<br>SHOES-EU-44 | 28.12. 21:56 |
-| <a href="https://www.sellpy.fi/item/bdhwViQaxX"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-7/bdhwViQaxX-b986-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/bdhwViQaxX)**<br>Arc'teryx Pipo | **25 €**<br>arvio ~67 €<br>kate ~-6 €<br>🟡 feikkiriski 27 | 2.69 | asuste<br>ONE SIZE | 28.12. 21:26 |

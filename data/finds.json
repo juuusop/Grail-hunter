@@ -1,5 +1,48 @@
 [
  {
+  "id": "marktplaats-m2482105555",
+  "brand": "Goyard · Marktplaats 🇳🇱",
+  "title": "Goyard Bag Green blue",
+  "price": 110.0,
+  "value": 378,
+  "score": 3.44,
+  "label": "🔥 KOVA DIILI",
+  "category": "laukku",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/portemonnees/m2482105555-goyard-bag-green-blue",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4b0e6450-623e-4b87-83c8-43e670b84a9d?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Japanissa myyty (laukku) mediaani 345 € (n=27)",
+   "kate ~37 € (ROI 33%, myy vestiaire ~216 €; Yahoo JP toteutuneet (laukku): mediaani 345 €, p25 165 € (n=27) → geneerinen ~255 € × 1.15 EU-taso)",
+   "90 EUR + ~20 € posti = 110 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798587502,
+  "resale": 216,
+  "profit": 37,
+  "roi": 0.33,
+  "exit": "vestiaire",
+  "resale_why": [
+   "Yahoo JP toteutuneet (laukku): mediaani 345 €, p25 165 € (n=27) → geneerinen ~255 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti vestiaire ~216 € → käteen ~147 € kulujen ja tinkimisen jälkeen",
+   "osto 110 € + toimitus = 110 €"
+  ],
+  "risk": {
+   "fake": 80,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "S4YWzcItiq",
   "brand": "Our Legacy",
   "title": "Our Legacy Paita 1980-81",
@@ -59468,43 +59511,6 @@
     "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
-  }
- },
- {
-  "id": "JIzjJZ0UBX",
-  "brand": "Tiger of Sweden",
-  "title": "Tiger of Sweden Puvunhousut",
-  "price": 11.0,
-  "value": 40,
-  "score": 3.68,
-  "label": "🔥 KOVA DIILI",
-  "category": "housut",
-  "condition": "Erittäin hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/JIzjJZ0UBX",
-  "image": "https://prod.images.sellpy.net/photoRobot-hanging-16-k-1/45h4cjQqJG-840f-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 24 €",
-   "kate ~2 € (ROI 12%, myy vinted ~21 €; brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795744683,
-  "resale": 21,
-  "profit": 2,
-  "roi": 0.12,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~21 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 11 € + toimitus = 17 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
