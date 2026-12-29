@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 29.12.2026 13:48 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 29.12.2026 14:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 29.12.2026 13:48 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/VBcgFQ6zLH"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-3/v2RQqxUomf-71e5-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Salomon](https://www.sellpy.fi/item/VBcgFQ6zLH)**<br>Salomon Selkäsuoja | **39 €**<br>arvio ~36 €<br>kate ~-28 € | 0.92 | muu<br>- | 29.12. 14:08 |
 | <a href="https://www.sellpy.fi/item/3drPNQITgy"><img src="https://prod.images.sellpy.net/photoRobot-hanging-10-k-3/kk1iEILDJL-772a-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Totême](https://www.sellpy.fi/item/3drPNQITgy)**<br>Totême Maxi-hame | **21 €**<br>arvio ~88 €<br>kate ~19 € | 4.19 | muu<br>ONE SIZE | 29.12. 13:48 |
 | <a href="https://www.sellpy.fi/item/1ElXmkwRCf"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-6/kheZYvu0gZ-c917-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Tiger of Sweden](https://www.sellpy.fi/item/1ElXmkwRCf)**<br>Tiger of Sweden Bleiseri | **14 €**<br>arvio ~65 €<br>kate ~11 € | 4.63 | takki<br>MEN-EU-54 | 29.12. 13:48 |
 | <a href="https://www.sellpy.fi/item/yWr9VC3Bot"><img src="https://prod.images.sellpy.net/photoRobot-hanging-8-k-2/Sg1H3FWsnz-b2d1-0.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/yWr9VC3Bot)**<br>New Balance Olohousut | **22 €** (oli 24)<br>arvio ~96 € | 4.28 | housut<br>MEN-INT-L | 29.12. 13:38 |
@@ -110,4 +111,3 @@ Päivitetty 29.12.2026 13:48 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/TZ53DD7xi0"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-7/TZ53DD7xi0-95d1-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/TZ53DD7xi0)**<br>Arc'teryx Pipo | **25 €**<br>arvio ~67 €<br>kate ~-6 €<br>🟡 feikkiriski 27 | 2.69 | asuste<br>ONE SIZE | 28.12. 20:16 |
 | <a href="https://www.sellpy.fi/item/IMHa9IjDhy"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-7/IMHa9IjDhy-81e2-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/IMHa9IjDhy)**<br>Arc'teryx Pipo | **25 €**<br>arvio ~67 €<br>kate ~-6 €<br>🟡 feikkiriski 27 | 2.69 | asuste<br>ONE SIZE | 28.12. 20:16 |
 | <a href="https://www.sellpy.fi/item/REHl0tGzCP"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-7/REHl0tGzCP-1498-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/REHl0tGzCP)**<br>Arc'teryx Pipo | **25 €**<br>arvio ~67 €<br>kate ~-6 €<br>🟡 feikkiriski 27 | 2.69 | asuste<br>HATS-INT-S | 28.12. 20:16 |
-| <a href="https://www.sellpy.fi/item/ZRlD5miAjn"><img src="https://prod.images.sellpy.net/photoRobot-standard-7-k-7/ZRlD5miAjn-f307-0.jpg" width="90"></a> | ✅ DIILI<br>**[Salomon](https://www.sellpy.fi/item/ZRlD5miAjn)**<br>Salomon Urheilupaita | **19 €**<br>arvio ~40 €<br>kate ~-6 € | 2.11 | muu<br>MEN-INT-L | 28.12. 20:16 |

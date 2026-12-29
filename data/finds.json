@@ -1,5 +1,43 @@
 [
  {
+  "id": "VBcgFQ6zLH",
+  "brand": "Salomon",
+  "title": "Salomon Selkäsuoja",
+  "price": 39.0,
+  "value": 36,
+  "score": 0.92,
+  "label": "💎 HARVINAINEN",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/VBcgFQ6zLH",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-3/v2RQqxUomf-71e5-0.jpg",
+  "reasons": [
+   "taso C",
+   "harvinainen: verkko",
+   "Sellpyn mediaani tälle brändille 45 €",
+   "⚠️ kate ~-28 € (ROI -62%, myy vinted ~19 €; brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798553332,
+  "resale": 19,
+  "profit": -28,
+  "roi": -0.62,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
+   "osto 39 € + toimitus = 45 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "3drPNQITgy",
   "brand": "Totême",
   "title": "Totême Maxi-hame",
@@ -59390,40 +59428,6 @@
   ],
   "risk": {
    "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "CBxYhGxLbM",
-  "brand": "Nike (haku: sacai)",
-  "title": "Nike Lenkkarit Nike sacai",
-  "price": 73.0,
-  "value": 210,
-  "score": 2.88,
-  "label": "📉 🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Hyvä",
-  "size": "SHOES-EU-44",
-  "link": "https://www.sellpy.fi/item/CBxYhGxLbM",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-5/CBxYhGxLbM-b2d4-0.jpg",
-  "reasons": [
-   "hinta laski 76 → 73 €",
-   "tiedoissa 'sacai', brändiksi listattu 'Nike'",
-   "runway ×1.4",
-   "harvinainen: runway"
-  ],
-  "source": "haku",
-  "old_price": 76.0,
-  "ts": 1795682722,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 2,
    "fake_level": "matala",
    "cond": "ok",
    "why": []
