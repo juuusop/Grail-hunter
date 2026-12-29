@@ -1,5 +1,124 @@
 [
  {
+  "id": "JTcFE7jKT1",
+  "brand": "Rick Owens",
+  "title": "Rick Owens Kangaslaukku",
+  "price": 48.0,
+  "value": 102,
+  "score": 2.13,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/JTcFE7jKT1",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/7yVeKG7NmG-7945-0-timed-sequence.jpg",
+  "reasons": [
+   "taso A",
+   "kangaslaukku ×0.4",
+   "Sellpyn mediaani tälle brändille 150 €",
+   "Japanissa myyty (muu) mediaani 274 € (n=37)",
+   "💰 kate ~109 € (ROI 202%, myy grailed ~233 €; Yahoo JP toteutuneet (muu): mediaani 274 €, p25 131 € (n=37) → geneerinen ~202 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798547329,
+  "resale": 233,
+  "profit": 109,
+  "roi": 2.02,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 274 €, p25 131 € (n=37) → geneerinen ~202 € × 1.15 EU-taso",
+   "myynti grailed ~233 € → käteen ~163 € kulujen ja tinkimisen jälkeen",
+   "osto 48 € + toimitus = 54 €"
+  ],
+  "risk": {
+   "fake": 18,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "MhjvpHYqWL",
+  "brand": "Supreme",
+  "title": "Supreme Reppu",
+  "price": 135.0,
+  "value": 245,
+  "score": 1.81,
+  "label": "💎 HARVINAINEN",
+  "category": "laukku",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/MhjvpHYqWL",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-6-k-21/I7w8XSvoVW-db4f-0.jpg",
+  "reasons": [
+   "taso B",
+   "runway ×1.4",
+   "box logo ×1.8",
+   "harvinainen: runway",
+   "Sellpyn mediaani tälle brändille 75 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798547329,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 29,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "HWeI8wB35N",
+  "brand": "Hope",
+  "title": "HOPE Stockholm Housut",
+  "price": 17.0,
+  "value": 54,
+  "score": 3.18,
+  "label": "🔥 KOVA DIILI",
+  "category": "housut",
+  "condition": "Erittäin hyvä",
+  "size": "WMN-EU-48",
+  "link": "https://www.sellpy.fi/item/HWeI8wB35N",
+  "image": "https://prod.images.sellpy.net/photoRobot-hanging-9-k-15/yEu5QVqXUp-419e-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 40 €",
+   "kate ~3 € (ROI 11%, myy vinted ~28 €; brändiarvio ~40 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798547329,
+  "resale": 28,
+  "profit": 3,
+  "roi": 0.11,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~40 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~28 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
+   "osto 17 € + toimitus = 23 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "brjUB8pecr",
   "brand": "Dsquared2",
   "title": "Dsquared2 Vyö Icon",
@@ -59326,139 +59445,6 @@
   ],
   "risk": {
    "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "dba-27114293",
-  "brand": "Moncler · DBA 🇩🇰",
-  "title": "Moncler maya jakke",
-  "price": 84.89,
-  "value": 217,
-  "score": 2.56,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.dba.dk/recommerce/forsale/item/27114293",
-  "image": "https://images.dbastatic.dk/dynamic/default/item/27114293/c382e381-e89a-4976-86a1-8c2c7b36d0ae",
-  "reasons": [
-   "taso A",
-   "maya ×1.3",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty (muu) mediaani 183 € (n=14)",
-   "⚠️ kate ~-9 € (ROI -10%, myy grailed ~109 €; Yahoo JP toteutuneet (muu): mediaani 183 €, p25 103 € (n=14) → geneerinen ~143 € × 1.15 EU-taso)",
-   "500 DKK + ~18 € posti = 85 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "dba",
-  "old_price": null,
-  "ts": 1795671321,
-  "resale": 109,
-  "profit": -9,
-  "roi": -0.1,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (muu): mediaani 183 €, p25 103 € (n=14) → geneerinen ~143 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~109 € → käteen ~76 € kulujen ja tinkimisen jälkeen",
-   "osto 85 € + toimitus = 85 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "dba-27079748",
-  "brand": "Moncler · DBA 🇩🇰",
-  "title": "Moncler cardigan",
-  "price": 98.27,
-  "value": 209,
-  "score": 2.13,
-  "label": "✅ DIILI",
-  "category": "neule",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.dba.dk/recommerce/forsale/item/27079748",
-  "image": "https://images.dbastatic.dk/dynamic/default/item/27079748/1e444ad9-0bda-4e04-9c18-c23a8783c2fb",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty mediaani 227 € (n=80)",
-   "⚠️ kate ~-22 € (ROI -22%, myy grailed ~110 €; brändiarvio ~157 € (ei mallivertailua eikä Yahoo-dataa))",
-   "600 DKK + ~18 € posti = 98 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "dba",
-  "old_price": null,
-  "ts": 1795671321,
-  "resale": 110,
-  "profit": -22,
-  "roi": -0.22,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~157 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~110 € → käteen ~76 € kulujen ja tinkimisen jälkeen",
-   "osto 98 € + toimitus = 98 €"
-  ],
-  "risk": {
-   "fake": 28,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "dba-27079725",
-  "brand": "Moncler · DBA 🇩🇰",
-  "title": "Moncler cardigan",
-  "price": 98.27,
-  "value": 209,
-  "score": 2.13,
-  "label": "✅ DIILI",
-  "category": "neule",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.dba.dk/recommerce/forsale/item/27079725",
-  "image": "https://images.dbastatic.dk/dynamic/default/item/27079725/37564edd-37d3-4ebc-94f9-f87b772b7d02",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty mediaani 227 € (n=80)",
-   "⚠️ kate ~-22 € (ROI -22%, myy grailed ~110 €; brändiarvio ~157 € (ei mallivertailua eikä Yahoo-dataa))",
-   "600 DKK + ~18 € posti = 98 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "dba",
-  "old_price": null,
-  "ts": 1795671321,
-  "resale": 110,
-  "profit": -22,
-  "roi": -0.22,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~157 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~110 € → käteen ~76 € kulujen ja tinkimisen jälkeen",
-   "osto 98 € + toimitus = 98 €"
-  ],
-  "risk": {
-   "fake": 28,
    "fake_level": "keski",
    "cond": "?",
    "why": [

@@ -3,19 +3,19 @@
 1391 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **8%**, keskitaso: 31%
-- kulunut/huono kunto: **16%**, kunto ei tiedossa: 13%
+- kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
 
 ## Alustoittain
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1048 | 0% | 26% | 20% | 0% |
+| sellpy.fi | 1051 | 0% | 26% | 20% | 0% |
 | marktplaats.nl | 132 | 34% | 42% | 8% | 8% |
 | tori.fi | 96 | 45% | 46% | 0% | 100% |
 | blocket.se | 39 | 31% | 64% | 0% | 100% |
 | 2dehands.be | 31 | 32% | 48% | 0% | 10% |
 | emmy.fi | 19 | 0% | 21% | 0% | 0% |
-| dba.dk | 15 | 33% | 47% | 0% | 100% |
+| dba.dk | 12 | 42% | 33% | 0% | 100% |
 | finn.no | 9 | 22% | 67% | 0% | 100% |
 | huuto.net | 2 | 50% | 50% | 0% | 100% |
 
@@ -23,13 +23,13 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 397 | 32% | 12% |
+| muu | 397 | 31% | 12% |
 | takki | 301 | 35% | 21% |
 | kengät | 178 | 55% | 27% |
 | asuste | 159 | 86% | 3% |
-| neule | 116 | 16% | 9% |
-| housut | 100 | 5% | 19% |
-| laukku | 62 | 56% | 15% |
+| neule | 114 | 15% | 10% |
+| housut | 101 | 5% | 19% |
+| laukku | 63 | 57% | 14% |
 | huppari | 25 | 20% | 24% |
 | t-paita | 23 | 35% | 43% |
 | kauluspaita | 20 | 10% | 10% |
@@ -47,7 +47,7 @@
 | Celine | 14 | 100% | 7% |
 | Bottega Veneta | 9 | 100% | 11% |
 | Fendi | 4 | 100% | 25% |
-| Moncler | 66 | 95% | 8% |
+| Moncler | 63 | 95% | 8% |
 | Canada Goose | 59 | 95% | 8% |
 | Arc'teryx | 145 | 94% | 1% |
 | Saint Laurent | 13 | 92% | 15% |
@@ -58,13 +58,13 @@
 | Loewe | 6 | 83% | 0% |
 | Dior | 38 | 82% | 5% |
 | Gucci | 15 | 80% | 20% |
-| Supreme | 13 | 77% | 46% |
+| Supreme | 14 | 79% | 43% |
 | Stone Island | 10 | 70% | 40% |
 | Yves Saint Laurent | 15 | 67% | 27% |
 | Givenchy | 6 | 67% | 33% |
-| Rick Owens | 3 | 67% | 0% |
 | Louis Vuitton | 25 | 64% | 12% |
 | Tom Ford | 22 | 55% | 0% |
+| Acne Studios | 15 | 53% | 33% |
 
 ## Riskisimmät löydöt
 
