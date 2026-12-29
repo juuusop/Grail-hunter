@@ -1,5 +1,43 @@
 [
  {
+  "id": "qcxI59jeY4",
+  "brand": "Hermès",
+  "title": "Hermès Joulukoriste",
+  "price": 30.0,
+  "value": 320,
+  "score": 10.67,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/qcxI59jeY4",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/qcxI59jeY4-02ac-single.jpg",
+  "reasons": [
+   "taso S",
+   "Sellpyn mediaani tälle brändille 141 €",
+   "Japanissa myyty (muu) mediaani 91 € (n=6)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798571960,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 29,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "hinta vain 9% arvosta",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "jYx1ReoFQI",
   "brand": "Bally",
   "title": "Bally Loafers TARA 2A",
@@ -59452,43 +59490,6 @@
     "paljon väärennetty brändi",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
-  }
- },
- {
-  "id": "i0lwdIbal1",
-  "brand": "Salomon",
-  "title": "Salomon Kaulanlämmitin",
-  "price": 16.0,
-  "value": 40,
-  "score": 2.5,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/i0lwdIbal1",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-14/i0lwdIbal1-a0f8-0-timed-sequence.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 57 €",
-   "⚠️ kate ~-3 € (ROI -14%, myy vinted ~21 €; brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795718456,
-  "resale": 21,
-  "profit": -3,
-  "roi": -0.14,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~21 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 16 € + toimitus = 22 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]

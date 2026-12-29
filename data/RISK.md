@@ -2,7 +2,7 @@
 
 1391 löytöä (data/finds.json). Heuristiikka: risk.py.
 
-- korkea feikkiriski: **9%**, keskitaso: 30%
+- korkea feikkiriski: **9%**, keskitaso: 31%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
 
 ## Alustoittain
@@ -51,10 +51,10 @@
 | Arc'teryx | 144 | 94% | 1% |
 | Moncler | 61 | 93% | 10% |
 | Saint Laurent | 13 | 92% | 15% |
+| Hermès | 8 | 88% | 0% |
 | Balenciaga | 23 | 87% | 13% |
 | Prada | 21 | 86% | 24% |
 | Valentino | 21 | 86% | 5% |
-| Hermès | 7 | 86% | 0% |
 | Loewe | 6 | 83% | 0% |
 | Dior | 38 | 82% | 5% |
 | Stone Island | 10 | 80% | 40% |
