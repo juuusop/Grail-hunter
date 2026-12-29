@@ -2,16 +2,16 @@
 
 1391 löytöä (data/finds.json). Heuristiikka: risk.py.
 
-- korkea feikkiriski: **8%**, keskitaso: 31%
-- kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
+- korkea feikkiriski: **9%**, keskitaso: 31%
+- kulunut/huono kunto: **16%**, kunto ei tiedossa: 13%
 
 ## Alustoittain
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1048 | 0% | 26% | 20% | 0% |
-| marktplaats.nl | 134 | 34% | 43% | 7% | 7% |
-| tori.fi | 93 | 44% | 47% | 0% | 100% |
+| sellpy.fi | 1045 | 0% | 26% | 20% | 0% |
+| marktplaats.nl | 135 | 34% | 43% | 7% | 7% |
+| tori.fi | 95 | 44% | 46% | 0% | 100% |
 | blocket.se | 39 | 31% | 64% | 0% | 100% |
 | 2dehands.be | 33 | 33% | 48% | 0% | 12% |
 | emmy.fi | 18 | 0% | 22% | 0% | 0% |
@@ -25,11 +25,11 @@
 |---|---|---|---|
 | muu | 395 | 32% | 12% |
 | takki | 304 | 36% | 21% |
-| kengät | 176 | 55% | 27% |
+| kengät | 178 | 55% | 27% |
 | asuste | 158 | 85% | 3% |
-| neule | 120 | 17% | 10% |
+| neule | 119 | 17% | 10% |
 | housut | 98 | 5% | 19% |
-| laukku | 63 | 57% | 14% |
+| laukku | 62 | 56% | 15% |
 | huppari | 25 | 20% | 24% |
 | t-paita | 22 | 36% | 45% |
 | kauluspaita | 20 | 10% | 10% |
@@ -40,10 +40,10 @@
 
 | brändi | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
+| Chanel | 16 | 100% | 6% |
 | Maison Margiela | 15 | 100% | 13% |
 | Goyard | 15 | 100% | 0% |
 | Loro Piana | 8 | 100% | 0% |
-| Chanel | 15 | 100% | 7% |
 | Celine | 14 | 100% | 7% |
 | Bottega Veneta | 9 | 100% | 11% |
 | Fendi | 4 | 100% | 25% |
@@ -53,7 +53,7 @@
 | Saint Laurent | 13 | 92% | 15% |
 | Balenciaga | 24 | 88% | 12% |
 | Hermès | 7 | 86% | 0% |
-| Valentino | 21 | 86% | 5% |
+| Valentino | 20 | 85% | 5% |
 | Prada | 20 | 85% | 20% |
 | Loewe | 6 | 83% | 0% |
 | Dior | 38 | 82% | 5% |
@@ -77,6 +77,7 @@
 - 80 · [Käyttämätön Valentino tum.sininen medium laukku käsilaukku](https://www.tori.fi/recommerce/forsale/item/50696302) 50 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Valentino musta hobo-olkalaukku kultaisilla yksityiskohdilla](https://www.tori.fi/recommerce/forsale/item/50671808) 49 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Valentino olkalaukku](https://www.tori.fi/recommerce/forsale/item/50390553) 47 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
+- 65 · [Chanel kengät](https://www.tori.fi/recommerce/forsale/item/51556734) 130 € (arvio 532 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Prada kengät 39.5 contrast stich platform](https://www.tori.fi/recommerce/forsale/item/12126388) 50 € (arvio 213 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Loro piana week end walk sneaker](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2480867654-loro-piana-week-end-walk-sneaker) 140 € (arvio 514 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
 - 65 · [Louis Vuitton sneakers](https://www.2dehands.be/v/kleding-heren/schoenen/m2480171245-louis-vuitton-sneakers) 110 € (arvio 420 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
@@ -87,4 +88,3 @@
 - 65 · [Salomon Cross Dust MM6 x Maison Margiela LimitedEdition 40,5](https://www.marktplaats.nl/v/kleding-dames/schoenen/m2477647147-salomon-cross-dust-mm6-x-maison-margiela-limitededition-40-5) 95 € (arvio 368 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
 - 65 · [Aldo Bruè sneakers 42 (valt als 42.5)Loro Piana stijl](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2478109587-aldo-brue-sneakers-42-valt-als-42-5-loro-piana-stijl) 140 € (arvio 490 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
 - 65 · [Aldo Bruè sneakers 42 (valt als 42.5)Loro Piana stijl](https://www.2dehands.be/v/kleding-heren/schoenen/m2478108276-aldo-brue-sneakers-42-valt-als-42-5-loro-piana-stijl) 140 € (arvio 490 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
-- 65 · [🖤🤍ClaCCic  BOOTS KÄNGOR SKOR STÖVLETTER Chanel design🖤🤍37 CC](https://www.blocket.se/recommerce/forsale/item/28860886) 85 € (arvio 351 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
