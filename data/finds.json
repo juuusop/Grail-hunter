@@ -1,5 +1,45 @@
 [
  {
+  "id": "S4YWzcItiq",
+  "brand": "Our Legacy",
+  "title": "Our Legacy Paita 1980-81",
+  "price": 26.0,
+  "value": 62,
+  "score": 2.37,
+  "label": "📉 ✅ DIILI",
+  "category": "muu",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-EU-52",
+  "link": "https://www.sellpy.fi/item/S4YWzcItiq",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-14/5JL9LxHpn6-8891-0.jpg",
+  "reasons": [
+   "hinta laski 27 → 26 €",
+   "taso B",
+   "Sellpyn mediaani tälle brändille 75 €",
+   "kate ~0 € (ROI 0%, myy grailed ~46 €; brändiarvio ~46 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": 27.0,
+  "ts": 1798586390,
+  "resale": 46,
+  "profit": 0,
+  "roi": 0.0,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~46 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~46 € → käteen ~32 € kulujen ja tinkimisen jälkeen",
+   "osto 26 € + toimitus = 32 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "TZpq02lz8R",
   "brand": "Max Mara",
   "title": "MaxMara Vyö",
@@ -59462,38 +59502,6 @@
   ],
   "risk": {
    "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "FyWB4r4AWK",
-  "brand": "New Balance (haku: made in usa new balance)",
-  "title": "New Balance Urheilukengät 990v5",
-  "price": 104.0,
-  "value": 129,
-  "score": 1.24,
-  "label": "💎 HARVINAINEN",
-  "category": "kengät",
-  "condition": "Hyvä",
-  "size": "SHOES-EU-43",
-  "link": "https://www.sellpy.fi/item/FyWB4r4AWK",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-3/FyWB4r4AWK-8c43-0.jpg",
-  "reasons": [
-   "tiedoissa 'made in usa', brändiksi listattu 'New Balance'",
-   "harvinainen: verkko"
-  ],
-  "source": "haku",
-  "old_price": null,
-  "ts": 1795744685,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 2,
    "fake_level": "matala",
    "cond": "ok",
    "why": []
