@@ -1,5 +1,46 @@
 [
  {
+  "id": "cJZ3WT2fQK",
+  "brand": "The North Face",
+  "title": "The North Face T-paita",
+  "price": 11.0,
+  "value": 25,
+  "score": 2.27,
+  "label": "✅ DIILI",
+  "category": "t-paita",
+  "condition": "Erittäin hyvä",
+  "size": "MEN-INT-L",
+  "link": "https://www.sellpy.fi/item/cJZ3WT2fQK",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-1/hfBXJ18KvB-339c-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 42 €",
+   "⚠️ kate ~-5 € (ROI -30%, myy vinted ~13 €; brändiarvio ~19 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798531686,
+  "resale": 13,
+  "profit": -5,
+  "roi": -0.3,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~19 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~13 € → käteen ~12 € kulujen ja tinkimisen jälkeen",
+   "osto 11 € + toimitus = 17 €",
+   "t-paita: matala kate-kategoria, paljon tarjontaa"
+  ],
+  "risk": {
+   "fake": 10,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "JQSqbhB1KJ",
   "brand": "Tiger of Sweden",
   "title": "Tiger of Sweden Puvunhousut Patcher",
@@ -59432,43 +59473,6 @@
    "Yahoo JP toteutuneet (muu): mediaani 51 €, p25 32 € (n=21) → geneerinen ~42 € × 1.4 EU-taso",
    "myynti grailed ~58 € → käteen ~40 € kulujen ja tinkimisen jälkeen",
    "osto 128 € + toimitus = 134 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "z1wJEniLtx",
-  "brand": "Ermenegildo Zegna",
-  "title": "Ermenegildo Zegna Pullover",
-  "price": 25.0,
-  "value": 81,
-  "score": 3.24,
-  "label": "🔥 KOVA DIILI",
-  "category": "neule",
-  "condition": "Hyvä",
-  "size": "MEN-EU-56",
-  "link": "https://www.sellpy.fi/item/z1wJEniLtx",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/WViYE6WoBG-9059-single.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 68 €",
-   "kate ~11 € (ROI 36%, myy grailed ~61 €; brändiarvio ~61 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795652480,
-  "resale": 61,
-  "profit": 11,
-  "roi": 0.36,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~61 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~61 € → käteen ~42 € kulujen ja tinkimisen jälkeen",
-   "osto 25 € + toimitus = 31 €"
   ],
   "risk": {
    "fake": 1,

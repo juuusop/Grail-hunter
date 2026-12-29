@@ -27,11 +27,11 @@
 | takki | 304 | 36% | 21% |
 | kengät | 178 | 55% | 27% |
 | asuste | 158 | 85% | 3% |
-| neule | 118 | 17% | 9% |
+| neule | 117 | 17% | 9% |
 | housut | 99 | 5% | 19% |
 | laukku | 62 | 56% | 15% |
 | huppari | 25 | 20% | 24% |
-| t-paita | 22 | 36% | 45% |
+| t-paita | 23 | 35% | 43% |
 | kauluspaita | 20 | 10% | 10% |
 | korut | 8 | 88% | 12% |
 | nahkatakki | 2 | 0% | 0% |
