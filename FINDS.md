@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 29.12.2026 16:39 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 29.12.2026 16:49 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 29.12.2026 16:39 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/wcEuAia7FO"><img src="https://prod.images.sellpy.net/photoRobot-hanging-9-k-7/wcEuAia7FO-db20-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Oscar Jacobson](https://www.sellpy.fi/item/wcEuAia7FO)**<br>Oscar Jacobson Puvunhousut | **11 €**<br>arvio ~38 €<br>kate ~1 €<br>🩹 kunto: kulunut | 3.44 | housut<br>MEN-EU-54 | 29.12. 16:49 |
 | <a href="https://www.sellpy.fi/item/pOheAXxJ1i"><img src="https://prod.images.sellpy.net/photoRobot-standard-4-k-2/EFzkVfK5fU-fa7a-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/pOheAXxJ1i)**<br>New Balance Collegepaita | **31 €** (oli 33)<br>arvio ~80 € | 2.59 | huppari<br>MEN-INT-L | 29.12. 16:39 |
 | <a href="https://www.sellpy.fi/item/ls0eDuD277"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-9/zepMVQhh20-fae4-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Bally](https://www.sellpy.fi/item/ls0eDuD277)**<br>Bally Olkalaukku | **42 €**<br>arvio ~131 €<br>kate ~19 € | 3.11 | laukku<br>- | 29.12. 16:39 |
 | <a href="https://www.sellpy.fi/item/tpKlhPJkBq"><img src="https://prod.images.sellpy.net/photoRobot-hanging-9-k-6/tpKlhPJkBq-e9cd-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Our Legacy](https://www.sellpy.fi/item/tpKlhPJkBq)**<br>Our Legacy Shortsit 1980-81 | **29 €** (oli 89)<br>arvio ~99 €<br>kate ~17 € | 3.41 | housut<br>MEN-EU-52 | 29.12. 16:29 |
@@ -110,4 +111,3 @@ Päivitetty 29.12.2026 16:39 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/oH2X6HtH10"><img src="https://prod.images.sellpy.net/photoRobot-case-21-l-4/oH2X6HtH10-6fad-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Supreme](https://www.sellpy.fi/item/oH2X6HtH10)**<br>Supreme Baseball-lakki | **67 €**<br>arvio ~72 € | 1.07 | muu<br>HATS-CM-40 | 28.12. 21:16 |
 | <a href="https://www.sellpy.fi/item/6nlrE3t77O"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-14/6nlrE3t77O-51c0-0-timed-sequence.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Tuntematon (haku: kapital)](https://www.sellpy.fi/item/6nlrE3t77O)**<br>Kangaslaukku | **5 €** (oli 6)<br>arvio ~55 € | 11.02 | laukku<br>- | 28.12. 20:16 |
 | <a href="https://www.sellpy.fi/item/rfHXW8UdSk"><img src="https://prod.images.sellpy.net/photoRobot-manual-23-l-4/rfHXW8UdSk-f726-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Hermès](https://www.sellpy.fi/item/rfHXW8UdSk)**<br>Hermès Lisätarvikkeet Cartes A Nouer Knotting Cards | **50 €**<br>arvio ~320 €<br>kate ~-9 €<br>🟡 feikkiriski 22 | 6.4 | muu<br>- | 28.12. 20:16 |
-| <a href="https://www.sellpy.fi/item/mJgqgag2TG"><img src="https://prod.images.sellpy.net/photoRobot-flexible-4-k-21/mJgqgag2TG-8808-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Gucci](https://www.sellpy.fi/item/mJgqgag2TG)**<br>Gucci Vaatepussi | **45 €**<br>arvio ~128 € | 2.84 | muu<br>- | 28.12. 20:16 |

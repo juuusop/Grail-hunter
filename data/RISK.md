@@ -24,11 +24,11 @@
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
 | muu | 397 | 31% | 12% |
-| takki | 296 | 34% | 21% |
+| takki | 295 | 34% | 21% |
 | kengät | 179 | 55% | 27% |
 | asuste | 159 | 86% | 3% |
 | neule | 113 | 15% | 10% |
-| housut | 102 | 5% | 19% |
+| housut | 103 | 5% | 19% |
 | laukku | 66 | 56% | 14% |
 | t-paita | 26 | 42% | 50% |
 | huppari | 24 | 21% | 25% |
@@ -63,8 +63,8 @@
 | Yves Saint Laurent | 15 | 67% | 27% |
 | Givenchy | 6 | 67% | 33% |
 | Louis Vuitton | 25 | 64% | 12% |
+| Dolce & Gabbana | 5 | 60% | 40% |
 | Acne Studios | 16 | 56% | 31% |
-| Tom Ford | 23 | 52% | 0% |
 
 ## Riskisimmät löydöt
 

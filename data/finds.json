@@ -1,5 +1,44 @@
 [
  {
+  "id": "wcEuAia7FO",
+  "brand": "Oscar Jacobson",
+  "title": "Oscar Jacobson Puvunhousut",
+  "price": 11.0,
+  "value": 38,
+  "score": 3.44,
+  "label": "🔥 KOVA DIILI",
+  "category": "housut",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-EU-54",
+  "link": "https://www.sellpy.fi/item/wcEuAia7FO",
+  "image": "https://prod.images.sellpy.net/photoRobot-hanging-9-k-7/wcEuAia7FO-db20-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 38 €",
+   "kate ~1 € (ROI 6%, myy vinted ~20 €; brändiarvio ~28 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798562961,
+  "resale": 20,
+  "profit": 1,
+  "roi": 0.06,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~28 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~20 € → käteen ~18 € kulujen ja tinkimisen jälkeen",
+   "osto 11 € + toimitus = 17 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "ls0eDuD277",
   "brand": "Bally",
   "title": "Bally Olkalaukku",
@@ -59426,47 +59465,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "cL0VShQUWL",
-  "brand": "Dolce & Gabbana",
-  "title": "Dolce & Gabbana Smokkitakki",
-  "price": 54.0,
-  "value": 136,
-  "score": 2.52,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Hyvä",
-  "size": "MEN-EU-52",
-  "link": "https://www.sellpy.fi/item/cL0VShQUWL",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/qYMTEAM6ki-c523-0.jpg",
-  "reasons": [
-   "taso C",
-   "silkki ×1.05",
-   "Sellpyn mediaani tälle brändille 113 €",
-   "kate ~11 € (ROI 18%, myy grailed ~102 €; brändiarvio ~102 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795718456,
-  "resale": 102,
-  "profit": 11,
-  "roi": 0.18,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~102 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~102 € → käteen ~71 € kulujen ja tinkimisen jälkeen",
-   "osto 54 € + toimitus = 60 €"
-  ],
-  "risk": {
-   "fake": 18,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
   }
  }
 ]
