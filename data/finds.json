@@ -1,5 +1,86 @@
 [
  {
+  "id": "qfKpA9vjNF",
+  "brand": "The North Face",
+  "title": "The North Face Fleece-paita",
+  "price": 12.0,
+  "value": 45,
+  "score": 3.75,
+  "label": "🔥 KOVA DIILI",
+  "category": "neule",
+  "condition": "Hyvä",
+  "size": "MEN-INT-L",
+  "link": "https://www.sellpy.fi/item/qfKpA9vjNF",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-7-k-13/pT8Jpx9Y8x-232f-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 42 €",
+   "kate ~3 € (ROI 19%, myy vinted ~24 €; brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798555130,
+  "resale": 24,
+  "profit": 3,
+  "roi": 0.19,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~24 € → käteen ~21 € kulujen ja tinkimisen jälkeen",
+   "osto 12 € + toimitus = 18 €"
+  ],
+  "risk": {
+   "fake": 7,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "jufIdbbFIB",
+  "brand": "Arc'teryx",
+  "title": "Arc'teryx Fleece-takki",
+  "price": 84.0,
+  "value": 256,
+  "score": 3.05,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Erittäin hyvä",
+  "size": "MEN-INT-XL",
+  "link": "https://www.sellpy.fi/item/jufIdbbFIB",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-l-1/WUeGq2dv9c-c800-0.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 95 €",
+   "Japanissa myyty (takki) mediaani 282 € (n=26)",
+   "💰 kate ~96 € (ROI 107%, myy grailed ~267 €; Yahoo JP toteutuneet (takki): mediaani 282 €, p25 182 € (n=26) → geneerinen ~232 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798555130,
+  "resale": 267,
+  "profit": 96,
+  "roi": 1.07,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 282 €, p25 182 € (n=26) → geneerinen ~232 € × 1.15 EU-taso",
+   "myynti grailed ~267 € → käteen ~186 € kulujen ja tinkimisen jälkeen",
+   "osto 84 € + toimitus = 90 €"
+  ],
+  "risk": {
+   "fake": 18,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "Tvjr1FdE59",
   "brand": "Tom Ford",
   "title": "Tom Ford Silmälasit TF 5209",
@@ -59356,82 +59437,6 @@
     "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
-  }
- },
- {
-  "id": "c9Q5CHzb2D",
-  "brand": "Tiger of Sweden",
-  "title": "Tiger of Sweden Miesten takki",
-  "price": 16.0,
-  "value": 50,
-  "score": 3.15,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-EU-52",
-  "link": "https://www.sellpy.fi/item/c9Q5CHzb2D",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-9/c9Q5CHzb2D-0ed1-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 24 €",
-   "kate ~2 € (ROI 8%, myy vinted ~26 €; brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795682720,
-  "resale": 26,
-  "profit": 2,
-  "roi": 0.08,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~26 € → käteen ~24 € kulujen ja tinkimisen jälkeen",
-   "osto 16 € + toimitus = 22 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "ozw8moKF47",
-  "brand": "Oscar Jacobson",
-  "title": "Oscar Jacobson Bleiseri",
-  "price": 13.0,
-  "value": 96,
-  "score": 7.38,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "Erittäin hyvä",
-  "size": "MEN-INT-XL",
-  "link": "https://www.sellpy.fi/item/ozw8moKF47",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-11/UAsnJYxZfh-e591-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 43 €",
-   "kate ~26 € (ROI 140%, myy vinted ~50 €; brändiarvio ~72 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795682722,
-  "resale": 50,
-  "profit": 26,
-  "roi": 1.4,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~72 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~50 € → käteen ~45 € kulujen ja tinkimisen jälkeen",
-   "osto 13 € + toimitus = 19 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
