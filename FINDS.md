@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 29.12.2026 08:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 29.12.2026 08:28 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,8 @@ Päivitetty 29.12.2026 08:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/QU60hO0exu"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-1/QU60hO0exu-7804-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Mulberry](https://www.sellpy.fi/item/QU60hO0exu)**<br>Mulberry Korttikotelo | **38 €**<br>arvio ~106 € | 2.78 | muu<br>- | 29.12. 08:28 |
+| <a href="https://www.sellpy.fi/item/WC6JBSIrqM"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-1/WC6JBSIrqM-72f5-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Mulberry](https://www.sellpy.fi/item/WC6JBSIrqM)**<br>Mulberry Korttikotelo | **29 €**<br>arvio ~106 € | 3.64 | muu<br>- | 29.12. 08:28 |
 | <a href="https://www.sellpy.fi/item/cJZ3WT2fQK"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-1/hfBXJ18KvB-339c-0.jpg" width="90"></a> | ✅ DIILI<br>**[The North Face](https://www.sellpy.fi/item/cJZ3WT2fQK)**<br>The North Face T-paita | **11 €**<br>arvio ~25 €<br>kate ~-5 € | 2.27 | t-paita<br>MEN-INT-L | 29.12. 08:08 |
 | <a href="https://www.sellpy.fi/item/JQSqbhB1KJ"><img src="https://prod.images.sellpy.net/photoRobot-hanging-8-k-10/nRwTnUsgsf-b5c5-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Tiger of Sweden](https://www.sellpy.fi/item/JQSqbhB1KJ)**<br>Tiger of Sweden Puvunhousut Patcher | **12 €**<br>arvio ~36 €<br>kate ~-1 € | 3.04 | housut<br>MEN-EU-52 | 29.12. 07:58 |
 | <a href="https://www.sellpy.fi/item/t2yR6lvMKI"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-7/R4wm7CnocZ-a277-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Haglöfs](https://www.sellpy.fi/item/t2yR6lvMKI)**<br>Haglöfs Lyhythihainen pusero | **16 €**<br>arvio ~50 €<br>kate ~2 € | 3.12 | neule<br>MEN-INT-XXL | 29.12. 07:18 |
@@ -109,5 +111,3 @@ Päivitetty 29.12.2026 08:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/ZeqOZ9azTd"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-10/eG4893VRJM-1940-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Acne Studios](https://www.sellpy.fi/item/ZeqOZ9azTd)**<br>Acne Studios Päällyspaita | **14 €**<br>arvio ~90 €<br>kate ~23 €<br>🟡 feikkiriski 22 · 🩹 kunto: kulunut | 6.4 | takki<br>WMN-EU-44 | 28.12. 20:12 |
 | <a href="https://www.sellpy.fi/item/gVgB9yEOxg"><img src="https://prod.images.sellpy.net/photoRobot-case-6-k-21/gVgB9yEOxg-e4df-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Valentino](https://www.sellpy.fi/item/gVgB9yEOxg)**<br>Valentino Garavani Lenkkarit Rockrunner | **161 €**<br>arvio ~147 €<br>kate ~-90 €<br>🟡 feikkiriski 23 · 🩹 kunto: kulunut | 0.91 | kengät<br>SHOES-EU-43 | 28.12. 20:12 |
 | <a href="https://www.sellpy.fi/item/ceWjheeWrn"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-9/ceWjheeWrn-b95e-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Max Mara](https://www.sellpy.fi/item/ceWjheeWrn)**<br>MaxMara Hiusklipsi | **19 €**<br>arvio ~104 € | 5.47 | muu<br>- | 28.12. 20:12 |
-| <a href="https://www.sellpy.fi/item/6rtkBh9BBD"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-6/6rtkBh9BBD-bd9e-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Tiger of Sweden](https://www.sellpy.fi/item/6rtkBh9BBD)**<br>Tiger of Sweden Kukkaro | **12 €**<br>arvio ~49 €<br>kate ~5 € | 4.05 | laukku<br>- | 28.12. 20:12 |
-| <a href="https://www.sellpy.fi/item/n4LoZ84VIu"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-8/n4LoZ84VIu-64e9-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Oscar Jacobson](https://www.sellpy.fi/item/n4LoZ84VIu)**<br>Oscar Jacobson Kauluspaita | **13 €**<br>arvio ~43 €<br>kate ~1 € | 3.32 | kauluspaita<br>MEN-EU_COLLAR-41/42 | 28.12. 20:12 |
