@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 30.12.2026 08:36 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 30.12.2026 08:56 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 30.12.2026 08:36 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/PuLP8eXWjg"><img src="https://prod.images.sellpy.net/photoRobot-standard-13-l-3/t5797WFvWs-d42e-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Bally](https://www.sellpy.fi/item/PuLP8eXWjg)**<br>Bally T-paita | **15 €**<br>arvio ~52 €<br>kate ~6 € | 3.47 | t-paita<br>WMN-INT-XL | 30.12. 08:56 |
 | <a href="https://www.sellpy.fi/item/Me50mNYQbw"><img src="https://prod.images.sellpy.net/photoRobot-standard-7-k-1/Me50mNYQbw-cdae-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Tommy Hilfiger (haku: kashmir)](https://www.sellpy.fi/item/Me50mNYQbw)**<br>Tommy Hilfiger Pullover | **15 €**<br>arvio ~41 €<br>🩹 kunto: kulunut | 2.74 | neule<br>MEN-INT-L | 30.12. 08:36 |
 | <a href="https://www.sellpy.fi/item/adXWvLZ57R"><img src="https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/iPGhjnBsna-ba0f-0-timed-sequence.jpg" width="90"></a> | 🚨 INSANE<br>**[Gucci](https://www.sellpy.fi/item/adXWvLZ57R)**<br>Gucci Vauvan tarvikkeet | **31 €**<br>arvio ~128 €<br>🟡 feikkiriski 22 | 4.13 | muu<br>- | 30.12. 06:26 |
 | <a href="https://www.sellpy.fi/item/6f90zwFbqg"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-9/cp5ee5Bfdk-1a7e-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Dior](https://www.sellpy.fi/item/6f90zwFbqg)**<br>Christian Dior Silmälasit CD3145 | **31 €**<br>arvio ~90 €<br>🟡 feikkiriski 27 · 🩹 kunto: kulunut | 2.89 | muu<br>- | 30.12. 05:56 |
@@ -110,4 +111,3 @@ Päivitetty 30.12.2026 08:36 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.tori.fi/recommerce/forsale/item/51683580"><img src="https://img.tori.net/dynamic/default/item/51683580/b9127944-fdbe-4931-a088-0cb1479cd13d" width="90"></a> | ✅ DIILI<br>**[Balenciaga · Tori](https://www.tori.fi/recommerce/forsale/item/51683580)**<br>Balenciaga Speed trainer | **70 €**<br>arvio ~167 €<br>kate ~-41 €<br>🟡 feikkiriski 40 | 2.39 | muu<br>- | 29.12. 18:04 |
 | <a href="https://www.finn.no/recommerce/forsale/item/467960750"><img src="https://images.finncdn.no/dynamic/default/item/467960750/4e91ab9d-cd4e-422f-8b8f-726e6dad3bea" width="90"></a> | 🔥 KOVA DIILI<br>**[Louis Vuitton · Finn 🇳🇴](https://www.finn.no/recommerce/forsale/item/467960750)**<br>Louis Vuitton sneakers 8/42 | **154 €**<br>arvio ~399 €<br>kate ~-72 €<br>⚠️ feikkiriski 52 | 2.6 | kengät<br>- | 29.12. 18:04 |
 | <a href="https://www.blocket.se/recommerce/forsale/item/29217371"><img src="https://images.blocketcdn.se/dynamic/default/item/29217371/39ab77c3-c76a-4279-8b0d-6011a0fe5da6" width="90"></a> | 🔥 KOVA DIILI<br>**[Rick Owens · Blocket 🇸🇪](https://www.blocket.se/recommerce/forsale/item/29217371)**<br>Rick Owens x Converse One Star DRKSHDWS, sneakers, unisex EU | **148 €**<br>arvio ~426 €<br>kate ~-119 €<br>⚠️ feikkiriski 52 | 2.87 | kengät<br>- | 29.12. 18:04 |
-| <a href="https://www.tori.fi/recommerce/forsale/item/51673127"><img src="https://img.tori.net/dynamic/default/item/51673127/8593e390-3680-498b-bb97-fdec6f519e87" width="90"></a> | 🔥 KOVA DIILI<br>**[Jean Paul Gaultier](https://www.tori.fi/recommerce/forsale/item/51673127)**<br>Jean Paul Gaultier Kalvosinnapit | **47 €**<br>arvio ~120 €<br>kate ~-74 €<br>🟡 feikkiriski 40 | 2.55 | muu<br>- | 29.12. 18:04 |

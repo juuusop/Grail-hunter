@@ -1,5 +1,45 @@
 [
  {
+  "id": "PuLP8eXWjg",
+  "brand": "Bally",
+  "title": "Bally T-paita",
+  "price": 15.0,
+  "value": 52,
+  "score": 3.47,
+  "label": "🔥 KOVA DIILI",
+  "category": "t-paita",
+  "condition": "Hyvä",
+  "size": "WMN-INT-XL",
+  "link": "https://www.sellpy.fi/item/PuLP8eXWjg",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-13-l-3/t5797WFvWs-d42e-0.jpg",
+  "reasons": [
+   "taso C",
+   "nahka ×1.1",
+   "silkki ×1.05",
+   "Sellpyn mediaani tälle brändille 99 €",
+   "kate ~6 € (ROI 28%, myy grailed ~39 €; brändiarvio ~39 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798621015,
+  "resale": 39,
+  "profit": 6,
+  "roi": 0.28,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~39 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~39 € → käteen ~27 € kulujen ja tinkimisen jälkeen",
+   "osto 15 € + toimitus = 21 €",
+   "t-paita: matala kate-kategoria, paljon tarjontaa"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "Me50mNYQbw",
   "brand": "Tommy Hilfiger (haku: kashmir)",
   "title": "Tommy Hilfiger Pullover",
@@ -59508,43 +59548,6 @@
     "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
-  }
- },
- {
-  "id": "E0MZWuVAbO",
-  "brand": "Tiger of Sweden",
-  "title": "Tiger of Sweden Neulepaita",
-  "price": 13.0,
-  "value": 40,
-  "score": 3.12,
-  "label": "🔥 KOVA DIILI",
-  "category": "neule",
-  "condition": "Hyvä",
-  "size": "MEN-INT-XXL",
-  "link": "https://www.sellpy.fi/item/E0MZWuVAbO",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-13/E0MZWuVAbO-80fa-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 24 €",
-   "kate ~0 € (ROI 0%, myy vinted ~21 €; brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 21,
-  "profit": 0,
-  "roi": 0.0,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~21 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 13 € + toimitus = 19 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
