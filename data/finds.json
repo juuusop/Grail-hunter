@@ -1,5 +1,42 @@
 [
  {
+  "id": "J2esBmgvYw",
+  "brand": "Stenströms",
+  "title": "Stenströms Paita Twofold Super Cotton",
+  "price": 11.0,
+  "value": 36,
+  "score": 3.27,
+  "label": "🔥 KOVA DIILI",
+  "category": "kauluspaita",
+  "condition": "Hyvä",
+  "size": "MEN-EU_COLLAR-42",
+  "link": "https://www.sellpy.fi/item/J2esBmgvYw",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-5/J2esBmgvYw-e296-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 33 €",
+   "kate ~0 € (ROI 1%, myy vinted ~19 €; brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798668246,
+  "resale": 19,
+  "profit": 0,
+  "roi": 0.01,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
+   "osto 11 € + toimitus = 17 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "OXXgOMoZls",
   "brand": "Pal Offner",
   "title": "Pal Offner Neuletakki",
@@ -59474,49 +59511,6 @@
    "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
    "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
    "osto 23 € + toimitus = 29 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "HqTNIinYlO",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo Bird Head Toque",
-  "price": 25.0,
-  "value": 67,
-  "score": 2.69,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Uusi",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/HqTNIinYlO",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-11/HqTNIinYlO-7241-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-12 € (ROI -40%, myy grailed ~27 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 27,
-  "profit": -12,
-  "roi": -0.4,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 25 € + toimitus = 31 €",
    "asuste: matala kate-kategoria, paljon tarjontaa"
   ],
   "risk": {
