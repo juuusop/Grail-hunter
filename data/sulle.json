@@ -1,6 +1,7 @@
 {
- "generated": 1798595447,
- "full_ts": 1798595447,
+ "format": 2,
+ "generated": 1798597568,
+ "full_ts": 1798597568,
  "brands_hash": "da13f33efa0c",
  "codes": [
   "MEN-EU-52",
@@ -58,7 +59,7 @@
  "stats": {
   "Helmut Lang": [
    39,
-   1.645
+   1.644
   ],
   "Issey Miyake": [
    2,
@@ -186,7 +187,7 @@
   ],
   "Dries Van Noten": [
    4,
-   1.497
+   1.496
   ],
   "Double RL": [
    1,
@@ -238,7 +239,7 @@
   ],
   "Stone Island": [
    594,
-   1.136
+   1.137
   ],
   "Salomon": [
    430,
@@ -249,8 +250,8 @@
    1.56
   ],
   "Patagonia": [
-   695,
-   1.248
+   696,
+   1.25
   ],
   "Arc'teryx": [
    75,
@@ -261,8 +262,8 @@
    1.656
   ],
   "C.P. Company": [
-   140,
-   1.201
+   141,
+   1.199
   ],
   "Moncler": [
    136,
@@ -278,11 +279,11 @@
   ],
   "Acne Studios": [
    299,
-   1.145
+   1.144
   ],
   "Stüssy": [
-   363,
-   1.347
+   364,
+   1.35
   ],
   "Our Legacy": [
    91,
@@ -329,19 +330,19 @@
    1.027
   ],
   "Tigha": [
-   120,
-   1.133
+   119,
+   1.144
   ],
   "Nike ACG": [
    70,
-   1.872
+   1.874
   ],
   "Buzz Rickson's": [
    6,
    2.273
   ],
   "Belstaff": [
-   151,
+   152,
    1.133
   ],
   "Avirex": [
@@ -362,11 +363,11 @@
   ],
   "Dainese": [
    24,
-   0.928
+   0.927
   ],
   "Camperlab": [
    8,
-   1.558
+   1.557
   ],
   "Filson": [
    4,
@@ -398,7 +399,7 @@
   ],
   "Carmina": [
    4,
-   1.425
+   1.424
   ],
   "Indigofera": [
    9,
@@ -406,7 +407,7 @@
   ],
   "Cesare Attolini": [
    2,
-   1.659
+   1.658
   ],
   "Marimekko": [
    17,
@@ -418,7 +419,7 @@
   ],
   "Crockett & Jones": [
    9,
-   1.901
+   1.9
   ],
   "Wales Bonner": [
    9,
@@ -502,7 +503,7 @@
   ],
   "Aries": [
    17,
-   1.551
+   1.55
   ],
   "Cav Empt": [
    1,
@@ -514,15 +515,15 @@
   ],
   "Aimé Leon Dore": [
    54,
-   1.519
+   1.518
   ],
   "Jacquemus": [
-   17,
-   1.844
+   16,
+   1.803
   ],
   "Misbhv": [
-   7,
-   1.587
+   8,
+   1.659
   ],
   "John Galliano": [
    6,
@@ -538,7 +539,7 @@
   ],
   "District Vision": [
    4,
-   1.328
+   1.327
   ],
   "Henrik Vibskov": [
    6,
@@ -562,7 +563,7 @@
   ],
   "R13": [
    2,
-   1.243
+   1.242
   ],
   "Katharine Hamnett": [
    1,
@@ -590,11 +591,11 @@
   ],
   "Greg Lauren": [
    1,
-   1.579
+   1.578
   ],
   "Supreme": [
    152,
-   1.691
+   1.69
   ],
   "Engineered Garments": [
    5,
@@ -642,7 +643,7 @@
   ],
   "Nigel Cabourn": [
    8,
-   1.566
+   1.565
   ],
   "Margaret Howell": [
    2,
@@ -823,6 +824,44 @@
    0
   ]
  },
+ "posted": {},
+ "taste": {},
+ "budget": 150,
+ "sets": [
+  {
+   "total": 134.0,
+   "ids": [
+    "5BiNLzSD6T",
+    "UIKwSAbOah",
+    "wuBXvzdoaD",
+    "1INvqtncEA"
+   ]
+  },
+  {
+   "total": 135.0,
+   "ids": [
+    "G01XtQrZ11",
+    "66INBBzOhH",
+    "1INvqtncEA"
+   ]
+  },
+  {
+   "total": 142.0,
+   "ids": [
+    "qgSoEz2ntm",
+    "BzGAH6oSCU",
+    "1INvqtncEA"
+   ]
+  },
+  {
+   "total": 139.5,
+   "ids": [
+    "66INBBzOhH",
+    "UIKwSAbOah",
+    "JYclmtocZi"
+   ]
+  }
+ ],
  "items": [
   {
    "id": "rDcZUAKkNu",
@@ -846,7 +885,16 @@
     "harvinainen: 1 kpl sun koossa ja budjetissa koko Sellpyssä",
     "hinta 42% arviosta (~340 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Greg Lauren",
+    "tyyppi:housut",
+    "sana:dekonstruoitu",
+    "sana:väriblokki",
+    "sana:edgy",
+    "sana:kulunut ilme",
+    "sana:raakareuna"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "BGRNSGDD6q",
@@ -871,7 +919,15 @@
     "hinta 52% arviosta (~174 €)",
     "🩹 pieni tahra (edessä)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:BLK DNM",
+    "tyyppi:nahkatakki",
+    "sana:asymmetrinen",
+    "sana:biker",
+    "sana:moottoripyörätakki",
+    "sana:edgy"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "1INvqtncEA",
@@ -895,7 +951,16 @@
     "harvinainen: 5 kpl sun koossa ja budjetissa koko Sellpyssä",
     "hinta 57% arviosta (~54 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Undercover",
+    "tyyppi:kengät",
+    "sana:avantgarde",
+    "sana:jun takahashi",
+    "sana:limited edition",
+    "sana:tekninen",
+    "sana:yhteistyö"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "CNaHVRmwg2",
@@ -919,7 +984,14 @@
     "harvinainen: 4 kpl sun koossa ja budjetissa koko Sellpyssä",
     "🩹 kulunut (pinta), rikkinäinen (edessä)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Raf Simons",
+    "tyyppi:kengät",
+    "sana:avantgarde",
+    "sana:metallinen",
+    "sana:limited edition"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "jc0PFGsoUP",
@@ -944,7 +1016,15 @@
     "hinta 55% arviosta (~227 €)",
     "🩹 säröinen (printti)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Raf Simons",
+    "tyyppi:t-paita",
+    "sana:punk",
+    "sana:edgy",
+    "sana:oversize",
+    "sana:kirjailtu"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "66INBBzOhH",
@@ -968,7 +1048,15 @@
     "harvinainen: 1 kpl sun koossa ja budjetissa koko Sellpyssä",
     "hinta 49% arviosta (~120 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Cav Empt",
+    "tyyppi:kauluspaita",
+    "sana:kokopainatus",
+    "sana:abstrakti painatus",
+    "sana:oversize",
+    "sana:graafinen painatus"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "JYclmtocZi",
@@ -992,7 +1080,11 @@
     "hinta 16% arviosta (~274 €)",
     "🩹 reikä (kantapää), likainen (pohja)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Raf Simons",
+    "tyyppi:kengät"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "BzGAH6oSCU",
@@ -1015,7 +1107,14 @@
     "kysytty: 59 ♥, noin 6.1× merkin tavallinen taso",
     "hinta 39% arviosta (~147 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Needles",
+    "tyyppi:housut",
+    "sana:velour",
+    "sana:sametti",
+    "sana:Made in Japan"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "SIiEP6RnZ1",
@@ -1038,7 +1137,13 @@
     "kysytty: 31 ♥, noin 1.8× merkin tavallinen taso",
     "harvinainen: 5 kpl sun koossa ja budjetissa koko Sellpyssä"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Undercover",
+    "tyyppi:kengät",
+    "sana:jun takahashi",
+    "sana:yhteistyö"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "UIKwSAbOah",
@@ -1058,10 +1163,15 @@
    "why": [
     "taso A, hype 4/5",
     "erikoista: tartaani",
-    "kysytty: 25 ♥, noin 4.1× merkin tavallinen taso",
+    "kysytty: 25 ♥, noin 4.0× merkin tavallinen taso",
     "hinta 24% arviosta (~160 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Thom Browne",
+    "tyyppi:kauluspaita",
+    "sana:tartaani"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "WfRCzSaA8t",
@@ -1083,7 +1193,11 @@
     "kysytty: 27 ♥, noin 6.7× merkin tavallinen taso",
     "hinta 46% arviosta (~200 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Dior",
+    "tyyppi:neule"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "qgSoEz2ntm",
@@ -1107,7 +1221,13 @@
     "harvinainen: 8 kpl sun koossa ja budjetissa koko Sellpyssä",
     "hinta 45% arviosta (~117 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Costume National",
+    "tyyppi:neule",
+    "sana:mohair",
+    "sana:mohairsekoite"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "sHwEagl9t0",
@@ -1130,7 +1250,15 @@
     "kysytty: 23 ♥, noin 3.0× merkin tavallinen taso",
     "hinta 65% arviosta (~94 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Needles",
+    "tyyppi:kauluspaita",
+    "sana:leopardikuvio",
+    "sana:eläinkuvio",
+    "sana:jacquard",
+    "sana:Made in Japan"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "OhwflNe8Mk",
@@ -1150,11 +1278,16 @@
    "why": [
     "taso A, hype 4/5",
     "erikoista: jun takahashi",
-    "kysytty: 12 ♥, noin 1.9× merkin tavallinen taso",
+    "kysytty: 12 ♥, noin 1.8× merkin tavallinen taso",
     "harvinainen: 5 kpl sun koossa ja budjetissa koko Sellpyssä",
     "🩹 pieni reikä (kärki (kärjet))"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Undercover",
+    "tyyppi:kengät",
+    "sana:jun takahashi"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "GF7T31EtWD",
@@ -1177,7 +1310,11 @@
     "harvinainen: 6 kpl sun koossa ja budjetissa koko Sellpyssä",
     "hinta 43% arviosta (~288 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Hermès",
+    "tyyppi:kauluspaita"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "NdrR4R6mLu",
@@ -1199,7 +1336,13 @@
     "erikoista: avantgarde, avant garde",
     "harvinainen: 8 kpl sun koossa ja budjetissa koko Sellpyssä"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Camperlab",
+    "tyyppi:kengät",
+    "sana:avantgarde",
+    "sana:avant garde"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "LSKwZ7JEta",
@@ -1222,7 +1365,11 @@
     "hinta 33% arviosta (~176 €)",
     "🩹 likainen (sisäpohja(t))"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Dior",
+    "tyyppi:kengät"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "TWU0V2FyEm",
@@ -1244,7 +1391,15 @@
     "erikoista: samettitakki, sametti, perhoslogo, Made in Japan",
     "hinta 67% arviosta (~208 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Needles",
+    "tyyppi:takki",
+    "sana:samettitakki",
+    "sana:sametti",
+    "sana:perhoslogo",
+    "sana:Made in Japan"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "jufIdbbFIB",
@@ -1267,7 +1422,12 @@
     "kysytty: 14 ♥, noin 3.1× merkin tavallinen taso",
     "hinta 33% arviosta (~256 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Arc'teryx",
+    "tyyppi:takki",
+    "sana:tekninen"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "Gc3uT5HIDN",
@@ -1290,7 +1450,13 @@
     "harvinainen: 1 kpl sun koossa ja budjetissa koko Sellpyssä",
     "hinta 49% arviosta (~144 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Jean-Charles de Castelbajac",
+    "tyyppi:takki",
+    "sana:shearling",
+    "sana:biker"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "IFZrob7ZiP",
@@ -1313,7 +1479,13 @@
     "kysytty: 78 ♥, noin 5.4× merkin tavallinen taso",
     "harvinainen: 3 kpl sun koossa ja budjetissa koko Sellpyssä"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Loewe",
+    "tyyppi:t-paita",
+    "sana:kirjailtu",
+    "sana:graafinen painatus"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "96F0YQpsbV",
@@ -1335,7 +1507,11 @@
     "kysytty: 19 ♥, noin 1.9× merkin tavallinen taso",
     "hinta 26% arviosta (~317 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Saint Laurent",
+    "tyyppi:takki"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "02peWJXpM9",
@@ -1357,7 +1533,11 @@
     "harvinainen: 1 kpl sun koossa ja budjetissa koko Sellpyssä",
     "hinta 31% arviosta (~315 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Thierry Mugler",
+    "tyyppi:neule"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "ZyoFcPaWcA",
@@ -1380,7 +1560,12 @@
     "kysytty: 27 ♥, noin 3.7× merkin tavallinen taso",
     "hinta 20% arviosta (~158 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Moncler",
+    "tyyppi:kauluspaita",
+    "sana:palm angels"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "KfBBSG5TFc",
@@ -1402,7 +1587,15 @@
     "erikoista: tilkkutäkki, edgy, oversize, grunge",
     "🩹 pieni ratkennut sauma (kaulus/ pääntie)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Helmut Lang",
+    "tyyppi:neule",
+    "sana:tilkkutäkki",
+    "sana:edgy",
+    "sana:oversize",
+    "sana:grunge"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "dALXEjNeCx",
@@ -1426,7 +1619,11 @@
     "hinta 53% arviosta (~169 €)",
     "🩹 huono korjaus (helma)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Rick Owens",
+    "tyyppi:housut"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "5BiNLzSD6T",
@@ -1449,7 +1646,14 @@
     "kysytty: 30 ♥, noin 4.4× merkin tavallinen taso",
     "hinta 38% arviosta (~106 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Tigha",
+    "tyyppi:nahkatakki",
+    "sana:epäsymmetrinen",
+    "sana:biker",
+    "sana:moottoripyörätakki"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "NMAhcFCL5a",
@@ -1473,7 +1677,11 @@
     "hinta 21% arviosta (~291 €)",
     "🩹 värjäytynyt (pinta)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Bottega Veneta",
+    "tyyppi:saappaat"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "JRZhLA8yrz",
@@ -1498,7 +1706,12 @@
     "hinta 55% arviosta (~126 €)",
     "🩹 kulunut (alareuna)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Matchless",
+    "tyyppi:nahkatakki",
+    "sana:biker"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "mB40jBCEnF",
@@ -1520,7 +1733,13 @@
     "erikoista: biker, moottoripyörätakki",
     "harvinainen: 3 kpl sun koossa ja budjetissa koko Sellpyssä"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Matchless",
+    "tyyppi:takki",
+    "sana:biker",
+    "sana:moottoripyörätakki"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "OYvzeuTLkD",
@@ -1542,11 +1761,17 @@
     "erikoista: made in japan, 4-bar stripe",
     "kysytty: 17 ♥, noin 2.3× merkin tavallinen taso"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Thom Browne",
+    "tyyppi:huppari",
+    "sana:made in japan",
+    "sana:4-bar stripe"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "G01XtQrZ11",
-   "cool": 60.8,
+   "cool": 60.7,
    "kind": "nahkatakki",
    "brand": "Tigha",
    "raw_brand": "Tigha",
@@ -1562,10 +1787,17 @@
    "why": [
     "taso C, hype 3/5",
     "erikoista: biker, moottoripyörätakki, edgy",
-    "kysytty: 21 ♥, noin 6.2× merkin tavallinen taso",
+    "kysytty: 21 ♥, noin 6.1× merkin tavallinen taso",
     "hinta 39% arviosta (~118 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Tigha",
+    "tyyppi:nahkatakki",
+    "sana:biker",
+    "sana:moottoripyörätakki",
+    "sana:edgy"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "2K5EHvbEqT",
@@ -1588,7 +1820,13 @@
     "kysytty: 31 ♥, noin 2.6× merkin tavallinen taso",
     "hinta 50% arviosta (~120 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Helmut Lang",
+    "tyyppi:kauluspaita",
+    "sana:kokopainatus",
+    "sana:graafinen painatus"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "1PaeUP8LKe",
@@ -1610,7 +1848,11 @@
     "harvinainen: 4 kpl sun koossa ja budjetissa koko Sellpyssä",
     "hinta 20% arviosta (~490 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Raf Simons",
+    "tyyppi:sandaalit"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "sy20D96maF",
@@ -1633,7 +1875,14 @@
     "kysytty: 29 ♥, noin 4.0× merkin tavallinen taso",
     "harvinainen: 5 kpl sun koossa ja budjetissa koko Sellpyssä"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Engineered Garments",
+    "tyyppi:neule",
+    "sana:mohair",
+    "sana:mohairsekoite",
+    "sana:oversize"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "SjguQSEkCT",
@@ -1656,7 +1905,12 @@
     "kysytty: 64 ♥, noin 5.8× merkin tavallinen taso",
     "harvinainen: 1 kpl sun koossa ja budjetissa koko Sellpyssä"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Momotaro",
+    "tyyppi:liivi",
+    "sana:made in japan"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "fX5XjqWA9s",
@@ -1679,7 +1933,11 @@
     "hinta 29% arviosta (~107 €)",
     "🩹 pieni osa rikki (edessä)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Helmut Lang",
+    "tyyppi:huppari"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "Xt5xjnQU5l",
@@ -1700,7 +1958,16 @@
     "taso B, hype 3/5",
     "erikoista: biker, biker-tyyli, moottoripyörätakki, vintage, tekninen"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Belstaff",
+    "tyyppi:nahkatakki",
+    "sana:biker",
+    "sana:biker-tyyli",
+    "sana:moottoripyörätakki",
+    "sana:vintage",
+    "sana:tekninen"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "EG7ICwNOEK",
@@ -1723,7 +1990,12 @@
     "harvinainen: 1 kpl sun koossa ja budjetissa koko Sellpyssä",
     "hintava: arvio vain ~60 €"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Acronym",
+    "tyyppi:kengät",
+    "sana:yhteistyö"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "oYiD4DfGO2",
@@ -1746,7 +2018,11 @@
     "harvinainen: 6 kpl sun koossa ja budjetissa koko Sellpyssä",
     "hinta 58% arviosta (~92 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:John Galliano",
+    "tyyppi:kengät"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "ArBHYLaswQ",
@@ -1769,7 +2045,12 @@
     "kysytty: 40 ♥, noin 2.9× merkin tavallinen taso",
     "hinta 33% arviosta (~108 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Vivienne Westwood",
+    "tyyppi:neule",
+    "sana:kirjailtu"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "6vWlRmnJrv",
@@ -1792,7 +2073,12 @@
     "kysytty: 19 ♥, noin 1.9× merkin tavallinen taso",
     "harvinainen: 8 kpl sun koossa ja budjetissa koko Sellpyssä"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Camperlab",
+    "tyyppi:saappaat",
+    "sana:edgy"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "wuBXvzdoaD",
@@ -1816,7 +2102,11 @@
     "hinta 31% arviosta (~78 €)",
     "🩹 likainen (alareuna), rikkinäinen sauma (tasku (t))"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Heliot Emil",
+    "tyyppi:housut"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "VUXXSRHq8h",
@@ -1839,7 +2129,12 @@
     "kysytty: 39 ♥, noin 5.5× merkin tavallinen taso",
     "hinta 47% arviosta (~75 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Helmut Lang",
+    "tyyppi:t-paita",
+    "sana:graafinen painatus"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "DId65juOpO",
@@ -1861,7 +2156,13 @@
     "erikoista: leveät lahkeet, vintage",
     "kysytty: 15 ♥, noin 2.3× merkin tavallinen taso"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Marithé + François Girbaud",
+    "tyyppi:housut",
+    "sana:leveät lahkeet",
+    "sana:vintage"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "Gx2xNV95Em",
@@ -1885,7 +2186,12 @@
     "hinta 43% arviosta (~160 €)",
     "koko on Sellpyn arvio, katso lappu kuvista"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Thom Browne",
+    "tyyppi:kauluspaita",
+    "sana:moniraitainen"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "g4UGtowHM7",
@@ -1907,7 +2213,15 @@
     "erikoista: epäsymmetrinen, biker, biker-tyyli, moottoripyörätakki",
     "kysytty: 7 ♥, noin 1.9× merkin tavallinen taso"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Jofama",
+    "tyyppi:nahkatakki",
+    "sana:epäsymmetrinen",
+    "sana:biker",
+    "sana:biker-tyyli",
+    "sana:moottoripyörätakki"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "UyKX6CEu0A",
@@ -1929,7 +2243,13 @@
     "erikoista: samettitakki, sametti",
     "hinta 51% arviosta (~288 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Dior",
+    "tyyppi:bleiseri",
+    "sana:samettitakki",
+    "sana:sametti"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "kuipGD6mDi",
@@ -1951,30 +2271,11 @@
     "harvinainen: 6 kpl sun koossa ja budjetissa koko Sellpyssä",
     "hinta 37% arviosta (~360 €)"
    ],
-   "ts": 1798595447
-  },
-  {
-   "id": "l6PuFmGeGK",
-   "cool": 58.0,
-   "kind": "nahkatakki",
-   "brand": "Tigha",
-   "raw_brand": "Tigha",
-   "type": "Biker takki",
-   "model": "",
-   "price": 58.5,
-   "value": 106,
-   "size": "MEN-INT-L",
-   "condition": "Hyvä",
-   "fav": 15,
-   "link": "https://www.sellpy.fi/item/l6PuFmGeGK",
-   "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-6/l6PuFmGeGK-027a-0.jpg",
-   "why": [
-    "taso C, hype 3/5",
-    "erikoista: epäsymmetrinen, biker, moottoripyörätakki, edgy",
-    "kysytty: 15 ♥, noin 3.1× merkin tavallinen taso",
-    "hinta 55% arviosta (~106 €)"
+   "feats": [
+    "merkki:Hermès",
+    "tyyppi:kauluspaita"
    ],
-   "ts": 1798595447
+   "ts": 1798597568
   },
   {
    "id": "2bhEPFi7i4",
@@ -1997,7 +2298,13 @@
     "kysytty: 24 ♥, noin 7.4× merkin tavallinen taso",
     "🩹 pieni tahra (edessä)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Schott NYC",
+    "tyyppi:takki",
+    "sana:oversize",
+    "sana:sotilastyyli"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "asViXf9Xdw",
@@ -2020,7 +2327,11 @@
     "hinta 41% arviosta (~239 €)",
     "🩹 pieni reikä (edessä)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Loro Piana",
+    "tyyppi:kauluspaita"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "mFJGG2bEjh",
@@ -2042,7 +2353,42 @@
     "kysytty: 63 ♥, noin 7.4× merkin tavallinen taso",
     "hinta 48% arviosta (~230 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Arc'teryx",
+    "tyyppi:takki"
+   ],
+   "ts": 1798597568
+  },
+  {
+   "id": "l6PuFmGeGK",
+   "cool": 57.9,
+   "kind": "nahkatakki",
+   "brand": "Tigha",
+   "raw_brand": "Tigha",
+   "type": "Biker takki",
+   "model": "",
+   "price": 58.5,
+   "value": 106,
+   "size": "MEN-INT-L",
+   "condition": "Hyvä",
+   "fav": 15,
+   "link": "https://www.sellpy.fi/item/l6PuFmGeGK",
+   "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-6/l6PuFmGeGK-027a-0.jpg",
+   "why": [
+    "taso C, hype 3/5",
+    "erikoista: epäsymmetrinen, biker, moottoripyörätakki, edgy",
+    "kysytty: 15 ♥, noin 3.1× merkin tavallinen taso",
+    "hinta 55% arviosta (~106 €)"
+   ],
+   "feats": [
+    "merkki:Tigha",
+    "tyyppi:nahkatakki",
+    "sana:epäsymmetrinen",
+    "sana:biker",
+    "sana:moottoripyörätakki",
+    "sana:edgy"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "ED9cMAxLid",
@@ -2065,7 +2411,16 @@
     "kysytty: 42 ♥, noin 7.3× merkin tavallinen taso",
     "🩹 likainen (koko esine/tuote), paha haju"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Belstaff",
+    "tyyppi:takki",
+    "sana:biker",
+    "sana:moottoripyörätakki",
+    "sana:vintage",
+    "sana:vahattu",
+    "sana:sotilastyyli"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "BAj7ZJNvfc",
@@ -2088,7 +2443,13 @@
     "harvinainen: 1 kpl sun koossa ja budjetissa koko Sellpyssä",
     "hinta 53% arviosta (~190 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Sacai",
+    "tyyppi:kengät",
+    "sana:limited edition",
+    "sana:tupla-swoosh"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "waW36w7d80",
@@ -2110,7 +2471,11 @@
     "kysytty: 74 ♥, noin 4.1× merkin tavallinen taso",
     "harvinainen: 3 kpl sun koossa ja budjetissa koko Sellpyssä"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Loewe",
+    "tyyppi:t-paita"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "fnD0bHCMKA",
@@ -2133,7 +2498,12 @@
     "kysytty: 22 ♥, noin 4.0× merkin tavallinen taso",
     "hinta 37% arviosta (~242 €)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Arc'teryx",
+    "tyyppi:kengät",
+    "sana:gore-tex"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "8UEhO2nvqi",
@@ -2156,7 +2526,12 @@
     "kysytty: 41 ♥, noin 2.6× merkin tavallinen taso",
     "🩹 värjäytynyt (koko esine/tuote)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Avirex",
+    "tyyppi:nahkatakki",
+    "sana:biker"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "TAKL01hhKO",
@@ -2180,7 +2555,11 @@
     "koko on Sellpyn arvio, katso lappu kuvista",
     "🩹 pieni reikä (takana)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Loro Piana",
+    "tyyppi:housut"
+   ],
+   "ts": 1798597568
   },
   {
    "id": "EXoTaQ4RV7",
@@ -2203,7 +2582,11 @@
     "hinta 24% arviosta (~230 €)",
     "🩹 tahra (hiha/hihat), tahra (edessä)"
    ],
-   "ts": 1798595447
+   "feats": [
+    "merkki:Prada",
+    "tyyppi:bleiseri"
+   ],
+   "ts": 1798597568
   }
  ]
 }
