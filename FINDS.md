@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 30.12.2026 18:27 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 30.12.2026 19:36 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,8 @@ Päivitetty 30.12.2026 18:27 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2480207291-thom-browne-luxe-sneakers-groen-wit-maat-44-nieuw"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b1e1dadf-4bc1-45ef-9ab3-351795cc619d?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Thom Browne · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2480207291-thom-browne-luxe-sneakers-groen-wit-maat-44-nieuw)**<br>Thom Browne Luxe Sneakers Groen/Wit - Maat 44 - Nieuw | **75 €**<br>arvio ~294 €<br>kate ~79 € | 3.92 | kengät<br>SHOES-EU-44 | 30.12. 19:36 |
+| <a href="https://www.marktplaats.nl/v/kleding-heren/jassen-zomer/m2445942991-thom-browne"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8e2b9ec8-e059-4ca6-8240-3bb8133a6210?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Thom Browne · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/jassen-zomer/m2445942991-thom-browne)**<br>Thom Browne | **63 €**<br>arvio ~160 € | 2.54 | muu<br>- | 30.12. 19:36 |
 | <a href="https://www.sellpy.fi/item/teNBeqlcL2"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-21/teNBeqlcL2-f74b-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Givenchy](https://www.sellpy.fi/item/teNBeqlcL2)**<br>Givenchy Bleiseri | **56 €** (oli 66)<br>arvio ~216 €<br>kate ~51 €<br>🟡 feikkiriski 22 | 3.86 | takki<br>MEN-EU-56 | 30.12. 18:27 |
 | <a href="https://www.sellpy.fi/item/ww0pYHJjN1"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-10/ww0pYHJjN1-f048-0-timed-sequence.jpg" width="90"></a> | 🚨 INSANE<br>**[Arc'teryx](https://www.sellpy.fi/item/ww0pYHJjN1)**<br>Arc'teryx Vyölaukku | **36 €**<br>arvio ~156 €<br>kate ~-22 €<br>🟡 feikkiriski 36 | 4.32 | laukku<br>- | 30.12. 17:07 |
 | <a href="https://www.sellpy.fi/item/rgNxmCFRj0"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-3/fNZTZo6fIm-6f02-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Filippa K](https://www.sellpy.fi/item/rgNxmCFRj0)**<br>Filippa K Vyötärövyö | **11 €**<br>arvio ~40 € | 3.64 | muu<br>BELTS-CM-60 | 30.12. 16:27 |
@@ -109,5 +111,3 @@ Päivitetty 30.12.2026 18:27 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/kCBKZSJcl4"><img src="https://prod.images.sellpy.net/photoRobot-manual-23-l-4/tgOY7MWfUe-70b0-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Dainese](https://www.sellpy.fi/item/kCBKZSJcl4)**<br>Dainese Suojaus | **17 €**<br>arvio ~90 € | 5.29 | nahkatakki<br>- | 30.12. 01:50 |
 | <a href="https://www.sellpy.fi/item/yBBafZX1sP"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-21/AJEkui959O-2774-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Helmut Lang](https://www.sellpy.fi/item/yBBafZX1sP)**<br>Helmut Lang Huppari | **62 €**<br>arvio ~88 €<br>kate ~-22 €<br>🩹 kunto: kulunut | 1.42 | huppari<br>MEN-INT-L | 30.12. 01:50 |
 | <a href="https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/portemonnees/m2482105555-goyard-bag-green-blue"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4b0e6450-623e-4b87-83c8-43e670b84a9d?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Goyard · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/portemonnees/m2482105555-goyard-bag-green-blue)**<br>Goyard Bag Green blue | **110 €**<br>arvio ~378 €<br>kate ~37 €<br>⚠️ feikkiriski 80 | 3.44 | laukku<br>- | 29.12. 23:38 |
-| <a href="https://www.sellpy.fi/item/S4YWzcItiq"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-14/5JL9LxHpn6-8891-0.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Our Legacy](https://www.sellpy.fi/item/S4YWzcItiq)**<br>Our Legacy Paita 1980-81 | **26 €** (oli 27)<br>arvio ~62 €<br>kate ~0 €<br>🩹 kunto: kulunut | 2.37 | muu<br>MEN-EU-52 | 29.12. 23:19 |
-| <a href="https://www.sellpy.fi/item/TZpq02lz8R"><img src="https://prod.images.sellpy.net/photoRobot-manual-15-l-1/IRAEX36gpz-180c-single.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Max Mara](https://www.sellpy.fi/item/TZpq02lz8R)**<br>MaxMara Vyö | **18 €** (oli 19)<br>arvio ~57 €<br>kate ~6 € | 3.18 | asuste<br>BELTS-CM-75 | 29.12. 22:09 |
