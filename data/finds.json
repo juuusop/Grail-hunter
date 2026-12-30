@@ -1,5 +1,46 @@
 [
  {
+  "id": "xX8s1MSok6",
+  "brand": "Saint Laurent",
+  "title": "Saint Laurent Silmälasit SL 30",
+  "price": 19.0,
+  "value": 111,
+  "score": 5.84,
+  "label": "📉 🚨 INSANE",
+  "category": "muu",
+  "condition": "Hyväksyttävä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/xX8s1MSok6",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/D9SyFQ9jit-34c1-single.jpg",
+  "reasons": [
+   "hinta laski 20 → 19 €",
+   "🩹 likainen (koko esine/tuote)",
+   "taso A",
+   "Sellpyn mediaani tälle brändille 152 €",
+   "Japanissa myyty (muu) mediaani 13 € (n=34)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": 20.0,
+  "ts": 1798631218,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 34,
+   "fake_level": "keski",
+   "cond": "kulunut",
+   "why": [
+    "paljon väärennetty brändi",
+    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "dG8p6PyAIK",
   "brand": "Oscar Jacobson",
   "title": "Oscar Jacobson Oxford-pusero",
@@ -59506,47 +59547,6 @@
    "fake_level": "matala",
    "cond": "kulunut",
    "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "TFb4sjSEP7",
-  "brand": "The North Face",
-  "title": "The North Face Fleece-takki",
-  "price": 11.0,
-  "value": 56,
-  "score": 5.09,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-INT-XL",
-  "link": "https://www.sellpy.fi/item/TFb4sjSEP7",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-6-k-16/qL9nh8BL96-1c04-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 41 €",
-   "kate ~10 € (ROI 57%, myy vinted ~29 €; brändiarvio ~42 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 29,
-  "profit": 10,
-  "roi": 0.57,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~42 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~29 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
-   "osto 11 € + toimitus = 17 €"
-  ],
-  "risk": {
-   "fake": 10,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
     "selviä käytön jälkiä/vikoja"
    ]
   }
