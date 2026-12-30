@@ -51,9 +51,9 @@
 | Moncler | 62 | 94% | 10% |
 | Saint Laurent | 15 | 93% | 20% |
 | Arc'teryx | 134 | 93% | 1% |
+| Valentino | 20 | 90% | 5% |
 | Balenciaga | 26 | 88% | 12% |
 | Hermès | 8 | 88% | 0% |
-| Valentino | 21 | 86% | 5% |
 | Loewe | 7 | 86% | 0% |
 | Dior | 36 | 83% | 8% |
 | Stone Island | 11 | 82% | 45% |

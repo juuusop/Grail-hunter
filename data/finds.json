@@ -1,5 +1,38 @@
 [
  {
+  "id": "rgNxmCFRj0",
+  "brand": "Filippa K",
+  "title": "Filippa K Vyötärövyö",
+  "price": 11.0,
+  "value": 40,
+  "score": 3.64,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "BELTS-CM-60",
+  "link": "https://www.sellpy.fi/item/rgNxmCFRj0",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-13-k-3/fNZTZo6fIm-6f02-single.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 28 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798648043,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "wSwpPuCMTb",
   "brand": "Stutterheim",
   "title": "Stutterheim Mailalaukku",
@@ -59512,47 +59545,6 @@
    "why": [
     "paljon väärennetty brändi",
     "aurinkolasit: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "2wmEmWFU5P",
-  "brand": "Valentino",
-  "title": "Valentino Olkahihna",
-  "price": 45.0,
-  "value": 120,
-  "score": 2.67,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/2wmEmWFU5P",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-23-l-4/2wmEmWFU5P-cf3e-single.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 136 €",
-   "Japanissa myyty (muu) mediaani 17 € (n=33)",
-   "⚠️ kate ~-42 € (ROI -82%, myy grailed ~14 €; Yahoo JP toteutuneet (muu): mediaani 17 €, p25 7 € (n=33) → geneerinen ~12 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 14,
-  "profit": -42,
-  "roi": -0.82,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (muu): mediaani 17 €, p25 7 € (n=33) → geneerinen ~12 € × 1.15 EU-taso",
-   "myynti grailed ~14 € → käteen ~9 € kulujen ja tinkimisen jälkeen",
-   "osto 45 € + toimitus = 51 €"
-  ],
-  "risk": {
-   "fake": 18,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
   }
