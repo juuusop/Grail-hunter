@@ -6,8 +6,6 @@ on:
   workflow_run:
     workflows: ["Deep scan"]
     types: [completed]
-  schedule:
-    - cron: "50 5 * * *"   # daily, picks up new marketplace finds
   push:
     branches: [claude/designer-thrift-scraper-KF3Wi]
     paths: [hires.py, .github/workflows/atlas-images.yml]

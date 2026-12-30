@@ -2,7 +2,7 @@
 
 Sellpy-sniperi, joka pyörii GitHub Actionsissa noin 10 minuutin välein ja kerää parhaat löydöt yhteen paikkaan:
 
-- **[Grail Atlas](https://juuusop.github.io/Grail-hunter/)**: kaikki löydöt yhdessä paikassa kuvineen ja filttereineen, myös 🎯 Sulle -välilehti.
+- **[Grail Atlas](https://claude.ai/artifact/K79A9Dtsd4mVh5axh9V6op)**: löydöt kuvineen ja filttereineen, aukeaa vain jp:n Claude-tilillä.
 - **[SULLE.md](SULLE.md)** 🎯: kovimmat piecet jp:n koossa ja budjetissa, plus valmiit paketit.
 - **[FINDS.md](FINDS.md)**: kaikki löydöt kuvineen, viikon parhaat ylimpänä.
 - **Issue "🦅 Löydöt"**: jokainen uusi löytö kommentoidaan sinne. Paina issuessa **Subscribe**, niin GitHub-sovellus ilmoittaa puhelimeen.

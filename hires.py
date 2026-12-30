@@ -26,7 +26,7 @@ from PIL import Image
 import sniper as S
 
 HIRES_PX = 360   # a phone card is ~180 css px at 2x density, a desktop card ~250 css px
-GRID = 4         # 4x4 = 16 pictures per sheet
+GRID = 6         # 6x6 = 36 pictures per sheet: the private Atlas is published by listing every file
 QUALITY = 72
 
 

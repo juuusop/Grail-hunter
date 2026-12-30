@@ -58,7 +58,7 @@ scan["items"] = scan["items"] + mscan
 ms = float(cfg["settings"].get("min_score", 2.0))
 
 
-CELL, GRID = 120, 10  # sprite tile size and tiles per row/column
+CELL, GRID = 120, 20  # sprite tile size and tiles per row/column (400 per sheet: fewer files to publish)
 
 
 def small(uri):
@@ -305,15 +305,11 @@ meta = {
                **({"kw": g["kw"]} if g.get("kw") else {})}
            for n, g in _guide.items() if isinstance(g, dict)},
 }
-# 🎯 Sulle (sulle.py): the page carries the list from build time, and the browser then reads the live one from the repo,
-# because the scanner refreshes it hourly while this page is rebuilt more rarely
-meta["sulle_url"] = "https://raw.githubusercontent.com/juuusop/Grail-hunter/claude/designer-thrift-scraper-KF3Wi/data/sulle.json"
-try:
-    _su = json.load(open(f"{REPO}/data/sulle.json", encoding="utf-8"))
-except FileNotFoundError:
-    _su = {}
-sulle = {**{k: _su[k] for k in ("generated", "budget", "sets") if k in _su},
-         "items": [{k: v for k, v in d.items() if k not in ("feats", "ts")} for d in _su.get("items") or []]}
+# 🎯 Sulle (sulle.py): list and pictures in their own small files (build_sulle.py), so the tab can be refreshed
+# without publishing the whole site again. The page starts with this copy and then reads sulle.json next to it.
+import build_sulle  # noqa: E402
+meta["sulle_url"] = "sulle.json"
+sulle = build_sulle.build(REPO, os.path.dirname(os.path.abspath(OUT)))
 data = json.dumps({"items": items, "logic": logic, "meta": meta, "sulle": sulle}, ensure_ascii=False, separators=(",", ":"))
 HERE = os.path.dirname(os.path.abspath(__file__))
 tpl = open(HERE + "/atlas_template.html", encoding="utf-8").read()

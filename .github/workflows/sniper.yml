@@ -2,9 +2,9 @@ name: Sniper
 
 on:
   schedule:
-    # One job loops for ~5 h, scanning every 10 min, then starts the next job
-    # itself. GitHub throttles short crons to ~1 run per 4–6 h, so the hourly
-    # cron is only a fallback if the chain breaks.
+    # Public repo (free runner minutes): one job loops for ~5 h, scanning every 10 min, and starts the next one
+    # itself; the cron is only a fallback. Private repo (~2000 free minutes a month): every run is a single pass
+    # of 1–2 min. GitHub delays hourly crons to roughly 4–8 runs a day.
     - cron: "7 * * * *"
   workflow_dispatch:
   push:                      # run right away when settings or code change
@@ -38,12 +38,17 @@ jobs:
           path: data/state.json
           key: state-v3-${{ github.run_id }}
           restore-keys: state-v3-
-      - name: Hunt (loop, every 10 min for ~5 h)
+      - name: Loop or single pass?
+        id: mode
+        run: echo "private=$(gh api "repos/${GITHUB_REPOSITORY}" --jq .private)" >> "$GITHUB_OUTPUT"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Hunt
         run: ops/sniper_loop.sh
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           INTERVAL_MIN: "10"
-          LOOP_MIN: "300"
+          LOOP_MIN: ${{ steps.mode.outputs.private == 'true' && '0' || '300' }}
       - name: Save memory
         if: always() && hashFiles('data/state.json') != ''
         uses: actions/cache/save@v4
@@ -51,7 +56,7 @@ jobs:
           path: data/state.json
           key: state-v3-${{ github.run_id }}
       - name: Start next loop
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.mode.outputs.private != 'true' }}
         run: gh workflow run sniper.yml --ref "${GITHUB_REF_NAME}" || gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/workflows/sniper.yml/dispatches" -f ref="${GITHUB_REF_NAME}"
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

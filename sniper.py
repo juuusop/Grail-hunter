@@ -33,7 +33,8 @@ RESOLVED_FILE = DATA / "brands_resolved.json"
 FINDS_FILE = DATA / "finds.json"
 FINDS_MD = ROOT / "FINDS.md"
 REPORT_MD = DATA / "BRAND_REPORT.md"
-ATLAS = "https://juuusop.github.io/Grail-hunter/"   # the public site: every find with pictures (GitHub Pages is case-sensitive: capital G)
+ATLAS = "https://claude.ai/artifact/K79A9Dtsd4mVh5axh9V6op"   # opens only for jp (claude.ai artifact)
+LISTS = "https://github.com/juuusop/Grail-hunter/blob/claude/designer-thrift-scraper-KF3Wi/"   # live lists, open in the GitHub app
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36")
@@ -768,7 +769,7 @@ class GitHubNotifier:
             return
         for i in range(0, len(finds), 10):
             self.comment(header + "\n\n" + "\n\n---\n\n".join(find_md(f) for f in finds[i:i + 10])
-                         + f"\n\n---\n[Kaikki löydöt kuvineen: Grail Atlas]({ATLAS}#finds) · [Kovimmat sun koossa]({ATLAS}#sulle)")
+                         + f"\n\n---\n[Kaikki löydöt]({LISTS}FINDS.md) · [Kovimmat sun koossa]({LISTS}SULLE.md) · [Atlas]({ATLAS})")
             time.sleep(1)
 
 

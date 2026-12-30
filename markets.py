@@ -262,6 +262,24 @@ def to_hit(L: Listing, brand_name: str) -> dict:
             "categories": {"lvl0": L.gender}, "description": L.text}
 
 
+def read_sources(plan: list[tuple]) -> list[Listing]:
+    """Different sites side by side, each with its own pause between requests: 11 min → about 2."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def one(job):
+        try:
+            return job[1]()
+        except Exception as e:
+            S.log(f"{job[0]}: failed {e!r}")
+            return []
+    out = []
+    with ThreadPoolExecutor(max(1, len(plan))) as pool:
+        for (name, _), got in zip(plan, pool.map(one, plan)):
+            S.log(f"{name}: {len(got)} listings")
+            out += got
+    return out
+
+
 def run(cfg: dict):
     st = cfg["settings"]
     mk = cfg.get("markets") or {}
@@ -278,7 +296,6 @@ def run(cfg: dict):
     # queries: brands worth a free-text search (valuable or rare), most valuable first
     qmin = float(mk.get("query_min_value", 150))
     queries = [b.name for b in sorted(brands, key=lambda b: -b.value) if b.value >= qmin or b.rare]
-    listings: list[Listing] = []
     plan = [("emmy", lambda: emmy(state, int(mk.get("emmy_pages", 6)))),
             ("tori", lambda: tori(state, queries, int(mk.get("tori_queries", 20)))),
             ("huuto", lambda: huuto(state, queries, int(mk.get("huuto_queries", 25)))),
@@ -297,16 +314,7 @@ def run(cfg: dict):
             qs = [b.name for b in sorted(brands, key=lambda b: -b.value) if b.value >= amin]
         plan.append((src, lambda src=src, qs=qs: EU.fetch(src, _rotation(state, f"{src}_i", qs, eu_n), _get)))
     allowed = set(mk.get("sources") or ["emmy", "tori", "huuto", "tradera"]) | set(eu_sources)
-    for name, fn in plan:
-        if name not in allowed:
-            continue
-        try:
-            got = fn()
-        except Exception as e:
-            S.log(f"{name}: failed {e!r}")
-            got = []
-        S.log(f"{name}: {len(got)} listings")
-        listings += got
+    listings = read_sources([job for job in plan if job[0] in allowed])
 
     fake_risk = {S.norm(x) for x in (mk.get("fake_risk") or []) + EU.FAKE_RISK_EXTRA}
     fake_risk |= {S.norm(b.name) for b in brands if b.fake >= 3}  # brand_guide.yaml

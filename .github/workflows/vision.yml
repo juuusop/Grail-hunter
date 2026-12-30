@@ -4,7 +4,7 @@ name: Vision (mislisted items)
 # Add an ANTHROPIC_API_KEY repo secret to turn on the label check.
 on:
   schedule:
-    - cron: "35 * * * *"
+    - cron: "35 7 * * *"   # daily; without ANTHROPIC_API_KEY it only collects candidates
   push:
     branches: [claude/designer-thrift-scraper-KF3Wi]   # not thread branches: the data commit's [skip ci] ends up in the squash message and skips every run
     paths: [vision.py, .github/workflows/vision.yml]

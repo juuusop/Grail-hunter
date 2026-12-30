@@ -3,7 +3,7 @@ name: Wishlist
 # Toivelista: any second-hand item from Tori, Huuto, Tradera, Blocket. Hourly, on push, and right after jp comments on the "🛒 Toivelista" issue.
 on:
   schedule:
-    - cron: "27 * * * *"
+    - cron: "27 6 * * *"   # daily, and right away when jp comments on the wishlist issue
   push:
     branches: [claude/designer-thrift-scraper-KF3Wi]
     paths: [wishlist.py, wishlist.yaml, .github/workflows/wishlist.yml]
