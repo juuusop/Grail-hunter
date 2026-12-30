@@ -3,15 +3,15 @@
 1389 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **9%**, keskitaso: 30%
-- kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
+- kulunut/huono kunto: **16%**, kunto ei tiedossa: 13%
 
 ## Alustoittain
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1036 | 0% | 25% | 21% | 0% |
-| marktplaats.nl | 140 | 34% | 42% | 7% | 7% |
-| tori.fi | 97 | 43% | 46% | 0% | 99% |
+| sellpy.fi | 1033 | 0% | 25% | 21% | 0% |
+| marktplaats.nl | 141 | 35% | 42% | 7% | 7% |
+| tori.fi | 99 | 43% | 45% | 0% | 99% |
 | blocket.se | 37 | 38% | 57% | 0% | 100% |
 | 2dehands.be | 35 | 31% | 51% | 0% | 11% |
 | emmy.fi | 18 | 0% | 22% | 0% | 0% |
@@ -24,12 +24,12 @@
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
 | muu | 399 | 31% | 13% |
-| takki | 288 | 35% | 20% |
-| kengät | 189 | 57% | 26% |
+| takki | 287 | 35% | 20% |
+| kengät | 190 | 57% | 26% |
 | asuste | 146 | 84% | 3% |
 | neule | 113 | 17% | 9% |
-| housut | 102 | 5% | 20% |
-| laukku | 64 | 55% | 12% |
+| housut | 101 | 5% | 20% |
+| laukku | 65 | 55% | 12% |
 | t-paita | 29 | 45% | 48% |
 | huppari | 26 | 19% | 23% |
 | kauluspaita | 21 | 10% | 10% |
@@ -53,11 +53,11 @@
 | Arc'teryx | 134 | 93% | 1% |
 | Balenciaga | 26 | 88% | 12% |
 | Hermès | 8 | 88% | 0% |
+| Valentino | 21 | 86% | 5% |
 | Loewe | 7 | 86% | 0% |
-| Valentino | 20 | 85% | 5% |
 | Stone Island | 11 | 82% | 45% |
+| Dior | 37 | 81% | 8% |
 | Prada | 21 | 81% | 19% |
-| Dior | 36 | 81% | 8% |
 | Supreme | 14 | 79% | 43% |
 | Gucci | 17 | 76% | 18% |
 | Dolce & Gabbana | 6 | 67% | 33% |
@@ -70,6 +70,7 @@
 
 - 100 · [Goyard Saint Louis Toilery Bag Blue](https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/toilettassen/m2477086041-goyard-saint-louis-toilery-bag-blue) 110 € (arvio 998 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; hinta vain 11% arvosta; yksityismyyjä, ei tarkastusta
 - 100 · [Vintage Celine Macadam Triomphe -olkalaukku, crossbody-tasku](https://www.tori.fi/recommerce/forsale/item/50665112) 149 € (arvio 1235 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; hinta vain 12% arvosta; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
+- 80 · [Valentino nahkainen olkalaukku](https://www.tori.fi/recommerce/forsale/item/51718006) 50 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Goyard Bag Green blue](https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/portemonnees/m2482105555-goyard-bag-green-blue) 110 € (arvio 378 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
 - 80 · [Prada crossbody-laukku, musta mesh](https://www.tori.fi/recommerce/forsale/item/51623475) 50 € (arvio 182 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Bottega Veneta Andiamo leather clutch](https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-damestassen/m2477817112-bottega-veneta-andiamo-leather-clutch) 95 € (arvio 416 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
@@ -77,8 +78,9 @@
 - 80 · [Valentino uusi laukku](https://www.tori.fi/recommerce/forsale/item/50965486) 50 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Käyttämätön Valentino tum.sininen medium laukku käsilaukku](https://www.tori.fi/recommerce/forsale/item/50696302) 50 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 80 · [Valentino musta hobo-olkalaukku kultaisilla yksityiskohdilla](https://www.tori.fi/recommerce/forsale/item/50671808) 49 € (arvio 171 €) — paljon väärennetty brändi; laukku: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
-- 65 · [Svarta Saint Laurent boots](https://www.blocket.se/recommerce/forsale/item/29274575) 82 € (arvio 293 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
+- 65 · [Dior B25 Runner Sneaker (met Dior Oblique-motief)](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2481714451-dior-b25-runner-sneaker-met-dior-oblique-motief) 90 € (arvio 336 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
 - 65 · [On Running x Loewe Cloudtilt Triple Black – Nieuw – 41 en 42](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2482295197-on-running-x-loewe-cloudtilt-triple-black-nieuw-41-en-42) 90 € (arvio 323 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
+- 65 · [Svarta Saint Laurent boots](https://www.blocket.se/recommerce/forsale/item/29274575) 82 € (arvio 293 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Chanel kengät](https://www.tori.fi/recommerce/forsale/item/51556734) 130 € (arvio 532 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Prada kengät 39.5 contrast stich platform](https://www.tori.fi/recommerce/forsale/item/12126388) 50 € (arvio 213 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Loro piana week end walk sneaker](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2480867654-loro-piana-week-end-walk-sneaker) 140 € (arvio 514 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
@@ -86,5 +88,3 @@
 - 65 · [On Running x Loewe Cloudtilt Triple Black – Nieuw – 41 42 43](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2480117079-on-running-x-loewe-cloudtilt-triple-black-nieuw-41-42-43) 90 € (arvio 323 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
 - 65 · [Chanel-lenkkarit – hopea/valkoinen, koko 43](https://www.tori.fi/recommerce/forsale/item/51483143) 120 € (arvio 532 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
 - 65 · [Red Valentino 38 tennarit](https://www.tori.fi/recommerce/forsale/item/42512541) 49 € (arvio 200 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
-- 65 · [Maison margiela tennarit 44,5](https://www.tori.fi/recommerce/forsale/item/51438674) 80 € (arvio 332 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta; kunto ei tiedossa, pyydä lisäkuvat
-- 65 · [Salomon Cross Dust MM6 x Maison Margiela LimitedEdition 40,5](https://www.marktplaats.nl/v/kleding-dames/schoenen/m2477647147-salomon-cross-dust-mm6-x-maison-margiela-limitededition-40-5) 95 € (arvio 368 €) — paljon väärennetty brändi; kengät: väärennetyimpiä tuotetyyppejä; yksityismyyjä, ei tarkastusta
