@@ -1,6 +1,6 @@
 {
  "format": 2,
- "generated": 1798673647,
+ "generated": 1798674247,
  "full_ts": 1798673647,
  "brands_hash": "da13f33efa0c",
  "codes": [
@@ -830,6 +830,10 @@
   "ArBHYLaswQ": [
    35.5,
    1798670048
+  ],
+  "l6PuFmGeGK": [
+   52.0,
+   1798674247
   ]
  },
  "posted": {
@@ -860,6 +864,18 @@
     "sana:kirjailtu"
    ],
    "ts": 1798670070
+  },
+  "8238356265": {
+   "id": "l6PuFmGeGK",
+   "f": [
+    "merkki:Tigha",
+    "tyyppi:nahkatakki",
+    "sana:epäsymmetrinen",
+    "sana:biker",
+    "sana:moottoripyörätakki",
+    "sana:edgy"
+   ],
+   "ts": 1798674250
   }
  },
  "taste": {},
@@ -875,18 +891,18 @@
    ]
   },
   {
-   "total": 144.0,
+   "total": 141.5,
    "ids": [
-    "EXoTaQ4RV7",
-    "BzGAH6oSCU",
+    "l6PuFmGeGK",
+    "66INBBzOhH",
     "1INvqtncEA"
    ]
   },
   {
-   "total": 139.0,
+   "total": 142.0,
    "ids": [
-    "66INBBzOhH",
-    "DId65juOpO",
+    "qgSoEz2ntm",
+    "BzGAH6oSCU",
     "1INvqtncEA"
    ]
   },
@@ -1833,6 +1849,37 @@
    "ts": 1798673647
   },
   {
+   "id": "l6PuFmGeGK",
+   "cool": 61.0,
+   "kind": "nahkatakki",
+   "brand": "Tigha",
+   "raw_brand": "Tigha",
+   "type": "Biker takki",
+   "model": "",
+   "price": 52.0,
+   "value": 106,
+   "size": "MEN-INT-L",
+   "condition": "Hyvä",
+   "fav": 15,
+   "link": "https://www.sellpy.fi/item/l6PuFmGeGK",
+   "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-6/l6PuFmGeGK-027a-0.jpg",
+   "why": [
+    "taso C, hype 3/5",
+    "erikoista: epäsymmetrinen, biker, moottoripyörätakki, edgy",
+    "kysytty: 15 ♥, noin 3.1× merkin tavallinen taso",
+    "hinta 49% arviosta (~106 €)"
+   ],
+   "feats": [
+    "merkki:Tigha",
+    "tyyppi:nahkatakki",
+    "sana:epäsymmetrinen",
+    "sana:biker",
+    "sana:moottoripyörätakki",
+    "sana:edgy"
+   ],
+   "ts": 1798674247
+  },
+  {
    "id": "JRZhLA8yrz",
    "cool": 61.0,
    "kind": "nahkatakki",
@@ -2595,32 +2642,6 @@
     "tyyppi:kengät",
     "sana:limited edition",
     "sana:tupla-swoosh"
-   ],
-   "ts": 1798673647
-  },
-  {
-   "id": "waW36w7d80",
-   "cool": 57.8,
-   "kind": "t-paita",
-   "brand": "Loewe",
-   "raw_brand": "Loewe",
-   "type": "T-paita",
-   "model": "",
-   "price": 133.0,
-   "value": 99,
-   "size": "MEN-INT-L",
-   "condition": "Hyvä",
-   "fav": 73,
-   "link": "https://www.sellpy.fi/item/waW36w7d80",
-   "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/waW36w7d80-6f95-0.jpg",
-   "why": [
-    "taso A, hype 5/5",
-    "kysytty: 73 ♥, noin 4.1× merkin tavallinen taso",
-    "harvinainen: 3 kpl sun koossa ja budjetissa koko Sellpyssä"
-   ],
-   "feats": [
-    "merkki:Loewe",
-    "tyyppi:t-paita"
    ],
    "ts": 1798673647
   }
