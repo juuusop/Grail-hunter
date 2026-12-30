@@ -1,5 +1,46 @@
 [
  {
+  "id": "gxwhzpMZAH",
+  "brand": "The North Face",
+  "title": "The North Face Fleece-takki",
+  "price": 18.0,
+  "value": 56,
+  "score": 3.11,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-INT-XL",
+  "link": "https://www.sellpy.fi/item/gxwhzpMZAH",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-7/ky2xI6UHFk-f1f5-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 42 €",
+   "kate ~3 € (ROI 11%, myy vinted ~29 €; brändiarvio ~42 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798645043,
+  "resale": 29,
+  "profit": 3,
+  "roi": 0.11,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~42 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~29 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
+   "osto 18 € + toimitus = 24 €"
+  ],
+  "risk": {
+   "fake": 8,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "T0rY0WCQMp",
   "brand": "Tuntematon (haku: kashmir)",
   "title": "Liivi",
@@ -59504,47 +59545,6 @@
   ],
   "risk": {
    "fake": 7,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "FxUxtq0ANj",
-  "brand": "Barbour",
-  "title": "Barbour international Collegepaita",
-  "price": 27.0,
-  "value": 57,
-  "score": 2.1,
-  "label": "✅ DIILI",
-  "category": "huppari",
-  "condition": "Hyvä",
-  "size": "MEN-INT-XL",
-  "link": "https://www.sellpy.fi/item/FxUxtq0ANj",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-10/at889H05VG-8ca1-0.jpg",
-  "reasons": [
-   "taso C",
-   "international ×1.2",
-   "Sellpyn mediaani tälle brändille 98 €",
-   "⚠️ kate ~-6 € (ROI -18%, myy vinted ~30 €; brändiarvio ~43 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 30,
-  "profit": -6,
-  "roi": -0.18,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~43 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~30 € → käteen ~27 € kulujen ja tinkimisen jälkeen",
-   "osto 27 € + toimitus = 33 €"
-  ],
-  "risk": {
-   "fake": 10,
    "fake_level": "matala",
    "cond": "ok",
    "why": [
