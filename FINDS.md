@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 30.12.2026 16:07 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 30.12.2026 16:17 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,8 @@ Päivitetty 30.12.2026 16:07 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/U2HXFBHCib"><img src="https://prod.images.sellpy.net/photoRobot-case-21-l-3/gz34TAYwFM-f1c4-0.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Balenciaga](https://www.sellpy.fi/item/U2HXFBHCib)**<br>Balenciaga Derby-kengät | **98 €** (oli 107)<br>arvio ~216 €<br>kate ~8 €<br>🟡 feikkiriski 23 · 🩹 kunto: kulunut | 2.19 | kengät<br>SHOES-EU-43 | 30.12. 16:17 |
+| <a href="https://www.sellpy.fi/item/wSwpPuCMTb"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-15/XHVqFkjI9x-8821-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Stutterheim](https://www.sellpy.fi/item/wSwpPuCMTb)**<br>Stutterheim Mailalaukku | **20 €**<br>arvio ~59 €<br>kate ~2 € | 2.94 | muu<br>- | 30.12. 16:17 |
 | <a href="https://www.sellpy.fi/item/bcH3UD9No8"><img src="https://prod.images.sellpy.net/photoRobot-standard-16-k-6/SRpnjUNl6W-33be-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Filippa K](https://www.sellpy.fi/item/bcH3UD9No8)**<br>Filippa K Bleiseri | **13 €**<br>arvio ~72 €<br>kate ~15 € | 5.54 | takki<br>MEN-EU-52 | 30.12. 16:07 |
 | <a href="https://www.sellpy.fi/item/gxwhzpMZAH"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-k-7/ky2xI6UHFk-f1f5-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[The North Face](https://www.sellpy.fi/item/gxwhzpMZAH)**<br>The North Face Fleece-takki | **18 €**<br>arvio ~56 €<br>kate ~3 €<br>🩹 kunto: kulunut | 3.11 | takki<br>MEN-INT-XL | 30.12. 15:37 |
 | <a href="https://www.sellpy.fi/item/T0rY0WCQMp"><img src="https://prod.images.sellpy.net/photoRobot-standard-6-k-5/T0rY0WCQMp-0513-0.jpg" width="90"></a> | ✅ DIILI<br>**[Tuntematon (haku: kashmir)](https://www.sellpy.fi/item/T0rY0WCQMp)**<br>Liivi | **27 €**<br>arvio ~62 € | 2.28 | neule<br>ONE SIZE | 30.12. 15:27 |
@@ -109,5 +111,3 @@ Päivitetty 30.12.2026 16:07 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/H0sFn8PhD4"><img src="https://prod.images.sellpy.net/photoRobot-standard-15-k-10/P85mimIYlS-9df2-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Stenströms](https://www.sellpy.fi/item/H0sFn8PhD4)**<br>Stenströms Paita | **11 €**<br>arvio ~36 €<br>kate ~0 € | 3.27 | muu<br>MEN-EU_COLLAR-44 | 29.12. 21:19 |
 | <a href="https://www.sellpy.fi/item/Y1eBbNDSUJ"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-21/Vsdm3KtdwF-892e-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Stone Island](https://www.sellpy.fi/item/Y1eBbNDSUJ)**<br>Stone Island T-paita | **16 €**<br>arvio ~69 €<br>kate ~14 €<br>🟡 feikkiriski 27 · 🩹 kunto: kulunut | 4.29 | t-paita<br>MEN-INT-XL | 29.12. 20:49 |
 | <a href="https://www.sellpy.fi/item/NDDC2t9Lpv"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-k-16/zmgPfM7Brt-03ae-0.jpg" width="90"></a> | ✅ DIILI<br>**[Etro](https://www.sellpy.fi/item/NDDC2t9Lpv)**<br>Etro Bleiseri 10892 | **54 €**<br>arvio ~134 €<br>kate ~3 € | 2.49 | takki<br>MEN-EU-54 | 29.12. 20:09 |
-| <a href="https://www.sellpy.fi/item/X7xr9ggYF2"><img src="https://prod.images.sellpy.net/photoRobot-hanging-8-k-13/6Ks7atCLoH-e030-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Etro](https://www.sellpy.fi/item/X7xr9ggYF2)**<br>Etro Vakosamettihousut 54 | **15 €**<br>arvio ~65 €<br>kate ~10 € | 4.32 | housut<br>MEN-INT-M/L | 29.12. 20:09 |
-| <a href="https://www.sellpy.fi/item/avi1oEIM4A"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-21/639umB6UQx-e6c5-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Prada](https://www.sellpy.fi/item/avi1oEIM4A)**<br>Prada Bleiseri | **77 €**<br>arvio ~230 €<br>kate ~79 € | 2.99 | takki<br>MEN-EU_REGULAR-52R | 29.12. 19:59 |

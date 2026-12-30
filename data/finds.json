@@ -1,5 +1,86 @@
 [
  {
+  "id": "wSwpPuCMTb",
+  "brand": "Stutterheim",
+  "title": "Stutterheim Mailalaukku",
+  "price": 20.0,
+  "value": 59,
+  "score": 2.94,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Uusi",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/wSwpPuCMTb",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-15/XHVqFkjI9x-8821-0-timed-sequence.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 54 €",
+   "kate ~2 € (ROI 8%, myy vinted ~31 €; brändiarvio ~44 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798647442,
+  "resale": 31,
+  "profit": 2,
+  "roi": 0.08,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~44 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~31 € → käteen ~28 € kulujen ja tinkimisen jälkeen",
+   "osto 20 € + toimitus = 26 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "U2HXFBHCib",
+  "brand": "Balenciaga",
+  "title": "Balenciaga Derby-kengät",
+  "price": 98.5,
+  "value": 216,
+  "score": 2.19,
+  "label": "📉 ✅ DIILI",
+  "category": "kengät",
+  "condition": "Hyväksyttävä",
+  "size": "SHOES-EU-43",
+  "link": "https://www.sellpy.fi/item/U2HXFBHCib",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-21-l-3/gz34TAYwFM-f1c4-0.jpg",
+  "reasons": [
+   "hinta laski 107 → 98 €",
+   "taso B",
+   "Sellpyn mediaani tälle brändille 161 €",
+   "Japanissa myyty mediaani 90 € (n=71)",
+   "kate ~8 € (ROI 8%, myy grailed ~162 €; brändiarvio ~162 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": 107.0,
+  "ts": 1798647443,
+  "resale": 162,
+  "profit": 8,
+  "roi": 0.08,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~162 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~162 € → käteen ~113 € kulujen ja tinkimisen jälkeen",
+   "osto 98 € + toimitus = 104 €"
+  ],
+  "risk": {
+   "fake": 23,
+   "fake_level": "keski",
+   "cond": "kulunut",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
+   ]
+  }
+ },
+ {
   "id": "bcH3UD9No8",
   "brand": "Filippa K",
   "title": "Filippa K Bleiseri",
@@ -59466,80 +59547,6 @@
    "myynti grailed ~14 € → käteen ~9 € kulujen ja tinkimisen jälkeen",
    "osto 45 € + toimitus = 51 €"
   ],
-  "risk": {
-   "fake": 18,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "hS8701sx4s",
-  "brand": "Barena Venezia",
-  "title": "Barena Bleiseri",
-  "price": 38.0,
-  "value": 173,
-  "score": 4.55,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "Hyvä",
-  "size": "WMN-EU-44",
-  "link": "https://www.sellpy.fi/item/hS8701sx4s",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-5/hS8701sx4s-59a0-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 54 €",
-   "kate ~46 € (ROI 106%, myy grailed ~130 €; brändiarvio ~130 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 130,
-  "profit": 46,
-  "roi": 1.06,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~130 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~130 € → käteen ~90 € kulujen ja tinkimisen jälkeen",
-   "osto 38 € + toimitus = 44 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "yk9WnsGMcJ",
-  "brand": "Dior",
-  "title": "Dior Avainrengas",
-  "price": 76.0,
-  "value": 160,
-  "score": 2.11,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/yk9WnsGMcJ",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-12-j-1/yk9WnsGMcJ-ffbb-single.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 145 €",
-   "Japanissa myyty (muu) mediaani 44 € (n=5)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
   "risk": {
    "fake": 18,
    "fake_level": "matala",
