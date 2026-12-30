@@ -1,5 +1,38 @@
 [
  {
+  "id": "T0rY0WCQMp",
+  "brand": "Tuntematon (haku: kashmir)",
+  "title": "Liivi",
+  "price": 27.0,
+  "value": 62,
+  "score": 2.28,
+  "label": "✅ DIILI",
+  "category": "neule",
+  "condition": "Erittäin hyvä",
+  "size": "ONE SIZE",
+  "link": "https://www.sellpy.fi/item/T0rY0WCQMp",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-6-k-5/T0rY0WCQMp-0513-0.jpg",
+  "reasons": [
+   "tiedoissa 'kashmir', brändiksi listattu '-'",
+   "kashmir ×1.15",
+   "silkki ×1.05"
+  ],
+  "source": "haku",
+  "old_price": null,
+  "ts": 1798644441,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "X2lDrZYgTl",
   "brand": "New Balance (haku: made in usa new balance)",
   "title": "New Balance Lenkkarit 998",
@@ -59516,47 +59549,6 @@
    "cond": "ok",
    "why": [
     "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "1GzFzgANeH",
-  "brand": "Burberry",
-  "title": "Burberry Bleiseri BENNET-S",
-  "price": 60.0,
-  "value": 233,
-  "score": 3.89,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Hyvä",
-  "size": "MEN-EU-54",
-  "link": "https://www.sellpy.fi/item/1GzFzgANeH",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/Ydqfz29nWx-893a-0.jpg",
-  "reasons": [
-   "taso B",
-   "trench ×1.8",
-   "Sellpyn mediaani tälle brändille 135 €",
-   "kate ~56 € (ROI 85%, myy grailed ~175 €; brändiarvio ~175 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 175,
-  "profit": 56,
-  "roi": 0.85,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~175 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~175 € → käteen ~122 € kulujen ja tinkimisen jälkeen",
-   "osto 60 € + toimitus = 66 €"
-  ],
-  "risk": {
-   "fake": 22,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
   }
