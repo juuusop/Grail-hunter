@@ -1,5 +1,49 @@
 [
  {
+  "id": "marktplaats-m2482641579",
+  "brand": "Loro Piana · Marktplaats 🇳🇱",
+  "title": "Loro Piana Heren Sneakers - Nieuw in Olijfgroen",
+  "price": 160.0,
+  "value": 514,
+  "score": 3.22,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2482641579-loro-piana-heren-sneakers-nieuw-in-olijfgroen",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9821fe1a-15ad-4de2-a0a0-38f25fe618ba?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty mediaani 114 € (n=100)",
+   "💰 kate ~109 € (ROI 68%, myy grailed ~386 €; brändiarvio ~386 € (ei mallivertailua eikä Yahoo-dataa))",
+   "140 EUR + ~20 € posti = 160 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798660044,
+  "resale": 386,
+  "profit": 109,
+  "roi": 0.68,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~386 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~386 € → käteen ~269 € kulujen ja tinkimisen jälkeen",
+   "osto 160 € + toimitus = 160 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "marktplaats-m2480207291",
   "brand": "Thom Browne · Marktplaats 🇳🇱",
   "title": "Thom Browne Luxe Sneakers Groen/Wit - Maat 44 - Nieuw",
@@ -59471,49 +59515,6 @@
   "size": "ONE SIZE",
   "link": "https://www.sellpy.fi/item/3v4zicOSyW",
   "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-11/3v4zicOSyW-756f-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-12 € (ROI -40%, myy grailed ~27 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 27,
-  "profit": -12,
-  "roi": -0.4,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 25 € + toimitus = 31 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "MxPuRbMwmj",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo Bird Head Toque",
-  "price": 25.0,
-  "value": 67,
-  "score": 2.69,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Uusi",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/MxPuRbMwmj",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-11/MxPuRbMwmj-72e8-0-timed-sequence.jpg",
   "reasons": [
    "taso B",
    "Sellpyn mediaani tälle brändille 100 €",
