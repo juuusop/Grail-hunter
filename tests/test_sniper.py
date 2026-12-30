@@ -181,3 +181,26 @@ def test_deep_scan_brand_audit(env, monkeypatch):
     assert au["Rick Owens"]["n"] == 2 and au["Rick Owens"]["ok"] >= 1
     assert au["Patagonia"]["drop"].get("ei sun koko") == 1
     assert sum(au["Patagonia"]["drop"].values()) + au["Patagonia"]["ok"] == au["Patagonia"]["n"]
+
+
+def test_rule_change_is_listed_but_not_notified(env, monkeypatch):
+    """Old stock that passes only because our rules changed goes to the list without buzzing jp's phone."""
+    sent = []
+    monkeypatch.setattr(sniper.GitHubNotifier, "send", lambda self, header, finds: sent.append([f.id for f in finds]))
+    cfg = sniper.load_yaml("config.yaml")
+    sniper.run(cfg)
+    now = sniper.now_ts()
+    old, new = hit("d1", "Guidi", "Guidi saappaat", 90, lvl1="Kengät"), hit("d2", "Guidi", "Guidi saappaat", 90, lvl1="Kengät")
+    cart = hit("d3", "Guidi", "Guidi saappaat", 90, lvl1="Kengät")
+    old["saleStartedAt"], new["saleStartedAt"], cart["saleStartedAt"] = (now - 5 * 86400) * 1000, now * 1000, (now - 5 * 86400) * 1000
+    cart["isReserved"] = True
+    CATALOG.extend([old, new, cart])
+    try:
+        sniper.run(cfg)
+        assert "d2" in sent[-1] and "d1" not in sent[-1] and "d3" not in sent[-1]
+        assert {"d1", "d2"} <= {f["id"] for f in json.loads((env / "data/finds.json").read_text())}
+        cart["isReserved"] = False                       # someone let it go: that is news
+        sniper.run(cfg)
+        assert sent[-1] == ["d3"]
+    finally:
+        del CATALOG[-3:]

@@ -4878,3 +4878,777 @@ Fred Perry:
   avoid: '-'
   tells: '-'
   kw: {}
+Thom Browne:
+  tier: A
+  hype: 4
+  quality: 5
+  fake: 2
+  status: New Yorkin räätälöinti, vahva ja vakaa kysyntä. Sellpy 107.8 € (n=62), miesten sun koossa 27 kpl (30.12.2026).
+  good: Harmaa puku, 4-bar-raidat ja punavalkosininen nauha tunnistaa heti.
+  bad: 'Istuu tiukkana ja lyhyenä: TB 3 ≈ M/L, TB 4 ≈ L/XL.'
+  buy: 4-bar-neuletakit ja hupparit, funmix-paidat, harmaat bleiserit. Koko 4–5.
+  avoid: Koot 0–2, nukkaantunut kashmir.
+  tells: Lappu THOM BROWNE. NEW YORK, kokonumero erikseen, nimilappu helmassa.
+  kw:
+    4-bar stripe: 1.3
+    funmix: 1.3
+Costume National:
+  tier: B
+  hype: 3
+  quality: 4
+  fake: 0
+  status: Ennio Capasan aika (1986–2016) on arkistoa. Sellpy 28 € (n=152), miesten sun koossa 9 kpl (30.12.2026).
+  good: Kapea musta rock-minimalismi, nahkaa ja saappaita Italiasta.
+  bad: C'N'C on halpa rinnakkaislinja. Istuu kapeana.
+  buy: Nahkatakit, saappaat, mohairneuleet Homme-lapulla.
+  avoid: C'N'C Costume National, tuoksut.
+  tells: Musta lappu COSTUME NATIONAL HOMME, Made in Italy.
+  kw:
+    mohair: 1.3
+    saappaat: 1.3
+Neil Barrett:
+  tier: B
+  hype: 3
+  quality: 4
+  fake: 1
+  status: Ex-Prada/Gucci-suunnittelija, hybriditakit. Sellpy 36 € (n=79), miesten sun koossa 21 kpl (30.12.2026).
+  good: Sotilas- ja prätkävaatteet räätälin leikkauksella.
+  bad: Kapea mitoitus, logopaidat eivät pidä arvoa.
+  buy: Hybriditakit, nahka, sotilastakit.
+  avoid: Salamalogo-T-paidat.
+  tells: Musta lappu NEIL BARRETT, Made in Italy.
+  kw:
+    nahka: 1.3
+John Varvatos:
+  tier: C
+  hype: 2
+  quality: 4
+  fake: 0
+  status: Rock-henkinen amerikkalainen miestenmuoti. Sellpy 36.5 € (n=74), miesten sun koossa 29 kpl (30.12.2026).
+  good: Nahkatakit ja saappaat ovat oikeasti laadukkaita.
+  bad: Star USA on halpa linja, Converse-kengät massaa.
+  buy: Nahkatakit, saappaat, pellavableiserit.
+  avoid: Star USA, Converse.
+  tells: Mainlinessa Made in Italy; Star USA lukee lapussa.
+  kw:
+    star usa: 0.5
+    converse: 0.4
+    nahka: 1.4
+John Galliano:
+  tier: A
+  hype: 4
+  quality: 4
+  fake: 1
+  status: 2000-luvun Gazette-sanomalehtiprintti on arkistosuosikki. Sellpy 70.5 € (n=162), miesten sun koossa 6 kpl (30.12.2026).
+  good: Teatraaliset leikkaukset, joita kukaan muu ei tee.
+  bad: Lisenssilenkkarit ja alusvaatteet ovat halpaa massaa.
+  buy: Gazette-printti, bleiserit, farkut.
+  avoid: Lisenssikengät, uima- ja alusvaatteet.
+  tells: Goottikirjaimin JOHN GALLIANO.
+  kw:
+    gazette: 1.6
+    sanomalehti: 1.6
+    lenkkarit: 0.4
+    koripallokengät: 0.4
+    loafers: 0.5
+Marine Serre:
+  tier: B
+  hype: 4
+  quality: 4
+  fake: 1
+  status: Kuunsirppiprintti ja kierrätyskankaat, LVMH-palkinto 2017. Sellpy 114.5 € (n=60), miesten sun koossa 1 kpl (30.12.2026).
+  good: Kierrätetyistä huiveista ja neuleista tehtyjä uniikkeja.
+  bad: Kuuprintti-peruspaidat yleisiä, koot pieniä.
+  buy: Regenerated-linja, kuudenimi, neuleet.
+  avoid: Venyneet ihonmyötäiset topit.
+  tells: Lappu MARINE SERRE ja linjamerkintä.
+  kw:
+    regenerated: 1.4
+JW Anderson:
+  tier: B
+  hype: 4
+  quality: 4
+  fake: 1
+  status: Jonathan Andersonin oma merkki. Sellpy 115.5 € (n=83), miesten sun koossa 9 kpl (30.12.2026).
+  good: Värikkäät, vinksahtaneet neuleet ja patchwork.
+  bad: Uniqlo-yhteistyö täyttää haut.
+  buy: Neuleet, vetoketjuhupparit, patchwork.
+  avoid: Uniqlo x JW Anderson.
+  tells: Lappu JW ANDERSON, ankkurilogo.
+  kw:
+    patchwork: 1.4
+    uniqlo: 0.2
+Ambush:
+  tier: B
+  hype: 3
+  quality: 4
+  fake: 1
+  status: Tokiolainen korumerkki, josta kasvoi vaatebrändi. Sellpy 51 € (n=26), miesten sun koossa 5 kpl (30.12.2026).
+  good: Korut ja raskaat työtakit.
+  bad: Logopaidat ovat tavallisia.
+  buy: Korut, työtakit, tekniset takit.
+  avoid: Perus-T-paidat.
+  tells: Lappu AMBUSH, Made in Japan tai Italy.
+  kw: {}
+Heliot Emil:
+  tier: B
+  hype: 4
+  quality: 4
+  fake: 1
+  status: Kööpenhaminalainen tekninen avantgarde, housut uutena noin 330–450 $. Sellpy 98.8 € (n=46), miesten sun koossa 3 kpl (30.12.2026).
+  good: Karabiinit, laserleikatut saumat, teollinen look.
+  bad: Kapeat koot, likaantuu helposti.
+  buy: Karabiinihousut, nahka, tekniset takit.
+  avoid: Logo-T-paidat.
+  tells: Vaalea muotoiltu lappu HELIOT EMIL.
+  kw:
+    karabiini: 1.4
+    nahka: 1.3
+Wooyoungmi:
+  tier: B
+  hype: 4
+  quality: 4
+  fake: 0
+  status: Korean tunnetuin miesten design-merkki. Sellpy 27 € (n=3), miesten sun koossa 1 kpl (30.12.2026).
+  good: Väljät modernit leikkaukset ja hyvä räätälöinti.
+  bad: Tarjontaa on hyvin vähän.
+  buy: Takit, leveät housut, neuleet.
+  avoid: Logopaidat.
+  tells: Lappu WOOYOUNGMI, Made in Korea.
+  kw: {}
+Juun.J:
+  tier: B
+  hype: 4
+  quality: 4
+  fake: 0
+  status: Soulilainen street tailoring. Sellpy 16 € (n=6), miesten sun koossa 1 kpl (30.12.2026).
+  good: Ylisuuret trenssit ja bomberit.
+  bad: Tarjontaa on hyvin vähän.
+  buy: Oversize-takit, hybriditrenssit.
+  avoid: '-'
+  tells: Lappu JUUN.J, Made in Korea.
+  kw:
+    oversize: 1.2
+    trenssi: 1.3
+Henrik Vibskov:
+  tier: C
+  hype: 3
+  quality: 3
+  fake: 0
+  status: Tanskalainen taidemuoti, pieniä sarjoja. Sellpy 67 € (n=189), miesten sun koossa 8 kpl (30.12.2026).
+  good: Omaperäiset printit ja neuleet.
+  bad: Paljon sukkia ja asusteita, vähän jälleenmyyntiarvoa.
+  buy: Kuviolliset neuleet ja takit.
+  avoid: Sukat ja pipot.
+  tells: Lappu HENRIK VIBSKOV.
+  kw:
+    sukat: 0.3
+Stephan Schneider:
+  tier: B
+  hype: 3
+  quality: 5
+  fake: 0
+  status: Antwerpeniläinen, suunnittelee omat kankaansa. Sellpy 24 € (n=16), miesten sun koossa 1 kpl (30.12.2026).
+  good: Hiljainen laatu ja kankaat, joita muilla ei ole.
+  bad: Ei hypeä, myy hitaasti.
+  buy: Takit, paidat, neuleet.
+  avoid: '-'
+  tells: Lappu STEPHAN SCHNEIDER, Antwerpen.
+  kw: {}
+Greg Lauren:
+  tier: A
+  hype: 3
+  quality: 4
+  fake: 0
+  status: Telttakangasta ja collegea yhdistäviä hybridejä, housut uutena noin 975 $. Sellpy 265.8 € (n=2), miesten sun koossa 1 kpl (30.12.2026).
+  good: Koottu käsin, jokainen vähän erilainen.
+  bad: Kulunut ilme on tarkoituksellinen, joten vikoja on vaikea erottaa.
+  buy: 50/50-housut, telttakangastakit, boro-tilkut.
+  avoid: '-'
+  tells: Käsin kirjoitettu kangaslappu, koko 1–5, Made in Los Angeles.
+  kw:
+    50/50: 1.2
+    boro: 1.4
+R13:
+  tier: B
+  hype: 3
+  quality: 4
+  fake: 0
+  status: New Yorkin grunge-denim. Sellpy 92 € (n=100), miesten sun koossa 2 kpl (30.12.2026).
+  good: Ylisuuret flanellit ja hajotettu denim.
+  bad: 'Enimmäkseen naisten kokoja: Sellpyn L-hupparissa oli XS-lappu.'
+  buy: Crossover-farkut, nahka, flanellit.
+  avoid: Naisten mallit (koodi R13W), vaikka Sellpy sanoo L.
+  tells: Lappu R13 ja mallikoodi.
+  kw:
+    nahka: 1.4
+Marithé + François Girbaud:
+  tier: B
+  hype: 4
+  quality: 4
+  fake: 0
+  status: Baggy-farkun pioneerit, Y2K-buumi nosti hinnat. Sellpy 65 € (n=563), miesten sun koossa 7 kpl (30.12.2026).
+  good: Vinot saumat, nauhat ja taskut, joita ei näe muualla.
+  bad: Perusfarkkuja ja naisten malleja on paljon.
+  buy: Baggyt, shuttle tape, vakosametti. I 52 = F 46 = W36.
+  avoid: Naisten perusfarkut.
+  tells: Kirjailtu MARITHÉ + FRANÇOIS GIRBAUD, lapussa I/F/USA-koot.
+  kw:
+    shuttle: 1.5
+    baggy: 1.3
+    nahka: 1.4
+Katharine Hamnett:
+  tier: C
+  hype: 3
+  quality: 3
+  fake: 0
+  status: Brittiläinen 80-luvun slogan-paitojen luoja. Sellpy 20 € (n=31), miesten sun koossa 1 kpl (30.12.2026).
+  good: Slogan-paidat ja silkkiset utility-vaatteet.
+  bad: Denim-lisenssit ovat halpoja.
+  buy: 80-luvun slogan-paidat, silkki.
+  avoid: Uudemmat lisenssituotteet.
+  tells: Lappu KATHARINE HAMNETT LONDON.
+  kw:
+    silkki: 1.3
+    slogan: 1.4
+Jean-Charles de Castelbajac:
+  tier: B
+  hype: 3
+  quality: 4
+  fake: 0
+  status: Pop-taiteen ja villapeittotakkien pariisilainen. Sellpy 38.5 € (n=4), miesten sun koossa 1 kpl (30.12.2026).
+  good: Päävärit ja hahmot tunnistaa kadun toiselta puolelta.
+  bad: Golf- ja lisenssilinjoja on paljon.
+  buy: Peittotakit, hahmoneuleet, vanhat takit.
+  avoid: Golf-linja.
+  tells: Käsinkirjoitettu JC de Castelbajac -lappu.
+  kw:
+    golf: 0.4
+Kenzo Jungle:
+  tier: C
+  hype: 3
+  quality: 3
+  fake: 0
+  status: Kenzon 90-luvun rinnakkaislinja, printit taas haluttuja. Sellpy 31 € (n=164), miesten sun koossa 4 kpl (30.12.2026).
+  good: Kukka- ja eläinprintit halvalla.
+  bad: Enimmäkseen naisten mekkoja.
+  buy: Kuviolliset paidat ja takit.
+  avoid: '-'
+  tells: Lappu KENZO JUNGLE.
+  kw: {}
+Hood by Air:
+  tier: B
+  hype: 4
+  quality: 3
+  fake: 1
+  status: 2010-luvun kulttimerkki, nyt arkistoa. Sellpy 40 € (n=3), miesten sun koossa 1 kpl (30.12.2026).
+  good: Vetoketjut ja ylisuuret printit, muutti katumuodin.
+  bad: Logopaidoista liikkuu feikkejä.
+  buy: Vetoketjupaidat, erikoiset takit.
+  avoid: Epäilyttävän siistit logopaidat.
+  tells: HBA-lappu.
+  kw: {}
+Odeur:
+  tier: C
+  hype: 3
+  quality: 3
+  fake: 0
+  status: Tukholmalainen musta unisex-minimalismi. Sellpy 9.2 € (n=12), miesten sun koossa 1 kpl (30.12.2026).
+  good: Väljät, pitkät leikkaukset halvalla.
+  bad: Ei jälleenmyyntiarvoa ulkomailla.
+  buy: Takit, pitkät paidat.
+  avoid: '-'
+  tells: Lappu ODEUR.
+  kw: {}
+Officine Générale:
+  tier: C
+  hype: 2
+  quality: 4
+  fake: 0
+  status: Pariisilainen laatuperusvaate. Sellpy 33.2 € (n=56), miesten sun koossa 17 kpl (30.12.2026).
+  good: Hyvät kankaat ja puhdas leikkaus.
+  bad: Hillitty, ei erikoinen.
+  buy: Takit, villahousut, neuleet.
+  avoid: Perus-T-paidat.
+  tells: Lappu OFFICINE GÉNÉRALE.
+  kw: {}
+Berner Kühl:
+  tier: C
+  hype: 3
+  quality: 4
+  fake: 0
+  status: Kööpenhaminalainen uusi minimalismi. Sellpy 42.8 € (n=8), miesten sun koossa 4 kpl (30.12.2026).
+  good: Tekniset kankaat ja puhtaat linjat.
+  bad: Tarjontaa on vähän.
+  buy: Takit, housut.
+  avoid: '-'
+  tells: Lappu BERNER KÜHL.
+  kw: {}
+Sunflower:
+  tier: C
+  hype: 3
+  quality: 4
+  fake: 0
+  status: Kööpenhaminalainen rento räätälöinti. Sellpy 33.2 € (n=168), miesten sun koossa 25 kpl (30.12.2026).
+  good: Löysät housut ja lyhyet takit.
+  bad: Samaa nimeä käyttävät muutkin pikkumerkit.
+  buy: Takit, leveät farkut, neuleet.
+  avoid: Alle 25 €:n tuntemattomat Sunflower-vaatteet.
+  tells: Lappu sunflower, Copenhagen.
+  kw: {}
+Amiri:
+  tier: B
+  hype: 4
+  quality: 4
+  fake: 3
+  status: LA-rockluksus, farkut uutena satoja euroja. Sellpy 140 € (n=36), miesten sun koossa 11 kpl (30.12.2026).
+  good: Käsin hajotettu denim ja nahkayksityiskohdat.
+  bad: Paljon feikkejä.
+  buy: MX1-farkut, nahka, bandana-tilkut.
+  avoid: Logopaidat ilman lappukuvia.
+  tells: Lappu AMIRI, RN-numero, viimeistellyt napit.
+  kw:
+    mx1: 1.3
+    nahka: 1.3
+Cactus Plant Flea Market:
+  tier: B
+  hype: 4
+  quality: 3
+  fake: 3
+  status: Kulttimerkki, Nike- ja artistiyhteistyöt. Sellpy 20.5 € (n=6), miesten sun koossa 3 kpl (30.12.2026).
+  good: Puffiprintit ja hymynaamat, kysyntä vahvaa.
+  bad: Halvat hupparit ovat usein kopioita.
+  buy: Nike-yhteistyöt, kuitilliset hupparit.
+  avoid: Alle 40 €:n hupparit ilman kuittia.
+  tells: Tasainen puffiprintti, valmistus- ja kokolappu erikseen.
+  kw: {}
+Denim Tears:
+  tier: B
+  hype: 4
+  quality: 3
+  fake: 3
+  status: Puuvillaseppele on 2020-luvun tunnetuimpia printtejä. Sellpy 56 € (n=74), miesten sun koossa 22 kpl (30.12.2026).
+  good: Tarina ja tunnistettavuus.
+  bad: Yksi väärennetyimmistä katumerkeistä.
+  buy: Levi's-yhteistyö, kuitin kanssa.
+  avoid: Alle 60 €:n seppelehupparit ilman kuittia.
+  tells: Seppele on tasaista puffiprinttiä.
+  kw:
+    levi's: 1.3
+Gallery Dept:
+  tier: B
+  hype: 4
+  quality: 3
+  fake: 3
+  status: LA-studio, maaliroiskeet ja flare-malli. Sellpy 85 € (n=81), miesten sun koossa 27 kpl (30.12.2026).
+  good: Käsin muokattuja kappaleita.
+  bad: Paljon feikkejä, kunto tahallaan kulunut.
+  buy: Flare-housut, käsinmaalatut.
+  avoid: Logopaidat ilman lappukuvia.
+  tells: Maaliroiskeet eivät toistu samanlaisina.
+  kw:
+    flare: 1.3
+    käsinmaalattu: 1.3
+Aries:
+  tier: C
+  hype: 3
+  quality: 4
+  fake: 0
+  status: Lontoolainen, neuleet Italiasta; mohairneuletakki uutena noin 210 €. Sellpy 21.5 € (n=66), miesten sun koossa 19 kpl (30.12.2026).
+  good: Temppelilogo, mohair ja värjäykset.
+  bad: Logopaidat ovat yleisimpiä.
+  buy: Mohairneuleet, värjätyt farkut.
+  avoid: Perus-T-paidat.
+  tells: Kullalla kirjailtu temppelilappu, neuleissa Made in Italy.
+  kw:
+    mohair: 1.5
+Jacquemus:
+  tier: B
+  hype: 4
+  quality: 3
+  fake: 2
+  status: Etelä-Ranskan aurinko, somen lempimerkki. Sellpy 128 € (n=381), miesten sun koossa 18 kpl (30.12.2026).
+  good: Leikkisät paidat ja leveät housut.
+  bad: Valtaosa naisten tuotteita, laukkuja väärennetään.
+  buy: Miesten paidat, takit, neuleet.
+  avoid: Le Chiquito -laukut ilman aitoustodistusta.
+  tells: Lappu JACQUEMUS.
+  kw: {}
+Ami Paris:
+  tier: C
+  hype: 2
+  quality: 3
+  fake: 2
+  status: Pariisin perusmuoti, sydänlogo. Sellpy 68.5 € (n=315), miesten sun koossa 74 kpl (30.12.2026).
+  good: Hyvä laatu ja rennot leikkaukset.
+  bad: Logoneuleita väärennetään.
+  buy: Takit, villahousut, logottomat neuleet.
+  avoid: Halvat sydänlogopaidat.
+  tells: Lappu AMI ALEXANDRE MATTIUSSI.
+  kw: {}
+Telfar:
+  tier: B
+  hype: 3
+  quality: 3
+  fake: 2
+  status: Shopping Bag -laukku teki merkistä ilmiön. Sellpy 82.5 € (n=29), miesten sun koossa 1 kpl (30.12.2026).
+  good: Unisex-vaatteet ja tunnistettava laukku.
+  bad: Laukkuja väärennetään.
+  buy: Shopping Bag M/L, takit.
+  avoid: '-'
+  tells: Kohokuvioitu T-logo, joka on tasainen.
+  kw: {}
+Misbhv:
+  tier: C
+  hype: 3
+  quality: 3
+  fake: 0
+  status: Varsovalainen klubimuoti. Sellpy 45.2 € (n=80), miesten sun koossa 8 kpl (30.12.2026).
+  good: Monogrammit, tekninen iltalook.
+  bad: Paljon naisten bodyja ja toppeja.
+  buy: Takit, nahka, neuleet.
+  avoid: '-'
+  tells: Lappu MISBHV.
+  kw: {}
+Schott NYC:
+  tier: B
+  hype: 4
+  quality: 5
+  fake: 0
+  status: Perfecton keksijä (1928). Sellpy 49 € (n=330), miesten sun koossa 118 kpl (30.12.2026).
+  good: Perfecto kestää vuosikymmeniä ja paranee vanhetessaan.
+  bad: Euroopan nailonbomberit ovat kevyempää laatua.
+  buy: Perfecto 618/118, hevosennahka, Made in USA.
+  avoid: Ohuet nailonbomberit, jos etsit erikoista.
+  tells: SCHOTT N.Y.C. MADE IN U.S.A., Perfecto-lappu erikseen.
+  kw:
+    perfecto: 1.9
+    '618': 1.9
+    made in usa: 1.4
+    nahka: 1.3
+BLK DNM:
+  tier: B
+  hype: 3
+  quality: 4
+  fake: 0
+  status: Johan Lindebergin NYC-merkki, nahkatakit uutena noin 900–1000 $. Sellpy 7.5 € (n=353), miesten sun koossa 23 kpl (30.12.2026).
+  good: Paksu nahka ja kapea moderni leikkaus.
+  bad: T-paidat ovat arvottomia. Istuu kapeana.
+  buy: Nahkatakit (mallit 5, 20, 31).
+  avoid: T-paidat ja perusfarkut.
+  tells: Kankainen BLK DNM -lappu, Made in Korea, RN 139511.
+  kw:
+    nahka: 1.7
+Avirex:
+  tier: B
+  hype: 4
+  quality: 4
+  fake: 1
+  status: 90-luvun varsity- ja lentäjänahat ovat taas haluttuja. Sellpy 32 € (n=49), miesten sun koossa 20 kpl (30.12.2026).
+  good: Paksu nahka ja isot selkägrafiikat.
+  bad: Uudet lisenssivaatteet ovat ohuita.
+  buy: Varsity- ja A-2-nahkatakit Made in USA.
+  avoid: Uudet logopaidat.
+  tells: Vanha lappu AVIREX LTD, Made in U.S.A.
+  kw:
+    nahka: 1.6
+    varsity: 1.4
+    made in usa: 1.4
+Belstaff:
+  tier: B
+  hype: 3
+  quality: 4
+  fake: 1
+  status: Brittiläinen prätkätakki vuodesta 1924. Sellpy 113.2 € (n=823), miesten sun koossa 105 kpl (30.12.2026).
+  good: Vahapuuvilla ja nahka, nelitaskuinen Trialmaster.
+  bad: 2000-luvun nailonkaupunkitakit ovat tavallisia.
+  buy: Trialmaster, Roadmaster, Panther, vanha Made in England.
+  avoid: Nailontakit.
+  tells: Feenikslogo, vanhoissa Made in England.
+  kw:
+    trialmaster: 1.5
+    roadmaster: 1.4
+    panther: 1.6
+    nahka: 1.4
+    made in england: 1.4
+Dainese:
+  tier: C
+  hype: 4
+  quality: 5
+  fake: 0
+  status: Italialainen ajonahka, racer-takit ovat nyt katumuotia. Sellpy 51 € (n=133), miesten sun koossa 32 kpl (30.12.2026).
+  good: Kunnon nahka murto-osalla muotitalojen hinnasta.
+  bad: 'Ajoistuvuus: hihat kaartuvat ja koko on pieni.'
+  buy: 90–2000-luvun nahkaiset racer-takit, koko 54+.
+  avoid: Tekstiiliajotakit.
+  tells: Demonilogo.
+  kw:
+    nahka: 2.0
+    leather: 2.0
+Alpinestars:
+  tier: C
+  hype: 3
+  quality: 4
+  fake: 0
+  status: Ajovarustemerkki, nahkaiset racerit kiinnostavat katumuodissa. Sellpy 32.5 € (n=116), miesten sun koossa 27 kpl (30.12.2026).
+  good: Lehmännahkaa halvalla.
+  bad: Ajoistuvuus, suojat, kulumat.
+  buy: Nahkaiset racer-takit, koko 54+.
+  avoid: Tekstiiliajotakit ja sadevarusteet.
+  tells: 'Tähtilogo, OUTER SHELL: 100% COWLEATHER.'
+  kw:
+    nahka: 1.9
+Harley Davidson:
+  tier: C
+  hype: 2
+  quality: 3
+  fake: 0
+  status: Vintage-paidat ja nahat kiinnostavat, perustuotteita on paljon. Sellpy 41 € (n=948), miesten sun koossa 126 kpl (30.12.2026).
+  good: Vanhat grafiikat ja paksut nahat.
+  bad: Uusi merchandise on arvotonta.
+  buy: Vanhat grafiikkapaidat, nahkatakit Made in USA.
+  avoid: Uudet merch-paidat.
+  tells: Vanha lappu, paidoissa yksinkertainen ommel.
+  kw:
+    nahka: 1.9
+    made in usa: 1.4
+    vintage: 1.3
+Matchless:
+  tier: B
+  hype: 3
+  quality: 4
+  fake: 0
+  status: Lontoolainen moottoripyörämerkki, takit Italiasta. Sellpy 34 € (n=32), miesten sun koossa 4 kpl (30.12.2026).
+  good: Nahka- ja vahatakit Belstaffin hengessä halvemmalla.
+  bad: Logopaidat ovat arvottomia.
+  buy: Nahka- ja vahapuuvillatakit.
+  avoid: Logopaidat.
+  tells: Siivekäs M-logo.
+  kw:
+    nahka: 1.5
+Jofama:
+  tier: C
+  hype: 3
+  quality: 4
+  fake: 0
+  status: Malungilainen nahkatalo vuodesta 1926. Sellpy 52 € (n=868), miesten sun koossa 41 kpl (30.12.2026).
+  good: Paksua nahkaa pohjoismaiseen hintaan.
+  bad: Vanhat pitkät mallit näyttävät vanhanaikaisilta.
+  buy: Biker-mallit 52–56, shearling.
+  avoid: 80-luvun mokkatakit.
+  tells: Kirjailtu JOFAMA, SINCE 1926.
+  kw:
+    biker: 1.4
+    shearling: 1.4
+Tigha:
+  tier: C
+  hype: 3
+  quality: 3
+  fake: 0
+  status: Saksalainen nahkatakkimerkki, uutena satoja euroja. Sellpy 25 € (n=878), miesten sun koossa 89 kpl (30.12.2026).
+  good: Pesty nahka ja hyvä biker-leikkaus halvalla.
+  bad: Ohuehko nahka, ei jälleenmyyntiarvoa.
+  buy: Miesten biker-nahkatakit L–XL.
+  avoid: Paidat ja farkut.
+  tells: Lappu TIGHA.
+  kw:
+    nahka: 1.4
+    biker: 1.2
+Woolrich:
+  tier: C
+  hype: 2
+  quality: 4
+  fake: 1
+  status: Arctic Parka -klassikko, juuret vuodessa 1830. Sellpy 89 € (n=1437), miesten sun koossa 65 kpl (30.12.2026).
+  good: Lämpimät parkat ja villat.
+  bad: Paljon tavallisia malleja.
+  buy: Arctic Parka, Woolen Mills, vintage-villat Made in USA.
+  avoid: '-'
+  tells: Lammaslogo.
+  kw:
+    arctic: 1.4
+    woolen mills: 1.5
+    made in usa: 1.4
+Filson:
+  tier: B
+  hype: 3
+  quality: 5
+  fake: 0
+  status: Seattlen metsurivaate vuodesta 1897. Sellpy 99 € (n=33), miesten sun koossa 8 kpl (30.12.2026).
+  good: Kestää loputtomiin, paranee käytössä.
+  bad: Painava ja leveä istuvuus.
+  buy: Mackinaw Cruiser, Tin Cloth, laukut.
+  avoid: '-'
+  tells: Lappu C.C. FILSON CO., Made in USA vanhoissa.
+  kw:
+    mackinaw: 1.4
+    tin cloth: 1.3
+Buzz Rickson's:
+  tier: A
+  hype: 3
+  quality: 5
+  fake: 0
+  status: Toyo Enterprisen lentotakkikopiot, harrastajien suosikki. Sellpy 71.5 € (n=8), miesten sun koossa 6 kpl (30.12.2026).
+  good: Tarkimmat MA-1- ja A-2-kopiot.
+  bad: 'Japanilainen mitoitus on pieni: L ≈ EU M.'
+  buy: MA-1, A-2, Gibson-musta MA-1.
+  avoid: T-paidat, jos hinta on yli 40 €.
+  tells: Sotilaslappua jäljittelevä lappu, Made in Japan.
+  kw:
+    ma-1: 1.5
+    a-2: 1.6
+    gibson: 1.6
+Indigofera:
+  tier: B
+  hype: 3
+  quality: 5
+  fake: 0
+  status: Ruotsalainen denim- ja peittomerkki. Sellpy 83 € (n=35), miesten sun koossa 8 kpl (30.12.2026).
+  good: Japanilaisia kankaita, hyvä leikkaus.
+  bad: Kapea kohderyhmä.
+  buy: Farkut W36+, nahka, villapeitot.
+  avoid: '-'
+  tells: Nahkalappu INDIGOFERA.
+  kw:
+    nahka: 1.4
+Eat Dust:
+  tier: C
+  hype: 3
+  quality: 4
+  fake: 0
+  status: Antwerpeniläinen biker-denim. Sellpy 57 € (n=17), miesten sun koossa 7 kpl (30.12.2026).
+  good: Rokahtava denim ja takit.
+  bad: Tarjontaa on vähän.
+  buy: Takit, farkut W36+.
+  avoid: '-'
+  tells: Lappu EAT DUST.
+  kw: {}
+Camperlab:
+  tier: B
+  hype: 4
+  quality: 4
+  fake: 0
+  status: Camperin kokeellinen linja. Sellpy 94.8 € (n=24), miesten sun koossa 8 kpl (30.12.2026).
+  good: Outoja muotoja, joita näkee harvoin.
+  bad: Muotokieli jakaa mielipiteet.
+  buy: Tormenta, Eki, saappaat.
+  avoid: Pahalta haisevat parit (näkyy vikalistassa).
+  tells: Pohjassa CAMPERLAB.
+  kw:
+    saappaat: 1.2
+Fiorentini + Baker:
+  tier: B
+  hype: 3
+  quality: 5
+  fake: 0
+  status: Italialaiset käsityösaappaat. Sellpy 87 € (n=74), miesten sun koossa 2 kpl (30.12.2026).
+  good: Pehmeä nahka, näyttävät paremmilta vanhoina.
+  bad: Enimmäkseen naisten kokoja.
+  buy: Eternity-saappaat, chelseat.
+  avoid: '-'
+  tells: Made in Italy, leima pohjassa.
+  kw: {}
+Suicoke:
+  tier: C
+  hype: 3
+  quality: 4
+  fake: 0
+  status: Japanilaiset Vibram-sandaalit. Sellpy 44.5 € (n=16), miesten sun koossa 5 kpl (30.12.2026).
+  good: Kestävät ja tunnistettavat.
+  bad: Pohjat kuluvat.
+  buy: Moto, Zavo, talvimallit.
+  avoid: '-'
+  tells: SUICOKE hihnassa, Vibram pohjassa.
+  kw: {}
+Carmina:
+  tier: B
+  hype: 3
+  quality: 5
+  fake: 0
+  status: Mallorcalainen goodyear-kenkä. Sellpy 133.8 € (n=26), miesten sun koossa 4 kpl (30.12.2026).
+  good: Shell cordovan -parit ovat huippulaatua.
+  bad: Lestit eroavat, tarkista koko (UK).
+  buy: Cordovan-saappaat ja loaferit.
+  avoid: '-'
+  tells: Sisällä CARMINA MALLORCA ja lestin nimi.
+  kw:
+    cordovan: 1.6
+Golden Goose:
+  tier: C
+  hype: 2
+  quality: 4
+  fake: 2
+  status: Valmiiksi kulutetut tennarit, tasainen kysyntä. Sellpy 144.5 € (n=181), miesten sun koossa 10 kpl (30.12.2026).
+  good: Nahka ja viimeistely Italiasta.
+  bad: Väärennetään, kulumaa on vaikea arvioida.
+  buy: Super-Star siistissä kunnossa.
+  avoid: Halvat parit ilman kuvia pohjasta.
+  tells: Pohjassa GGDB, sisällä koodi.
+  kw: {}
+Joseph Cheaney:
+  tier: C
+  hype: 2
+  quality: 5
+  fake: 0
+  status: Northamptonshirelainen kenkätehdas vuodesta 1886. Sellpy 106 € (n=11), miesten sun koossa 4 kpl (30.12.2026).
+  good: Aito goodyear-hinta-laatu.
+  bad: Klassinen, ei erikoinen.
+  buy: Derbyt ja maastosaappaat.
+  avoid: '-'
+  tells: Sisällä CHEANEY, Made in England.
+  kw: {}
+Nike ACG:
+  tier: C
+  hype: 4
+  quality: 3
+  fake: 1
+  status: 90-luvun ACG ja NikeLab ACG 2014–2018 ovat haluttuja. Sellpy 36 € (n=254), miesten sun koossa 78 kpl (30.12.2026).
+  good: Tekniset takit ja rohkeat värit.
+  bad: Uusi perusmallisto on tavallinen.
+  buy: 90-luvun takit, NikeLab ACG.
+  avoid: Uudet T-paidat.
+  tells: Kolmiologo, vanhoissa vihreä tai oranssi lappu.
+  kw:
+    nikelab: 1.6
+    vintage: 1.4
+Levi's Engineered Jeans:
+  tier: C
+  hype: 4
+  quality: 3
+  fake: 0
+  status: 2000-luvun alun kierretyt saumat, Y2K-suosikki. Sellpy 98 € (n=136), miesten sun koossa 15 kpl (30.12.2026).
+  good: Kaarevat lahkeet ja ergonominen leikkaus.
+  bad: W36+ on harvinainen.
+  buy: Löysät mallit W36+.
+  avoid: Skinny-mallit.
+  tells: Lappu LEVI'S ENGINEERED JEANS.
+  kw: {}
+Maharishi:
+  tier: C
+  hype: 3
+  quality: 4
+  fake: 0
+  status: Lontoolainen camo ja brodeeraus. Sellpy 36 € (n=15), miesten sun koossa 5 kpl (30.12.2026).
+  good: Kirjaillut Snopants-housut ovat oma lukunsa.
+  bad: Perushousut ovat tavallisia.
+  buy: Snopants, kirjaillut takit.
+  avoid: '-'
+  tells: Lappu maharishi.
+  kw:
+    snopants: 1.6
+    kirjailtu: 1.4
+    brodeerattu: 1.4
+RLX Ralph Lauren:
+  tier: C
+  hype: 2
+  quality: 4
+  fake: 0
+  status: Ralph Laurenin tekninen linja, vanhat takit kiinnostavat. Sellpy 31 € (n=251), miesten sun koossa 60 kpl (30.12.2026).
+  good: Hiihto- ja purjehdustakit, heijastavat osat.
+  bad: Golf-pikeet ovat arvottomia.
+  buy: Vanhat hiihto- ja kuoritakit.
+  avoid: Golf-pikeet.
+  tells: Lappu RLX.
+  kw:
+    golf: 0.4
+    heijastava: 1.5
