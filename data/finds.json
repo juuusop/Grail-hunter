@@ -1,5 +1,42 @@
 [
  {
+  "id": "dG8p6PyAIK",
+  "brand": "Oscar Jacobson",
+  "title": "Oscar Jacobson Oxford-pusero",
+  "price": 11.0,
+  "value": 76,
+  "score": 6.87,
+  "label": "🚨 INSANE",
+  "category": "kengät",
+  "condition": "Hyvä",
+  "size": "MEN-EU_COLLAR-41",
+  "link": "https://www.sellpy.fi/item/dG8p6PyAIK",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-7/dG8p6PyAIK-48cd-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 36 €",
+   "kate ~19 € (ROI 112%, myy vinted ~40 €; brändiarvio ~57 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798630616,
+  "resale": 40,
+  "profit": 19,
+  "roi": 1.12,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~57 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~40 € → käteen ~36 € kulujen ja tinkimisen jälkeen",
+   "osto 11 € + toimitus = 17 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "KcAmmM3M2A",
   "brand": "Gucci",
   "title": "Gucci Paita Slim",
@@ -59512,43 +59549,6 @@
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
     "selviä käytön jälkiä/vikoja"
    ]
-  }
- },
- {
-  "id": "4FYJ0cGoKM",
-  "brand": "Han Kjøbenhavn",
-  "title": "Han Kjøbenhavn Päällyspaita",
-  "price": 19.0,
-  "value": 86,
-  "score": 4.55,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "Hyvä",
-  "size": "MEN-INT-XL",
-  "link": "https://www.sellpy.fi/item/4FYJ0cGoKM",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-7/hoM7iUUx9G-73a1-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 21 €",
-   "kate ~16 € (ROI 63%, myy vinted ~45 €; brändiarvio ~64 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 45,
-  "profit": 16,
-  "roi": 0.63,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~64 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~45 € → käteen ~41 € kulujen ja tinkimisen jälkeen",
-   "osto 19 € + toimitus = 25 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
