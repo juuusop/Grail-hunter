@@ -1,4 +1,9 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
 <meta charset="utf-8">
+<!-- without this a phone shows the public copy as a tiny desktop page -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Grail Atlas</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -56,7 +61,7 @@ nav.main button[aria-current="page"]:hover{color:var(--bg)}
   .top{position:relative;top:auto}
   .top .wrap{height:52px}
   nav.main{display:none}
-  .tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--paper);
+  .tabbar{display:grid;grid-template-columns:repeat(6,1fr);position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--paper);
     border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px);
     padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
   .tabbar button{background:none;border:0;height:60px;display:grid;place-items:center;align-content:center;gap:3px;font:600 11px var(--f-body);color:var(--mute);position:relative}
@@ -109,6 +114,9 @@ input[type=number]{width:100%}
 .pic .spr{position:absolute;inset:0;background-repeat:no-repeat}
 .pic .spr.hi{opacity:0;transition:opacity .25s}
 .pic .spr.hi.on{opacity:1}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}
+.card .ttl.spec{color:var(--ink);font-size:12px}
+.subar{align-items:center}.subar select{margin-left:auto}
 .pic .noimg{position:absolute;inset:0;display:grid;place-items:center;font:12px var(--f-mono);color:var(--mute)}
 
 /* ---------- hang-tag card */
@@ -373,6 +381,7 @@ td .link{font-size:14px;font-family:var(--f-body)}
   <button class="logo" type="button" data-nav="home" aria-label="Grail Atlas, etusivu"><b>Grail Atlas</b><span id="upd"></span></button>
   <nav class="main" aria-label="Päävalikko">
     <button type="button" data-nav="home">Etusivu</button>
+    <button type="button" data-nav="sulle">Sulle</button>
     <button type="button" data-nav="finds">Löydöt</button>
     <button type="button" data-nav="brands">Brändit</button>
     <button type="button" data-nav="picks">Poiminnat</button>
@@ -386,6 +395,8 @@ td .link{font-size:14px;font-family:var(--f-body)}
   <section id="v-home" class="wrap gut" hidden></section>
 
   <!-- FINDS -->
+  <section id="v-sulle" class="wrap gut" hidden></section>
+
   <section id="v-finds" class="wrap gut" hidden>
     <div class="finds">
       <aside class="fpanel" id="fpanel" aria-label="Suodattimet">
@@ -443,6 +454,7 @@ td .link{font-size:14px;font-family:var(--f-body)}
 
 <nav class="tabbar" aria-label="Päävalikko">
   <button type="button" data-nav="home"><svg class="i"><use href="#i-home"/></svg>Koti</button>
+  <button type="button" data-nav="sulle"><svg class="i"><use href="#i-star"/></svg>Sulle</button>
   <button type="button" data-nav="finds"><svg class="i"><use href="#i-grid"/></svg>Löydöt</button>
   <button type="button" data-nav="brands"><svg class="i"><use href="#i-tag"/></svg>Brändit</button>
   <button type="button" data-nav="saved"><svg class="i"><use href="#i-heart"/></svg>Tallessa<span class="badge" data-savedn></span></button>

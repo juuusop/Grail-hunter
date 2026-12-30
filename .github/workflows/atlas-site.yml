@@ -1,6 +1,6 @@
 name: Atlas site
 
-# Public copy of the Grail Atlas at https://juuusop.github.io/grail-hunter/ (for sharing without claude.ai access).
+# Public copy of the Grail Atlas at https://juuusop.github.io/Grail-hunter/ (for sharing without claude.ai access).
 # Rebuilt hourly from the latest scan data + after new sharp pictures; force-pushed as a single commit to `gh-pages`.
 on:
   schedule:

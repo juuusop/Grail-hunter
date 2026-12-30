@@ -305,7 +305,16 @@ meta = {
                **({"kw": g["kw"]} if g.get("kw") else {})}
            for n, g in _guide.items() if isinstance(g, dict)},
 }
-data = json.dumps({"items": items, "logic": logic, "meta": meta}, ensure_ascii=False, separators=(",", ":"))
+# 🎯 Sulle (sulle.py): the page carries the list from build time, and the browser then reads the live one from the repo,
+# because the scanner refreshes it hourly while this page is rebuilt more rarely
+meta["sulle_url"] = "https://raw.githubusercontent.com/juuusop/Grail-hunter/claude/designer-thrift-scraper-KF3Wi/data/sulle.json"
+try:
+    _su = json.load(open(f"{REPO}/data/sulle.json", encoding="utf-8"))
+except FileNotFoundError:
+    _su = {}
+sulle = {**{k: _su[k] for k in ("generated", "budget", "sets") if k in _su},
+         "items": [{k: v for k, v in d.items() if k not in ("feats", "ts")} for d in _su.get("items") or []]}
+data = json.dumps({"items": items, "logic": logic, "meta": meta, "sulle": sulle}, ensure_ascii=False, separators=(",", ":"))
 HERE = os.path.dirname(os.path.abspath(__file__))
 tpl = open(HERE + "/atlas_template.html", encoding="utf-8").read()
 app = open(HERE + "/atlas_app.js", encoding="utf-8").read()

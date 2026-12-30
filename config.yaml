@@ -51,6 +51,9 @@ settings:
   max_pages: 5
   # Hinnanpudotukset: koko brändilista käydään läpi näin usein (minuuttia).
   sweep_every_minutes: 60
+  # Vain nämä tasot (ja harvinaiset brändit) ilmoittavat puhelimeen. C/D-perusmerkit menevät FINDS.md:hen ja Atlasiin
+  # hiljaa: ne olivat noin puolet Sellpy-hälytyksistä. Kaikki takaisin: poista rivi tai lisää C, D.
+  notify_tiers: [S, A, B]
   # GitHub-issue, johon löydöt kommentoidaan (puhelimen GitHub-sovellus ilmoittaa).
   notify_issue_title: "🦅 Löydöt"
 
@@ -171,12 +174,12 @@ hunts:
   - {q: virgil abloh, value: 150, must: [virgil abloh, c/o virgil]}
   - {q: martine rose, value: 200}
   - {q: cecilie bahnsen, value: 180}
-  - {q: made in usa new balance, value: 120, must: [made in usa]}
+  - {q: made in usa new balance, value: 120, must: [made in usa], quiet: true}   # quiet = listalle, ei puhelimeen
   - {q: boro, value: 120, must: [boro, sashiko]}
   - {q: hevosennahka, value: 120}
   - {q: horse leather, value: 120}
-  - {q: kashmir, value: 60, max_price: 35}
-  - {q: cashmere, value: 60, max_price: 35}
+  - {q: kashmir, value: 60, max_price: 35, quiet: true}
+  - {q: cashmere, value: 60, max_price: 35, quiet: true}
 
 # Muut alustat (markets.py, ajetaan 30 min välein). Vain julkiset sivut, kohtuullinen tahti.
 markets:
@@ -227,6 +230,9 @@ sulle:
   alert_score: 60         # tästä ylöspäin 🎯-hälytys (30.12.2026: 40 tuotetta 8 300:sta ylitti tämän)
   max_alerts: 5           # per kierros
   max_alerts_day: 12
+  # Maku opitaan reaktioista: 👍 tai 👎 🎯-kommenttiin nostaa tai laskee samanlaisia (merkki, tyyppi, sanat), enintään ±10.
+  # Repo on julkinen, joten vain näiden tunnusten reaktiot lasketaan.
+  taste_users: [jpjpjpjp485, juuusop]
   list_size: 60           # SULLE.md
   per_brand: 4            # enintään näin monta samalta brändiltä listalla
   c_hype: 3               # C-tason brändit mukaan vain, jos hype (brand_guide.yaml) on vähintään tämä
