@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 30.12.2026 20:44 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 30.12.2026 21:04 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 30.12.2026 20:44 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/OXXgOMoZls"><img src="https://prod.images.sellpy.net/photoRobot-standard-9-l-2/OXXgOMoZls-5811-0.jpg" width="90"></a> | ✅ DIILI<br>**[Pal Offner](https://www.sellpy.fi/item/OXXgOMoZls)**<br>Pal Offner Neuletakki | **105 €**<br>arvio ~225 €<br>kate ~7 € | 2.14 | neule<br>ONE SIZE | 30.12. 21:04 |
 | <a href="https://www.sellpy.fi/item/nac0ePss0F"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-7/nrwJkjm5o2-616f-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Acne Studios](https://www.sellpy.fi/item/nac0ePss0F)**<br>Acne Studios Paita Pine S Str Paw17 | **22 €** (oli 24)<br>arvio ~58 €<br>kate ~-1 € | 2.56 | kauluspaita<br>MEN-EU-54 | 30.12. 20:44 |
 | <a href="https://www.sellpy.fi/item/HABySR9JJ1"><img src="https://prod.images.sellpy.net/photoRobot-fixed-22-l-4/HABySR9JJ1-72f2-single.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Raf Simons](https://www.sellpy.fi/item/HABySR9JJ1)**<br>Eastpak x Raf Simons Olkalaukku | **114 €**<br>arvio ~147 €<br>kate ~-94 € | 1.29 | laukku<br>- | 30.12. 20:44 |
 | <a href="https://www.sellpy.fi/item/zWiNsJtcB2"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-1/zWiNsJtcB2-7dcd-0.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Nike (haku: fragment design)](https://www.sellpy.fi/item/zWiNsJtcB2)**<br>Nike Urheilukengät Zoom Spiridon | **24 €** (oli 25)<br>arvio ~171 € | 7.14 | kengät<br>SHOES-EU-44.5 | 30.12. 20:14 |
@@ -110,4 +111,3 @@ Päivitetty 30.12.2026 20:44 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2482311261-canada-goose-jas"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b74d47f0-9db6-42d0-9832-99a9433d5c54?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Canada Goose · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2482311261-canada-goose-jas)**<br>Canada Goose Jas | **135 €**<br>arvio ~420 €<br>kate ~-10 €<br>🟡 feikkiriski 40 | 3.11 | takki<br>- | 30.12. 02:03 |
 | <a href="https://www.2dehands.be/v/handtassen-en-accessoires/uiterlijk-cosmetica-en-make-up/m2482238342-nieuw-in-verpakking-tom-ford-lipstick-matte-16-scarlet-rouge"><img src="https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/a4d9e82b-b053-4389-810f-ff42d1bb382f?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🚨 INSANE<br>**[Tom Ford · 2dehands 🇧🇪](https://www.2dehands.be/v/handtassen-en-accessoires/uiterlijk-cosmetica-en-make-up/m2482238342-nieuw-in-verpakking-tom-ford-lipstick-matte-16-scarlet-rouge)**<br>Nieuw in verpakking Tom Ford lipstick matte 16 Scarlet Rouge | **35 €**<br>arvio ~210 €<br>🟡 feikkiriski 22 | 6.0 | muu<br>- | 30.12. 02:03 |
 | <a href="https://www.2dehands.be/v/kleding-heren/jassen-winter/m2481787920-canada-goose"><img src="https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/c90f81f3-2e54-4aee-a22d-a188f199420d?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Canada Goose · 2dehands 🇧🇪](https://www.2dehands.be/v/kleding-heren/jassen-winter/m2481787920-canada-goose)**<br>Canada goose | **100 €**<br>arvio ~200 €<br>🟡 feikkiriski 40 | 2.0 | muu<br>- | 30.12. 02:03 |
-| <a href="https://www.sellpy.fi/item/47iaN6eoOT"><img src="https://prod.images.sellpy.net/photoRobot-hanging-16-k-11/RDCOzGmnAX-a2c4-0.jpg" width="90"></a> | ✅ DIILI<br>**[Acne Studios](https://www.sellpy.fi/item/47iaN6eoOT)**<br>Acne Studios Shortsit Kyra Silk Tw Pus14 | **28 €**<br>arvio ~61 €<br>kate ~-5 € | 2.19 | housut<br>WMN-EU-36 (80 cm, joustava) | 30.12. 01:50 |

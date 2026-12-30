@@ -1,5 +1,43 @@
 [
  {
+  "id": "OXXgOMoZls",
+  "brand": "Pal Offner",
+  "title": "Pal Offner Neuletakki",
+  "price": 105.0,
+  "value": 225,
+  "score": 2.14,
+  "label": "✅ DIILI",
+  "category": "neule",
+  "condition": "Hyvä",
+  "size": "ONE SIZE",
+  "link": "https://www.sellpy.fi/item/OXXgOMoZls",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-9-l-2/OXXgOMoZls-5811-0.jpg",
+  "reasons": [
+   "harvinainen brändi",
+   "taso C",
+   "Japanissa myyty mediaani 42 € (n=100)",
+   "kate ~7 € (ROI 6%, myy grailed ~169 €; brändiarvio ~169 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798664646,
+  "resale": 169,
+  "profit": 7,
+  "roi": 0.06,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~169 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~169 € → käteen ~118 € kulujen ja tinkimisen jälkeen",
+   "osto 105 € + toimitus = 111 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "HABySR9JJ1",
   "brand": "Raf Simons",
   "title": "Eastpak x Raf Simons Olkalaukku",
@@ -59462,49 +59500,6 @@
   "size": "ONE SIZE",
   "link": "https://www.sellpy.fi/item/HqTNIinYlO",
   "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-11/HqTNIinYlO-7241-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-12 € (ROI -40%, myy grailed ~27 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 27,
-  "profit": -12,
-  "roi": -0.4,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 25 € + toimitus = 31 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "AAP540l8ch",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo Bird Head Toque",
-  "price": 25.0,
-  "value": 67,
-  "score": 2.69,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Uusi",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/AAP540l8ch",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-11/AAP540l8ch-ccb6-0-timed-sequence.jpg",
   "reasons": [
    "taso B",
    "Sellpyn mediaani tälle brändille 100 €",
