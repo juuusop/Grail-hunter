@@ -1,5 +1,43 @@
 [
  {
+  "id": "QTBYGqNqUN",
+  "brand": "Filippa K",
+  "title": "Filippa K Lenkkarit Morgan",
+  "price": 15.0,
+  "value": 69,
+  "score": 4.62,
+  "label": "🚨 INSANE",
+  "category": "kengät",
+  "condition": "Hyvä",
+  "size": "SHOES-EU-43",
+  "link": "https://www.sellpy.fi/item/QTBYGqNqUN",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-5/CXkoNYTIUJ-415b-0.jpg",
+  "reasons": [
+   "taso D",
+   "nahka ×1.1",
+   "Sellpyn mediaani tälle brändille 28 €",
+   "kate ~12 € (ROI 56%, myy vinted ~36 €; brändiarvio ~52 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798634241,
+  "resale": 36,
+  "profit": 12,
+  "roi": 0.56,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~52 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~36 € → käteen ~33 € kulujen ja tinkimisen jälkeen",
+   "osto 15 € + toimitus = 21 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "tori-51718006",
   "brand": "Valentino · Tori",
   "title": "Valentino nahkainen olkalaukku",
@@ -59528,43 +59566,6 @@
    "why": [
     "selviä käytön jälkiä/vikoja"
    ]
-  }
- },
- {
-  "id": "87krozeD2D",
-  "brand": "Filippa K",
-  "title": "Filippa K Poolopaita",
-  "price": 12.0,
-  "value": 36,
-  "score": 3.0,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Hyvä",
-  "size": "WMN-INT-XL",
-  "link": "https://www.sellpy.fi/item/87krozeD2D",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-15/zHtShScGvA-775d-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 29 €",
-   "⚠️ kate ~-1 € (ROI -5%, myy vinted ~19 €; brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 19,
-  "profit": -1,
-  "roi": -0.05,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
-   "osto 12 € + toimitus = 18 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
