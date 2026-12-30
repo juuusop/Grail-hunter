@@ -1,5 +1,85 @@
 [
  {
+  "id": "tori-51666634",
+  "brand": "Arc'teryx · Tori",
+  "title": "Kuin uusi Arc'teryx Sirrus Dress pitkähihainen mekko / tunika XL",
+  "price": 49.0,
+  "value": 122,
+  "score": 2.48,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "-",
+  "size": "MEN-INT-XL",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51666634",
+  "image": "https://img.tori.net/dynamic/default/item/51666634/12fff026-067f-4bbd-91b3-1392217b1dfd",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 92 €",
+   "Japanissa myyty mediaani 85 € (n=60)",
+   "⚠️ kate ~-12 € (ROI -21%, myy grailed ~64 €; brändiarvio ~92 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1798598151,
+  "resale": 64,
+  "profit": -12,
+  "roi": -0.21,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~92 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~64 € → käteen ~44 € kulujen ja tinkimisen jälkeen",
+   "osto 49 € + toimitus = 56 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2482195603",
+  "brand": "Thierry Mugler · Marktplaats 🇳🇱",
+  "title": "Thierry Mugler make-up etui",
+  "price": 30.0,
+  "value": 280,
+  "score": 9.33,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/uiterlijk-cosmetica-en-make-up/m2482195603-thierry-mugler-make-up-etui",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b568aca7-78ac-4768-b2f9-363af2e599dc?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "thierry ×1.4",
+   "Sellpyn mediaani tälle brändille 102 €",
+   "Japanissa myyty (muu) mediaani 96 € (n=52)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
+   "10 EUR + ~20 € posti = 30 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798598151,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "tori-51128765",
   "brand": "Amiri · Tori",
   "title": "Amiri kengät",
@@ -59411,92 +59491,6 @@
    "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
    "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
    "osto 22 € + toimitus = 28 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "ID5asncJW5",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo",
-  "price": 25.0,
-  "value": 67,
-  "score": 2.69,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Uusi",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/ID5asncJW5",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-5/ID5asncJW5-fb59-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-12 € (ROI -40%, myy grailed ~27 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795744683,
-  "resale": 27,
-  "profit": -12,
-  "roi": -0.4,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 25 € + toimitus = 31 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "cHu4e1GO1l",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo",
-  "price": 25.0,
-  "value": 67,
-  "score": 2.69,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Uusi",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/cHu4e1GO1l",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-5/cHu4e1GO1l-021a-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-12 € (ROI -40%, myy grailed ~27 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795744683,
-  "resale": 27,
-  "profit": -12,
-  "roi": -0.4,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 25 € + toimitus = 31 €",
    "asuste: matala kate-kategoria, paljon tarjontaa"
   ],
   "risk": {
