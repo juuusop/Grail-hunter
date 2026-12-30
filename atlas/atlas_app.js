@@ -71,7 +71,7 @@ let NEW = new Set(), FIRST = false;
 // ---------- saved finds (this browser only)
 let SAVED = store.get("atlas-saved-v1", {}) || {};
 function toggleSave(id) {
-  const i = BYID.get(id);
+  const i = BYID.get(id) || suItem(id);
   if (SAVED[id]) { delete SAVED[id]; toast("Poistettu tallennetuista"); }
   else if (i) { SAVED[id] = { b: i.bd, t: i.t, p: i.p, v: i.v, u: i.u, pf: i.pfn, at: Date.now() }; toast("Tallennettu, löytyy Tallessa-sivulta"); }
   store.set("atlas-saved-v1", SAVED);
@@ -125,13 +125,17 @@ function card(i) {
 <a class="go" href="${esc(i.u)}" target="_blank" rel="noopener">Avaa ${esc(i.pfn)} ↗</a></div></article>`;
 }
 
+// ---------- Sulle list (rendering further down); declared here because saved finds and the restored state need it
+let SU = D.sulle && Array.isArray(D.sulle.items) ? D.sulle : { items: [] }, SUID = new Map(SU.items.map(d => [d.id, d]));
+const SUSORT = { cool: "Kovin ensin", p: "Halvin ensin", fav: "Tykätyin ensin" };
+
 // ================= state =================
 const DEF = () => ({ lanes: [], plats: [], brands: [], tiers: [], sizes: [], cat: [], cats: [], g: "", pmin: "", pmax: "", fit: true,
   rare: false, strict: false, nofake: false, noworn: false, pick: false, fresh: false, profit: false, q: "", sort: "s" });
 const SORTS = { s: "Paras diili ensin", ts: "Uusin ensin", p: "Halvin ensin", v: "Arvokkain ensin", pr: "Isoin kate ensin" };
 const PAGE = 60;
 let F = DEF();
-const UI = { view: "home", n: PAGE, scroll: {}, bmode: "g", bd: { q: "", sort: "t", tiers: [] } };
+const UI = { view: "home", n: PAGE, scroll: {}, bmode: "g", bd: { q: "", sort: "t", tiers: [] }, su: { slot: "", sort: "cool" } };
 const SKEY = "atlas-state-v2";
 function save() { store.set(SKEY, { F, UI }); }
 let restoring = true;
@@ -168,6 +172,7 @@ function restore() {
   if (u.view) UI.view = u.view;
   if (u.bmode) UI.bmode = u.bmode;
   if (u.bd) UI.bd = { ...UI.bd, ...u.bd };
+  if (u.su && SUSORT[u.su.sort]) UI.su = { ...UI.su, ...u.su };
 }
 const inCat = (i, pre) => !pre || i.cp.some(p => p === pre || p.startsWith(pre + " > "));
 
@@ -430,8 +435,9 @@ function popLayer(fromPop) {
 }
 addEventListener("popstate", () => {
   if (popSkip) { popSkip--; fixHash(); return; }
-  if (stack.length) popLayer(true);
-  fixHash();
+  if (stack.length) { popLayer(true); fixHash(); return; }
+  const h = location.hash.slice(1);   // a link such as #sulle opened while the page is already open
+  if (VIEWS.includes(h) && h !== UI.view) go(h); else fixHash();
 });
 // the entry we step back to may carry an older #view; keep the address on the view that is showing
 function fixHash() { if (UI.view && location.hash.slice(1) !== UI.view) try { history.replaceState(history.state, "", "#" + UI.view); } catch (e) {} }
@@ -548,7 +554,7 @@ function openBrand(n) {
 }
 
 // ================= views =================
-const VIEWS = ["home", "finds", "brands", "picks", "saved", "logic"];
+const VIEWS = ["home", "sulle", "finds", "brands", "picks", "saved", "logic"];
 const rendered = {};
 function go(v, { scroll = "restore" } = {}) {
   if (!VIEWS.includes(v)) v = "home";
@@ -562,6 +568,7 @@ function go(v, { scroll = "restore" } = {}) {
   if (v === "picks" && !rendered.picks) renderPicks();
   if (v === "logic" && !rendered.logic) renderLogic();
   if (v === "saved") renderSaved();
+  if (v === "sulle") renderSulle();
   watchHi($("#v-" + v));
   if (location.hash.slice(1) !== v) try { history.replaceState(history.state, "", "#" + v); } catch (e) {}
   const y = scroll === "top" ? 0 : (UI.scroll[v] || 0);
@@ -608,8 +615,9 @@ function renderHome() {
       <div class="kpi"><b class="mono">${num(new Set(ITEMS.map(i => i.bn)).size)}</b><span>brändiä, ${num(M.brands)} seurannassa</span></div>
       <div class="kpi"><b class="mono" style="color:var(--accent)">${num(NEW.size)}</b><span>${FIRST ? "uutta (1. käynti)" : "uutta sitten viime käynnin"}</span></div>
     </div>
-    <div class="cta"><button type="button" class="btn ink" data-nav="finds">Selaa löytöjä</button><button type="button" class="btn" data-preset='{"sort":"s","strict":true,"nofake":true}'>Vain hälytystason diilit</button>${NEW.size ? `<button type="button" class="btn" data-preset='{"fresh":true}'>Uudet (${num(NEW.size)})</button>` : ""}</div>
+    <div class="cta"><button type="button" class="btn pri" data-nav="sulle">Kovimmat sulle</button><button type="button" class="btn ink" data-nav="finds">Selaa kaikkia</button><button type="button" class="btn" data-preset='{"sort":"s","strict":true,"nofake":true}'>Vain hälytystason diilit</button>${NEW.size ? `<button type="button" class="btn" data-preset='{"fresh":true}'>Uudet (${num(NEW.size)})</button>` : ""}</div>
   </div>
+  <div id="home-su">${homeSulle()}</div>
   <div class="sec"><div class="sechead"><div><h2>${NEW.size ? "Uutta sitten viime käynnin" : "Uusimmat ilmoitukset"}</h2><p>${NEW.size ? "Löydöt, joita tämä selain ei ole ennen nähnyt, parhaat ensin." : FIRST ? "Ensimmäinen käynti tällä selaimella. Ensi kerralla tässä näkyy vain se, mikä on tullut lisää." : "Ei uusia löytöjä viime käynnin jälkeen. Tässä tuoreimmat listaukset."}</p></div>
     <button type="button" class="link" data-preset='${NEW.size ? '{"fresh":true}' : '{"sort":"ts"}'}'>Näytä kaikki →</button></div>${rail(fresh)}</div>
   <div class="sec"><div class="sechead"><div><h2>Kovimmat diilit</h2><p>Korkein arvio ÷ hinta, sun koot, korkea feikkiriski karsittu.</p></div><button type="button" class="link" data-preset='{"sort":"s","nofake":true}'>Näytä kaikki →</button></div>${rail(top)}</div>
@@ -667,6 +675,7 @@ function drawBrands() {
   $("#bdir").innerHTML = list.map(([n, f]) => bcard(n, f)).join("") || `<p class="empty" style="grid-column:1/-1">Ei brändiä haulla.</p>`;
   watchHi($("#bdir"));
 }
+$("#v-sulle").addEventListener("change", e => { if (e.target.id === "susort") { UI.su.sort = e.target.value; renderSulle(); save(); } });
 $("#bdq").addEventListener("input", e => { UI.bd.q = e.target.value; drawBrands(); save(); });
 $("#bdsort").addEventListener("input", e => { UI.bd.sort = e.target.value; drawBrands(); save(); });
 $("#bdtier").addEventListener("click", e => { const b = e.target.closest("[data-bt]"); if (!b) return; const t = b.dataset.bt;
@@ -684,16 +693,79 @@ function renderPicks() {
 // ---------- saved
 function renderSaved() {
   const ids = Object.keys(SAVED).sort((a, b) => SAVED[b].at - SAVED[a].at);
-  const live = ids.filter(id => BYID.has(id)), gone = ids.filter(id => !BYID.has(id));
+  const live = ids.filter(id => BYID.has(id) || SUID.has(id)), gone = ids.filter(id => !BYID.has(id) && !SUID.has(id));
   unwatchHi($("#v-saved"));
   $("#v-saved").innerHTML = `<div class="sec"><div class="sechead"><div><h2>Tallessa</h2><p>Sydämellä merkityt löydöt. Ne pysyvät tässä selaimessa, myös kun Atlas päivittyy.</p></div></div></div>`
-    + (ids.length ? `<div class="grid">${live.map(id => card(BYID.get(id))).join("")}</div>`
+    + (ids.length ? `<div class="grid">${live.map(id => SUID.has(id) ? scard(SUID.get(id)) : card(BYID.get(id))).join("")}</div>`
       + (gone.length ? `<div class="sec"><div class="sechead"><div><h2 style="font-size:22px">Poistuneet skannauksesta</h2><p>Myyty tai hinta noussut. Linkki voi vielä toimia.</p></div></div><div class="grid">${gone.map(id => { const s = SAVED[id];
         return `<article class="card"><div class="tagb" style="border-top:0"><h3 class="brand">${esc(s.b)}</h3><div class="ttl">${esc(s.t)}</div><div class="pr"><b>${eur(s.p)}</b>${s.v ? `<s>${eur0(s.v)}</s>` : ""}</div>
           <div class="meta"><span>${esc(s.pf)}</span><span>tallennettu ${new Date(s.at).toLocaleDateString("fi-FI")}</span></div>
           <div style="display:flex;gap:12px;align-items:center"><a class="go" href="${esc(s.u)}" target="_blank" rel="noopener">Avaa ↗</a><button type="button" class="link" data-unsave="${esc(id)}">Poista</button></div></div></article>`; }).join("")}</div></div>` : "")
       : `<div class="empty"><b>Ei vielä tallennettuja.</b><span>Paina kortin sydäntä, niin löytö jää talteen tänne.</span><button type="button" class="btn sm" data-nav="finds">Selaa löytöjä</button></div>`);
   watchHi($("#v-saved"));
+}
+// ================= Sulle: the most special pieces in jp's size (sulle.py), for wearing =================
+const SLOT = { nahkatakki: "Takit", takki: "Takit", bleiseri: "Takit", neule: "Yläosat", huppari: "Yläosat", kauluspaita: "Yläosat", "t-paita": "Yläosat", liivi: "Yläosat",
+  housut: "Housut", nahkahousut: "Housut", shortsit: "Housut", "kengät": "Kengät", saappaat: "Kengät", sandaalit: "Kengät" };
+const slotOf = d => SLOT[d.kind] || "Muut";
+const https = u => /^https:\/\//.test(u || "") ? u : "";
+function setSulle(js) { SU = js; SUID = new Map(js.items.map(d => [d.id, d])); }
+function suItem(id) { const d = SUID.get(id); return d && { bd: d.raw_brand, t: suTitle(d), p: d.price, v: d.value, u: d.link, pfn: "Sellpy" }; }
+const suTitle = d => d.type + (d.model ? " · " + d.model : "");
+const suSize = d => { const m = (d.size || "").match(/^(.*?)(?: \((\d+ cm)(, joustava)?\))?$/), l = psz(m[1])[0]; return [l, m[2] && `vyötärö ${m[2]}`].filter(Boolean); };
+const suWhy = (d, p) => (d.why.find(w => w.startsWith(p)) || "").slice(p.length).trim();
+const spic = d => `<span class="pic" role="img" aria-label="${esc(d.raw_brand + " " + suTitle(d))}"><span class="noimg">ei kuvaa</span>${https(d.image) ? `<img src="${esc(d.image)}" alt="" loading="lazy" decoding="async">` : ""}</span>`;
+function scard(d) {
+  const flaw = suWhy(d, "🩹"), spec = suWhy(d, "erikoista:");
+  return `<article class="card"><button type="button" class="open" data-su="${esc(d.id)}" aria-label="${esc(d.raw_brand)}: ${esc(suTitle(d))}, ${eur(d.price)}">${spic(d)}<span class="stamp L-rare">${Math.round(d.cool)}/100</span></button>
+<button type="button" class="heart" data-save="${esc(d.id)}" aria-pressed="${!!SAVED[d.id]}" aria-label="Tallenna"><svg viewBox="0 0 24 24"><use href="#i-heart"/></svg></button>
+<div class="tagb"><h3 class="brand">${esc(d.raw_brand)}</h3><div class="ttl">${esc(suTitle(d))}</div>${spec ? `<div class="ttl spec">${esc(spec)}</div>` : ""}
+<div class="pr"><b>${eur(d.price)}</b></div>
+<div class="meta">${suSize(d).map((s, k) => `<span${k ? "" : ' class="sz"'}>${esc(s)}</span>`).join("")}${d.fav >= 10 ? `<span>${num(d.fav)} tykkäystä</span>` : ""}${flaw ? `<span class="rm">vika</span>` : ""}</div>
+<a class="go" href="${esc(https(d.link))}" target="_blank" rel="noopener">Avaa Sellpy ↗</a></div></article>`;
+}
+const suAgo = () => { const m = Math.max(0, Math.round((Date.now() / 1000 - (SU.generated || 0)) / 60)); return !SU.generated ? "" : m < 60 ? `päivitetty ${m} min sitten` : m < 2880 ? `päivitetty ${Math.round(m / 60)} h sitten` : `päivitetty ${Math.round(m / 1440)} pv sitten`; };
+const suTop = n => [...SU.items].sort((a, b) => b.cool - a.cool).slice(0, n);
+function homeSulle() {
+  return SU.items.length ? `<div class="sec"><div class="sechead"><div><h2>Kovimmat sulle</h2><p>Erikoisimmat piecet sun koossa, enintään ${eur0(SU.budget || 150)}. Merkki, malli, kysyntä ja harvinaisuus ratkaisevat, ei pelkkä hinta.</p></div><button type="button" class="link" data-nav="sulle">Kaikki ${num(SU.items.length)} →</button></div><div class="rail">${suTop(14).map(scard).join("")}</div></div>` : "";
+}
+function renderSulle() {
+  const el = $("#v-sulle"), q = UI.su, n = {}, y = scrollY;
+  SU.items.forEach(d => n[slotOf(d)] = (n[slotOf(d)] || 0) + 1);
+  const sets = (SU.sets || []).map(s => ({ total: s.total, items: s.ids.map(i => SUID.get(i)).filter(Boolean) })).filter(s => s.items.length > 1);
+  if (q.slot && q.slot !== "Asut" && !n[q.slot] || q.slot === "Asut" && !sets.length) q.slot = "";
+  const by = { cool: (a, b) => b.cool - a.cool, p: (a, b) => a.price - b.price, fav: (a, b) => b.fav - a.fav }[q.sort];
+  const list = SU.items.filter(d => !q.slot || slotOf(d) === q.slot).sort(by);
+  const tab = (v, l, c) => `<button type="button" class="chip" data-suslot="${v}" aria-pressed="${q.slot === v}">${l}<small>${num(c)}</small></button>`;
+  el.innerHTML = `<div class="sec"><div class="sechead"><div><h2>Kovimmat sulle</h2><p>Erikoisimmat miesten ja unisex-piecet Sellpyssä sun koossa, enintään ${eur0(SU.budget || 150)}. Reagoi puhelimen 🎯-hälytykseen 👍 tai 👎, niin lista oppii sun makua.</p></div><span class="count">${suAgo()}</span></div>
+    <div class="chips subar">${tab("", "Kaikki", SU.items.length)}${["Takit", "Yläosat", "Housut", "Kengät", "Muut"].filter(s => n[s]).map(s => tab(s, s, n[s])).join("")}${sets.length ? tab("Asut", "Valmiit asut", sets.length) : ""}
+      <select id="susort" aria-label="Järjestys"${q.slot === "Asut" ? " hidden" : ""}>${Object.entries(SUSORT).map(([k, l]) => `<option value="${k}"${q.sort === k ? " selected" : ""}>${l}</option>`).join("")}</select></div></div>
+    ${q.slot === "Asut" ? sets.map(s => `<div class="sec"><div class="sechead"><div><h2>${eur0(s.total)}</h2><p>+ toimitus. ${s.items.length} pieceä, mahtuu ${eur0(SU.budget || 150)} budjettiin.</p></div></div><div class="rail">${s.items.map(scard).join("")}</div></div>`).join("")
+      : list.length ? `<div class="grid">${list.map(scard).join("")}</div>` : `<p class="empty">Lista päivittyy pian.</p>`}`;
+  if (UI.view === "sulle") scrollTo(0, y);
+}
+function openSulle(id) {
+  const d = SUID.get(id); if (!d) return;
+  const n = GD[d.brand] ? d.brand : "", g = GD[n];
+  openSheet(`<div class="ihead">${spic(d)}
+    <div class="info"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="stamp L-rare">${Math.round(d.cool)}/100</span>${g ? `<span class="tier T-${g.t}" title="Brändin taso">${g.t}</span>` : ""}</div>
+      <h2>${n ? `<button type="button" data-brand="${esc(n)}">${esc(d.raw_brand)}</button>` : esc(d.raw_brand)}</h2><p class="t">${esc(suTitle(d))} · ${esc(suSize(d).join(", ") || "ei kokoa")} · ${esc(d.condition)}</p>
+      <div class="bigprice"><b>${eur(d.price)}</b><s>arvio ${eur0(d.value)}</s></div>
+      <div class="acts"><a class="btn pri" href="${esc(https(d.link))}" target="_blank" rel="noopener">Avaa Sellpy <svg class="i"><use href="#i-ext"/></svg></a>
+        <button type="button" class="btn heart-btn" data-save="${esc(d.id)}" aria-pressed="${!!SAVED[d.id]}"><svg class="i"><use href="#i-heart"/></svg>Tallenna</button></div>
+    </div></div>
+  <div class="panelc"><h3>Miksi tämä nousi</h3><ul class="why">${d.why.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p class="count" style="margin:0;white-space:normal">Katso lappukuvat ja mitat Sellpystä ennen ostoa.</p></div>
+  ${g ? `<div class="panelc"><h3><span class="tier T-${g.t}">${g.t}</span>${esc(n)}: brändiopas</h3>${ratings(g)}${guideFields(g)}</div>` : ""}`,
+  { label: "Sulle", cls: "item" });
+}
+async function liveSulle() {   // the scanner updates the list hourly; keep the built-in copy if this fails (offline, artifact CSP)
+  try {
+    const r = await fetch(M.sulle_url, { cache: "no-cache" }), js = r.ok && await r.json();
+    if (!js || !Array.isArray(js.items) || (js.generated || 0) <= (SU.generated || 0)) return;
+    setSulle(js);
+    if ($("#home-su")) $("#home-su").innerHTML = homeSulle();
+    if (UI.view === "sulle") renderSulle(); else if (UI.view === "saved") renderSaved();
+  } catch (e) {}
 }
 // ---------- logic
 function renderLogic() {
@@ -748,6 +820,8 @@ document.addEventListener("click", e => {
   if (d.save) { e.preventDefault(); toggleSave(d.save); return; }
   if (d.unsave) { delete SAVED[d.unsave]; store.set("atlas-saved-v1", SAVED); savedBadge(); renderSaved(); return; }
   if (d.open) { openItem(d.open); return; }
+  if (d.su) { openSulle(d.su); return; }
+  if (d.suslot !== undefined) { UI.su.slot = d.suslot; renderSulle(); save(); return; }
   if (d.brand) { openBrand(d.brand); return; }
   if (d.showbrand) { preset({ brands: [d.showbrand] }); toast(`Näytetään: ${d.showbrand}`); return; }
   if (d.preset) { preset(JSON.parse(d.preset)); return; }
@@ -784,6 +858,7 @@ const startView = VIEWS.includes(h0) ? h0 : UI.view;
 UI.view = null;
 const savedY = UI.scroll[startView] || 0;
 go(startView);
+liveSulle();
 // fonts can shift heights a little after the first paint; put the list back where it was if nobody has scrolled yet
 setTimeout(() => { if (savedY && scrollY < 50) scrollTo(0, savedY); restoring = false; }, 350);
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (restoring && savedY) scrollTo(0, savedY); });

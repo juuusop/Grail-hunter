@@ -10,6 +10,9 @@ items), how rare the brand is in this size, price and condition. Price only has 
                          The whole stock in jp's size is read once an hour; passes in between read only what was
                          listed or repriced since (a repriced item gets a new saleStartedAt).
 
+Each alert is its own comment, so jp can answer it with 👍 or 👎: similar pieces (brand, item type, design words) then
+gain or lose up to 10 points. Without reactions the points are neutral.
+
 Weights, budget and word lists: config.yaml → sulle.
 """
 from __future__ import annotations
@@ -25,6 +28,7 @@ import sniper as S
 
 OUT = S.DATA / "sulle.json"
 MD = S.ROOT / "SULLE.md"
+FORMAT = 2   # raise when data/sulle.json changes shape: the next pass then rebuilds the whole list
 SEGMENT = ["segment:men", "segment:unisex"]
 WAIST = "metadata.measurement.waistInCm"
 LEATHER = {"nahka", "aito nahka", "lampaannahka", "vuohennahka", "hevosennahka", "puhvelinnahka", "mokka", "mokkanahka",
@@ -138,8 +142,34 @@ def brand_stats(rows: list[tuple]) -> dict:
     return {b: [len(v), round((sum(v) + 1.35 * 4) / (len(v) + 4), 3)] for b, v in g.items()}
 
 
-def rate(hit: dict, f: S.Find, brand: S.Brand, hype: int, su: dict, stats: dict) -> tuple[float, str, list[str]]:
-    """(0–100 points, item type, reasons in Finnish)"""
+def learn(posted: dict) -> dict:
+    """{feature: [likes, dislikes]} from the alerts jp has reacted to."""
+    taste: dict[str, list[int]] = {}
+    for p in posted.values():
+        for x in p.get("f") or [] if p.get("v") else []:
+            taste.setdefault(x, [0, 0])[0 if p["v"] > 0 else 1] += 1
+    return taste
+
+
+def features(brand: str, kind: str, words: list[str]) -> list[str]:
+    return [f"merkki:{brand}", f"tyyppi:{kind}"] + [f"sana:{w}" for w in words[:6]]
+
+
+def taste_points(feats: list[str], taste: dict) -> tuple[float, list[str]]:
+    """−10…+10. One vote moves a feature by about a point, repeated votes by two."""
+    def pull(x):
+        up, down = taste.get(x) or (0, 0)
+        return 3.0 * (up - down) / (up + down + 2)
+    got = {x: pull(x) for x in feats if x in taste}
+    words = sum(v for x, v in got.items() if x.startswith("sana:"))
+    total = max(-5.0, min(5.0, words)) + sum(v for x, v in got.items() if not x.startswith("sana:"))
+    names = [x.split(":", 1)[1] for x, v in sorted(got.items(), key=lambda kv: -abs(kv[1])) if v * total > 0]
+    return max(-10.0, min(10.0, total)), names[:3]
+
+
+def rate(hit: dict, f: S.Find, brand: S.Brand, hype: int, su: dict, stats: dict,
+         taste: dict | None = None) -> tuple[float, str, list[str], list[str]]:
+    """(0–100 points, item type, reasons in Finnish, features to learn from)"""
     md, why = hit.get("metadata") or {}, []
     kind = piece(hit)
     pts = float(su["tiers"][brand.tier]) + (hype - 3) * 3 + float((su.get("pieces") or {}).get(kind, 3))
@@ -193,7 +223,12 @@ def rate(hit: dict, f: S.Find, brand: S.Brand, hype: int, su: dict, stats: dict)
     if note:
         pts -= min(6, 2 * (note.count(",") + 1))
         why.append(note)
-    return round(max(0.0, min(100.0, pts)), 1), kind, why
+    feats = features(brand.name, kind, found)
+    liked, names = taste_points(feats, taste or {})
+    pts += liked
+    if abs(liked) >= 1:
+        why.append(("👍 sun makua: " if liked > 0 else "👎 ei sun makua: ") + ", ".join(names))
+    return round(max(0.0, min(100.0, pts)), 1), kind, why, feats
 
 
 # ---------------------------------------------------------------- sets for the whole budget
@@ -254,14 +289,54 @@ def write_md(js: dict, cfg: dict):
     MD.write_text("\n".join(md) + "\n", encoding="utf-8")
 
 
-def notify(cfg: dict, new: list[dict], first: bool):
-    finds = []
+def nice_size(code: str) -> str:
+    """MEN-INT-L → L, SHOES-EU-44 → EU 44, PANTS-INCH-36 (96 cm) → W36 (96 cm)"""
+    kind, _, rest = (code or "").partition("-")
+    system, _, val = rest.partition("-")
+    if not val:
+        return "" if (code or "-") == "-" else code
+    return f"W{val}" if kind == "PANTS" and system == "INCH" else val if system == "INT" else f"EU {val}" if system.startswith("EU") else f"{system} {val}"
+
+
+def alert_md(d: dict) -> str:
+    """One piece per comment: the phone shows the first line, and a reaction means exactly this piece."""
+    name = " ".join(x for x in (d["raw_brand"], d.get("model") or d["type"]) if x)
+    size = nice_size(d["size"])
+    return (f"### 🎯 {name} · {d['price']:.0f} €{' · ' + size if size else ''}\n\n"
+            f"<a href=\"{d['link']}\"><img src=\"{d['image']}\" width=\"260\"></a>\n\n"
+            f"**[{d['raw_brand']} {d['type'].lower()}]({d['link']})** · {d['condition']} · **{d['cool']:.0f}/100**\n\n"
+            + "\n".join(f"- {w}" for w in d["why"])
+            + f"\n\n👍 tai 👎 tähän kommenttiin opettaa skannerille sun makua. [Kaikki kovimmat]({S.ATLAS}#sulle)")
+
+
+def notify(cfg: dict, new: list[dict]) -> dict:
+    """Posts the alerts → {comment id: what to learn from a reaction to it}"""
+    gh = S.GitHubNotifier(cfg["settings"].get("notify_issue_title", "🦅 Löydöt"), S.load_json(S.STATE_FILE, {}))
+    out = {}
     for d in new:
-        finds.append(S.Find(id=d["id"], brand=d["raw_brand"], title=" ".join(x for x in (d["type"], d.get("model")) if x),
-                            price=d["price"], value=d["value"], score=d["cool"], label=f"🎯 SULLE {d['cool']:.0f}/100", category=d["kind"],
-                            condition=d["condition"], size=d["size"], link=d["link"], image=d["image"], reasons=d["why"], source="sulle"))
-    head = "### 🎯 Sulle: kovimmat piecet sun koossa juuri nyt" if first else f"### 🎯 Sulle: {len(finds)} uutta kovaa pieceä sun koossa"
-    S.GitHubNotifier(cfg["settings"].get("notify_issue_title", "🦅 Löydöt"), S.load_json(S.STATE_FILE, {})).send(head, finds)
+        cid = gh.comment(alert_md(d))
+        if cid:
+            out[str(cid)] = {"id": d["id"], "f": d["feats"], "ts": S.now_ts()}
+        time.sleep(1)
+    return out
+
+
+def read_votes(cfg: dict, posted: dict) -> dict:
+    """Updates each posted alert with jp's reaction; forgets unanswered alerts after 60 days, keeps the answers."""
+    su = cfg["sulle"]
+    users = {str(u).lower() for u in su.get("taste_users") or []}
+    if posted and users:
+        gh = S.GitHubNotifier(cfg["settings"].get("notify_issue_title", "🦅 Löydöt"), S.load_json(S.STATE_FILE, {}))
+        try:
+            votes = gh.votes(60, users) if gh.enabled else {}
+        except Exception as e:   # learning is a bonus, never a reason to miss a piece
+            S.log(f"sulle: reactions not read: {e!r}")
+            votes = {}
+        for cid, v in votes.items():
+            if cid in posted:
+                posted[cid]["v"] = v
+    old = S.now_ts() - 60 * 86400
+    return {c: p for c, p in posted.items() if p.get("v") or p.get("ts", 0) > old}
 
 
 # ---------------------------------------------------------------- run
@@ -272,7 +347,7 @@ def run(cfg: dict) -> dict:
     if not resolved:
         S.log("sulle: no brand data yet (sniper.py discover makes it)")
         return js
-    full = js.get("brands_hash") != S.brands_hash() or now - js.get("full_ts", 0) >= float(su.get("every_minutes", 60)) * 60 - 120
+    full = js.get("format") != FORMAT or js.get("brands_hash") != S.brands_hash() or now - js.get("full_ts", 0) >= float(su.get("every_minutes", 60)) * 60 - 120
     guide, brands = S.load_guide(), S.load_brands()
     matcher = S.BrandMatcher(brands)
     names = {b.name for b in wanted_brands(su, brands, guide)}
@@ -294,13 +369,15 @@ def run(cfg: dict) -> dict:
         if b and b.name in names and b.name not in ev.collisions:
             rows.append((h, f, b))
     stats = brand_stats(rows) if full else js.get("stats") or {}
+    posted = read_votes(cfg, dict(js.get("posted") or {})) if full else dict(js.get("posted") or {})
+    taste = learn(posted)
     scored = []
     for h, f, b in rows:
-        cool, kind, why = rate(h, f, b, hype_of(guide, b), su, stats)
+        cool, kind, why, feats = rate(h, f, b, hype_of(guide, b), su, stats, taste)
         scored.append({"id": f.id, "cool": cool, "kind": kind, "brand": f.brand, "raw_brand": S.first_str(S.dig(h, S.BRAND_ATTR)),
                        "type": S.first_str(S.dig(h, "metadata.type")) or kind, "model": S.first_str(S.dig(h, "metadata.model")),
                        "price": f.price, "value": f.value, "size": f.size, "condition": f.condition, "fav": h.get("favouriteCount") or 0,
-                       "link": f.link, "image": f.image, "why": why, "ts": now})
+                       "link": f.link, "image": f.image, "why": why, "feats": feats, "ts": now})
     if not full:
         got = {d["id"] for d in scored}
         scored += [d for d in js.get("items", []) if d["id"] not in got]
@@ -319,12 +396,14 @@ def run(cfg: dict) -> dict:
     left = int(su.get("max_alerts_day", 12)) - sum(1 for _, ts in sent.values() if ts > now - 86400)
     post = new[:8] if first else new[:max(0, min(int(su.get("max_alerts", 5)), left))]
     if post:
-        notify(cfg, post, first)
+        posted.update(notify(cfg, post) or {})
     for d in (good if first else post):   # the first list is a starting point, not a flood of old stock
         sent[d["id"]] = [d["price"], now if d in post else 0]
     if full or post:
-        js = {"generated": now, "full_ts": now if full else js["full_ts"], "brands_hash": S.brands_hash(), "codes": codes,
-              "stats": stats, "sent": sent, "items": top}
+        js = {"format": FORMAT, "generated": now, "full_ts": now if full else js["full_ts"], "brands_hash": S.brands_hash(), "codes": codes,
+              "stats": stats, "sent": sent, "posted": posted, "taste": taste, "budget": su["budget"],
+              "sets": [{"total": c["total"], "ids": [d["id"] for d in c["items"]]}
+                       for c in combos(top, float(su["budget"]) - float(su.get("ship", 0)))], "items": top}
         S.save_json(OUT, js)
         write_md(js, cfg)
     S.log(f"sulle: {'full' if full else 'new only'}, {len(hits)} hits, {len(rows)} rated, {len(good)} ≥ alert score, {len(post)} posted")

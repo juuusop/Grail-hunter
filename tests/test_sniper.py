@@ -222,7 +222,7 @@ def test_search_settings_are_read_from_the_current_bundle():
 
 def test_a_dead_scanner_says_so_once(env, monkeypatch):
     notes = []
-    monkeypatch.setattr(sniper.GitHubNotifier, "note", lambda self, text: notes.append(text))
+    monkeypatch.setattr(sniper.GitHubNotifier, "comment", lambda self, text: notes.append(text))
     monkeypatch.setattr(sniper.sys, "argv", ["sniper.py", "run"])
 
     def broken(cfg):
@@ -236,3 +236,18 @@ def test_a_dead_scanner_says_so_once(env, monkeypatch):
     sniper.main()
     sniper.main()
     assert len(notes) == 2 and "toimii taas" in notes[1]
+
+
+def test_only_good_tiers_reach_the_phone():
+    cfg = sniper.load_yaml("config.yaml")
+    brands = {b.name: b for b in sniper.load_brands()}
+
+    def loud(brand, source="brändi"):
+        f = sniper.Find(id="x", brand=brand, title="", price=1, value=1, score=1, label="", category="", condition="", size="",
+                        link="", image="", reasons=[], source=source)
+        return sniper.is_loud(f, brands, cfg)
+    assert loud("Rick Owens") and loud("Acne Studios") and loud("Moncler · Tori", "tori")
+    assert not loud("Tiger of Sweden") and not loud("The North Face")
+    rare = next(b.name for b in brands.values() if b.rare and b.tier in ("C", "D"))
+    assert loud(rare)                                            # a rare brand is never a basic
+    assert not loud("New Balance (haku: made in usa new balance)", "haku") and loud("Zara (haku: tabi)", "haku")

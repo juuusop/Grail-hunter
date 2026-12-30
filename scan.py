@@ -92,7 +92,9 @@ def notify_insane(st, out):
     prev = S.load_json(S.DATA / "scan.json", {"items": []})
     known = {d["id"] for d in prev.get("items", [])} | {d["id"] for d in S.load_json(S.FINDS_FILE, [])}
     thr = float(st.get("scan_alert_score", 5.0))
-    hits = [d for d in out if d["score"] >= thr and d["id"] not in known and d.get("source") == "brändi"]
+    tiers, brands = st.get("notify_tiers"), {b.name: b for b in S.load_brands()}
+    hits = [d for d in out if d["score"] >= thr and d["id"] not in known and d.get("source") == "brändi"
+            and (not tiers or d["brand"] not in brands or brands[d["brand"]].tier in tiers or brands[d["brand"]].rare)]
     hits = hits[:int(st.get("scan_alert_max", 15))]
     S.log(f"deep: {len(hits)} new insane deals to notify")
     if not hits:

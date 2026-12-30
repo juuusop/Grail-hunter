@@ -33,6 +33,7 @@ RESOLVED_FILE = DATA / "brands_resolved.json"
 FINDS_FILE = DATA / "finds.json"
 FINDS_MD = ROOT / "FINDS.md"
 REPORT_MD = DATA / "BRAND_REPORT.md"
+ATLAS = "https://juuusop.github.io/Grail-hunter/"   # the public site: every find with pictures (GitHub Pages is case-sensitive: capital G)
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36")
@@ -721,32 +722,64 @@ class GitHubNotifier:
         log(f"notify: cannot create issue: {r.status_code} {r.text[:200]}")
         return None
 
-    def note(self, text: str):
-        """Plain comment about the scanner itself."""
+    def comment(self, body: str) -> int | None:
+        """One comment on the finds issue → its id."""
         num = self._issue() if self.enabled else None
-        if num:
-            self.s.post(f"https://api.github.com/repos/{self.repo}/issues/{num}/comments", json={"body": text})
+        if not num:
+            return None
+        for attempt in range(3):
+            r = self.s.post(f"https://api.github.com/repos/{self.repo}/issues/{num}/comments", json={"body": body[:65000]})
+            if r.status_code in (403, 429) and attempt < 2:
+                time.sleep(int(r.headers.get("retry-after", 30)))
+                continue
+            if r.status_code in (404, 410):
+                self.state.pop("issue", None)
+            if not r.ok:
+                log(f"notify: {r.status_code} {r.text[:200]}")
+            return r.json().get("id") if r.ok else None
+        return None
+
+    def votes(self, days: int, users: set[str]) -> dict[str, int]:
+        """{comment id: 1 for 👍/❤️, -1 for 👎} by these users only (the repo is public, anyone can react)."""
+        num = self._issue() if self.enabled else None
+        out: dict[str, int] = {}
+        if not num:
+            return out
+        since = datetime.fromtimestamp(now_ts() - days * 86400, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        for page in range(1, 11):
+            r = self.s.get(f"https://api.github.com/repos/{self.repo}/issues/{num}/comments",
+                           params={"since": since, "per_page": 100, "page": page})
+            if not r.ok:
+                break
+            for c in r.json():
+                if not (c.get("reactions") or {}).get("total_count"):
+                    continue
+                q = self.s.get(f"https://api.github.com/repos/{self.repo}/issues/comments/{c['id']}/reactions", params={"per_page": 100})
+                v = sum({"+1": 1, "heart": 1, "hooray": 1, "rocket": 1, "-1": -1, "confused": -1}.get(x.get("content"), 0)
+                        for x in (q.json() if q.ok else []) if ((x.get("user") or {}).get("login") or "").lower() in users)
+                if v:
+                    out[str(c["id"])] = 1 if v > 0 else -1
+            if len(r.json()) < 100:
+                break
+        return out
 
     def send(self, header: str, finds: list[Find]):
         if not self.enabled or not finds:
             return
-        num = self._issue()
-        if not num:
-            return
         for i in range(0, len(finds), 10):
-            body = header + "\n\n" + "\n\n---\n\n".join(find_md(f) for f in finds[i:i + 10])
-            for attempt in range(3):
-                r = self.s.post(f"https://api.github.com/repos/{self.repo}/issues/{num}/comments",
-                                json={"body": body[:65000]})
-                if r.status_code in (403, 429) and attempt < 2:
-                    time.sleep(int(r.headers.get("retry-after", 30)))
-                    continue
-                if r.status_code == 404 or r.status_code == 410:
-                    self.state.pop("issue", None)
-                if not r.ok:
-                    log(f"notify: {r.status_code} {r.text[:200]}")
-                break
+            self.comment(header + "\n\n" + "\n\n---\n\n".join(find_md(f) for f in finds[i:i + 10])
+                         + f"\n\n---\n[Kaikki löydöt kuvineen: Grail Atlas]({ATLAS}#finds) · [Kovimmat sun koossa]({ATLAS}#sulle)")
             time.sleep(1)
+
+
+def is_loud(f: Find, brands: dict[str, Brand], cfg: dict) -> bool:
+    """Phone notification, or only the list? C/D-tier basics and generic text hunts were half of the Sellpy alerts
+    (14 days to 30.12.2026: 312 of 584). They stay in FINDS.md and the Atlas."""
+    if f.source == "haku":
+        return not any(h.get("quiet") and f.brand.endswith(f"(haku: {h['q']})") for h in cfg.get("hunts") or [])
+    tiers = (cfg.get("settings") or {}).get("notify_tiers")
+    b = brands.get(f.brand.split(" · ")[0])
+    return not tiers or b is None or b.rare or not b.tier or b.tier in tiers
 
 
 def find_md(f: Find) -> str:
@@ -1007,7 +1040,7 @@ def run(cfg: dict):
                           f"Parhaat 15 alla, kaikki FINDS.md:ssä.", alerts[:15])
         state["initialized"] = True
     else:
-        loud = [f for f in alerts if f.id not in quiet]
+        loud = [f for f in alerts if f.id not in quiet and is_loud(f, matcher.by_name, cfg)]
         notifier.send(f"### {len(loud)} uutta löytöä", loud[:30])
     for f in alerts[:20]:
         log(f"{f.label} {f.brand} {f.price:.0f}€ ~{f.value}€ s={f.score} {f.link}")
@@ -1033,7 +1066,7 @@ def health(cfg: dict, error: Exception | None = None):
         text = "### ✅ Skanneri toimii taas"
     save_json(STATE_FILE, state)
     if text:
-        GitHubNotifier((cfg.get("settings") or {}).get("notify_issue_title", "🦅 Löydöt"), state).note(text)
+        GitHubNotifier((cfg.get("settings") or {}).get("notify_issue_title", "🦅 Löydöt"), state).comment(text)
 
 
 def main():

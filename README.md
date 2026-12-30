@@ -2,6 +2,7 @@
 
 Sellpy-sniperi, joka pyörii GitHub Actionsissa noin 10 minuutin välein ja kerää parhaat löydöt yhteen paikkaan:
 
+- **[Grail Atlas](https://juuusop.github.io/Grail-hunter/)**: kaikki löydöt yhdessä paikassa kuvineen ja filttereineen, myös 🎯 Sulle -välilehti.
 - **[SULLE.md](SULLE.md)** 🎯: kovimmat piecet jp:n koossa ja budjetissa, plus valmiit paketit.
 - **[FINDS.md](FINDS.md)**: kaikki löydöt kuvineen, viikon parhaat ylimpänä.
 - **Issue "🦅 Löydöt"**: jokainen uusi löytö kommentoidaan sinne. Paina issuessa **Subscribe**, niin GitHub-sovellus ilmoittaa puhelimeen.
@@ -38,7 +39,7 @@ Se käy kerran tunnissa läpi koko miesten ja unisex-varaston jp:n koossa (noin 
 | −12…+7 | hinta suhteessa arvioon |
 | − | kunto, viat, tylsät sanat, epäilyttävän halvat feikkimerkit |
 
-Yli 60 pistettä → 🎯-hälytys (kerran per piece, uudestaan kun hinta laskee vähintään 10 %). Budjetti ja painot: `config.yaml` → `sulle`.
+Yli 60 pistettä → 🎯-hälytys (oma kommentti per piece, uudestaan kun hinta laskee vähintään 10 %). **Reagoi kommenttiin 👍 tai 👎**, niin samanlaiset nousevat tai laskevat enintään 10 pistettä. Budjetti ja painot: `config.yaml` → `sulle`.
 
 ## Säätäminen (onnistuu puhelimella GitHubin editorissa)
 

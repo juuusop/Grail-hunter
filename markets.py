@@ -39,7 +39,7 @@ APPAREL = ["takki", "jacket", "jacka", "parka", "anorakki", "bleiseri", "blazer"
            "puku", "kostym", "suit", "haalari", "overall", "fleece", "untuvatakki", "dunjacka", "puffer", "kauluspaita",
            "geobasket", "ramones", "tabi", "runner", "trainer", "tossut"]
 JUNK = ["beauty", "beaute", "beauté", "parfum", "parfums", "parfym", "hajuvesi", "tuoksu", "meikki", "smink", "huulipuna",
-        "kynsilakka", "voide", "lotion", "blush", "puuteri", "necessär", "necessar", "sminkväska", "dustbag", "pölypussi",
+        "kynsilakka", "lipstick", "lippenstift", "läppstift", "nail lacquer", "mascara", "makeup", "iittala", "voide", "lotion", "blush", "puuteri", "necessär", "necessar", "sminkväska", "dustbag", "pölypussi",
         "kotelo", "rasia", "box", "laatikko", "kassi ostos", "paperikassi", "shopping bag", "kirja", "bok", "book", "lehti",
         "magazine", "rafzine", "vinyl", "lp", "dvd", "blu-ray", "city guide", "avaimenperä", "keychain", "nyckelring", "charm",
         "riipus", "tyyliset", "tyylinen", "tyylisen", "inspired", "kopio", "fake", "replika", "look alike", "lookalike",
@@ -388,7 +388,8 @@ def run(cfg: dict):
             notifier.send(f"### 🌍 Muut alustat mukana: {len(new)} löytöä ensimmäisellä kierroksella, top {len(top)}", top)
         else:
             import resale
-            notifier.send(f"### 🌍 {len(new)} uutta muilta alustoilta", sorted(new, key=resale.rank_key)[:30])
+            loud = [f for f in new if S.is_loud(f, matcher.by_name, cfg)]   # C/D-tier basics go to the list only
+            notifier.send(f"### 🌍 {len(loud)} uutta muilta alustoilta", sorted(loud, key=resale.rank_key)[:30])
     S.save_json(STATE, state)
     S.log(f"markets: {len(listings)} listings, {len(found)} deals, {len(new)} new")
 

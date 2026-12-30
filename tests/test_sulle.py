@@ -139,11 +139,12 @@ def test_run_alerts_once_and_again_after_a_price_drop(tmp_path, monkeypatch, cfg
     monkeypatch.setattr(S, "STATE_FILE", tmp_path / "state.json")
     monkeypatch.setattr(S, "Sellpy", Fake)
     monkeypatch.setattr(sulle.time, "sleep", lambda s: None)
-    monkeypatch.setattr(sulle, "notify", lambda cfg, new, first: posts.append(([d["id"] for d in new], first)))
+    monkeypatch.setattr(sulle, "notify", lambda cfg, new: posts.append([d["id"] for d in new]) or
+                        {f"c{len(posts)}": {"id": d["id"], "f": d["feats"], "ts": S.now_ts()} for d in new})
     S.save_json(S.RESOLVED_FILE, {"brands": {b: {"values": [b], "count": 10} for b in ("BLK DNM", "Moncler", "Rick Owens")}})
 
     js = sulle.run(cfg)
-    assert posts == [(["biker"], True)] and js["codes"] == ["MEN-INT-L"]
+    assert posts == [["biker"]] and js["codes"] == ["MEN-INT-L"]
     assert [d["id"] for d in js["items"]] == ["biker", "dull"]        # tote bags are not pieces
     text = (tmp_path / "SULLE.md").read_text(encoding="utf-8")
     assert "BLK DNM" in text and "https://www.sellpy.fi/item/biker" in text
@@ -152,5 +153,59 @@ def test_run_alerts_once_and_again_after_a_price_drop(tmp_path, monkeypatch, cfg
     assert len(posts) == 1
     stock[0]["price_FI"]["amount"], stock[0]["saleStartedAt"] = 7900, S.now_ts() * 1000   # Sellpy cut the price 12 %
     js = sulle.run(cfg)
-    assert posts[1:] == [(["biker"], False)] and js["items"][0]["price"] == 79 and len(js["items"]) == 2
+    assert posts[1:] == [["biker"]] and js["items"][0]["price"] == 79 and len(js["items"]) == 2
+    assert set(js["posted"]) == {"c1", "c2"} and js["taste"] == {}       # no reactions yet: points stay neutral
     assert json.loads((tmp_path / "sulle.json").read_text(encoding="utf-8"))["sent"]["biker"][0] == 79
+
+
+def test_reactions_teach_the_taste(cfg):
+    velour = item("p", "Needles", "Olohousut", 58, fav=20, lvl=PANTS, kw=["velour"], countryOfOrigin="JP")
+    biker = item("b", "BLK DNM", "Biker takki", 90, fav=20, material=["Nahka"], kw=["asymmetrinen"])
+    guide, brands = S.load_guide(), {b.name: b for b in S.load_brands()}
+    relaxed = {**cfg, "settings": {**cfg["settings"], "min_score": 0, "rare_min_score": 0, "tier_min_score": {}, "sellpy_median_factor": 1e9}}
+    ev = S.Evaluator(relaxed, S.BrandMatcher(list(brands.values())), {}, "fi")
+
+    def points(h, taste):
+        f = ev.evaluate(h, Prices())
+        return sulle.rate(h, f, brands[f.brand], sulle.hype_of(guide, brands[f.brand]), cfg["sulle"], {}, taste)
+    base, _, _, feats = points(velour, {})
+    assert "merkki:Needles" in feats and "tyyppi:housut" in feats and "sana:velour" in feats
+    posted = {"1": {"id": "p", "f": feats, "v": 1}, "2": {"id": "x", "f": ["merkki:BLK DNM", "tyyppi:nahkatakki"], "v": -1},
+              "3": {"id": "y", "f": feats}}                              # 3 has no reaction → teaches nothing
+    taste = sulle.learn(posted)
+    assert taste["merkki:Needles"] == [1, 0] and taste["merkki:BLK DNM"] == [0, 1]
+    liked, disliked = points(velour, taste), points(biker, taste)
+    assert base + 2 < liked[0] <= base + 10 and any(w.startswith("👍 sun makua") for w in liked[2])
+    assert disliked[0] < points(biker, {})[0] and any(w.startswith("👎 ei sun makua") for w in disliked[2])
+    many = sulle.learn({str(n): {"f": feats, "v": 1} for n in range(50)})
+    assert points(velour, many)[0] <= min(100, base + 10)                # never more than ±10
+
+
+def test_only_jps_reactions_count(monkeypatch):
+    class R:
+        def __init__(self, js):
+            self.js, self.ok = js, True
+
+        def json(self):
+            return self.js
+
+    class Web:
+        headers = {}
+
+        def get(self, url, params=None):
+            if url.endswith("/reactions"):
+                return R({"11": [{"content": "+1", "user": {"login": "JPjpjpjp485"}}, {"content": "-1", "user": {"login": "stranger"}}],
+                          "12": [{"content": "-1", "user": {"login": "stranger"}}]}[url.split("/")[-2]])
+            return R([{"id": 11, "reactions": {"total_count": 2}}, {"id": 12, "reactions": {"total_count": 1}},
+                      {"id": 13, "reactions": {"total_count": 0}}])
+    gh = S.GitHubNotifier("t", {"issue": 1})
+    gh.token, gh.repo, gh.s = "x", "o/r", Web()
+    assert gh.votes(60, {"jpjpjpjp485"}) == {"11": 1}
+
+
+def test_alert_starts_with_what_the_phone_shows():
+    d = {"raw_brand": "Needles", "type": "Olohousut", "model": "Track Pant", "price": 58.0, "size": "PANTS-INCH-36 (96 cm)", "condition": "Hyvä",
+         "cool": 71.2, "link": "https://www.sellpy.fi/item/x", "image": "https://img.example/x.jpg", "why": ["taso B, hype 4/5"]}
+    text = sulle.alert_md(d)
+    assert text.startswith("### 🎯 Needles Track Pant · 58 € · W36 (96 cm)") and "👍" in text and "/Grail-hunter/#sulle" in text
+    assert [sulle.nice_size(x) for x in ("MEN-INT-L", "SHOES-EU-44", "MEN-EU_COLLAR-42", "-", "")] == ["L", "EU 44", "EU 42", "", ""]
