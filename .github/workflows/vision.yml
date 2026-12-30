@@ -6,6 +6,7 @@ on:
   schedule:
     - cron: "35 * * * *"
   push:
+    branches: [claude/designer-thrift-scraper-KF3Wi]   # not thread branches: the data commit's [skip ci] ends up in the squash message and skips every run
     paths: [vision.py, .github/workflows/vision.yml]
   workflow_dispatch:
 

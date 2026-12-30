@@ -5,6 +5,7 @@ on:
   schedule:
     - cron: "33 5 * * *"     # daily 05:33 UTC
   push:
+    branches: [claude/designer-thrift-scraper-KF3Wi]   # not thread branches: the data commit's [skip ci] ends up in the squash message and skips every run
     paths: [resale.py, resale.yaml, .github/workflows/resale.yml]
   workflow_dispatch:
 
