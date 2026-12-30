@@ -12,6 +12,9 @@ settings:
   # brand_guide.yaml-tasot: D-tason brändeillä (Sellpy-mediaani alle ~50 €, tuhansia kappaleita,
   # esim. Filippa K, Eton, Tiger of Sweden) puolikas hinta ei jätä katetta → vaaditaan pisteet 3.0.
   tier_min_score: {D: 3.0}
+  # Tahra tai reikä (Sellpyn vikalista) kelpaa vain näillä tasoilla ja harvinaisilla brändeillä: arkistopiecessä vika
+  # laskee hintaa, mutta C/D-perusmerkin reikäinen paita ei ole löytö. Vika näkyy aina hälytyksessä (🩹).
+  flaw_ok_tiers: [S, A, B]
   # Ei kovaa hintakattoa. Laita numero (EUR), jos haluat.
   max_price: null
   # Brändihaun alaraja (EUR): halvemmat ovat lähes aina asusteita tai väärä brändi.
@@ -32,6 +35,10 @@ settings:
     men-eu_short: [26, 32]
     men-eu_collar: [41, 48]
     wmn-eu: [44, 56]
+    # Sellpyn mitattu vyötärö (cm) voittaa lapun koon: 66 % "sun kokoisista" mitatuista housuista oli alle 96 cm,
+    # ja W34/EU48–50/M-housuissa oli satoja 96–106 cm mitattuja, jotka hylättiin (30.12.2026).
+    waist-cm: [95, 110]
+    waist-cm-elastic: [80, 110]   # kuminauha/kiristysnyöri: mitattu lepotilassa, venyy
     pants-inch: [35, 44]  # vyötärö ~100 cm ≈ W36–W38 farkuissa
     pants-int: L
     shoes-eu: [43, 45.5]
@@ -57,10 +64,11 @@ categories:
   - {name: laukku, mult: 1.2, words: [laukku, reppu, bag, väska, ryggsäck, backpack, tote, olkalaukku]}
   - {name: neule, mult: 1.0, words: [neule, neuletakki, villapaita, sweater, tröja, stickad, cardigan, knit, pusero]}
   - {name: housut, mult: 0.9, words: [housut, farkut, byxor, jeans, trousers, pants, cargo, shortsit, shorts]}
-  - {name: huppari, mult: 0.75, words: [huppari, hoodie, huvtröja, collegepaita, college, sweatshirt, svetari]}
-  - {name: kauluspaita, mult: 0.8, words: [kauluspaita, skjorta, shirt, flanelli]}
-  - {name: t-paita, mult: 0.5, words: [t-paita, t-shirt, t-tröja, tee, toppi, linne, pikee, polo]}
-  - {name: asuste, mult: 0.4, words: [vyö, bälte, belt, lompakko, plånbok, wallet, pipo, mössa, beanie, lippis, keps, cap, hattu, hatt, huivi, halsduk, scarf, solmio, slips, tie, sukat, strumpor, socks, hanskat, käsineet, avaimenperä]}
+  - {name: huppari, mult: 0.75, words: [huppari, hoodie, huvtröja, collegepaita, college, sweatshirt, svetari, "collegepaidat ja hupparit"]}
+  # t-paita ennen kauluspaitaa: "T-paita" sisältää sanan "paita"
+  - {name: t-paita, mult: 0.5, words: [t-paita, t-shirt, t-tröja, tee, toppi, linne, pikee, pikeepaita, polo, urheilupaita, urheilutoppi, body]}
+  - {name: kauluspaita, mult: 0.8, words: [kauluspaita, skjorta, shirt, flanelli, flanellipaita, farkkupaita, paita, päällyspaita]}
+  - {name: asuste, mult: 0.4, words: [vyö, bälte, belt, lompakko, plånbok, wallet, pipo, mössa, beanie, lippis, keps, cap, hattu, hatt, huivi, kaulahuivi, halsduk, scarf, baseball-lakki, lakki, aurinkolasit, solmio, slips, tie, sukat, strumpor, socks, hanskat, käsineet, avaimenperä]}
   - {name: korut, mult: 0.8, words: [sormus, ring, kaulakoru, halsband, necklace, rannekoru, armband, bracelet]}
 default_category_mult: 0.8
 
@@ -73,6 +81,16 @@ conditions:
   - {words: [hyvä, bra, good, goed, god, gott skick, pent brukt], mult: 0.9}
   - {words: [hyväksyttävä, kohtalainen, tyydyttävä, acceptabelt, acceptable, fair, gedragen, gebruikt, brugt, brukt, använd], mult: 0.7}
   - {words: [huono, dåligt, poor, slecht, dårlig], mult: 0.4}
+
+# Sellpyn oma vikalista (metadata.defects) → kerroin arvoon. Vika laskee arvoa ja näkyy hälytyksessä (🩹), mutta ei piilota
+# S/A/B-tason tuotetta (settings.flaw_ok_tiers): aiemmin "tahra"/"reikä" hylkäsi 561 niistä sun koossa. Pahin vika ratkaisee.
+# Haalistuma ja nukka eivät ole tässä, koska ne näkyvät jo kuntoluokassa.
+defects:
+  - {words: [rikkinäinen, iso osa puuttuu, rikkinäinen vetoketju, epämuodostunut, kutistunut, leikattu], mult: 0.7}
+  - {words: [reikä, säröinen, huono korjaus, huonosti ommeltu, osa puuttuu, paha haju], mult: 0.8}
+  - {words: [tahra, tahrainen, likainen, värjäytynyt, kulunut, rikkinäinen sauma, lankapako, joustavuus heikentynyt], mult: 0.9}
+  - {words: [pieni reikä, pieni tahra, pieni osa rikki, pieni osa puuttuu, pieni ratkennut sauma, puuttuva nappi, korjattu], mult: 0.95}
+  - {words: [vähän likainen, lievästi kulunut, hieman värjääntynyt, pieni langanveto, vähän naarmuinen], mult: 1.0}
 
 # Nämä kertoimet koskevat kaikkia brändejä.
 global_boost:
@@ -104,7 +122,11 @@ rare_words: [artisanal, runway, sample, prototype, geobasket, stooges, bondage, 
 # Lisäksi vanhat sesonkikoodit (esim. AW04, SS99, FW2006) merkitään automaattisesti harvinaisiksi.
 
 # Hylätään aina (lapset, hajuvedet, H&M-kollabit, kopiot, rikkinäiset).
-exclude_words: [meikkipussi, meikkilaukku, kosmetiikkalaukku, pussilakana, lakana, tyynyliina, kengännauhat, kengannauhat, pohjalliset, kanisteri, kannu, keräilyesine, suojakuori, puhelimen kuori, iphone, avaimenperä, kirja, käsityökirja, aikakausilehti, lehti, juomalasi, lasi, kynänteroitin, muki, tyyny, taulu, juliste, kynttilä, astia, lautanen, uimakengät, sukelluskengät, lindex, kappahl, x target, at h&m, by h&m, lasten, lapsille, barn, kids, junior, vauva, baby, hajuvesi, parfym, parfum, perfume, eau de, tuoksu, deodorantti, "h&m", "x h&m", uniqlo, "+j", tyylinen, inspired, kopio, fake, replika, rikki, reikä, reikiä, tahra, tahroja, broken, trasig, fläck, "128 cl", "140 cl", "152 cl", "158 cl", "164 cl", "170 cl", " 140 cm", " 150 cm", " 160 cm", " 170 cm"]
+exclude_words: [meikkipussi, meikkilaukku, kosmetiikkalaukku, pussilakana, lakana, tyynyliina, kengännauhat, kengannauhat, pohjalliset, kanisteri, kannu, keräilyesine, suojakuori, puhelimen kuori, iphone, avaimenperä, kirja, käsityökirja, aikakausilehti, lehti, juomalasi, lasi, kynänteroitin, muki, tyyny, taulu, juliste, kynttilä, astia, lautanen, uimakengät, sukelluskengät, lindex, kappahl, x target, at h&m, by h&m, lasten, lapsille, barn, kids, junior, vauva, baby, hajuvesi, parfym, parfum, perfume, eau de, tuoksu, deodorantti, "h&m", "x h&m", uniqlo, "+j", tyylinen, kopio, fake, replika, rikki, reikä, reikiä, tahra, tahroja, broken, trasig, fläck, "128 cl", "140 cl", "152 cl", "158 cl", "164 cl", "170 cl", " 140 cm", " 150 cm", " 160 cm", " 170 cm"]
+
+# Vain yksityismyyjien vapaateksti (Tori, Tradera...). Sellpyn omissa avainsanoissa "military inspired" on tyylisana,
+# ja se hylkäsi 320 tuotetta sun koossa.
+exclude_words_private: [inspired]
 
 # Väärin listatut / tunnistamattomat: vapaat tekstihaut ilman brändifiltteriä.
 # Hälytys vain, jos sana löytyy tuotteen tiedoista eikä brändi ole jo listalla.
@@ -193,3 +215,40 @@ risk:
   # kerroin feikkiriskille tuotetyypin mukaan (laukut, pienet nahkatuotteet, lasit ja korut väärennetyimpiä)
   category_mult: {laukku: 1.6, asuste: 1.5, korut: 1.5, aurinkolasit: 1.5, kengät: 1.3, t-paita: 1.2, huppari: 1.2,
                   takki: 1.0, nahkatakki: 0.9, muu: 1.0, neule: 0.7, housut: 0.7, kauluspaita: 0.6, bleiseri: 0.4}
+
+# 🎯 Sulle (sulle.py): kovimmat piecet jp:n koossa käyttöön, ei jälleenmyyntiin. Pisteet 0–100:
+# brändin taso + hype, tuotetyyppi, erikoiset yksityiskohdat, kysyntä (Sellpyn ♥ verrattuna brändin muihin),
+# harvinaisuus sun koossa, hinta/arvo ja kunto. Perustelut tulevat jokaiseen löytöön.
+sulle:
+  budget: 150             # € yhteensä (yksittäinen piece tai paketti)
+  ship: 6                 # toimitus, jätetään budjetista varaa
+  min_price: 12
+  every_minutes: 60       # koko sun kokoinen varasto; väliajoilla haetaan vain muuttuneet
+  alert_score: 60         # tästä ylöspäin 🎯-hälytys (30.12.2026: 40 tuotetta 8 300:sta ylitti tämän)
+  max_alerts: 5           # per kierros
+  max_alerts_day: 12
+  list_size: 60           # SULLE.md
+  per_brand: 4            # enintään näin monta samalta brändiltä listalla
+  c_hype: 3               # C-tason brändit mukaan vain, jos hype (brand_guide.yaml) on vähintään tämä
+  tiers: {S: 40, A: 32, B: 24, C: 14}
+  pieces: {nahkatakki: 18, saappaat: 14, takki: 13, nahkahousut: 13, neule: 12, housut: 11, kengät: 10, liivi: 9, bleiseri: 8,
+           kauluspaita: 7, huppari: 7, t-paita: 2, laukku: 2, sandaalit: 1, shortsit: 0, muu: 3}
+  # Sanat, jotka tekevät pieceestä erikoisen. Pisteet lasketaan yhteen, katto 20.
+  words:
+    8: [avantgarde, avant garde, dekonstruoitu, asymmetrinen, epäsymmetrinen, drapeerattu, draperoitu, boro, sashiko, käsinmaalattu,
+        bondage, hevosennahka, archive, arkisto, runway, konseptuaalinen,
+        # suunnittelijayhteistyöt ja aikakaudet, jotka Sellpy kirjoittaa avainsanoihin (Moncler Genius -tyyppiset)
+        palm angels, moncler genius, craig green, hiroshi fujiwara, hedi slimane, jun takahashi]
+    5: [patchwork, tilkkutyö, tilkkutäkki, punk, gootti, goottilainen, goottityyli, mohair, mohairsekoite, shearling, lampaannahka, intarsia,
+        käsintehty, heijastava, laskuvarjo, kimono, taiteellinen, taiteellinen painatus, object dyed, garment dyed, leopardikuvio, eläinkuvio,
+        metallinen, valmistettu japanissa, made in japan, biker, biker-tyyli, moottoripyörätakki, velour, samettitakki, väriblokki,
+        kokopainatus, abstrakti painatus, pystyraidat, leveät lahkeet, limited edition, tupla-swoosh]
+    3: [edgy, vintage, oversize, kashmir, cashmere, alpakka, kirjailtu, brodeerattu, jacquard, jakardi, sametti, vahattu, gore-tex, maastokuvio,
+        camo, military, sotilastyyli, kaksirivinen, grunge, statement, kulunut ilme, raaka reuna, raakareuna, tekninen, tartaani, moniraitainen,
+        yhteistyö, perhoslogo, 4-bar stripe, graafinen painatus]
+  # Tylsät: −3 per sana, enintään −9
+  boring: [business, bisnes, toimisto, perusvaate, perusmalli, slim fit, golf, regular fit, helppohoitoinen, logo t-paita, logopainatus]
+  # Näitä väärennetään eniten ja Sellpyssäkin hinta on usein epäilyttävän halpa → miinus ja varoitus, jos hinta on alle puolet arvosta
+  fake_trap: [Cactus Plant Flea Market, Denim Tears, Gallery Dept, Chrome Hearts, Enfants Riches Déprimés, Corteiz, Off-White, Amiri, Supreme]
+  skip_types: [kangaslaukku, uimashortsit, uimahousut, bokserit, alushousut, sukat, pyjama, pyjamahousut, aamutakki, kylpytakki, aluspaita,
+               penaali, meikkipussi, nännisuoja, vaatepussi, ripustin, laukkutarvikkeet, osoitekirja]

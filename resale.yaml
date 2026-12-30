@@ -118,6 +118,12 @@ models:
   - {brand: Chrome Hearts, any_words: [sormus, ring, ketju, chain, cross], price: 500, why: "aidot myy hyvin, MUTTA feikkiriski erittäin korkea"}
   - {brand: Ann Demeulemeester, any_words: [saappaat, boots], price: 380, why: "Annin saappaat ovat brändin likvidein tuote"}
 
+  # Nike-kollabit (30.12.2026 tarkistettu StockX:stä): mallit eroavat rajusti, joten brändin arvo ei kelpaa niille.
+  - {brand: Acronym, any_words: [blazer, blazer low], price: 60, why: "Nike x Acronym Blazer Low: StockX uutena ~55–70 $, 88 € käytetystä on ylihinta"}
+  - {brand: Sacai, any_words: [ldwaffle, ldv waffle, waffle waffle], price: 190, why: "Nike x Sacai LDWaffle: StockX uutena ~250 $, käytetty 150–200 €; tarkista feikit"}
+  - {brand: Off-White, cats: [kengät], any_words: [nike, jordan], price: 150, why: "Nike x Off-White: Sellpyn mediaani 131 € (n=33, 30.12.2026); feikkejä paljon"}
+  - {brand: Undercover, any_words: [react element 87, react element], price: 110, why: "Nike x Undercover React Element 87: StockX uutena 114–330 $"}
+
   # ---------- Luksuslaukut (Auctionet, Tradera, Sellpy) ----------
   # Hinnat: käytetty, hyvä kunto, toteutunut taso Vestiaire/Rebelle/huutokaupat 2024–2026 (käsin koottu arvio).
   # Laukut ovat ainoa luksuskategoria, jossa käytetyn hinta pysyy lähellä uutta tai yli (Hermès, Chanel Classic Flap),

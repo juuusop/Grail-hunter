@@ -14,8 +14,9 @@ while :; do
   i=$((i + 1))
   echo "::group::Scan $i ($(date -u +%H:%M) UTC)"
   python sniper.py run || echo "scan $i failed (continuing)"
+  python sulle.py run || echo "sulle $i failed (continuing)"
   python risk.py report || true
-  git add -A data/ $(ls FINDS.md 2>/dev/null)
+  git add -A data/ $(ls FINDS.md SULLE.md 2>/dev/null)
   if ! git diff --cached --quiet; then
     git commit -q -m "Löydöt päivitetty [skip ci]"
     for t in 1 2 3; do

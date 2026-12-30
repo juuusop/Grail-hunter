@@ -207,7 +207,7 @@ for it in scan["items"]:
     items.append({
         "id": it["id"], "b": (f"{base} → {hq}" if hq else it["brand"]), "rb": it.get("raw_brand") or "", "t": it.get("title") or "",
         "p": it["price"], "v": it["value"], "s": it["score"], "l": it["label"], "c": it["category"],
-        "sz": sz, "cd": it["condition"], "u": it["link"], "_th": it.get("thumb"),
+        "sz": S.MEASURED_RE.sub("", sz).strip(), "cd": it["condition"], "u": it["link"], "_th": it.get("thumb"),
         "pr": it.get("profit"), "rs": it.get("resale"), "ex": it.get("exit") or "",
         "lane": lane, "pf": (market or "Sellpy"), "g": lvl0(it), "o": it.get("country") or "", "why": why,
         "pick": it["id"] in PICKS, "fit": S.size_fits(sz, cfg["settings"].get("sizes")), "rare": "HARVINAINEN" in it["label"],
@@ -306,7 +306,7 @@ meta = {
            for n, g in _guide.items() if isinstance(g, dict)},
 }
 data = json.dumps({"items": items, "logic": logic, "meta": meta}, ensure_ascii=False, separators=(",", ":"))
-HERE = __file__.rsplit("/", 1)[0] if "/" in __file__ else "."
+HERE = os.path.dirname(os.path.abspath(__file__))
 tpl = open(HERE + "/atlas_template.html", encoding="utf-8").read()
 app = open(HERE + "/atlas_app.js", encoding="utf-8").read()
 data = data.replace("</", "<\\/")  # never close the <script> early

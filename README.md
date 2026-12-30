@@ -2,6 +2,7 @@
 
 Sellpy-sniperi, joka pyörii GitHub Actionsissa noin 10 minuutin välein ja kerää parhaat löydöt yhteen paikkaan:
 
+- **[SULLE.md](SULLE.md)** 🎯: kovimmat piecet jp:n koossa ja budjetissa, plus valmiit paketit.
 - **[FINDS.md](FINDS.md)**: kaikki löydöt kuvineen, viikon parhaat ylimpänä.
 - **Issue "🦅 Löydöt"**: jokainen uusi löytö kommentoidaan sinne. Paina issuessa **Subscribe**, niin GitHub-sovellus ilmoittaa puhelimeen.
 - **[data/BRAND_REPORT.md](data/BRAND_REPORT.md)**: brändiraportti, eli miten Sellpy kirjoittaa kunkin brändin, montako on myynnissä ja mikä on hintataso.
@@ -15,8 +16,29 @@ Mitään avaimia ei tarvitse asettaa. Skripti lukee Sellpyn julkisen hakuavaimen
 3. **Harvinaiset.** Harvinaiset brändit (CCP, Harnden, BBS, m.a+, Layer-0, Carpe Diem, Number (N)ine, Raf, CDG Homme Plus …) ja harvinaisuussanat (artisanal, runway, sample, prototype, shadow project, vanhat sesonkikoodit kuten AW04) hälyttävät jo, kun hinta on suunnilleen arvon verran.
 4. **Väärin listatut.** Erilliset tekstihaut (`config.yaml` → `hunts`) etsivät tuotteita, joissa brändi on väärin tai "tuntematon", mutta tiedoissa lukee esim. *margiela*, *tabi*, *geobasket*, *hevosennahka* tai halpa *kashmir*.
 5. **Hinnanpudotukset.** Kerran tunnissa koko brändilista käydään läpi. Jos hinta tippuu niin, että tuotteesta tulee diili, tulee 📉-hälytys.
-6. **Roskat pois.** Lapset, hajuvedet, H&M- ja Uniqlo-kollabit, "-tyylinen", rikkinäiset ja kopiot hylätään.
+6. **Roskat pois.** Lapset, hajuvedet, H&M- ja Uniqlo-kollabit, "-tyylinen" ja kopiot hylätään. Samannimiset muut merkit (Undercover-maiharit, saksalainen Undercover GmbH) estetään `brands.yaml`in `deny`-säännöillä.
+   Tahra tai reikä ei piilota S/A/B-tason pieceä: se laskee arvoa ja näkyy hälytyksessä 🩹-merkinnällä.
 7. **Sellpyn oma hintataso.** Jos hinta on brändin halvimmassa 25 %:ssa Sellpyssä, arvoon tulee pieni lisä.
+
+8. **Mitattu vyötärö.** Housuissa Sellpyn mittaama vyötärö (cm) voittaa lapun koon: 66 % "sun kokoisista" oli oikeasti alle 96 cm.
+9. **Ei turhaa pörinää.** Jos vanha tuote läpäisee vain siksi, että säännöt muuttuivat, se menee listalle mutta ei puhelimeen.
+
+## 🎯 Sulle (sulle.py): piecet käyttöön, ei jälleenmyyntiin
+
+Sniperi kysyy "onko tämä halpa?", ja siksi yli puolet hälytyksistä oli C/D-tason perusmerkkejä. Sulle kysyy **"kuinka erikoinen tämä on?"**
+Se käy kerran tunnissa läpi koko miesten ja unisex-varaston jp:n koossa (noin 9 000 tuotetta) ja väliajoilla vain muuttuneet.
+
+| Pisteet | Mistä |
+|---|---|
+| 14–40 | brändin taso (S/A/B/C) ± hype (`brand_guide.yaml`) |
+| 0–18 | tuotetyyppi: nahkatakki ja saappaat paljon, T-paita ja kassi vähän |
+| 0–20 | erikoiset sanat: avantgarde, dekonstruoitu, mohair, velour, Made in Japan, suunnittelijayhteistyö... |
+| −7…+14 | kysyntä: Sellpyn ♥ verrattuna saman merkin muihin yhtä vanhoihin ja hintaisiin |
+| −8…+8 | harvinaisuus: montako merkin tuotetta on sun koossa koko Sellpyssä |
+| −12…+7 | hinta suhteessa arvioon |
+| − | kunto, viat, tylsät sanat, epäilyttävän halvat feikkimerkit |
+
+Yli 60 pistettä → 🎯-hälytys (kerran per piece, uudestaan kun hinta laskee vähintään 10 %). Budjetti ja painot: `config.yaml` → `sulle`.
 
 ## Säätäminen (onnistuu puhelimella GitHubin editorissa)
 
@@ -30,6 +52,7 @@ Mitään avaimia ei tarvitse asettaa. Skripti lukee Sellpyn julkisen hakuavaimen
 | | |
 |---|---|
 | `sniper.py` | koko logiikka (`run` ja `discover`) |
+| `sulle.py` | 🎯 kovimmat piecet jp:n koossa → `SULLE.md`, `data/sulle.json` |
 | `brands.yaml` | brändit, arvot, aliakset, avainsanakertoimet |
 | `config.yaml` | asetukset, kategoriat, kunto, harvinaisuussanat, poissulut, tekstihaut |
 | `.github/workflows/sniper.yml` | 10 min välein |

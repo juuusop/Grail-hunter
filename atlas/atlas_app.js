@@ -625,7 +625,7 @@ function renderHome() {
     <div class="plats">${plats.map(p => `<button type="button" class="plat" data-preset='${esc(JSON.stringify({ plats: [p] }))}'><b>${esc(p)}</b><i>${num(ALL.plats[p])}</i><span class="bar"><u style="width:${(ALL.plats[p] / pmax * 100).toFixed(1)}%"></u></span><span>${p === "Sellpy" ? "skannattu " + esc(M.generated) : "skannattu " + esc(M.markets_generated || "–")}</span></button>`).join("")}</div></div>
   <div class="sec"><div class="sechead"><div><h2>Sun koot</h2><p>”Vain mun koot” on päällä oletuksena. Tuotteet ilman kokoa (laukut, korut, one size) näkyvät aina.</p></div></div>
     <div class="sizebox"><b>Yläosat L+</b><span>miesten INT ${esc(sz["men-int"] || "L")}+, naisten ${esc(sz["wmn-int"] || "XL")}+, EU ${esc((sz["men-eu"] || []).join("–"))}</span>
-      <b>Vyötärö ~100 cm</b><span>W${esc((sz["pants-inch"] || []).join("–"))}</span>
+      <b>Vyötärö ~100 cm</b><span>mitattu ${esc((sz["waist-cm"] || []).join("–"))} cm, muuten W${esc((sz["pants-inch"] || []).join("–"))}</span>
       <b>Kengät 43–45</b><span>EU ${esc(String((sz["shoes-eu"] || []).join("–")).replace(".", ","))}, UK ${esc((sz["shoes-uk"] || []).join("–"))}</span></div></div>`;
   watchHi($("#v-home"));
 }

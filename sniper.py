@@ -43,6 +43,9 @@ FALLBACK_API_KEY = "4e696a94df3469d5356870d63c118c87"
 BRAND_ATTR = "metadata.brand"
 CHUNK = 80          # brand facet values per Algolia query
 BATCH = 40          # queries per HTTP request in discover
+# Item text for word matching. Not in it: brandClassification/brandGroups describe the brand, not the item (their
+# "rock", "knitwear"... made ~360 dresses, caps and sunglasses score as a coat), and defects are handled in _defects().
+TEXT_SKIP = ("images", "objectID", "brandClassification", "brandGroups", "defects")
 SEASON_RE = re.compile(r"(?<![a-z0-9])(?:aw|fw|ss)\s?(?:19|20)?(?:9\d|0\d|1[0-2])(?![0-9])")
 
 
@@ -126,11 +129,15 @@ class Brand:
     min_price: float | None = None
     tier: str = ""      # brand_guide.yaml: S/A/B/C/D resale tier
     fake: int = 0       # brand_guide.yaml: 0–3 counterfeit risk
+    deny: list[str] = field(default_factory=list)   # namesake companies: "word" or "metadataField=value"
+
+
+YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)   # same result, ~10× faster on the brand guide
 
 
 def load_yaml(name: str) -> dict:
     with open(ROOT / name, encoding="utf-8") as f:
-        return yaml.safe_load(f) or {}
+        return yaml.load(f, Loader=YAML_LOADER) or {}
 
 
 def brands_hash() -> str:
@@ -162,6 +169,7 @@ def load_brands() -> list[Brand]:
             min_price=b.get("min_price"),
             tier=str(g.get("tier") or ""),
             fake=int(g.get("fake") or 0),
+            deny=[str(x) for x in (b.get("deny") or [])],
         ))
     return out
 
@@ -176,9 +184,30 @@ def _num(x: str) -> float | None:
     return float(m.group(1)) if m else None
 
 
+MEASURED_RE = re.compile(r"\((\d+(?:\.\d+)?) cm(, joustava)?\)")
+ELASTIC = {"joustava vyotaro", "joustava vyotaronauha", "nyorivyotaro", "kuminauhavyotaro", "kiristysnyori",
+           "kiristysnyori vyotarolla", "kiristysnyorillinen vyotaro", "kiristysnauha vyotarolla"}
+
+
+def measured_size(hit: dict, size: str) -> str:
+    """Trousers: add Sellpy's own waist measurement to the size code, e.g. 'PANTS-INCH-34 (96 cm)'.
+    Labels lie: 66 % of the measured trousers in jp's label sizes were under 96 cm (30.12.2026, n=3664), while
+    hundreds of W34 / EU 48–50 / M trousers measured 96–106 cm and were thrown away."""
+    w = dig(hit, "metadata.measurement.waistInCm")
+    cats = norm(" ".join(flatten_text(hit.get("categories") or {})))
+    if not isinstance(w, (int, float)) or not (has_word(cats, "housut") or has_word(cats, "shortsit")):
+        return size
+    words = {norm(k) for k in flatten_text([hit.get("keywords"), dig(hit, "metadata.details")])}
+    return f"{size or '-'} ({w:g} cm{', joustava' if words & ELASTIC else ''})"
+
+
 def size_fits(size: str, rules: dict | None) -> bool:
     """True if any part of a Sellpy size code (e.g. MEN-INT-M/L, SHOES-EU-43.5) is in jp's range.
-    Codes the rules do not cover (one size, hats, bags, '-') always pass."""
+    Codes the rules do not cover (one size, hats, bags, '-') always pass. A measured waist beats the label."""
+    m = MEASURED_RE.search(str(size or "")) if rules else None
+    rng = m and ((m.group(2) and rules.get("waist-cm-elastic")) or rules.get("waist-cm"))
+    if rng:
+        return rng[0] <= float(m.group(1)) <= rng[1]
     if not rules or not size or size.strip() in ("-", ""):
         return True
     for code in str(size).split(","):
@@ -220,6 +249,7 @@ class BrandMatcher:
         uniq: dict[str, Brand] = {}
         for n, b in pairs:
             uniq.setdefault(n, b)
+        self.exact = uniq
         self.pairs = sorted(uniq.items(), key=lambda p: -len(p[0]))
         self.by_name = {b.name: b for b in brands}
 
@@ -230,6 +260,10 @@ class BrandMatcher:
                  "x", "archive", "mainline", "paris", "gold", "sport", "linea", "genius", "grenoble",
                  "gamme", "shadow", "lilies", "drkshdw", "play", "comme", "yohji", "denims", "studio"}
 
+    # Partners that make the collab a mass product or homeware ("H&M x Mugler", "Iittala x Issey Miyake")
+    NO_COLLAB = {norm(x) for x in ("h&m", "hm", "uniqlo", "gu", "target", "lindex", "kappahl", "na-kd", "zara", "mango", "gap",
+                                   "ikea", "iittala", "rosenthal", "kvadrat", "disney", "barbie", "lego", "topshop", "asos")}
+
     def match(self, s) -> Brand | None:
         n = norm(s)
         if not n:
@@ -239,6 +273,12 @@ class BrandMatcher:
                 return b
             if n.startswith(alias + " ") and n[len(alias) + 1:].split(" ")[0] in self.SUFFIX_OK:
                 return b
+        # "Adidas x Raf Simons", "Nike x Undercover": the designer is not the first name
+        parts = n.split(" x ")
+        if len(parts) > 1 and not any(p in self.NO_COLLAB for p in parts):
+            hits = [self.exact[p] for p in parts if p in self.exact]
+            if hits:
+                return max(hits, key=lambda b: b.value)
         return None
 
 
@@ -393,6 +433,8 @@ class Evaluator:
         self.tier_min = {str(k): float(v) for k, v in (self.st.get("tier_min_score") or {}).items()}
         self.max_price = self.st.get("max_price")
         self.excl = [w for w in cfg.get("exclude_words", [])]
+        self.excl_private = list(cfg.get("exclude_words_private") or [])  # only free text written by private sellers
+        self.flaw_tiers = set(self.st.get("flaw_ok_tiers") or [])  # brands worth buying with a stain or a hole
         self.rare_words = cfg.get("rare_words", [])
         self.gboost = {k: float(v) for k, v in (cfg.get("global_boost") or {}).items()}
         self.buy_source = "sellpy"   # markets.py sets this per listing (delivery cost differs)
@@ -439,6 +481,44 @@ class Evaluator:
                     best = (len(norm(w)), float(c["mult"]))
         return best[1] if best else 0.95
 
+    def _defects(self, hit) -> tuple[float, str]:
+        """Sellpy's own defect list → (value multiplier, short note). A stain or a small hole is a reason to pay less,
+        not to hide the piece: the words "tahra"/"reikä" hid 561 S/A/B-tier items in jp's size (30.12.2026)."""
+        mult, notes = 1.0, []
+        for d in dig(hit, "metadata.defects") or []:
+            t, best = norm(d.get("type")), None
+            for c in self.cfg.get("defects") or []:
+                for w in c["words"]:
+                    if has_word(t, w) and (best is None or len(norm(w)) > best[0]):
+                        best = (len(norm(w)), float(c["mult"]))
+            if best and best[1] < 1:
+                mult = min(mult, best[1])
+                notes.append(str(d.get("type")).lower() + (f" ({str(d['location']).lower()})" if d.get("location") else ""))
+        return mult, "🩹 " + ", ".join(notes[:4]) if notes else ""
+
+    def _flawed(self, hit) -> bool:
+        """Stain, hole or broken part (the exclude_words) in Sellpy's defect list."""
+        return any(has_word(norm(d.get("type")), w) for d in dig(hit, "metadata.defects") or [] for w in self.excl)
+
+    @staticmethod
+    def _collab(raw_brand: str) -> tuple[float, str]:
+        """'Nike x Undercover' resells for a fraction of Undercover's own line (resale.yaml collab_words)."""
+        parts = norm(raw_brand).split(" x ")
+        if len(parts) < 2:
+            return 1.0, ""
+        import resale
+        words = {norm(k): float(v) for k, v in (resale.cfg().get("collab_words") or {}).items()}
+        hits = [(words[p], p) for p in parts if p in words]
+        return min(hits) if hits else (1.0, "")
+
+    def _denied(self, brand: Brand, hit: dict, text: str) -> bool:
+        """A different company with the same name (brands.yaml deny), e.g. British punk boots "Undercover"."""
+        for rule in brand.deny:
+            key, eq, val = rule.partition("=")
+            if (norm(first_str(dig(hit, f"metadata.{key}"))) == norm(val)) if eq else has_word(text, rule):
+                return True
+        return False
+
     def _size_ok(self, size: str, cat: str) -> bool:
         return size_fits(size, self.st.get("sizes"))
 
@@ -455,20 +535,19 @@ class Evaluator:
         brand = self.matcher.match(raw_brand)
         cats = hit.get("categories") or {}
         cat_text = norm(" ".join(flatten_text(cats)) + " " + first_str(hit.get("title"), dig(hit, "metadata.type"), hit.get("type")))
-        # brandClassification/brandGroups describe the brand, not this item: their style words
-        # ("rock", "knitwear"...) made ~360 dresses, caps and sunglasses score as a coat (×1.6)
-        text = norm(" ".join(flatten_text(hit, skip=("images", "objectID", "brandClassification", "brandGroups"))))
+        text = norm(" ".join(flatten_text(hit, skip=TEXT_SKIP)))
         title = first_str(hit.get("title"), hit.get("name")) or " ".join(
             x for x in [raw_brand, first_str(dig(hit, "metadata.type"), hit.get("type")),
                         first_str(dig(hit, "metadata.model"), hit.get("model"))] if x)
         cond = first_str(hit.get("condition"), dig(hit, "metadata.condition"))
-        size = first_str(hit.get("size"), dig(hit, "metadata.size"))
+        size = measured_size(hit, first_str(hit.get("size"), dig(hit, "metadata.size")))
 
-        for w in self.excl:
+        for w in self.excl + (self.excl_private if self.buy_source != "sellpy" else []):
             if has_word(text, w):
                 self.drop = "poissulkusana"
                 return None
-        reasons: list[str] = []
+        dmult, dnote = self._defects(hit)
+        reasons: list[str] = [dnote] if dnote else []
         if hunt:
             if brand is not None:
                 return None  # the brand feed covers it
@@ -481,6 +560,8 @@ class Evaluator:
             hitword = next((t for t in terms if has_word(own, t)), None)
             if not hitword or any(norm(t) in norm(raw_brand) for t in terms + [hunt["q"]]):
                 return None
+            if self._flawed(hit):
+                return None
             value = float(hunt["value"]) * 0.85
             name = f"{raw_brand or 'Tuntematon'} (haku: {hunt['q']})"
             boosts = dict(self.gboost)
@@ -491,6 +572,12 @@ class Evaluator:
             reasons.append(f"tiedoissa '{hitword}', brändiksi listattu '{raw_brand or '-'}'")
         else:
             if brand is None:
+                return None
+            if self._denied(brand, hit, text):
+                self.drop = "nimitörmäys"
+                return None
+            if brand.tier not in self.flaw_tiers and not brand.rare and self._flawed(hit):
+                self.drop = "vika"
                 return None
             value = brand.value
             name = brand.name
@@ -515,7 +602,7 @@ class Evaluator:
         if not self._size_ok(size, cat):
             self.drop = "ei sun koko"
             return None
-        kmult = self._condition(cond)
+        kmult = self._condition(cond) * dmult
         bmult = 1.0
         for w, m in boosts.items():
             if has_word(text, w):
@@ -536,9 +623,13 @@ class Evaluator:
         if not hunt:
             import resale
             mv = resale.model_value(name, text, kmult, cat)
+            pmult, partner = self._collab(raw_brand)
             if mv:  # a known model has its own resale level (Kelly vs. scarf, Geobasket vs. tee)
                 est = mv[0]
                 reasons.append(f"malli '{mv[1]['_hit']}' ~{mv[1]['price']:.0f} €")
+            elif partner:
+                est *= pmult
+                reasons.append(f"yhteistyö: {partner} ×{pmult:g}")
         stats = self.resolved.get(name) if not hunt else None
         if stats and stats.get("median") and stats.get("count", 0) >= 30:
             # Sellpy prices common brands sensibly, so a deal must also be cheap
@@ -836,6 +927,9 @@ def run(cfg: dict):
                 still.append(c)
         open_chunks = still
     # 2) hourly sweep of everything listed, catches price drops
+    # Everything listed or repriced before the previous sweep was already judged then (repricing resets saleStartedAt).
+    # If such an item passes only now, our rules changed, not the item: list it, but don't buzz jp's phone.
+    judged_until = state.get("last_sweep", 0) - 1800   # margin: new items reach the search index with a delay
     sweep_min = int(st.get("sweep_every_minutes", 60))
     if now_ts() - state.get("last_sweep", 0) >= sweep_min * 60:
         for i in range(0, len(chunks), 10):
@@ -856,6 +950,7 @@ def run(cfg: dict):
             hits += [(x, h) for x in r.get("hits", [])]
 
     alerts: list[Find] = []
+    quiet: set[str] = set()
     done = set()
     for hit, hunt in hits:
         oid = str(hit.get("objectID", ""))
@@ -873,10 +968,15 @@ def run(cfg: dict):
                 f.old_price = prev["p"]
                 f.label = "📉 " + f.label
                 f.reasons.insert(0, f"hinta laski {prev['p']:.0f} → {price:.0f} €")
+        released = rec.pop("r", None) and not hit.get("isReserved")   # was in someone's cart, now free: real news
+        if hit.get("isReserved"):
+            rec["r"] = 1
         rec["p"] = price
         if f and (rec.get("a") is None or price < rec["a"] - 0.5):
             rec["a"] = price
             alerts.append(f)
+            if 0 < (hit.get("saleStartedAt") or 0) / 1000 < judged_until and not released:
+                quiet.add(f.id)
         seen[oid] = rec
 
     # prune memory older than 60 days
@@ -899,10 +999,11 @@ def run(cfg: dict):
                           f"Parhaat 15 alla, kaikki FINDS.md:ssä.", alerts[:15])
         state["initialized"] = True
     else:
-        notifier.send(f"### {len(alerts)} uutta löytöä", alerts[:30])
+        loud = [f for f in alerts if f.id not in quiet]
+        notifier.send(f"### {len(loud)} uutta löytöä", loud[:30])
     for f in alerts[:20]:
         log(f"{f.label} {f.brand} {f.price:.0f}€ ~{f.value}€ s={f.score} {f.link}")
-    log(f"run: {len(hits)} hits checked, {len(alerts)} alerts, memory {len(seen)} items")
+    log(f"run: {len(hits)} hits checked, {len(alerts)} alerts ({len(quiet)} old stock, not notified), memory {len(seen)} items")
     save_json(STATE_FILE, state)
 
 

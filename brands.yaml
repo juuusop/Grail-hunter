@@ -25,14 +25,17 @@ brands:
      boost: {geobasket: 1.5, ramones: 1.3, dunk: 1.3, stooges: 1.5, bauhaus: 1.3, intarsia: 1.2, drkshdw: 0.6, lilies: 0.6, nahka: 1.4, leather: 1.4, skinn: 1.4}}
   - {name: Maison Margiela, value: 250, aliases: [maison martin margiela, martin margiela, margiela],
      boost: {tabi: 1.6, artisanal: 2.0, gat: 1.2, german army trainer: 1.2, nahka: 1.3, leather: 1.3}}
-  - {name: MM6 Maison Margiela, value: 90, aliases: [mm6], boost: {tabi: 1.6}}
+  - {name: MM6 Maison Margiela, value: 90, aliases: [mm6, mm6 by maison margiela], boost: {tabi: 1.6}}
   - {name: Raf Simons, rare: true, value: 350, aliases: [raf simons archive], boost: {ozweego: 0.5, response trail: 0.6}}
   - {name: RAF by Raf Simons, value: 90, aliases: [raf by raf simons]}
   - {name: Helmut Lang, value: 150, boost: {bondage: 1.5, astro: 1.4, painter: 1.3, reflective: 1.3, archive: 1.2}}
   - {name: Number (N)ine, rare: true, value: 350, aliases: [number nine, numbernine, number n ine, number (n)ine x takahiro miyashita], boost: {"marlboro": 1.6, "kurt": 1.4, "cobain": 1.4, "touch me i'm sick": 1.6, "nahka": 1.4, "leather": 1.4}}
   - {name: Takahiromiyashita The Soloist, rare: true, value: 300, aliases: [the soloist, takahiromiyashitathesoloist]}
-  - {name: Undercover, value: 250, aliases: [undercoverism, undercover jun takahashi, undercover lab], boost: {"scab": 1.6, "but beautiful": 1.6, "arts & crafts": 1.4, "85": 1.2, "gilapple": 1.4, "nike": 0.8, "uniqlo": 0.3, "gu": 0.3}}
-  - {name: Yohji Yamamoto, value: 280, aliases: [yohji yamamoto pour homme, yohji yamamoto + noir, yohji yamamoto noir, "y's", ys for men, "y's for men"],
+  - {name: Undercover, value: 250, aliases: [undercoverism, undercover jun takahashi, undercover lab],
+     # nimikaimat: brittiläiset punk-maiharit ("Styled in England") ja saksalainen Undercover GmbH (laukut, penaalit)
+     deny: ["countryOfOrigin=GB", "type=Viikonloppulaukku", "type=Reppu", "type=Koululaukku", "type=Smokkitakki", "type=Iltapuku", "type=Body"],
+     boost: {"scab": 1.6, "but beautiful": 1.6, "arts & crafts": 1.4, "85": 1.2, "gilapple": 1.4, "nike": 0.8, "uniqlo": 0.3, "gu": 0.3}}
+  - {name: Yohji Yamamoto, value: 280, aliases: [yohji yamamoto pour homme, yohji yamamoto + noir, yohji yamamoto noir, "y's", "y's by yohji yamamoto", ys for men, "y's for men"],
      boost: {new era: 0.5, "pour homme": 1.4, "y-3": 0.5, gabardine: 1.3, villa: 1.15, wool: 1.15}}
   - {name: Y-3, value: 70, aliases: [y3, y 3]}
   - {name: Comme des Garçons Homme Plus, rare: true, value: 300, aliases: [cdg homme plus, comme des garcons homme plus]}
@@ -41,7 +44,7 @@ brands:
   - {name: Comme des Garçons Play, value: 35, aliases: [cdg play, comme des garcons play]}
   - {name: Junya Watanabe, value: 220, aliases: [junya watanabe man, junya watanabe comme des garcons, junya watanabe x comme des garcons, junya watanabe comme des garcons man x mackintosh], boost: {"patchwork": 1.4, "mackintosh": 1.3, "levi's": 1.2, "carhartt": 1.2, "the north face": 1.3, "denim": 1.2}}
   - {name: Noir Kei Ninomiya, value: 220}
-  - {name: Issey Miyake, value: 180, aliases: [issey miyake men], boost: {"homme plisse": 1.4, "pleats please": 1.2, "bao bao": 1.2, "vintage": 1.3}}
+  - {name: Issey Miyake, value: 180, aliases: [issey miyake men, bao bao issey miyake, me issey miyake], boost: {"homme plisse": 1.4, "pleats please": 1.2, "bao bao": 1.2, "vintage": 1.3}}
   - {name: Homme Plissé Issey Miyake, value: 160, aliases: [homme plisse, homme plisse issey miyake]}
   - {name: Pleats Please, value: 130, aliases: [pleats please issey miyake]}
   - {name: Ann Demeulemeester, value: 250, boost: {"saappaat": 1.3, "boots": 1.3, "nahka": 1.3, "leather": 1.3}}
@@ -77,7 +80,7 @@ brands:
   - {name: Marsèll, value: 150, aliases: [marsell]}
   - {name: Officine Creative, value: 100}
   - {name: Rundholz, value: 70, aliases: [rundholz black label, rundholz dip]}
-  - {name: Damir Doma, value: 120}
+  - {name: Damir Doma, value: 120, aliases: [silent damir doma, silent by damir doma]}
   - {name: Kris Van Assche, value: 100, aliases: [krisvanassche]}
   - {name: Bernhard Willhelm, value: 150}
   - {name: Veronique Branquinho, value: 120}
@@ -219,7 +222,7 @@ brands:
   - {name: Studio Nicholson, value: 100}
   - {name: Mfpen, value: 90}
   - {name: Séfr, value: 80, aliases: [sefr]}
-  - {name: Bode, value: 200}
+  - {name: Bode, value: 200, min_price: 60}   # halvat ovat samannimistä saksalaista/ruotsalaista neulemerkkiä
   - {name: A.P.C., value: 50, aliases: [apc, a.p.c, a.p.c x nike, a.p.c. jjjjound, a.p.c. x supreme, casio x a.p.c],
      boost: {jjjjound: 1.6, supreme: 1.5, sacai: 1.5, nike: 1.3}}
 
@@ -264,7 +267,8 @@ brands:
   - {name: Ground Y, value: 100}
   - {name: Tao Comme des Garçons, value: 150, aliases: [tao]}
   - {name: Martine Sitbon, value: 120, aliases: [rue du mail]}
-  - {name: Thierry Mugler, value: 250, aliases: [mugler], boost: {vintage: 1.3}}
+  - {name: Thierry Mugler, value: 250, aliases: [mugler, thierry mugler couture], boost: {vintage: 1.3},
+     deny: [designeryhteistyö, yhteistyömallisto, yhteistyö]}   # näin Sellpy merkitsee H&M x Mugler -malliston
   - {name: Claude Montana, value: 200, aliases: [claude montana paris]}
   - {name: Romeo Gigli, value: 150}
   - {name: Jean Colonna, value: 150}
@@ -351,7 +355,7 @@ brands:
   - {name: Momotaro, value: 150}
   - {name: Pure Blue Japan, value: 150}
   - {name: Iron Heart, value: 150}
-  - {name: Samurai Jeans, value: 150, aliases: [samurai]}
+  - {name: Samurai Jeans, value: 150, aliases: [samurai], min_price: 40}   # halvat ovat muita Samurai-nimisiä
   - {name: Studio D'Artisan, value: 120, aliases: [studio dartisan]}
   - {name: The Flat Head, value: 150, aliases: [flat head]}
   - {name: Warehouse & Co, value: 120, aliases: [warehouse co]}
@@ -422,3 +426,71 @@ brands:
   - {name: Carhartt, value: 35, boost: {detroit: 1.8, active jacket: 1.6, double knee: 1.5, made in usa: 1.5, vintage: 1.3, chore: 1.4}}
   - {name: Lyle & Scott Vintage, value: 40}
   - {name: Fred Perry, value: 35, boost: {raf simons: 2.5, made in england: 1.4, comme des garcons: 2.0}}
+
+  # =====================================================================
+  # Laajennus 12/2026: jp:n koossa oikeasti myynnissä olevat erikoisemmat merkit, jotka puuttuivat listalta.
+  # value on varovainen (≈ Sellpyn mediaani tai Grailed-taso peruskappaleelle); perustelut brand_guide.yamlissa.
+  # =====================================================================
+  # ---------- Avantgarde / designer (laajennus 12/2026) ----------
+  - {name: "Thom Browne", value: 200}
+  - {name: "Costume National", value: 90, aliases: ["costume national homme", "costume national hommes"]}
+  - {name: "Neil Barrett", value: 90}
+  - {name: "John Varvatos", value: 60}
+  - {name: "John Galliano", value: 150, aliases: ["galliano"]}
+  - {name: "Marine Serre", value: 130}
+  - {name: "JW Anderson", value: 110, aliases: ["j.w. anderson", "j w anderson"]}
+  - {name: "Ambush", value: 90}
+  - {name: "Heliot Emil", value: 120}
+  - {name: "Wooyoungmi", value: 130}
+  - {name: "Juun.J", value: 130, min_price: 20}
+  - {name: "Henrik Vibskov", value: 70}
+  - {name: "Stephan Schneider", value: 90}
+  - {name: "Greg Lauren", rare: true, value: 350}
+  - {name: "R13", value: 100}
+  - {name: "Marithé + François Girbaud", value: 75, aliases: ["marithe francois girbaud", "girbaud"]}
+  - {name: "Katharine Hamnett", value: 50}
+  - {name: "Jean-Charles de Castelbajac", value: 80, aliases: ["jc de castelbajac", "castelbajac", "jean charles de castelbajac"]}
+  - {name: "Kenzo Jungle", value: 40}
+  - {name: "Hood by Air", value: 100, aliases: ["hba"]}
+  - {name: "Odeur", value: 45}
+  - {name: "Officine Générale", value: 70}
+  - {name: "Berner Kühl", value: 70}
+  - {name: "Sunflower", value: 55, min_price: 25}
+  # ---------- Street (laajennus 12/2026) ----------
+  - {name: "Amiri", value: 170}
+  - {name: "Cactus Plant Flea Market", value: 90, aliases: ["cpfm"]}
+  - {name: "Denim Tears", value: 110}
+  - {name: "Gallery Dept", value: 130, aliases: ["gallery dept.", "gallery department"]}
+  - {name: "Aries", value: 55, aliases: ["aries arise"]}
+  - {name: "Jacquemus", value: 100}
+  - {name: "Ami Paris", value: 60, aliases: ["ami", "ami alexandre mattiussi"]}
+  - {name: "Telfar", value: 100}
+  - {name: "Misbhv", value: 50}
+  # ---------- Nahka & moto (laajennus 12/2026) ----------
+  - {name: "Schott NYC", value: 50, aliases: ["schott", "schott n.y.c", "schott bros"]}
+  - {name: "BLK DNM", value: 60}
+  - {name: "Avirex", value: 60}
+  - {name: "Belstaff", value: 75}
+  - {name: "Dainese", value: 45}
+  - {name: "Alpinestars", value: 40}
+  - {name: "Harley Davidson", value: 35}
+  - {name: "Matchless", value: 65, aliases: ["matchless london"]}
+  - {name: "Jofama", value: 30}
+  - {name: "Tigha", value: 35}
+  - {name: "Woolrich", value: 55, aliases: ["woolrich john rich & bros", "woolrich john rich&bros", "woolrich woolen mills"]}
+  - {name: "Filson", value: 110}
+  - {name: "Buzz Rickson's", value: 130, aliases: ["buzz rickson"]}
+  - {name: "Indigofera", value: 90}
+  - {name: "Eat Dust", value: 70}
+  # ---------- Kengät (laajennus 12/2026) ----------
+  - {name: "Camperlab", value: 100}
+  - {name: "Fiorentini + Baker", value: 110, aliases: ["fiorentini & baker", "fiorentini and baker"]}
+  - {name: "Suicoke", value: 60}
+  - {name: "Carmina", value: 170}
+  - {name: "Golden Goose", value: 120}
+  - {name: "Joseph Cheaney", value: 120, aliases: ["cheaney"]}
+  # ---------- Tech / Y2K (laajennus 12/2026) ----------
+  - {name: "Nike ACG", value: 45}
+  - {name: "Levi's Engineered Jeans", value: 60}
+  - {name: "Maharishi", value: 70}
+  - {name: "RLX Ralph Lauren", value: 40}

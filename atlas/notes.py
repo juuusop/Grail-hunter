@@ -76,6 +76,6 @@ NOTES = {
 }
 LANES = [
  ("Avantgarde", "Arkisto & avantgarde"), ("Luksus", "Luksus & designer"), ("Japani", "Japani & heritage"),
- ("Tech", "Tech & outdoor"), ("Terrace", "Terrace"), ("Street", "Street"), ("Kengät", "Kengät"),
+ ("Tech", "Tech & outdoor"), ("Terrace", "Terrace"), ("Street", "Street"), ("Kengät", "Kengät"), ("Nahka", "Nahka & moto"),
  ("Laatuperus", "Laatuperusvaatteet"), ("Denim", "Denim"), ("Sellpyn luksus", "Laatuperusvaatteet"),
 ]
