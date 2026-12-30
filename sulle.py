@@ -244,7 +244,7 @@ def write_md(js: dict, cfg: dict):
         md += [f"## 💼 Paketit, jotka mahtuvat {su['budget']:g} euroon", ""]
         for c in sets:
             md.append(f"- **{c['total']:.0f} €** + toimitus: " + " · ".join(
-                f"[{d['brand']} {d['type'].lower()}]({d['link']}) {d['price']:.0f} €" for d in c["items"]))
+                f"[{d['raw_brand']} {d['type'].lower()}]({d['link']}) {d['price']:.0f} €" for d in c["items"]))
         md.append("")
     md += ["## Lista", "", "| | Piece | Hinta | 🎯 | Miksi |", "|---|---|---|---|---|"]
     for d in items:
