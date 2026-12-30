@@ -1,6 +1,6 @@
 # Feikki- ja kuntoriski löydöissä
 
-1390 löytöä (data/finds.json). Heuristiikka: risk.py.
+1389 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **9%**, keskitaso: 30%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
@@ -14,7 +14,7 @@
 | tori.fi | 97 | 44% | 45% | 0% | 99% |
 | blocket.se | 36 | 36% | 58% | 0% | 100% |
 | 2dehands.be | 33 | 30% | 52% | 0% | 9% |
-| emmy.fi | 19 | 0% | 21% | 0% | 0% |
+| emmy.fi | 18 | 0% | 22% | 0% | 0% |
 | dba.dk | 13 | 38% | 38% | 0% | 100% |
 | finn.no | 10 | 30% | 60% | 0% | 100% |
 | huuto.net | 2 | 50% | 50% | 0% | 100% |
@@ -23,17 +23,17 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 400 | 32% | 12% |
-| takki | 293 | 34% | 21% |
+| muu | 400 | 31% | 12% |
+| takki | 291 | 35% | 20% |
 | kengät | 183 | 56% | 27% |
-| asuste | 149 | 85% | 3% |
+| asuste | 146 | 84% | 3% |
 | neule | 113 | 16% | 9% |
-| housut | 102 | 5% | 20% |
-| laukku | 65 | 57% | 12% |
-| t-paita | 28 | 43% | 50% |
-| huppari | 26 | 19% | 27% |
-| kauluspaita | 20 | 10% | 10% |
-| korut | 7 | 86% | 14% |
+| housut | 103 | 5% | 19% |
+| laukku | 65 | 55% | 12% |
+| t-paita | 29 | 45% | 48% |
+| huppari | 26 | 19% | 23% |
+| kauluspaita | 21 | 10% | 10% |
+| korut | 8 | 75% | 12% |
 | nahkatakki | 4 | 0% | 25% |
 
 ## Brändit, joissa eniten feikkiriskiä (n ≥ 3)
@@ -41,7 +41,7 @@
 | brändi | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
 | Goyard | 16 | 100% | 0% |
-| Chanel | 16 | 100% | 6% |
+| Chanel | 14 | 100% | 7% |
 | Maison Margiela | 14 | 100% | 14% |
 | Loro Piana | 8 | 100% | 0% |
 | Celine | 13 | 100% | 8% |
@@ -49,15 +49,15 @@
 | Fendi | 4 | 100% | 25% |
 | Canada Goose | 63 | 95% | 8% |
 | Moncler | 61 | 93% | 10% |
-| Arc'teryx | 135 | 93% | 1% |
-| Saint Laurent | 13 | 92% | 15% |
+| Arc'teryx | 133 | 93% | 1% |
+| Saint Laurent | 14 | 93% | 21% |
 | Hermès | 8 | 88% | 0% |
 | Balenciaga | 23 | 87% | 13% |
 | Valentino | 20 | 85% | 5% |
 | Loewe | 6 | 83% | 0% |
 | Stone Island | 11 | 82% | 45% |
-| Dior | 38 | 82% | 5% |
 | Prada | 21 | 81% | 19% |
+| Dior | 36 | 81% | 6% |
 | Gucci | 15 | 80% | 20% |
 | Supreme | 14 | 79% | 43% |
 | Dolce & Gabbana | 6 | 67% | 33% |
