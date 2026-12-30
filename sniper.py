@@ -319,18 +319,20 @@ class Sellpy:
         m = self.market
         try:
             html = self.s.get(f"https://www.sellpy.{m}/search?query=x", timeout=20).text
-            hit = re.search(r"""["']([^"']*market/index\.[A-Za-z0-9_-]+\.bundle\.js)""", html)
-            if not hit:
+            # the settings moved from index.*.bundle.js to config.prod.*.bundle.js in 12/2026; try both
+            paths = re.findall(r"""["'`]([^"'`]*/(?:config\.prod|index)\.[A-Za-z0-9_-]+\.bundle\.js)""", html)
+            if not paths:
                 log("creds: bundle path not found in page")
                 return None
-            js = self.s.get(urljoin(f"https://www.sellpy.{m}/", hit.group(1)), timeout=30).text
-            for block in re.findall(r"\b" + m + r"\s*:\s*\{([^{}]*)\}", js):
-                app = re.search(r"""applicationId["']?\s*:\s*["']([A-Z0-9]+)""", block)
-                key = re.search(r"""searchKey["']?\s*:\s*["']([a-f0-9]{20,})""", block)
-                idx = re.search(r"""marketItemIndexSaleStartDescending["']?\s*:\s*["']([^"']+)""", block)
-                if app and key:
-                    return {"app_id": app.group(1), "key": key.group(1),
-                            "index": idx.group(1) if idx else None, "ts": now_ts()}
+            for path in sorted(set(paths), key=lambda p: "config" not in p):
+                js = self.s.get(urljoin(f"https://www.sellpy.{m}/", path), timeout=30).text
+                for block in re.findall(r"\b" + m + r"\s*:\s*\{([^{}]*)\}", js):
+                    app = re.search(r"""applicationId["']?\s*:\s*["'`]([A-Z0-9]+)""", block)
+                    key = re.search(r"""searchKey["']?\s*:\s*["'`]([a-f0-9]{20,})""", block)
+                    idx = re.search(r"""marketItemIndexSaleStartDescending["']?\s*:\s*["'`]([^"'`]+)""", block)
+                    if app and key:
+                        return {"app_id": app.group(1), "key": key.group(1),
+                                "index": idx.group(1) if idx else None, "ts": now_ts()}
             log("creds: locale block not found in bundle")
         except requests.RequestException as e:
             log(f"creds: scrape failed: {e}")
@@ -719,6 +721,12 @@ class GitHubNotifier:
         log(f"notify: cannot create issue: {r.status_code} {r.text[:200]}")
         return None
 
+    def note(self, text: str):
+        """Plain comment about the scanner itself."""
+        num = self._issue() if self.enabled else None
+        if num:
+            self.s.post(f"https://api.github.com/repos/{self.repo}/issues/{num}/comments", json={"body": text})
+
     def send(self, header: str, finds: list[Find]):
         if not self.enabled or not finds:
             return
@@ -1007,6 +1015,27 @@ def run(cfg: dict):
     save_json(STATE_FILE, state)
 
 
+FAIL_ALARM = 6   # failed passes in a row (~1 h) before jp hears about it
+
+
+def health(cfg: dict, error: Exception | None = None):
+    """A dead scanner looks exactly like a quiet market, so say it once, and once more when it recovers."""
+    state = load_json(STATE_FILE, {})
+    n, text = state.pop("fails", 0), ""
+    if error is not None:
+        state["fails"] = n + 1
+        if n + 1 == FAIL_ALARM:
+            text = ("### ⚠️ Skanneri ei ole saanut Sellpyltä dataa noin tuntiin\n\n"
+                    f"`{str(error)[:200]}`\n\nUusia löytöjä ei tule ennen kuin tämä korjataan.")
+    elif not n:
+        return
+    elif n >= FAIL_ALARM:
+        text = "### ✅ Skanneri toimii taas"
+    save_json(STATE_FILE, state)
+    if text:
+        GitHubNotifier((cfg.get("settings") or {}).get("notify_issue_title", "🦅 Löydöt"), state).note(text)
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "run"
     cfg = load_yaml("config.yaml")
@@ -1016,7 +1045,12 @@ def main():
         discover(cfg, state)
         save_json(STATE_FILE, state)
     elif cmd == "run":
-        run(cfg)
+        try:
+            run(cfg)
+        except Exception as e:
+            health(cfg, e)
+            raise
+        health(cfg)
     else:
         print(__doc__)
         sys.exit(2)

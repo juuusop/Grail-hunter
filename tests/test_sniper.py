@@ -204,3 +204,35 @@ def test_rule_change_is_listed_but_not_notified(env, monkeypatch):
         assert sent[-1] == ["d3"]
     finally:
         del CATALOG[-3:]
+
+
+def test_search_settings_are_read_from_the_current_bundle():
+    pages = {"/search": '<script src="/market/cached/index.6nk.bundle.js"></script><link href="/market/cached/config.prod.BMR.bundle.js">',
+             "config.prod": "algolia:{locales:{sv:{applicationId:`SVAPP`,searchKey:`" + "a" * 32 + "`},fi:{applicationId:`FIAPP`,searchKey:`"
+                            + "b" * 32 + "`,marketItemIndexSaleStartDescending:`prod_fi_desc`}}}", "index.6nk": "no settings here"}
+
+    class Web:
+        def get(self, url, timeout=0):
+            return type("R", (), {"text": next(v for k, v in pages.items() if k in url)})
+    sp = sniper.Sellpy.__new__(sniper.Sellpy)
+    sp.market, sp.s = "fi", Web()
+    c = sp._scrape_creds()
+    assert (c["app_id"], c["key"], c["index"]) == ("FIAPP", "b" * 32, "prod_fi_desc")
+
+
+def test_a_dead_scanner_says_so_once(env, monkeypatch):
+    notes = []
+    monkeypatch.setattr(sniper.GitHubNotifier, "note", lambda self, text: notes.append(text))
+    monkeypatch.setattr(sniper.sys, "argv", ["sniper.py", "run"])
+
+    def broken(cfg):
+        raise RuntimeError("Algolia 403: invalid key")
+    monkeypatch.setattr(sniper, "run", broken)
+    for _ in range(sniper.FAIL_ALARM + 3):
+        with pytest.raises(RuntimeError):
+            sniper.main()
+    assert len(notes) == 1 and "Algolia 403" in notes[0]
+    monkeypatch.setattr(sniper, "run", lambda cfg: None)
+    sniper.main()
+    sniper.main()
+    assert len(notes) == 2 and "toimii taas" in notes[1]
