@@ -1,5 +1,42 @@
 [
  {
+  "id": "bcH3UD9No8",
+  "brand": "Filippa K",
+  "title": "Filippa K Bleiseri",
+  "price": 13.0,
+  "value": 72,
+  "score": 5.54,
+  "label": "🚨 INSANE",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "MEN-EU-52",
+  "link": "https://www.sellpy.fi/item/bcH3UD9No8",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-16-k-6/SRpnjUNl6W-33be-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 28 €",
+   "kate ~15 € (ROI 80%, myy vinted ~38 €; brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798646841,
+  "resale": 38,
+  "profit": 15,
+  "roi": 0.8,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~38 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
+   "osto 13 € + toimitus = 19 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "gxwhzpMZAH",
   "brand": "The North Face",
   "title": "The North Face Fleece-takki",
@@ -59509,46 +59546,6 @@
    "cond": "ok",
    "why": [
     "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "TMFFXGVW72",
-  "brand": "The North Face",
-  "title": "The North Face Fleece-paita",
-  "price": 12.0,
-  "value": 45,
-  "score": 3.75,
-  "label": "🔥 KOVA DIILI",
-  "category": "neule",
-  "condition": "Hyvä",
-  "size": "WMN-INT-XL",
-  "link": "https://www.sellpy.fi/item/TMFFXGVW72",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-14/D0S3HRFXOc-284d-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 41 €",
-   "kate ~3 € (ROI 19%, myy vinted ~24 €; brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 24,
-  "profit": 3,
-  "roi": 0.19,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~24 € → käteen ~21 € kulujen ja tinkimisen jälkeen",
-   "osto 12 € + toimitus = 18 €"
-  ],
-  "risk": {
-   "fake": 7,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
   }
