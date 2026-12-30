@@ -1,6 +1,6 @@
 # Feikki- ja kuntoriski löydöissä
 
-1389 löytöä (data/finds.json). Heuristiikka: risk.py.
+1390 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **9%**, keskitaso: 30%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
@@ -9,7 +9,7 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1036 | 0% | 25% | 21% | 0% |
+| sellpy.fi | 1037 | 0% | 25% | 21% | 0% |
 | marktplaats.nl | 140 | 34% | 42% | 7% | 7% |
 | tori.fi | 97 | 43% | 46% | 0% | 99% |
 | blocket.se | 37 | 38% | 57% | 0% | 100% |
@@ -32,7 +32,7 @@
 | laukku | 64 | 55% | 12% |
 | t-paita | 29 | 45% | 48% |
 | huppari | 26 | 19% | 23% |
-| kauluspaita | 20 | 10% | 10% |
+| kauluspaita | 21 | 10% | 10% |
 | korut | 8 | 75% | 12% |
 | nahkatakki | 4 | 0% | 25% |
 
@@ -56,10 +56,10 @@
 | Loewe | 7 | 86% | 0% |
 | Valentino | 20 | 85% | 5% |
 | Stone Island | 11 | 82% | 45% |
-| Gucci | 16 | 81% | 19% |
 | Prada | 21 | 81% | 19% |
 | Dior | 36 | 81% | 8% |
 | Supreme | 14 | 79% | 43% |
+| Gucci | 17 | 76% | 18% |
 | Dolce & Gabbana | 6 | 67% | 33% |
 | Yves Saint Laurent | 15 | 67% | 27% |
 | Givenchy | 6 | 67% | 33% |

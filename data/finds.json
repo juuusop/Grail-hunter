@@ -1,5 +1,46 @@
 [
  {
+  "id": "KcAmmM3M2A",
+  "brand": "Gucci",
+  "title": "Gucci Paita Slim",
+  "price": 30.0,
+  "value": 115,
+  "score": 3.84,
+  "label": "🔥 KOVA DIILI",
+  "category": "kauluspaita",
+  "condition": "Hyvä",
+  "size": "MEN-EU_COLLAR-41",
+  "link": "https://www.sellpy.fi/item/KcAmmM3M2A",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-1/78UF2KH8V5-ade7-0.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 156 €",
+   "Japanissa myyty mediaani 73 € (n=83)",
+   "kate ~24 € (ROI 67%, myy grailed ~86 €; brändiarvio ~86 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798626414,
+  "resale": 86,
+  "profit": 24,
+  "roi": 0.67,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~86 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~86 € → käteen ~60 € kulujen ja tinkimisen jälkeen",
+   "osto 30 € + toimitus = 36 €"
+  ],
+  "risk": {
+   "fake": 14,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "PuLP8eXWjg",
   "brand": "Bally",
   "title": "Bally T-paita",
@@ -59508,46 +59549,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "6DTwvFoEOl",
-  "brand": "The North Face",
-  "title": "The North Face Urheilupaita",
-  "price": 19.0,
-  "value": 40,
-  "score": 2.11,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/6DTwvFoEOl",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-l-2/6DTwvFoEOl-5f5b-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 41 €",
-   "⚠️ kate ~-6 € (ROI -24%, myy vinted ~21 €; brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 21,
-  "profit": -6,
-  "roi": -0.24,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~21 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 19 € + toimitus = 25 €"
-  ],
-  "risk": {
-   "fake": 8,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
   }
  }
 ]
