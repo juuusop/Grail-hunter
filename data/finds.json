@@ -1,5 +1,39 @@
 [
  {
+  "id": "Me50mNYQbw",
+  "brand": "Tommy Hilfiger (haku: kashmir)",
+  "title": "Tommy Hilfiger Pullover",
+  "price": 15.0,
+  "value": 41,
+  "score": 2.74,
+  "label": "🔥 KOVA DIILI",
+  "category": "neule",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-INT-L",
+  "link": "https://www.sellpy.fi/item/Me50mNYQbw",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-7-k-1/Me50mNYQbw-cdae-0.jpg",
+  "reasons": [
+   "tiedoissa 'kashmir', brändiksi listattu 'Tommy Hilfiger'",
+   "kashmir ×1.15"
+  ],
+  "source": "haku",
+  "old_price": null,
+  "ts": 1798619819,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "adXWvLZ57R",
   "brand": "Gucci",
   "title": "Gucci Vauvan tarvikkeet",
@@ -59511,45 +59545,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "Kt6xEFrX9J",
-  "brand": "Filippa K",
-  "title": "Filippa K Bleiseri",
-  "price": 11.0,
-  "value": 56,
-  "score": 5.09,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/Kt6xEFrX9J",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-12/Kt6xEFrX9J-2c9a-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 29 €",
-   "kate ~10 € (ROI 57%, myy vinted ~29 €; brändiarvio ~42 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 29,
-  "profit": 10,
-  "roi": 0.57,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~42 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~29 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
-   "osto 11 € + toimitus = 17 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
   }
  }
 ]
