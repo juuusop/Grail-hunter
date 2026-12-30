@@ -1,5 +1,342 @@
 [
  {
+  "id": "tori-51128765",
+  "brand": "Amiri · Tori",
+  "title": "Amiri kengät",
+  "price": 75.0,
+  "value": 226,
+  "score": 3.01,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51128765",
+  "image": "https://img.tori.net/dynamic/default/item/51128765/29d8cb61-45f1-49c7-8feb-bedaf9993f59",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 140 €",
+   "kate ~1 € (ROI 1%, myy grailed ~119 €; brändiarvio ~170 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1798596187,
+  "resale": 119,
+  "profit": 1,
+  "roi": 0.01,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~170 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~119 € → käteen ~83 € kulujen ja tinkimisen jälkeen",
+   "osto 75 € + toimitus = 82 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "dba-8778157",
+  "brand": "Brunello Cucinelli · DBA 🇩🇰",
+  "title": "Rød Brunello Cucinelli cashmere & silke V-hals sweater - NEDSAT PRIS",
+  "price": 110.96,
+  "value": 285,
+  "score": 2.57,
+  "label": "🔥 KOVA DIILI",
+  "category": "neule",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.dba.dk/recommerce/forsale/item/8778157",
+  "image": "https://images.dbastatic.dk/dynamic/default/f9/f96cc981-dcc3-46d1-85bd-f08daa48d66b",
+  "reasons": [
+   "taso A",
+   "cashmere ×1.2",
+   "Sellpyn mediaani tälle brändille 141 €",
+   "Japanissa myyty mediaani 154 € (n=54)",
+   "kate ~38 € (ROI 34%, myy grailed ~214 €; brändiarvio ~214 € (ei mallivertailua eikä Yahoo-dataa))",
+   "695 DKK + ~18 € posti = 111 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "dba",
+  "old_price": null,
+  "ts": 1798596187,
+  "resale": 214,
+  "profit": 38,
+  "roi": 0.34,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~214 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~214 € → käteen ~149 € kulujen ja tinkimisen jälkeen",
+   "osto 111 € + toimitus = 111 €"
+  ],
+  "risk": {
+   "fake": 28,
+   "fake_level": "keski",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2474548386",
+  "brand": "Kiton · Marktplaats 🇳🇱",
+  "title": "Jas Kiton, Elisa Fanti, S, zwart, nieuwstaat",
+  "price": 80.0,
+  "value": 200,
+  "score": 2.5,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-dames/jassen-winter/m2474548386-jas-kiton-elisa-fanti-s-zwart-nieuwstaat",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/de399a75-45d3-410f-a10b-13617c2d4f16?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 128 €",
+   "Japanissa myyty (muu) mediaani 111 € (n=30)",
+   "⚠️ kate ~-10 € (ROI -13%, myy grailed ~100 €; Yahoo JP toteutuneet (muu): mediaani 111 €, p25 63 € (n=30) → geneerinen ~87 € × 1.15 EU-taso)",
+   "60 EUR + ~20 € posti = 80 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798596187,
+  "resale": 100,
+  "profit": -10,
+  "roi": -0.13,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 111 €, p25 63 € (n=30) → geneerinen ~87 € × 1.15 EU-taso",
+   "myynti grailed ~100 € → käteen ~70 € kulujen ja tinkimisen jälkeen",
+   "osto 80 € + toimitus = 80 €"
+  ],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "marktplaats-m2468550074",
+  "brand": "Canada Goose · Marktplaats 🇳🇱",
+  "title": "Canada goose winterjas nieuw",
+  "price": 100.0,
+  "value": 200,
+  "score": 2.0,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2468550074-canada-goose-winterjas-nieuw",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e1377181-e672-4026-805f-4050983c1654?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 171 €",
+   "Japanissa myyty (muu) mediaani 197 € (n=26)",
+   "⚠️ kate ~-21 € (ROI -21%, myy grailed ~113 €; Yahoo JP toteutuneet (muu): mediaani 197 €, p25 84 € (n=26) → geneerinen ~140 € × 1.15 EU-taso)",
+   "80 EUR + ~20 € posti = 100 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798596187,
+  "resale": 113,
+  "profit": -21,
+  "roi": -0.21,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 197 €, p25 84 € (n=26) → geneerinen ~140 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~113 € → käteen ~79 € kulujen ja tinkimisen jälkeen",
+   "osto 100 € + toimitus = 100 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2482311375",
+  "brand": "Canada Goose · Marktplaats 🇳🇱",
+  "title": "Canada Goose Jas",
+  "price": 135.0,
+  "value": 420,
+  "score": 3.11,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2482311375-canada-goose-jas",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/182e3ba1-64f5-4047-9718-d691df8a1d8e?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 171 €",
+   "Japanissa myyty (takki) mediaani 242 € (n=45)",
+   "⚠️ kate ~-10 € (ROI -7%, myy grailed ~179 €; Yahoo JP toteutuneet (takki): mediaani 242 €, p25 182 € (n=45) → geneerinen ~212 € × 1.15 EU-taso)",
+   "115 EUR + ~20 € posti = 135 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798596187,
+  "resale": 179,
+  "profit": -10,
+  "roi": -0.07,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 242 €, p25 182 € (n=45) → geneerinen ~212 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~179 € → käteen ~125 € kulujen ja tinkimisen jälkeen",
+   "osto 135 € + toimitus = 135 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2482311261",
+  "brand": "Canada Goose · Marktplaats 🇳🇱",
+  "title": "Canada Goose Jas",
+  "price": 135.0,
+  "value": 420,
+  "score": 3.11,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2482311261-canada-goose-jas",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b74d47f0-9db6-42d0-9832-99a9433d5c54?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 171 €",
+   "Japanissa myyty (takki) mediaani 242 € (n=45)",
+   "⚠️ kate ~-10 € (ROI -7%, myy grailed ~179 €; Yahoo JP toteutuneet (takki): mediaani 242 €, p25 182 € (n=45) → geneerinen ~212 € × 1.15 EU-taso)",
+   "115 EUR + ~20 € posti = 135 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798596187,
+  "resale": 179,
+  "profit": -10,
+  "roi": -0.07,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 242 €, p25 182 € (n=45) → geneerinen ~212 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~179 € → käteen ~125 € kulujen ja tinkimisen jälkeen",
+   "osto 135 € + toimitus = 135 €"
+  ],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
+  "id": "2dehands-m2482238342",
+  "brand": "Tom Ford · 2dehands 🇧🇪",
+  "title": "Nieuw in verpakking Tom Ford lipstick matte 16 Scarlet Rouge",
+  "price": 35.0,
+  "value": 210,
+  "score": 6.0,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "Nieuw",
+  "size": "-",
+  "link": "https://www.2dehands.be/v/handtassen-en-accessoires/uiterlijk-cosmetica-en-make-up/m2482238342-nieuw-in-verpakking-tom-ford-lipstick-matte-16-scarlet-rouge",
+  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/a4d9e82b-b053-4389-810f-ff42d1bb382f?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 122 €",
+   "Japanissa myyty (muu) mediaani 100 € (n=48)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
+   "15 EUR + ~20 € posti = 35 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "2dehands",
+  "old_price": null,
+  "ts": 1798596187,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 22,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
+  "id": "2dehands-m2481787920",
+  "brand": "Canada Goose · 2dehands 🇧🇪",
+  "title": "Canada goose",
+  "price": 100.0,
+  "value": 200,
+  "score": 2.0,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.2dehands.be/v/kleding-heren/jassen-winter/m2481787920-canada-goose",
+  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/c90f81f3-2e54-4aee-a22d-a188f199420d?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 171 €",
+   "Japanissa myyty (muu) mediaani 197 € (n=26)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
+   "80 EUR + ~20 € posti = 100 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "2dehands",
+  "old_price": null,
+  "ts": 1798596187,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta"
+   ]
+  }
+ },
+ {
   "id": "yBBafZX1sP",
   "brand": "Helmut Lang",
   "title": "Helmut Lang Huppari",
@@ -59160,350 +59497,6 @@
    "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
    "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
    "osto 25 € + toimitus = 31 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "4RCCy2ojIB",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo Bird Head Toque",
-  "price": 25.0,
-  "value": 67,
-  "score": 2.69,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Uusi",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/4RCCy2ojIB",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-5/4RCCy2ojIB-08d4-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-12 € (ROI -40%, myy grailed ~27 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795744683,
-  "resale": 27,
-  "profit": -12,
-  "roi": -0.4,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 25 € + toimitus = 31 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "5tRp6ojfLM",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo Bird Head Toque",
-  "price": 25.0,
-  "value": 67,
-  "score": 2.69,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Uusi",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/5tRp6ojfLM",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-5/5tRp6ojfLM-7275-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-12 € (ROI -40%, myy grailed ~27 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795744683,
-  "resale": 27,
-  "profit": -12,
-  "roi": -0.4,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 25 € + toimitus = 31 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "e6yJORhkld",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo Bird Head Toque",
-  "price": 25.0,
-  "value": 67,
-  "score": 2.69,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Uusi",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/e6yJORhkld",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-5/e6yJORhkld-8bba-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-12 € (ROI -40%, myy grailed ~27 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795744683,
-  "resale": 27,
-  "profit": -12,
-  "roi": -0.4,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 25 € + toimitus = 31 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "dozGpkyawd",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo Bird Head Toque",
-  "price": 25.0,
-  "value": 67,
-  "score": 2.69,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Uusi",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/dozGpkyawd",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-5/dozGpkyawd-7253-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-12 € (ROI -40%, myy grailed ~27 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795744683,
-  "resale": 27,
-  "profit": -12,
-  "roi": -0.4,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 25 € + toimitus = 31 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "5OJheC3Py4",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo",
-  "price": 25.0,
-  "value": 64,
-  "score": 2.56,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Erittäin hyvä",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/5OJheC3Py4",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-5/5OJheC3Py4-3978-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-13 € (ROI -43%, myy grailed ~26 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795744683,
-  "resale": 26,
-  "profit": -13,
-  "roi": -0.43,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~26 € → käteen ~18 € kulujen ja tinkimisen jälkeen",
-   "osto 25 € + toimitus = 31 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "i43aWHAjlO",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo",
-  "price": 25.0,
-  "value": 64,
-  "score": 2.56,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Erittäin hyvä",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/i43aWHAjlO",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-5/i43aWHAjlO-3bf8-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-13 € (ROI -43%, myy grailed ~26 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795744683,
-  "resale": 26,
-  "profit": -13,
-  "roi": -0.43,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~26 € → käteen ~18 € kulujen ja tinkimisen jälkeen",
-   "osto 25 € + toimitus = 31 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "pRsVThBePi",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo Word Toque",
-  "price": 25.0,
-  "value": 67,
-  "score": 2.69,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Uusi",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/pRsVThBePi",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-5/pRsVThBePi-33c8-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-12 € (ROI -40%, myy grailed ~27 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795744683,
-  "resale": 27,
-  "profit": -12,
-  "roi": -0.4,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 25 € + toimitus = 31 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "uKzjy2X17m",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo Word Head Toque",
-  "price": 30.0,
-  "value": 67,
-  "score": 2.24,
-  "label": "✅ DIILI",
-  "category": "asuste",
-  "condition": "Uusi",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/uKzjy2X17m",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-5/uKzjy2X17m-ab86-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-17 € (ROI -48%, myy grailed ~27 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795744683,
-  "resale": 27,
-  "profit": -17,
-  "roi": -0.48,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 30 € + toimitus = 36 €",
    "asuste: matala kate-kategoria, paljon tarjontaa"
   ],
   "risk": {
