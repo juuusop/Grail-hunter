@@ -1,5 +1,37 @@
 [
  {
+  "id": "X2lDrZYgTl",
+  "brand": "New Balance (haku: made in usa new balance)",
+  "title": "New Balance Lenkkarit 998",
+  "price": 81.0,
+  "value": 129,
+  "score": 1.59,
+  "label": "💎 HARVINAINEN",
+  "category": "kengät",
+  "condition": "Hyvä",
+  "size": "SHOES-EU-45.5",
+  "link": "https://www.sellpy.fi/item/X2lDrZYgTl",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-9/X2lDrZYgTl-a419-0.jpg",
+  "reasons": [
+   "tiedoissa 'made in usa', brändiksi listattu 'New Balance'",
+   "harvinainen: verkko"
+  ],
+  "source": "haku",
+  "old_price": null,
+  "ts": 1798637241,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "QTBYGqNqUN",
   "brand": "Filippa K",
   "title": "Filippa K Lenkkarit Morgan",
@@ -59526,45 +59558,6 @@
    "why": [
     "paljon väärennetty brändi",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "G91gkyn4Rh",
-  "brand": "Etro",
-  "title": "Etro Paita",
-  "price": 19.0,
-  "value": 45,
-  "score": 2.36,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-EU_COLLAR-43",
-  "link": "https://www.sellpy.fi/item/G91gkyn4Rh",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-13-l-3/G91gkyn4Rh-840b-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 76 €",
-   "⚠️ kate ~-4 € (ROI -15%, myy vinted ~24 €; brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 24,
-  "profit": -4,
-  "roi": -0.15,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~24 € → käteen ~21 € kulujen ja tinkimisen jälkeen",
-   "osto 19 € + toimitus = 25 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
    ]
   }
  }

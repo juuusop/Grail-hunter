@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 30.12.2026 12:37 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 30.12.2026 13:27 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 30.12.2026 12:37 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/X2lDrZYgTl"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-9/X2lDrZYgTl-a419-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/X2lDrZYgTl)**<br>New Balance Lenkkarit 998 | **81 €**<br>arvio ~129 € | 1.59 | kengät<br>SHOES-EU-45.5 | 30.12. 13:27 |
 | <a href="https://www.sellpy.fi/item/QTBYGqNqUN"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-5/CXkoNYTIUJ-415b-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Filippa K](https://www.sellpy.fi/item/QTBYGqNqUN)**<br>Filippa K Lenkkarit Morgan | **15 €**<br>arvio ~69 €<br>kate ~12 € | 4.62 | kengät<br>SHOES-EU-43 | 30.12. 12:37 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/51718006"><img src="https://img.tori.net/dynamic/default/item/51718006/1df5dd60-23a0-425d-be8c-d0e9fbc1f54b" width="90"></a> | 🔥 KOVA DIILI<br>**[Valentino · Tori](https://www.tori.fi/recommerce/forsale/item/51718006)**<br>Valentino nahkainen olkalaukku | **50 €**<br>arvio ~171 €<br>kate ~4 €<br>⚠️ feikkiriski 80 | 3.42 | laukku<br>- | 30.12. 11:56 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/19051462"><img src="https://img.tori.net/dynamic/default/2025/1/vertical-0/14/2/190/514/62_f0febfe6-0f75-4115-8169-f86c091a4dc2.jpg" width="90"></a> | 🚨 INSANE<br>**[John Galliano · Tori](https://www.tori.fi/recommerce/forsale/item/19051462)**<br>John Galliano -takki, koko 14 | **45 €**<br>arvio ~228 €<br>kate ~67 € | 5.07 | takki<br>- | 30.12. 11:56 |
@@ -110,4 +111,3 @@ Päivitetty 30.12.2026 12:37 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/hWDv7jkRp2"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-13/hWDv7jkRp2-5a43-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[The North Face](https://www.sellpy.fi/item/hWDv7jkRp2)**<br>The North Face Huppari Steep Tech | **54 €**<br>arvio ~61 €<br>kate ~-31 € | 1.12 | huppari<br>MEN-INT-L | 29.12. 19:49 |
 | <a href="https://www.sellpy.fi/item/qcxI59jeY4"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/qcxI59jeY4-02ac-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Hermès](https://www.sellpy.fi/item/qcxI59jeY4)**<br>Hermès Joulukoriste | **30 €**<br>arvio ~320 €<br>🟡 feikkiriski 29 | 10.67 | muu<br>- | 29.12. 19:19 |
 | <a href="https://www.sellpy.fi/item/jYx1ReoFQI"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-10/n9OHAgNBa4-0c70-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Bally](https://www.sellpy.fi/item/jYx1ReoFQI)**<br>Bally Loafers TARA 2A | **23 €**<br>arvio ~108 €<br>kate ~27 €<br>🩹 kunto: kulunut | 4.69 | kengät<br>SHOES-EU-44 | 29.12. 19:09 |
-| <a href="https://www.sellpy.fi/item/Nbyljyg5yB"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-l-1/DLVpiye5hD-65e7-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Jil Sander](https://www.sellpy.fi/item/Nbyljyg5yB)**<br>Jil Sander Lyhythihainen pusero | **17 €**<br>arvio ~144 €<br>kate ~52 € | 8.47 | neule<br>MEN-EU_COLLAR-41 | 29.12. 18:59 |
