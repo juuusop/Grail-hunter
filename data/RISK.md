@@ -56,9 +56,9 @@
 | Loewe | 7 | 86% | 0% |
 | Valentino | 20 | 85% | 5% |
 | Stone Island | 11 | 82% | 45% |
+| Gucci | 16 | 81% | 19% |
 | Prada | 21 | 81% | 19% |
 | Dior | 36 | 81% | 8% |
-| Gucci | 15 | 80% | 20% |
 | Supreme | 14 | 79% | 43% |
 | Dolce & Gabbana | 6 | 67% | 33% |
 | Yves Saint Laurent | 15 | 67% | 27% |
