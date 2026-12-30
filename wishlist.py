@@ -23,6 +23,7 @@ import re
 import statistics
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
@@ -158,7 +159,29 @@ def fetch(source: str, q: str) -> list[M.Listing]:
 
 def search_all(items: list[dict]) -> dict[str, list[M.Listing]]:
     """Each (source, query) is fetched once even if several items share it."""
+    wanted: dict[str, dict[str, str]] = {}      # source → {normalized query: query}
+    for it in items:
+        for src in it.get("sources") or ALL_SOURCES:
+            if src in FLAG:
+                for q in it["queries"]:
+                    wanted.setdefault(src, {}).setdefault(S.norm(q), q)
+
+    def read(job):   # one thread per site; huuto/tradera/blocket already pause between their requests
+        src, qs = job
+        got = {}
+        for nq, q in qs.items():
+            try:
+                got[(src, nq)] = fetch(src, q)
+            except Exception as e:
+                S.log(f"{src} {q}: {e!r}")
+                got[(src, nq)] = []
+            if src == "tori":
+                time.sleep(2)
+        return got
     cache: dict[tuple, list] = {}
+    with ThreadPoolExecutor(max(1, len(wanted))) as pool:
+        for got in pool.map(read, wanted.items()):
+            cache.update(got)
     out = {}
     for it in items:
         got = {}
@@ -166,15 +189,7 @@ def search_all(items: list[dict]) -> dict[str, list[M.Listing]]:
             if src not in FLAG:
                 continue
             for q in it["queries"]:
-                k = (src, S.norm(q))
-                if k not in cache:
-                    try:
-                        cache[k] = fetch(src, q)
-                    except Exception as e:
-                        S.log(f"{src} {q}: {e!r}")
-                        cache[k] = []
-                    time.sleep(2 if src == "tori" else 1.5)
-                for L in cache[k]:
+                for L in cache[(src, S.norm(q))]:
                     if L.source in SHIP:  # cross-border: score the price delivered to Finland
                         L.extra.setdefault("sticker", L.price)
                         L.extra["landed"] = round(L.extra["sticker"] + SHIP[L.source], 2)

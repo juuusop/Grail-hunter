@@ -714,7 +714,9 @@ function suItem(id) { const d = SUID.get(id); return d && { bd: d.raw_brand, t: 
 const suTitle = d => d.type + (d.model ? " · " + d.model : "");
 const suSize = d => { const m = (d.size || "").match(/^(.*?)(?: \((\d+ cm)(, joustava)?\))?$/), l = psz(m[1])[0]; return [l, m[2] && `vyötärö ${m[2]}`].filter(Boolean); };
 const suWhy = (d, p) => (d.why.find(w => w.startsWith(p)) || "").slice(p.length).trim();
-const spic = d => `<span class="pic" role="img" aria-label="${esc(d.raw_brand + " " + suTitle(d))}"><span class="noimg">ei kuvaa</span>${https(d.image) ? `<img src="${esc(d.image)}" alt="" loading="lazy" decoding="async">` : ""}</span>`;
+// pictures travel with the page (su/sN.webp, build_sulle.py): the artifact may not load remote images
+const suBg = d => d.im && SU.grid ? `<span class="spr" style="background-image:url(su/s${+d.im[0]}.webp);background-size:${SU.grid * 100}% ${SU.grid * 100}%;background-position:${ppos(d.im[1] % SU.grid, SU.grid)} ${ppos(Math.floor(d.im[1] / SU.grid), SU.grid)}"></span>` : "";
+const spic = d => `<span class="pic" role="img" aria-label="${esc(d.raw_brand + " " + suTitle(d))}">${suBg(d) || `<span class="noimg">ei kuvaa</span>`}</span>`;
 function scard(d) {
   const flaw = suWhy(d, "🩹"), spec = suWhy(d, "erikoista:");
   return `<article class="card"><button type="button" class="open" data-su="${esc(d.id)}" aria-label="${esc(d.raw_brand)}: ${esc(suTitle(d))}, ${eur(d.price)}">${spic(d)}<span class="stamp L-rare">${Math.round(d.cool)}/100</span></button>
@@ -758,7 +760,7 @@ function openSulle(id) {
   ${g ? `<div class="panelc"><h3><span class="tier T-${g.t}">${g.t}</span>${esc(n)}: brändiopas</h3>${ratings(g)}${guideFields(g)}</div>` : ""}`,
   { label: "Sulle", cls: "item" });
 }
-async function liveSulle() {   // the scanner updates the list hourly; keep the built-in copy if this fails (offline, artifact CSP)
+async function liveSulle() {   // sulle.json next to the page is refreshed more often than the page itself; keep the built-in copy if it fails
   try {
     const r = await fetch(M.sulle_url, { cache: "no-cache" }), js = r.ok && await r.json();
     if (!js || !Array.isArray(js.items) || (js.generated || 0) <= (SU.generated || 0)) return;

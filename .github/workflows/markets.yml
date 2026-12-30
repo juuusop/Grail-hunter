@@ -3,7 +3,7 @@ name: Other marketplaces
 # Emmy, Tori, Huuto.net, Tradera + Finn, Blocket, DBA, Marktplaats, 2dehands, every 30 min, scored with the same brand rules.
 on:
   schedule:
-    - cron: "12,42 * * * *"
+    - cron: "12 5,13,21 * * *"   # private repo: ~2000 free runner minutes a month for everything
   push:
     branches: [claude/designer-thrift-scraper-KF3Wi]
     paths: [markets.py, markets_eu.py, .github/workflows/markets.yml]

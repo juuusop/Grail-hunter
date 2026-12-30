@@ -207,5 +207,5 @@ def test_alert_starts_with_what_the_phone_shows():
     d = {"raw_brand": "Needles", "type": "Olohousut", "model": "Track Pant", "price": 58.0, "size": "PANTS-INCH-36 (96 cm)", "condition": "Hyvä",
          "cool": 71.2, "link": "https://www.sellpy.fi/item/x", "image": "https://img.example/x.jpg", "why": ["taso B, hype 4/5"]}
     text = sulle.alert_md(d)
-    assert text.startswith("### 🎯 Needles Track Pant · 58 € · W36 (96 cm)") and "👍" in text and "/Grail-hunter/#sulle" in text
+    assert text.startswith("### 🎯 Needles Track Pant · 58 € · W36 (96 cm)") and "👍" in text and "SULLE.md" in text and S.ATLAS in text
     assert [sulle.nice_size(x) for x in ("MEN-INT-L", "SHOES-EU-44", "MEN-EU_COLLAR-42", "-", "")] == ["L", "EU 44", "EU 42", "", ""]

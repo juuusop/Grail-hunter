@@ -1,6 +1,6 @@
 # Grail Atlas (site)
 
-The finds browser for the scanner, published as a claude.ai Artifact.
+The finds browser for the scanner, published as a private claude.ai artifact.
 
     python atlas/build_page.py . OUT/atlas.html ATLAS_IMAGES_CHECKOUT
 
@@ -12,7 +12,13 @@ The finds browser for the scanner, published as a claude.ai Artifact.
 - Filters, sort, loaded rows and scroll per view are kept in localStorage (`atlas-state-v2`, migrates `atlas-state-v1`).
 - `notes.py` (brand notes) and `picks.py` (curator picks) feed the "why" lines.
 
-## Public copy (GitHub Pages)
+## Publishing (private)
 
-`.github/workflows/atlas-site.yml` builds the same page hourly and force-pushes it to the `gh-pages` branch, served at
-https://juuusop.github.io/Grail-hunter/ so people without claude.ai access can use it. Saved filters and hearts stay per browser.
+The Atlas is a private claude.ai artifact that opens only for its owner: https://claude.ai/artifact/K79A9Dtsd4mVh5axh9V6op
+There is no public copy any more (30.12.2026). A Claude session publishes it with `publish_files`:
+
+- **Sulle tab only (~5 files, do this often):** `python atlas/build_sulle.py . OUT` → publish `sulle.json` and `su/sN.webp`.
+- **Whole site:** `python atlas/build_page.py . OUT/index.html ATLAS_IMAGES_CHECKOUT` → publish `index.html`, `img/`, `hi/`, `su/`,
+  `sulle.json` and remove the old sheets the new page no longer uses.
+
+An artifact may load only its own files, so every picture ships with it. The live lists are `SULLE.md` and `FINDS.md` on GitHub.

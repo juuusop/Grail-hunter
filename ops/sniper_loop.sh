@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Runs the sniper every INTERVAL_MIN minutes inside one Actions job, because
 # GitHub throttles the */10 cron to roughly one run per 4–6 hours.
-# Stops cleanly after LOOP_MIN minutes so the state cache is saved at job end.
+# Stops cleanly after LOOP_MIN minutes so the state cache is saved at job end. LOOP_MIN=0 is a single pass.
 set -u
 INTERVAL_MIN="${INTERVAL_MIN:-10}"
 LOOP_MIN="${LOOP_MIN:-300}"
@@ -28,6 +28,9 @@ while :; do
   echo "::endgroup::"
   next=$((start + i * INTERVAL_MIN * 60))
   [ "$next" -ge "$deadline" ] && break
+  if [ "$(gh api "repos/${GITHUB_REPOSITORY}" --jq .private 2>/dev/null)" = "true" ]; then
+    echo "The repo is private now: stop looping, runner minutes are limited"; break
+  fi
   now=$(date +%s)
   [ "$next" -gt "$now" ] && sleep $((next - now))
 done

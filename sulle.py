@@ -306,7 +306,7 @@ def alert_md(d: dict) -> str:
             f"<a href=\"{d['link']}\"><img src=\"{d['image']}\" width=\"260\"></a>\n\n"
             f"**[{d['raw_brand']} {d['type'].lower()}]({d['link']})** · {d['condition']} · **{d['cool']:.0f}/100**\n\n"
             + "\n".join(f"- {w}" for w in d["why"])
-            + f"\n\n👍 tai 👎 tähän kommenttiin opettaa skannerille sun makua. [Kaikki kovimmat]({S.ATLAS}#sulle)")
+            + f"\n\n👍 tai 👎 tähän kommenttiin opettaa skannerille sun makua. [Kaikki kovimmat]({S.LISTS}SULLE.md) · [Atlas]({S.ATLAS}#sulle)")
 
 
 def notify(cfg: dict, new: list[dict]) -> dict:
