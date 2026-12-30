@@ -23,13 +23,13 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 397 | 31% | 12% |
+| muu | 396 | 31% | 12% |
 | takki | 287 | 35% | 20% |
 | kengät | 192 | 57% | 26% |
 | asuste | 146 | 84% | 3% |
 | neule | 113 | 17% | 9% |
 | housut | 101 | 5% | 20% |
-| laukku | 65 | 55% | 12% |
+| laukku | 66 | 56% | 12% |
 | t-paita | 29 | 45% | 48% |
 | huppari | 25 | 20% | 24% |
 | kauluspaita | 21 | 10% | 10% |
@@ -41,7 +41,7 @@
 | brändi | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
 | Goyard | 15 | 100% | 0% |
-| Chanel | 14 | 100% | 7% |
+| Chanel | 13 | 100% | 8% |
 | Maison Margiela | 14 | 100% | 14% |
 | Loro Piana | 8 | 100% | 0% |
 | Celine | 13 | 100% | 8% |
@@ -49,8 +49,8 @@
 | Fendi | 4 | 100% | 25% |
 | Canada Goose | 63 | 95% | 8% |
 | Moncler | 62 | 94% | 10% |
+| Arc'teryx | 135 | 93% | 1% |
 | Saint Laurent | 15 | 93% | 20% |
-| Arc'teryx | 134 | 93% | 1% |
 | Valentino | 20 | 90% | 5% |
 | Balenciaga | 26 | 88% | 12% |
 | Hermès | 8 | 88% | 0% |

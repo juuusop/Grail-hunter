@@ -1,5 +1,48 @@
 [
  {
+  "id": "ww0pYHJjN1",
+  "brand": "Arc'teryx",
+  "title": "Arc'teryx Vyölaukku",
+  "price": 36.0,
+  "value": 156,
+  "score": 4.32,
+  "label": "🚨 INSANE",
+  "category": "laukku",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/ww0pYHJjN1",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-10/ww0pYHJjN1-f048-0-timed-sequence.jpg",
+  "reasons": [
+   "🩹 värjäytynyt (sisällä)",
+   "taso B",
+   "Sellpyn mediaani tälle brändille 92 €",
+   "Japanissa myyty (laukku) mediaani 38 € (n=26)",
+   "⚠️ kate ~-22 € (ROI -52%, myy vestiaire ~30 €; Yahoo JP toteutuneet (laukku): mediaani 38 €, p25 26 € (n=26) → geneerinen ~32 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798650471,
+  "resale": 30,
+  "profit": -22,
+  "roi": -0.52,
+  "exit": "vestiaire",
+  "resale_why": [
+   "Yahoo JP toteutuneet (laukku): mediaani 38 €, p25 26 € (n=26) → geneerinen ~32 € × 1.15 EU-taso",
+   "myynti vestiaire ~30 € → käteen ~20 € kulujen ja tinkimisen jälkeen",
+   "osto 36 € + toimitus = 42 €"
+  ],
+  "risk": {
+   "fake": 36,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "rgNxmCFRj0",
   "brand": "Filippa K",
   "title": "Filippa K Vyötärövyö",
@@ -59508,44 +59551,6 @@
     "paljon väärennetty brändi",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
     "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "aPB822xiEo",
-  "brand": "Chanel",
-  "title": "Chanel Silmälasit 3081",
-  "price": 58.0,
-  "value": 320,
-  "score": 5.52,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/aPB822xiEo",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/XVBxOzsrKi-0921-single.jpg",
-  "reasons": [
-   "taso S",
-   "Sellpyn mediaani tälle brändille 132 €",
-   "Japanissa myyty (muu) mediaani 19 € (n=14)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 34,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
   }
  }
