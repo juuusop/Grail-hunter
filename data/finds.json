@@ -1,5 +1,38 @@
 [
  {
+  "id": "zWiNsJtcB2",
+  "brand": "Nike (haku: fragment design)",
+  "title": "Nike Urheilukengät Zoom Spiridon",
+  "price": 24.0,
+  "value": 171,
+  "score": 7.14,
+  "label": "📉 🚨 INSANE",
+  "category": "kengät",
+  "condition": "Hyvä",
+  "size": "SHOES-EU-44.5",
+  "link": "https://www.sellpy.fi/item/zWiNsJtcB2",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-1/zWiNsJtcB2-7dcd-0.jpg",
+  "reasons": [
+   "hinta laski 25 → 24 €",
+   "tiedoissa 'fragment design', brändiksi listattu 'Nike'",
+   "harvinainen: verkko"
+  ],
+  "source": "haku",
+  "old_price": 25.0,
+  "ts": 1798661647,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "marktplaats-m2482641579",
   "brand": "Loro Piana · Marktplaats 🇳🇱",
   "title": "Loro Piana Heren Sneakers - Nieuw in Olijfgroen",
@@ -235,43 +268,6 @@
   }
  },
  {
-  "id": "wSwpPuCMTb",
-  "brand": "Stutterheim",
-  "title": "Stutterheim Mailalaukku",
-  "price": 20.0,
-  "value": 59,
-  "score": 2.94,
-  "label": "🔥 KOVA DIILI",
-  "category": "muu",
-  "condition": "Uusi",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/wSwpPuCMTb",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-15/XHVqFkjI9x-8821-0-timed-sequence.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 54 €",
-   "kate ~2 € (ROI 8%, myy vinted ~31 €; brändiarvio ~44 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1798647442,
-  "resale": 31,
-  "profit": 2,
-  "roi": 0.08,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~44 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~31 € → käteen ~28 € kulujen ja tinkimisen jälkeen",
-   "osto 20 € + toimitus = 26 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
   "id": "U2HXFBHCib",
   "brand": "Balenciaga",
   "title": "Balenciaga Derby-kengät",
@@ -313,6 +309,43 @@
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
     "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
    ]
+  }
+ },
+ {
+  "id": "wSwpPuCMTb",
+  "brand": "Stutterheim",
+  "title": "Stutterheim Mailalaukku",
+  "price": 20.0,
+  "value": 59,
+  "score": 2.94,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Uusi",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/wSwpPuCMTb",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-15/XHVqFkjI9x-8821-0-timed-sequence.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 54 €",
+   "kate ~2 € (ROI 8%, myy vinted ~31 €; brändiarvio ~44 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798647442,
+  "resale": 31,
+  "profit": 2,
+  "roi": 0.08,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~44 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~31 € → käteen ~28 € kulujen ja tinkimisen jälkeen",
+   "osto 20 € + toimitus = 26 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
   }
  },
  {
@@ -59472,49 +59505,6 @@
   "size": "ONE SIZE",
   "link": "https://www.sellpy.fi/item/PWnJE6Aqrv",
   "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-11/PWnJE6Aqrv-f5c7-1-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-12 € (ROI -40%, myy grailed ~27 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 27,
-  "profit": -12,
-  "roi": -0.4,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 25 € + toimitus = 31 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "3v4zicOSyW",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo Bird Head Toque",
-  "price": 25.0,
-  "value": 67,
-  "score": 2.69,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Uusi",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/3v4zicOSyW",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-11/3v4zicOSyW-756f-0-timed-sequence.jpg",
   "reasons": [
    "taso B",
    "Sellpyn mediaani tälle brändille 100 €",
