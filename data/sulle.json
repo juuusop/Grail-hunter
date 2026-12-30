@@ -1,6 +1,6 @@
 {
  "format": 2,
- "generated": 1798658872,
+ "generated": 1798659253,
  "full_ts": 1798658872,
  "brands_hash": "da13f33efa0c",
  "codes": [
@@ -772,8 +772,8 @@
    0
   ],
   "5BiNLzSD6T": [
-   40.0,
-   0
+   34.5,
+   1798659253
   ],
   "NMAhcFCL5a": [
    61.0,
@@ -836,13 +836,24 @@
     "tyyppi:bleiseri"
    ],
    "ts": 1798622837
+  },
+  "8232334536": {
+   "id": "5BiNLzSD6T",
+   "f": [
+    "merkki:Tigha",
+    "tyyppi:nahkatakki",
+    "sana:epäsymmetrinen",
+    "sana:biker",
+    "sana:moottoripyörätakki"
+   ],
+   "ts": 1798659256
   }
  },
  "taste": {},
  "budget": 150,
  "sets": [
   {
-   "total": 134.0,
+   "total": 128.5,
    "ids": [
     "5BiNLzSD6T",
     "UIKwSAbOah",
@@ -1303,6 +1314,36 @@
    "ts": 1798658872
   },
   {
+   "id": "5BiNLzSD6T",
+   "cool": 63.5,
+   "kind": "nahkatakki",
+   "brand": "Tigha",
+   "raw_brand": "Tigha",
+   "type": "Biker takki",
+   "model": "",
+   "price": 34.5,
+   "value": 106,
+   "size": "MEN-INT-L",
+   "condition": "Hyvä",
+   "fav": 30,
+   "link": "https://www.sellpy.fi/item/5BiNLzSD6T",
+   "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-16/5BiNLzSD6T-005d-0.jpg",
+   "why": [
+    "taso C, hype 3/5",
+    "erikoista: epäsymmetrinen, biker, moottoripyörätakki",
+    "kysytty: 30 ♥, noin 4.5× merkin tavallinen taso",
+    "hinta 33% arviosta (~106 €)"
+   ],
+   "feats": [
+    "merkki:Tigha",
+    "tyyppi:nahkatakki",
+    "sana:epäsymmetrinen",
+    "sana:biker",
+    "sana:moottoripyörätakki"
+   ],
+   "ts": 1798659253
+  },
+  {
    "id": "GF7T31EtWD",
    "cool": 63.3,
    "kind": "kauluspaita",
@@ -1718,36 +1759,6 @@
     "tyyppi:huppari",
     "sana:made in japan",
     "sana:4-bar stripe"
-   ],
-   "ts": 1798658872
-  },
-  {
-   "id": "5BiNLzSD6T",
-   "cool": 61.2,
-   "kind": "nahkatakki",
-   "brand": "Tigha",
-   "raw_brand": "Tigha",
-   "type": "Biker takki",
-   "model": "",
-   "price": 40.0,
-   "value": 106,
-   "size": "MEN-INT-L",
-   "condition": "Hyvä",
-   "fav": 30,
-   "link": "https://www.sellpy.fi/item/5BiNLzSD6T",
-   "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-16/5BiNLzSD6T-005d-0.jpg",
-   "why": [
-    "taso C, hype 3/5",
-    "erikoista: epäsymmetrinen, biker, moottoripyörätakki",
-    "kysytty: 30 ♥, noin 4.3× merkin tavallinen taso",
-    "hinta 38% arviosta (~106 €)"
-   ],
-   "feats": [
-    "merkki:Tigha",
-    "tyyppi:nahkatakki",
-    "sana:epäsymmetrinen",
-    "sana:biker",
-    "sana:moottoripyörätakki"
    ],
    "ts": 1798658872
   },
