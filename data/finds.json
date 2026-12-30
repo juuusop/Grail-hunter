@@ -1,5 +1,47 @@
 [
  {
+  "id": "teNBeqlcL2",
+  "brand": "Givenchy",
+  "title": "Givenchy Bleiseri",
+  "price": 56.0,
+  "value": 216,
+  "score": 3.86,
+  "label": "📉 🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "MEN-EU-56",
+  "link": "https://www.sellpy.fi/item/teNBeqlcL2",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-21/teNBeqlcL2-f74b-0.jpg",
+  "reasons": [
+   "hinta laski 66 → 56 €",
+   "taso C",
+   "Sellpyn mediaani tälle brändille 90 €",
+   "Japanissa myyty mediaani 11 € (n=60)",
+   "kate ~51 € (ROI 82%, myy grailed ~162 €; brändiarvio ~162 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": 66.0,
+  "ts": 1798655276,
+  "resale": 162,
+  "profit": 51,
+  "roi": 0.82,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~162 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~162 € → käteen ~113 € kulujen ja tinkimisen jälkeen",
+   "osto 56 € + toimitus = 62 €"
+  ],
+  "risk": {
+   "fake": 22,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "ww0pYHJjN1",
   "brand": "Arc'teryx",
   "title": "Arc'teryx Vyölaukku",
@@ -59512,45 +59554,6 @@
     "paljon väärennetty brändi",
     "asuste: väärennetyimpiä tuotetyyppejä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "SEuKUCtl9U",
-  "brand": "Supreme",
-  "title": "Supreme Baseball-lakki",
-  "price": 75.0,
-  "value": 91,
-  "score": 1.21,
-  "label": "💎 HARVINAINEN",
-  "category": "muu",
-  "condition": "Hyväksyttävä",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/SEuKUCtl9U",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-6-k-21/SEuKUCtl9U-d237-0.jpg",
-  "reasons": [
-   "taso B",
-   "box logo ×1.8",
-   "harvinainen: box logo",
-   "Sellpyn mediaani tälle brändille 71 €",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 18,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
-    "selviä käytön jälkiä/vikoja"
    ]
   }
  }
