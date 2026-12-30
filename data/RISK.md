@@ -9,8 +9,8 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1030 | 0% | 25% | 20% | 0% |
-| marktplaats.nl | 141 | 35% | 42% | 7% | 7% |
+| sellpy.fi | 1027 | 0% | 25% | 21% | 0% |
+| marktplaats.nl | 144 | 35% | 41% | 7% | 7% |
 | tori.fi | 99 | 43% | 45% | 0% | 99% |
 | blocket.se | 37 | 38% | 57% | 0% | 100% |
 | 2dehands.be | 35 | 31% | 51% | 0% | 11% |
@@ -23,10 +23,10 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 395 | 31% | 12% |
+| muu | 396 | 31% | 12% |
 | takki | 287 | 35% | 20% |
-| kengät | 192 | 57% | 26% |
-| asuste | 145 | 84% | 3% |
+| kengät | 194 | 57% | 26% |
+| asuste | 142 | 84% | 3% |
 | neule | 113 | 17% | 9% |
 | housut | 101 | 5% | 20% |
 | laukku | 66 | 56% | 12% |
@@ -40,17 +40,17 @@
 
 | brändi | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
+| Loro Piana | 9 | 100% | 0% |
 | Goyard | 15 | 100% | 0% |
 | Chanel | 13 | 100% | 8% |
 | Maison Margiela | 14 | 100% | 14% |
-| Loro Piana | 8 | 100% | 0% |
 | Celine | 13 | 100% | 8% |
 | Bottega Veneta | 9 | 100% | 11% |
 | Fendi | 4 | 100% | 25% |
 | Canada Goose | 63 | 95% | 8% |
 | Moncler | 62 | 94% | 10% |
 | Saint Laurent | 15 | 93% | 20% |
-| Arc'teryx | 134 | 93% | 1% |
+| Arc'teryx | 131 | 93% | 1% |
 | Valentino | 20 | 90% | 5% |
 | Balenciaga | 26 | 88% | 12% |
 | Hermès | 8 | 88% | 0% |
