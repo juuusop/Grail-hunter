@@ -1,7 +1,7 @@
 {
  "format": 2,
- "generated": 1798626417,
- "full_ts": 1798626417,
+ "generated": 1798630015,
+ "full_ts": 1798630015,
  "brands_hash": "da13f33efa0c",
  "codes": [
   "MEN-EU-52",
@@ -67,7 +67,7 @@
   ],
   "Comme des Garçons": [
    26,
-   1.509
+   1.508
   ],
   "Maison Margiela": [
    3,
@@ -135,7 +135,7 @@
   ],
   "Louis Vuitton": [
    6,
-   1.9
+   1.899
   ],
   "Dior": [
    19,
@@ -151,7 +151,7 @@
   ],
   "Brunello Cucinelli": [
    15,
-   1.783
+   1.782
   ],
   "Bottega Veneta": [
    5,
@@ -170,8 +170,8 @@
    1.562
   ],
   "Vivienne Westwood": [
-   23,
-   1.998
+   22,
+   1.957
   ],
   "Marsèll": [
    2,
@@ -191,7 +191,7 @@
   ],
   "Double RL": [
    1,
-   1.431
+   1.43
   ],
   "Marni": [
    5,
@@ -199,7 +199,7 @@
   ],
   "Agnona": [
    1,
-   1.551
+   1.55
   ],
   "Kiton": [
    6,
@@ -219,7 +219,7 @@
   ],
   "The North Face": [
    1372,
-   1.111
+   1.112
   ],
   "Oakley": [
    102,
@@ -227,23 +227,23 @@
   ],
   "Descente": [
    16,
-   0.849
+   0.848
   ],
   "Dolce & Gabbana": [
    117,
-   1.063
+   1.062
   ],
   "Klättermusen": [
    21,
    2.111
   ],
   "Stone Island": [
-   596,
-   1.136
+   595,
+   1.138
   ],
   "Salomon": [
    430,
-   1.219
+   1.218
   ],
   "Versace": [
    39,
@@ -275,7 +275,7 @@
   ],
   "Barbour": [
    551,
-   1.467
+   1.465
   ],
   "Acne Studios": [
    298,
@@ -298,7 +298,7 @@
    1.428
   ],
   "Carhartt": [
-   398,
+   395,
    1.527
   ],
   "Norrøna": [
@@ -311,7 +311,7 @@
   ],
   "Palace": [
    81,
-   1.707
+   1.714
   ],
   "R.M. Williams": [
    23,
@@ -325,13 +325,17 @@
    4,
    1.705
   ],
+  "BLK DNM": [
+   8,
+   0.945
+  ],
   "Schott NYC": [
    97,
    1.092
   ],
   "Jofama": [
    67,
-   1.02
+   1.019
   ],
   "Tigha": [
    119,
@@ -359,7 +363,7 @@
   ],
   "Maharishi": [
    4,
-   1.849
+   1.848
   ],
   "Dainese": [
    24,
@@ -367,7 +371,7 @@
   ],
   "Camperlab": [
    8,
-   1.557
+   1.556
   ],
   "Filson": [
    4,
@@ -376,10 +380,6 @@
   "Eat Dust": [
    5,
    1.506
-  ],
-  "BLK DNM": [
-   7,
-   1.015
   ],
   "Matchless": [
    3,
@@ -415,15 +415,15 @@
   ],
   "Ralph Lauren Purple Label": [
    4,
-   1.877
+   1.887
   ],
   "Crockett & Jones": [
    9,
-   1.899
+   1.898
   ],
   "Wales Bonner": [
    9,
-   1.731
+   1.73
   ],
   "Mfpen": [
    1,
@@ -435,7 +435,7 @@
   ],
   "Alden": [
    1,
-   1.572
+   1.571
   ],
   "Private White V.C.": [
    2,
@@ -455,7 +455,7 @@
   ],
   "Denim Tears": [
    20,
-   1.263
+   1.262
   ],
   "Casablanca": [
    23,
@@ -463,7 +463,7 @@
   ],
   "66 North": [
    44,
-   1.607
+   1.606
   ],
   "Stephan Schneider": [
    1,
@@ -487,11 +487,11 @@
   ],
   "Roberto Cavalli": [
    31,
-   1.276
+   1.275
   ],
   "Cactus Plant Flea Market": [
    3,
-   1.383
+   1.441
   ],
   "Costume National": [
    8,
@@ -515,11 +515,11 @@
   ],
   "Aimé Leon Dore": [
    54,
-   1.518
+   1.517
   ],
   "Jacquemus": [
    17,
-   1.842
+   1.841
   ],
   "Misbhv": [
    8,
@@ -535,7 +535,7 @@
   ],
   "Henrik Vibskov": [
    6,
-   1.526
+   1.525
   ],
   "JW Anderson": [
    11,
@@ -547,7 +547,7 @@
   ],
   "Heliot Emil": [
    3,
-   1.51
+   1.509
   ],
   "Hood by Air": [
    2,
@@ -594,8 +594,8 @@
    1.578
   ],
   "Supreme": [
-   152,
-   1.689
+   153,
+   1.698
   ],
   "Engineered Garments": [
    5,
@@ -615,7 +615,7 @@
   ],
   "Sacai": [
    1,
-   1.31
+   1.309
   ],
   "Canada Goose": [
    4,
@@ -663,7 +663,7 @@
   ],
   "Martine Rose": [
    1,
-   1.414
+   1.413
   ]
  },
  "sent": {
@@ -907,11 +907,11 @@
     "sana:kulunut ilme",
     "sana:raakareuna"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "BGRNSGDD6q",
-   "cool": 79.3,
+   "cool": 79.7,
    "kind": "nahkatakki",
    "brand": "BLK DNM",
    "raw_brand": "BLK DNM",
@@ -927,8 +927,8 @@
    "why": [
     "taso B, hype 3/5",
     "erikoista: asymmetrinen, biker, moottoripyörätakki, edgy",
-    "kysytty: 24 ♥, noin 5.0× merkin tavallinen taso",
-    "harvinainen: 7 kpl sun koossa ja budjetissa koko Sellpyssä",
+    "kysytty: 24 ♥, noin 5.4× merkin tavallinen taso",
+    "harvinainen: 8 kpl sun koossa ja budjetissa koko Sellpyssä",
     "hinta 52% arviosta (~174 €)",
     "🩹 pieni tahra (edessä)"
    ],
@@ -940,7 +940,7 @@
     "sana:moottoripyörätakki",
     "sana:edgy"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "1INvqtncEA",
@@ -973,7 +973,7 @@
     "sana:tekninen",
     "sana:yhteistyö"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "CNaHVRmwg2",
@@ -1004,7 +1004,7 @@
     "sana:metallinen",
     "sana:limited edition"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "jc0PFGsoUP",
@@ -1037,7 +1037,7 @@
     "sana:oversize",
     "sana:kirjailtu"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "66INBBzOhH",
@@ -1069,7 +1069,7 @@
     "sana:oversize",
     "sana:graafinen painatus"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "JYclmtocZi",
@@ -1097,7 +1097,7 @@
     "merkki:Raf Simons",
     "tyyppi:kengät"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "BzGAH6oSCU",
@@ -1127,7 +1127,7 @@
     "sana:sametti",
     "sana:Made in Japan"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "SIiEP6RnZ1",
@@ -1156,7 +1156,7 @@
     "sana:jun takahashi",
     "sana:yhteistyö"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "UIKwSAbOah",
@@ -1184,7 +1184,7 @@
     "tyyppi:kauluspaita",
     "sana:tartaani"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "WfRCzSaA8t",
@@ -1210,7 +1210,7 @@
     "merkki:Dior",
     "tyyppi:neule"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "qgSoEz2ntm",
@@ -1240,7 +1240,7 @@
     "sana:mohair",
     "sana:mohairsekoite"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "OhwflNe8Mk",
@@ -1260,7 +1260,7 @@
    "why": [
     "taso A, hype 4/5",
     "erikoista: jun takahashi",
-    "kysytty: 13 ♥, noin 2.0× merkin tavallinen taso",
+    "kysytty: 13 ♥, noin 1.9× merkin tavallinen taso",
     "harvinainen: 5 kpl sun koossa ja budjetissa koko Sellpyssä",
     "🩹 pieni reikä (kärki (kärjet))"
    ],
@@ -1269,7 +1269,7 @@
     "tyyppi:kengät",
     "sana:jun takahashi"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "sHwEagl9t0",
@@ -1300,7 +1300,7 @@
     "sana:jacquard",
     "sana:Made in Japan"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "GF7T31EtWD",
@@ -1327,7 +1327,7 @@
     "merkki:Hermès",
     "tyyppi:kauluspaita"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "NdrR4R6mLu",
@@ -1355,7 +1355,7 @@
     "sana:avantgarde",
     "sana:avant garde"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "TWU0V2FyEm",
@@ -1385,7 +1385,7 @@
     "sana:perhoslogo",
     "sana:Made in Japan"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "LSKwZ7JEta",
@@ -1412,7 +1412,7 @@
     "merkki:Dior",
     "tyyppi:kengät"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "jufIdbbFIB",
@@ -1440,7 +1440,7 @@
     "tyyppi:takki",
     "sana:tekninen"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "Gc3uT5HIDN",
@@ -1469,7 +1469,7 @@
     "sana:shearling",
     "sana:biker"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "IFZrob7ZiP",
@@ -1498,7 +1498,7 @@
     "sana:kirjailtu",
     "sana:graafinen painatus"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "96F0YQpsbV",
@@ -1524,7 +1524,7 @@
     "merkki:Saint Laurent",
     "tyyppi:takki"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "02peWJXpM9",
@@ -1550,7 +1550,7 @@
     "merkki:Thierry Mugler",
     "tyyppi:neule"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "ZyoFcPaWcA",
@@ -1578,7 +1578,7 @@
     "tyyppi:kauluspaita",
     "sana:palm angels"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "KfBBSG5TFc",
@@ -1608,11 +1608,11 @@
     "sana:oversize",
     "sana:grunge"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "EXoTaQ4RV7",
-   "cool": 61.8,
+   "cool": 61.7,
    "kind": "bleiseri",
    "brand": "Prada",
    "raw_brand": "Prada",
@@ -1635,7 +1635,7 @@
     "merkki:Prada",
     "tyyppi:bleiseri"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "dALXEjNeCx",
@@ -1663,7 +1663,7 @@
     "merkki:Rick Owens",
     "tyyppi:housut"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "5BiNLzSD6T",
@@ -1693,7 +1693,7 @@
     "sana:biker",
     "sana:moottoripyörätakki"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "NMAhcFCL5a",
@@ -1721,7 +1721,7 @@
     "merkki:Bottega Veneta",
     "tyyppi:saappaat"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "mB40jBCEnF",
@@ -1749,7 +1749,7 @@
     "sana:biker",
     "sana:moottoripyörätakki"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "2K5EHvbEqT",
@@ -1778,7 +1778,7 @@
     "sana:kokopainatus",
     "sana:graafinen painatus"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "JRZhLA8yrz",
@@ -1808,7 +1808,7 @@
     "tyyppi:nahkatakki",
     "sana:biker"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "OYvzeuTLkD",
@@ -1836,7 +1836,7 @@
     "sana:made in japan",
     "sana:4-bar stripe"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "sy20D96maF",
@@ -1866,7 +1866,7 @@
     "sana:mohairsekoite",
     "sana:oversize"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "G01XtQrZ11",
@@ -1896,7 +1896,7 @@
     "sana:moottoripyörätakki",
     "sana:edgy"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "1PaeUP8LKe",
@@ -1922,7 +1922,7 @@
     "merkki:Raf Simons",
     "tyyppi:sandaalit"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "fX5XjqWA9s",
@@ -1949,7 +1949,7 @@
     "merkki:Helmut Lang",
     "tyyppi:huppari"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "SjguQSEkCT",
@@ -1977,7 +1977,7 @@
     "tyyppi:liivi",
     "sana:made in japan"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "Xt5xjnQU5l",
@@ -2007,7 +2007,7 @@
     "sana:vintage",
     "sana:tekninen"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "EG7ICwNOEK",
@@ -2035,7 +2035,7 @@
     "tyyppi:kengät",
     "sana:yhteistyö"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "oYiD4DfGO2",
@@ -2062,35 +2062,7 @@
     "merkki:John Galliano",
     "tyyppi:kengät"
    ],
-   "ts": 1798626417
-  },
-  {
-   "id": "ArBHYLaswQ",
-   "cool": 59.4,
-   "kind": "neule",
-   "brand": "Vivienne Westwood",
-   "raw_brand": "Vivienne Westwood",
-   "type": "Neuletakki",
-   "model": "",
-   "price": 35.5,
-   "value": 108,
-   "size": "MEN-INT-L",
-   "condition": "Hyvä",
-   "fav": 40,
-   "link": "https://www.sellpy.fi/item/ArBHYLaswQ",
-   "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/ArBHYLaswQ-56cb-0.jpg",
-   "why": [
-    "taso B, hype 4/5",
-    "erikoista: kirjailtu",
-    "kysytty: 40 ♥, noin 2.9× merkin tavallinen taso",
-    "hinta 33% arviosta (~108 €)"
-   ],
-   "feats": [
-    "merkki:Vivienne Westwood",
-    "tyyppi:neule",
-    "sana:kirjailtu"
-   ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "6vWlRmnJrv",
@@ -2118,7 +2090,7 @@
     "tyyppi:saappaat",
     "sana:edgy"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "VUXXSRHq8h",
@@ -2146,7 +2118,7 @@
     "tyyppi:t-paita",
     "sana:graafinen painatus"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "wuBXvzdoaD",
@@ -2174,7 +2146,7 @@
     "merkki:Heliot Emil",
     "tyyppi:housut"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "DId65juOpO",
@@ -2202,7 +2174,7 @@
     "sana:leveät lahkeet",
     "sana:vintage"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "Gx2xNV95Em",
@@ -2231,7 +2203,7 @@
     "tyyppi:kauluspaita",
     "sana:moniraitainen"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "EzU61yCNLz",
@@ -2257,7 +2229,7 @@
     "merkki:Prada",
     "tyyppi:kauluspaita"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "g4UGtowHM7",
@@ -2287,7 +2259,7 @@
     "sana:biker-tyyli",
     "sana:moottoripyörätakki"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "UyKX6CEu0A",
@@ -2315,7 +2287,7 @@
     "sana:samettitakki",
     "sana:sametti"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "kuipGD6mDi",
@@ -2341,7 +2313,7 @@
     "merkki:Hermès",
     "tyyppi:kauluspaita"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "2bhEPFi7i4",
@@ -2370,7 +2342,7 @@
     "sana:oversize",
     "sana:sotilastyyli"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "asViXf9Xdw",
@@ -2397,7 +2369,7 @@
     "merkki:Loro Piana",
     "tyyppi:kauluspaita"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "mFJGG2bEjh",
@@ -2411,19 +2383,19 @@
    "value": 230,
    "size": "MEN-INT-XXL",
    "condition": "Hyvä",
-   "fav": 63,
+   "fav": 64,
    "link": "https://www.sellpy.fi/item/mFJGG2bEjh",
    "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-21/FStP5EhVdK-784f-0.jpg",
    "why": [
     "taso B, hype 5/5",
-    "kysytty: 63 ♥, noin 7.4× merkin tavallinen taso",
+    "kysytty: 64 ♥, noin 7.4× merkin tavallinen taso",
     "hinta 48% arviosta (~230 €)"
    ],
    "feats": [
     "merkki:Arc'teryx",
     "tyyppi:takki"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "l6PuFmGeGK",
@@ -2454,7 +2426,7 @@
     "sana:moottoripyörätakki",
     "sana:edgy"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "ED9cMAxLid",
@@ -2486,7 +2458,7 @@
     "sana:vahattu",
     "sana:sotilastyyli"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "BAj7ZJNvfc",
@@ -2515,7 +2487,7 @@
     "sana:limited edition",
     "sana:tupla-swoosh"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "waW36w7d80",
@@ -2541,7 +2513,7 @@
     "merkki:Loewe",
     "tyyppi:t-paita"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "fnD0bHCMKA",
@@ -2569,7 +2541,7 @@
     "tyyppi:kengät",
     "sana:gore-tex"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
   },
   {
    "id": "TAKL01hhKO",
@@ -2597,7 +2569,35 @@
     "merkki:Loro Piana",
     "tyyppi:housut"
    ],
-   "ts": 1798626417
+   "ts": 1798630015
+  },
+  {
+   "id": "3qRM3GBL8A",
+   "cool": 57.3,
+   "kind": "takki",
+   "brand": "Descente",
+   "raw_brand": "Descente",
+   "type": "Hiihtotakki",
+   "model": "",
+   "price": 63.0,
+   "value": 128,
+   "size": "MEN-EU-56",
+   "condition": "Erittäin hyvä",
+   "fav": 10,
+   "link": "https://www.sellpy.fi/item/3qRM3GBL8A",
+   "image": "https://prod.images.sellpy.net/photoRobot-standard-7-k-2/3qRM3GBL8A-1c66-0.jpg",
+   "why": [
+    "taso B, hype 3/5",
+    "erikoista: tekninen",
+    "kysytty: 10 ♥, noin 2.8× merkin tavallinen taso",
+    "hinta 49% arviosta (~128 €)"
+   ],
+   "feats": [
+    "merkki:Descente",
+    "tyyppi:takki",
+    "sana:tekninen"
+   ],
+   "ts": 1798630015
   }
  ]
 }
