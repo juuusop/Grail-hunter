@@ -1,5 +1,56 @@
 [
  {
+  "id": "EB28fd1gG3",
+  "raw_brand": "Vailent",
+  "type": "Neulepaita",
+  "price": 22.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-6-k-15/EB28fd1gG3-1295-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-6-k-15/EB28fd1gG3-1295-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/EB28fd1gG3-8f52.jpg",
+   "https://prod.images.sellpy.net/phone-images/EB28fd1gG3-93ea.jpg"
+  ],
+  "text_score": 3.0,
+  "why": [
+   "materiaali: villa, merino",
+   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
+  ],
+  "clip_guess": "Helmut Lang",
+  "clip_sim": 0.055,
+  "prompt": "Rick Owens",
+  "prompt_sim": 0.017,
+  "combined": 7.81,
+  "link": "https://www.sellpy.fi/item/EB28fd1gG3",
+  "size": "MEN-INT-L",
+  "condition": "Erittäin hyvä"
+ },
+ {
+  "id": "G7GkHKD9cq",
+  "raw_brand": "Double a by Wood Wood",
+  "type": "Neulepaita",
+  "price": 36.0,
+  "images": [
+   "https://prod.images.sellpy.net/photoRobot-standard-1-k-9/G7GkHKD9cq-c3f3-0.jpg",
+   "https://prod.images.sellpy.net/photoRobot-standard-1-k-9/G7GkHKD9cq-c3f3-180.jpg",
+   "https://prod.images.sellpy.net/phone-images/G7GkHKD9cq-1972.jpg",
+   "https://prod.images.sellpy.net/phone-images/G7GkHKD9cq-28fc.jpg",
+   "https://prod.images.sellpy.net/phone-images/G7GkHKD9cq-2bda.jpg"
+  ],
+  "text_score": 4.0,
+  "why": [
+   "materiaali: villa, merino",
+   "valmistettu: IT"
+  ],
+  "clip_guess": "C.P. Company",
+  "clip_sim": 0.033,
+  "prompt": "Kapital",
+  "prompt_sim": 0.013,
+  "combined": 5.56,
+  "link": "https://www.sellpy.fi/item/G7GkHKD9cq",
+  "size": "MEN-INT-L",
+  "condition": "Erittäin hyvä"
+ },
+ {
   "id": "CO2qsoYoGH",
   "raw_brand": "ESPRIT",
   "type": "Naisten takki",
@@ -10205,57 +10256,5 @@
   "link": "https://www.sellpy.fi/item/Kz2g9ke7cs",
   "size": "WMN-EU-44/46",
   "condition": "Erittäin hyvä"
- },
- {
-  "id": "J2jzOXMrAY",
-  "raw_brand": "Principles",
-  "type": "Yläosa",
-  "price": 7.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-2-k-13/rEzZj2BYy6-43c2-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-2-k-13/rEzZj2BYy6-43c2-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/rEzZj2BYy6-3b23.jpg",
-   "https://prod.images.sellpy.net/phone-images/rEzZj2BYy6-447e.jpg",
-   "https://prod.images.sellpy.net/phone-images/rEzZj2BYy6-4722.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: silkki",
-   "Sellpyn hintaluokka 3/6 mutta laatusignaaleja"
-  ],
-  "clip_guess": "Dries Van Noten",
-  "clip_sim": 0.115,
-  "prompt": "Jean Paul Gaultier",
-  "prompt_sim": 0.068,
-  "combined": 3.76,
-  "link": "https://www.sellpy.fi/item/J2jzOXMrAY",
-  "size": "WMN-EU-44",
-  "condition": "Erittäin hyvä"
- },
- {
-  "id": "kgflTi8IXR",
-  "raw_brand": "Karl Lagerfeld",
-  "type": "Kaulahuivi",
-  "price": 9.0,
-  "images": [
-   "https://prod.images.sellpy.net/photoRobot-standard-17-l-1/fHnYxcx7fu-4936-0.jpg",
-   "https://prod.images.sellpy.net/photoRobot-standard-17-l-1/fHnYxcx7fu-4936-180.jpg",
-   "https://prod.images.sellpy.net/phone-images/fHnYxcx7fu-ff47.jpg",
-   "https://prod.images.sellpy.net/phone-images/fHnYxcx7fu-01b6.jpg",
-   "https://prod.images.sellpy.net/phone-images/fHnYxcx7fu-0c7d.jpg"
-  ],
-  "text_score": 2.5,
-  "why": [
-   "materiaali: villa",
-   "muoto: pitkä"
-  ],
-  "clip_guess": "Vivienne Westwood",
-  "clip_sim": 0.109,
-  "prompt": "Yohji Yamamoto",
-  "prompt_sim": 0.066,
-  "combined": 3.62,
-  "link": "https://www.sellpy.fi/item/kgflTi8IXR",
-  "size": "",
-  "condition": "Hyvä"
  }
 ]
