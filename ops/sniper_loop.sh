@@ -9,6 +9,7 @@ start=$(date +%s)
 deadline=$((start + LOOP_MIN * 60))
 i=0
 git config user.name "grail-hunter-bot"
+git config merge.finds.driver "python ops/merge_finds.py %O %A %B"   # keep finds of parallel jobs
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 while :; do
   i=$((i + 1))
