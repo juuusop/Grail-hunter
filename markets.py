@@ -16,6 +16,7 @@ import re
 import sys
 import time
 from dataclasses import dataclass, field
+from urllib.parse import urlsplit
 
 import requests
 
@@ -98,8 +99,21 @@ class TextBrandFinder:
 
 
 # ---------------------------------------------------------------- sources
+_silent: dict[str, int] = {}   # host → timeouts in a row
+
+
 def _get(url, **kw):
-    r = requests.get(url, headers=UA, timeout=25, **kw)
+    """A site that does not answer twice in a row is left alone for the rest of the run. Tradera ignores GitHub's
+    machines completely (30.12.2026), and waiting 25 s for every query was most of the job's runtime."""
+    host = urlsplit(url).netloc
+    if _silent.get(host, 0) >= 2:
+        raise RuntimeError(f"{host} does not answer, skipped for this run")
+    try:
+        r = requests.get(url, headers=UA, timeout=20, **kw)
+    except requests.Timeout:
+        _silent[host] = _silent.get(host, 0) + 1
+        raise
+    _silent[host] = 0
     r.raise_for_status()
     return r
 
@@ -263,7 +277,7 @@ def to_hit(L: Listing, brand_name: str) -> dict:
 
 
 def read_sources(plan: list[tuple]) -> list[Listing]:
-    """Different sites side by side, each with its own pause between requests: 11 min → about 2."""
+    """Different sites side by side, each with its own pause between requests."""
     from concurrent.futures import ThreadPoolExecutor
 
     def one(job):

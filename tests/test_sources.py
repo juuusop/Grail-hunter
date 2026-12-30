@@ -57,3 +57,20 @@ def test_sulle_files_for_the_private_atlas(tmp_path):
     assert "im" not in js["items"][3] and js["items"][0]["im"] == [0, 0] and js["items"][17]["im"] == [1, 0]
     assert sorted(p.name for p in (out / "su").iterdir()) == ["s0.webp", "s1.webp"] and "stats" not in js
     assert not any(k in d for d in js["items"] for k in ("feats", "ts", "image", "_u"))
+
+
+def test_a_silent_site_is_left_alone(monkeypatch):
+    calls = []
+
+    def get(url, **kw):
+        calls.append(url)
+        if "tradera" in url:
+            raise M.requests.ReadTimeout("no answer")
+        return type("R", (), {"raise_for_status": lambda self: None})()
+    monkeypatch.setattr(M.requests, "get", get)
+    monkeypatch.setattr(M, "_silent", {})
+    for _ in range(6):
+        with pytest.raises(Exception):
+            M._get("https://www.tradera.com/search")
+        M._get("https://www.tori.fi/search")
+    assert sum("tradera" in u for u in calls) == 2 and sum("tori" in u for u in calls) == 6
