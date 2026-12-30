@@ -23,7 +23,7 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 399 | 31% | 12% |
+| muu | 399 | 31% | 13% |
 | takki | 291 | 35% | 20% |
 | kengät | 188 | 57% | 27% |
 | asuste | 146 | 84% | 3% |
@@ -57,8 +57,8 @@
 | Valentino | 20 | 85% | 5% |
 | Stone Island | 11 | 82% | 45% |
 | Prada | 21 | 81% | 19% |
+| Dior | 36 | 81% | 8% |
 | Gucci | 15 | 80% | 20% |
-| Dior | 35 | 80% | 6% |
 | Supreme | 14 | 79% | 43% |
 | Dolce & Gabbana | 6 | 67% | 33% |
 | Yves Saint Laurent | 15 | 67% | 27% |

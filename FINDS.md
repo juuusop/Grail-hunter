@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 30.12.2026 03:52 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 30.12.2026 05:56 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 30.12.2026 03:52 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/6f90zwFbqg"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-9/cp5ee5Bfdk-1a7e-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Dior](https://www.sellpy.fi/item/6f90zwFbqg)**<br>Christian Dior Silmälasit CD3145 | **31 €**<br>arvio ~90 €<br>🟡 feikkiriski 27 · 🩹 kunto: kulunut | 2.89 | muu<br>- | 30.12. 05:56 |
 | <a href="https://www.dba.dk/recommerce/forsale/item/27967740"><img src="https://images.dbastatic.dk/dynamic/default/item/27967740/1a2d7477-2958-42a2-956e-7aad1434a616" width="90"></a> | ✅ DIILI<br>**[Balenciaga · DBA 🇩🇰](https://www.dba.dk/recommerce/forsale/item/27967740)**<br>Balenciaga Speed Trainer sneakers, sort og lysegrå, 2 par | **138 €**<br>arvio ~293 €<br>kate ~-31 €<br>⚠️ feikkiriski 52 | 2.11 | kengät<br>- | 30.12. 03:52 |
 | <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2481990945-balenciaga-arena-high-top-sneakers-zwart-maat-43"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/14156053-d1f2-406f-97b6-6a3c2b1a9e63?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Balenciaga · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2481990945-balenciaga-arena-high-top-sneakers-zwart-maat-43)**<br>Balenciaga Arena High-top sneakers zwart – maat 43 | **120 €**<br>arvio ~308 €<br>kate ~-7 €<br>⚠️ feikkiriski 52 | 2.57 | kengät<br>SHOES-EU-43 | 30.12. 03:52 |
 | <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2482295197-on-running-x-loewe-cloudtilt-triple-black-nieuw-41-en-42"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4109a306-0fdc-4fb9-8b8c-eb9f9e07f73f?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Loewe · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2482295197-on-running-x-loewe-cloudtilt-triple-black-nieuw-41-en-42)**<br>On Running x Loewe Cloudtilt Triple Black – Nieuw – 41 en 42 | **90 €**<br>arvio ~323 €<br>kate ~28 €<br>⚠️ feikkiriski 65 | 3.6 | kengät<br>- | 30.12. 03:52 |
@@ -110,4 +111,3 @@ Päivitetty 30.12.2026 03:52 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.tori.fi/recommerce/forsale/item/51673127"><img src="https://img.tori.net/dynamic/default/item/51673127/8593e390-3680-498b-bb97-fdec6f519e87" width="90"></a> | 🔥 KOVA DIILI<br>**[Jean Paul Gaultier](https://www.tori.fi/recommerce/forsale/item/51673127)**<br>Jean Paul Gaultier Kalvosinnapit | **47 €**<br>arvio ~120 €<br>kate ~-74 €<br>🟡 feikkiriski 40 | 2.55 | muu<br>- | 29.12. 18:04 |
 | <a href="https://www.sellpy.fi/item/wcEuAia7FO"><img src="https://prod.images.sellpy.net/photoRobot-hanging-9-k-7/wcEuAia7FO-db20-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Oscar Jacobson](https://www.sellpy.fi/item/wcEuAia7FO)**<br>Oscar Jacobson Puvunhousut | **11 €**<br>arvio ~38 €<br>kate ~1 €<br>🩹 kunto: kulunut | 3.44 | housut<br>MEN-EU-54 | 29.12. 16:49 |
 | <a href="https://www.sellpy.fi/item/pOheAXxJ1i"><img src="https://prod.images.sellpy.net/photoRobot-standard-4-k-2/EFzkVfK5fU-fa7a-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/pOheAXxJ1i)**<br>New Balance Collegepaita | **31 €** (oli 33)<br>arvio ~80 € | 2.59 | huppari<br>MEN-INT-L | 29.12. 16:39 |
-| <a href="https://www.sellpy.fi/item/ls0eDuD277"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-9/zepMVQhh20-fae4-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Bally](https://www.sellpy.fi/item/ls0eDuD277)**<br>Bally Olkalaukku | **42 €**<br>arvio ~131 €<br>kate ~19 € | 3.11 | laukku<br>- | 29.12. 16:39 |

@@ -1,5 +1,45 @@
 [
  {
+  "id": "6f90zwFbqg",
+  "brand": "Dior",
+  "title": "Christian Dior Silmälasit CD3145",
+  "price": 31.0,
+  "value": 90,
+  "score": 2.89,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Hyväksyttävä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/6f90zwFbqg",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-13-k-9/cp5ee5Bfdk-1a7e-single.jpg",
+  "reasons": [
+   "🩹 paha haju",
+   "taso A",
+   "Sellpyn mediaani tälle brändille 131 €",
+   "Japanissa myyty (muu) mediaani 9 € (n=8)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798610164,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 27,
+   "fake_level": "keski",
+   "cond": "kulunut",
+   "why": [
+    "paljon väärennetty brändi",
+    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "blocket-29274575",
   "brand": "Saint Laurent · Blocket 🇸🇪",
   "title": "Svarta Saint Laurent boots",
@@ -59504,43 +59544,6 @@
    "brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa)",
    "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
    "osto 17 € + toimitus = 23 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "RLwDYXycsB",
-  "brand": "Marimekko",
-  "title": "Marimekko Salaatinottimet",
-  "price": 15.0,
-  "value": 36,
-  "score": 2.4,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/RLwDYXycsB",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-13-k-6/RLwDYXycsB-e8d2-single.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 67 €",
-   "⚠️ kate ~-4 € (ROI -19%, myy vinted ~19 €; brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 19,
-  "profit": -4,
-  "roi": -0.19,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~27 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~19 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
-   "osto 15 € + toimitus = 21 €"
   ],
   "risk": {
    "fake": 1,
