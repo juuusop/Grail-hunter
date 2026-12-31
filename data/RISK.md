@@ -9,8 +9,8 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1024 | 0% | 23% | 21% | 0% |
-| marktplaats.nl | 141 | 33% | 42% | 7% | 6% |
+| sellpy.fi | 1025 | 0% | 23% | 21% | 0% |
+| marktplaats.nl | 140 | 33% | 42% | 6% | 6% |
 | tori.fi | 99 | 44% | 45% | 0% | 99% |
 | blocket.se | 37 | 35% | 57% | 0% | 100% |
 | 2dehands.be | 33 | 33% | 48% | 0% | 12% |
@@ -24,8 +24,8 @@
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
 | muu | 397 | 31% | 12% |
-| takki | 284 | 35% | 19% |
-| kengät | 190 | 56% | 26% |
+| takki | 285 | 35% | 19% |
+| kengät | 189 | 56% | 26% |
 | asuste | 131 | 82% | 3% |
 | neule | 114 | 17% | 9% |
 | housut | 100 | 5% | 20% |
@@ -44,7 +44,7 @@
 | Goyard | 14 | 100% | 0% |
 | Chanel | 12 | 100% | 8% |
 | Celine | 13 | 100% | 8% |
-| Bottega Veneta | 7 | 100% | 14% |
+| Bottega Veneta | 6 | 100% | 0% |
 | Fendi | 4 | 100% | 25% |
 | Canada Goose | 60 | 95% | 8% |
 | Maison Margiela | 17 | 94% | 12% |

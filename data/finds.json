@@ -1,5 +1,45 @@
 [
  {
+  "id": "QCzYJyrBhl",
+  "brand": "Oscar Jacobson",
+  "title": "Oscar Jacobson Bleiseri Jason",
+  "price": 15.0,
+  "value": 60,
+  "score": 4.03,
+  "label": "🚨 INSANE",
+  "category": "takki",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-EU-56",
+  "link": "https://www.sellpy.fi/item/QCzYJyrBhl",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-10/QCzYJyrBhl-8db5-0.jpg",
+  "reasons": [
+   "🩹 värjäytynyt (kaulus/ pääntie), likainen (sisällä)",
+   "taso D",
+   "Sellpyn mediaani tälle brändille 36 €",
+   "kate ~7 € (ROI 36%, myy vinted ~31 €; brändiarvio ~45 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798728330,
+  "resale": 31,
+  "profit": 7,
+  "roi": 0.36,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~45 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~31 € → käteen ~28 € kulujen ja tinkimisen jälkeen",
+   "osto 15 € + toimitus = 21 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "mySEW4TTnn",
   "brand": "Salomon",
   "title": "Salomon Polvisuoja Gel",
@@ -59413,53 +59453,6 @@
     "paljon väärennetty brändi",
     "kengät: väärennetyimpiä tuotetyyppejä",
     "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2470896091",
-  "brand": "Bottega Veneta · Marktplaats 🇳🇱",
-  "title": "Bottega Veneta Puddle Lace-Up Boots - Beige",
-  "price": 140.0,
-  "value": 353,
-  "score": 2.52,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Gedragen",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-dames/schoenen/m2470896091-bottega-veneta-puddle-lace-up-boots-beige",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7199e971-7e24-465e-83fa-b070e7ef6dc8?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "veneta ×1.2",
-   "puddle ×1.2",
-   "Sellpyn mediaani tälle brändille 150 €",
-   "Japanissa myyty (kengät) mediaani 70 € (n=8)",
-   "⚠️ kate ~-123 € (ROI -88%, myy grailed ~26 €; Yahoo JP toteutuneet (kengät): mediaani 70 €, p25 21 € (n=8) → geneerinen ~46 € × 1.15 EU-taso)",
-   "120 EUR + ~20 € posti = 140 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795861544,
-  "resale": 26,
-  "profit": -123,
-  "roi": -0.88,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 70 €, p25 21 € (n=8) → geneerinen ~46 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~26 € → käteen ~17 € kulujen ja tinkimisen jälkeen",
-   "osto 140 € + toimitus = 140 €"
-  ],
-  "risk": {
-   "fake": 52,
-   "fake_level": "korkea",
-   "cond": "kulunut",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta",
-    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
    ]
   }
  }
