@@ -1,5 +1,86 @@
 [
  {
+  "id": "PVQ7AF9CYa",
+  "brand": "The North Face",
+  "title": "The North Face Fleece-takki",
+  "price": 24.0,
+  "value": 56,
+  "score": 2.33,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "Hyväksyttävä",
+  "size": "WMN-INT-XL",
+  "link": "https://www.sellpy.fi/item/PVQ7AF9CYa",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-6/PVQ7AF9CYa-883d-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 42 €",
+   "⚠️ kate ~-3 € (ROI -12%, myy vinted ~29 €; brändiarvio ~42 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798757183,
+  "resale": 29,
+  "profit": -3,
+  "roi": -0.12,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~42 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~29 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
+   "osto 24 € + toimitus = 30 €"
+  ],
+  "risk": {
+   "fake": 8,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
+  "id": "bpdSHKC42G",
+  "brand": "Jean Paul Gaultier",
+  "title": "Jean Paul Gaultier Kynähame",
+  "price": 39.0,
+  "value": 103,
+  "score": 2.63,
+  "label": "📉 🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "WMN-EU-46",
+  "link": "https://www.sellpy.fi/item/bpdSHKC42G",
+  "image": "https://prod.images.sellpy.net/photoRobot-hanging-27-l-4/bpdSHKC42G-9c2a-0.jpg",
+  "reasons": [
+   "hinta laski 40 → 39 €",
+   "🩹 pieni ratkennut sauma (sisällä), pieni tahra (edessä)",
+   "taso A",
+   "Sellpyn mediaani tälle brändille 98 €",
+   "Japanissa myyty (muu) mediaani 53 € (n=47)",
+   "⚠️ kate ~-18 € (ROI -39%, myy grailed ~40 €; Yahoo JP toteutuneet (muu): mediaani 53 €, p25 28 € (n=47) → geneerinen ~40 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": 40.0,
+  "ts": 1798757183,
+  "resale": 40,
+  "profit": -18,
+  "roi": -0.39,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 53 €, p25 28 € (n=47) → geneerinen ~40 € × 1.15 EU-taso",
+   "myynti grailed ~40 € → käteen ~27 € kulujen ja tinkimisen jälkeen",
+   "osto 39 € + toimitus = 45 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "tori-47586130",
   "brand": "Arc'teryx · Tori",
   "title": "Arc’teryx Cerium untuvatakki",
@@ -59344,93 +59425,6 @@
    "cond": "kulunut",
    "why": [
     "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "tori-50424525",
-  "brand": "Saint Laurent · Tori",
-  "title": "Saint laurent kengät",
-  "price": 85.0,
-  "value": 293,
-  "score": 3.44,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50424525",
-  "image": "https://img.tori.net/dynamic/default/item/50424525/4d95addd-c029-470c-a6ff-edc9f1c22e79",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 153 €",
-   "Japanissa myyty mediaani 17 € (n=72)",
-   "kate ~15 € (ROI 16%, myy grailed ~154 €; brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795861544,
-  "resale": 154,
-  "profit": 15,
-  "roi": 0.16,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~220 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~154 € → käteen ~107 € kulujen ja tinkimisen jälkeen",
-   "osto 85 € + toimitus = 92 €"
-  ],
-  "risk": {
-   "fake": 65,
-   "fake_level": "korkea",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tori-50270484",
-  "brand": "Loewe · Tori",
-  "title": "Loewe neule M kirjava",
-  "price": 85.0,
-  "value": 209,
-  "score": 2.46,
-  "label": "✅ DIILI",
-  "category": "neule",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50270484",
-  "image": "https://img.tori.net/dynamic/default/item/50270484/98514a08-3c84-48ca-ba57-b5c865a36ce6",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 160 €",
-   "Japanissa myyty mediaani 97 € (n=94)",
-   "⚠️ kate ~-16 € (ROI -17%, myy grailed ~110 €; brändiarvio ~157 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795861544,
-  "resale": 110,
-  "profit": -16,
-  "roi": -0.17,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~157 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~110 € → käteen ~76 € kulujen ja tinkimisen jälkeen",
-   "osto 85 € + toimitus = 92 €"
-  ],
-  "risk": {
-   "fake": 28,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
    ]
   }
  }

@@ -1,6 +1,6 @@
 # Feikki- ja kuntoriski löydöissä
 
-1376 löytöä (data/finds.json). Heuristiikka: risk.py.
+1375 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **9%**, keskitaso: 28%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
@@ -9,9 +9,9 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1027 | 0% | 23% | 21% | 0% |
+| sellpy.fi | 1028 | 0% | 23% | 21% | 0% |
 | marktplaats.nl | 139 | 32% | 42% | 7% | 6% |
-| tori.fi | 96 | 47% | 43% | 0% | 99% |
+| tori.fi | 94 | 47% | 43% | 0% | 99% |
 | blocket.se | 37 | 35% | 57% | 0% | 100% |
 | 2dehands.be | 33 | 33% | 48% | 0% | 12% |
 | emmy.fi | 18 | 0% | 22% | 0% | 0% |
@@ -24,10 +24,10 @@
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
 | muu | 396 | 30% | 12% |
-| takki | 285 | 35% | 20% |
-| kengät | 188 | 55% | 26% |
+| takki | 286 | 35% | 20% |
+| kengät | 187 | 55% | 26% |
 | asuste | 131 | 82% | 3% |
-| neule | 114 | 17% | 9% |
+| neule | 113 | 16% | 9% |
 | housut | 100 | 5% | 20% |
 | laukku | 67 | 54% | 12% |
 | t-paita | 30 | 43% | 50% |
@@ -48,15 +48,15 @@
 | Fendi | 4 | 100% | 25% |
 | Canada Goose | 61 | 95% | 10% |
 | Maison Margiela | 16 | 94% | 12% |
-| Saint Laurent | 15 | 93% | 20% |
 | Moncler | 59 | 93% | 10% |
+| Saint Laurent | 14 | 93% | 21% |
 | Arc'teryx | 120 | 92% | 1% |
 | Valentino | 21 | 90% | 5% |
 | Balenciaga | 26 | 88% | 12% |
 | Hermès | 8 | 88% | 0% |
-| Loewe | 7 | 86% | 0% |
 | Supreme | 13 | 85% | 38% |
 | Givenchy | 6 | 83% | 33% |
+| Loewe | 6 | 83% | 0% |
 | Prada | 23 | 83% | 17% |
 | Stone Island | 11 | 82% | 45% |
 | Dior | 36 | 81% | 8% |
