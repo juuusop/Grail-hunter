@@ -1,7 +1,7 @@
 {
  "format": 2,
- "generated": 1798682080,
- "full_ts": 1798680880,
+ "generated": 1798684481,
+ "full_ts": 1798684481,
  "brands_hash": "da13f33efa0c",
  "codes": [
   "MEN-EU-52",
@@ -59,7 +59,7 @@
  "stats": {
   "Helmut Lang": [
    39,
-   1.57
+   1.569
   ],
   "Issey Miyake": [
    2,
@@ -67,7 +67,7 @@
   ],
   "Comme des Garçons": [
    26,
-   1.509
+   1.51
   ],
   "Maison Margiela": [
    3,
@@ -89,9 +89,13 @@
    1,
    1.685
   ],
+  "Jean Paul Gaultier": [
+   1,
+   1.646
+  ],
   "Rick Owens": [
    2,
-   1.967
+   1.963
   ],
   "Gucci": [
    40,
@@ -103,15 +107,15 @@
   ],
   "Jil Sander": [
    19,
-   1.705
+   1.704
   ],
   "Prada": [
    98,
-   1.36
+   1.359
   ],
   "Massimo Alba": [
    10,
-   1.672
+   1.671
   ],
   "Loro Piana": [
    16,
@@ -175,7 +179,7 @@
   ],
   "Loewe": [
    3,
-   1.957
+   1.956
   ],
   "Celine": [
    1,
@@ -183,7 +187,7 @@
   ],
   "Dries Van Noten": [
    4,
-   1.543
+   1.542
   ],
   "Double RL": [
    1,
@@ -199,7 +203,7 @@
   ],
   "Kiton": [
    6,
-   1.956
+   1.955
   ],
   "Fendi": [
    4,
@@ -219,11 +223,11 @@
   ],
   "Oakley": [
    103,
-   1.435
+   1.438
   ],
   "Descente": [
    16,
-   0.858
+   0.857
   ],
   "Dolce & Gabbana": [
    117,
@@ -234,12 +238,12 @@
    2.084
   ],
   "Stone Island": [
-   596,
-   1.141
+   594,
+   1.138
   ],
   "Salomon": [
    431,
-   1.229
+   1.231
   ],
   "Versace": [
    39,
@@ -255,15 +259,15 @@
   ],
   "WTAPS": [
    3,
-   1.653
+   1.652
   ],
   "C.P. Company": [
    143,
-   1.211
+   1.213
   ],
   "Moncler": [
    133,
-   1.453
+   1.454
   ],
   "Burberry": [
    273,
@@ -278,8 +282,8 @@
    1.177
   ],
   "Stüssy": [
-   364,
-   1.355
+   363,
+   1.35
   ],
   "Our Legacy": [
    91,
@@ -287,7 +291,7 @@
   ],
   "Brioni": [
    41,
-   1.428
+   1.427
   ],
   "Max Mara": [
    1,
@@ -306,12 +310,16 @@
    1.787
   ],
   "Palace": [
-   76,
-   1.734
+   78,
+   1.757
   ],
   "R.M. Williams": [
    23,
    1.224
+  ],
+  "Isabel Marant": [
+   4,
+   1.564
   ],
   "Brain Dead": [
    4,
@@ -335,7 +343,7 @@
   ],
   "Tigha": [
    119,
-   1.166
+   1.167
   ],
   "Nike ACG": [
    69,
@@ -371,7 +379,7 @@
   ],
   "Eat Dust": [
    5,
-   1.509
+   1.508
   ],
   "Matchless": [
    3,
@@ -383,7 +391,7 @@
   ],
   "Levi's Engineered Jeans": [
    10,
-   1.649
+   1.648
   ],
   "Suicoke": [
    5,
@@ -399,7 +407,7 @@
   ],
   "Nigel Cabourn": [
    9,
-   1.432
+   1.485
   ],
   "Cesare Attolini": [
    2,
@@ -463,7 +471,7 @@
   ],
   "66 North": [
    43,
-   1.578
+   1.577
   ],
   "Stephan Schneider": [
    1,
@@ -479,15 +487,15 @@
   ],
   "Sunflower": [
    14,
-   1.576
+   1.575
   ],
   "Montbell": [
    1,
    1.618
   ],
   "Roberto Cavalli": [
-   30,
-   1.281
+   31,
+   1.275
   ],
   "Cactus Plant Flea Market": [
    3,
@@ -515,11 +523,11 @@
   ],
   "Aimé Leon Dore": [
    54,
-   1.522
+   1.521
   ],
   "Jacquemus": [
    17,
-   1.848
+   1.847
   ],
   "Misbhv": [
    8,
@@ -547,7 +555,7 @@
   ],
   "Hood by Air": [
    2,
-   2.003
+   2.004
   ],
   "Ambush": [
    5,
@@ -567,7 +575,7 @@
   ],
   "Amiri": [
    4,
-   1.43
+   1.429
   ],
   "Telfar": [
    1,
@@ -585,17 +593,13 @@
    1,
    1.041
   ],
-  "Isabel Marant": [
-   3,
-   1.408
-  ],
   "Greg Lauren": [
    1,
-   1.577
+   1.576
   ],
   "Supreme": [
    155,
-   1.661
+   1.66
   ],
   "Engineered Garments": [
    5,
@@ -611,7 +615,7 @@
   ],
   "Needles": [
    12,
-   1.742
+   1.741
   ],
   "Sacai": [
    1,
@@ -955,7 +959,7 @@
     "sana:kulunut ilme",
     "sana:raakareuna"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "BGRNSGDD6q",
@@ -988,7 +992,7 @@
     "sana:moottoripyörätakki",
     "sana:edgy"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "1INvqtncEA",
@@ -1021,7 +1025,7 @@
     "sana:tekninen",
     "sana:yhteistyö"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "CNaHVRmwg2",
@@ -1052,11 +1056,11 @@
     "sana:metallinen",
     "sana:limited edition"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "jc0PFGsoUP",
-   "cool": 73.4,
+   "cool": 73.3,
    "kind": "t-paita",
    "brand": "Raf Simons",
    "raw_brand": "Raf Simons",
@@ -1085,7 +1089,7 @@
     "sana:oversize",
     "sana:kirjailtu"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "66INBBzOhH",
@@ -1117,7 +1121,7 @@
     "sana:oversize",
     "sana:graafinen painatus"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "JYclmtocZi",
@@ -1145,7 +1149,7 @@
     "merkki:Raf Simons",
     "tyyppi:kengät"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "BzGAH6oSCU",
@@ -1175,7 +1179,7 @@
     "sana:sametti",
     "sana:Made in Japan"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "SIiEP6RnZ1",
@@ -1204,7 +1208,7 @@
     "sana:jun takahashi",
     "sana:yhteistyö"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "UIKwSAbOah",
@@ -1232,7 +1236,7 @@
     "tyyppi:kauluspaita",
     "sana:tartaani"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "WfRCzSaA8t",
@@ -1258,7 +1262,7 @@
     "merkki:Dior",
     "tyyppi:neule"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "qgSoEz2ntm",
@@ -1288,7 +1292,7 @@
     "sana:mohair",
     "sana:mohairsekoite"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "sHwEagl9t0",
@@ -1319,7 +1323,7 @@
     "sana:jacquard",
     "sana:Made in Japan"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "OhwflNe8Mk",
@@ -1348,7 +1352,7 @@
     "tyyppi:kengät",
     "sana:jun takahashi"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "5BiNLzSD6T",
@@ -1378,7 +1382,7 @@
     "sana:biker",
     "sana:moottoripyörätakki"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "NdrR4R6mLu",
@@ -1406,7 +1410,7 @@
     "sana:avantgarde",
     "sana:avant garde"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "TWU0V2FyEm",
@@ -1436,7 +1440,7 @@
     "sana:perhoslogo",
     "sana:Made in Japan"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "LSKwZ7JEta",
@@ -1463,7 +1467,7 @@
     "merkki:Dior",
     "tyyppi:kengät"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "GF7T31EtWD",
@@ -1490,7 +1494,7 @@
     "merkki:Hermès",
     "tyyppi:kauluspaita"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "jufIdbbFIB",
@@ -1518,7 +1522,7 @@
     "tyyppi:takki",
     "sana:tekninen"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "Gc3uT5HIDN",
@@ -1547,7 +1551,7 @@
     "sana:shearling",
     "sana:biker"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "IFZrob7ZiP",
@@ -1576,7 +1580,7 @@
     "sana:kirjailtu",
     "sana:graafinen painatus"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "96F0YQpsbV",
@@ -1602,7 +1606,7 @@
     "merkki:Saint Laurent",
     "tyyppi:takki"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "02peWJXpM9",
@@ -1628,7 +1632,7 @@
     "merkki:Thierry Mugler",
     "tyyppi:neule"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "ZyoFcPaWcA",
@@ -1656,7 +1660,7 @@
     "tyyppi:kauluspaita",
     "sana:palm angels"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "KfBBSG5TFc",
@@ -1686,7 +1690,7 @@
     "sana:oversize",
     "sana:grunge"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "EXoTaQ4RV7",
@@ -1713,7 +1717,35 @@
     "merkki:Prada",
     "tyyppi:bleiseri"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
+  },
+  {
+   "id": "dALXEjNeCx",
+   "cool": 61.5,
+   "kind": "housut",
+   "brand": "Rick Owens",
+   "raw_brand": "Rick Owens",
+   "type": "Chinos-housut",
+   "model": "",
+   "price": 89.0,
+   "value": 169,
+   "size": "MEN-EU-42 (96 cm)",
+   "condition": "Hyväksyttävä",
+   "fav": 58,
+   "link": "https://www.sellpy.fi/item/dALXEjNeCx",
+   "image": "https://prod.images.sellpy.net/photoRobot-hanging-16-l-4/3fBUD3JTou-646b-single.jpg",
+   "why": [
+    "taso A, hype 5/5",
+    "kysytty: 58 ♥, noin 5.9× merkin tavallinen taso",
+    "harvinainen: 2 kpl sun koossa ja budjetissa koko Sellpyssä",
+    "hinta 53% arviosta (~169 €)",
+    "🩹 huono korjaus (helma)"
+   ],
+   "feats": [
+    "merkki:Rick Owens",
+    "tyyppi:housut"
+   ],
+   "ts": 1798684481
   },
   {
    "id": "NMAhcFCL5a",
@@ -1741,35 +1773,7 @@
     "merkki:Bottega Veneta",
     "tyyppi:saappaat"
    ],
-   "ts": 1798680880
-  },
-  {
-   "id": "dALXEjNeCx",
-   "cool": 61.4,
-   "kind": "housut",
-   "brand": "Rick Owens",
-   "raw_brand": "Rick Owens",
-   "type": "Chinos-housut",
-   "model": "",
-   "price": 89.0,
-   "value": 169,
-   "size": "MEN-EU-42 (96 cm)",
-   "condition": "Hyväksyttävä",
-   "fav": 58,
-   "link": "https://www.sellpy.fi/item/dALXEjNeCx",
-   "image": "https://prod.images.sellpy.net/photoRobot-hanging-16-l-4/3fBUD3JTou-646b-single.jpg",
-   "why": [
-    "taso A, hype 5/5",
-    "kysytty: 58 ♥, noin 5.9× merkin tavallinen taso",
-    "harvinainen: 2 kpl sun koossa ja budjetissa koko Sellpyssä",
-    "hinta 53% arviosta (~169 €)",
-    "🩹 huono korjaus (helma)"
-   ],
-   "feats": [
-    "merkki:Rick Owens",
-    "tyyppi:housut"
-   ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "OYvzeuTLkD",
@@ -1797,7 +1801,7 @@
     "sana:made in japan",
     "sana:4-bar stripe"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "2K5EHvbEqT",
@@ -1826,7 +1830,7 @@
     "sana:kokopainatus",
     "sana:graafinen painatus"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "mB40jBCEnF",
@@ -1854,7 +1858,7 @@
     "sana:biker",
     "sana:moottoripyörätakki"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "JRZhLA8yrz",
@@ -1884,7 +1888,7 @@
     "tyyppi:nahkatakki",
     "sana:biker"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "l6PuFmGeGK",
@@ -1915,7 +1919,7 @@
     "sana:moottoripyörätakki",
     "sana:edgy"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "sy20D96maF",
@@ -1945,7 +1949,7 @@
     "sana:mohairsekoite",
     "sana:oversize"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "1PaeUP8LKe",
@@ -1971,7 +1975,7 @@
     "merkki:Raf Simons",
     "tyyppi:sandaalit"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "fX5XjqWA9s",
@@ -1998,7 +2002,7 @@
     "merkki:Helmut Lang",
     "tyyppi:huppari"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "G01XtQrZ11",
@@ -2028,7 +2032,7 @@
     "sana:moottoripyörätakki",
     "sana:edgy"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "HsViPkfZFd",
@@ -2054,7 +2058,7 @@
     "merkki:Prada",
     "tyyppi:saappaat"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "SjguQSEkCT",
@@ -2082,7 +2086,7 @@
     "tyyppi:liivi",
     "sana:made in japan"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "ArBHYLaswQ",
@@ -2110,7 +2114,7 @@
     "tyyppi:neule",
     "sana:kirjailtu"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "EG7ICwNOEK",
@@ -2138,7 +2142,7 @@
     "tyyppi:kengät",
     "sana:yhteistyö"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "Xt5xjnQU5l",
@@ -2168,7 +2172,7 @@
     "sana:vintage",
     "sana:tekninen"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "4AvmThJQtA",
@@ -2198,7 +2202,35 @@
     "sana:biker",
     "sana:moottoripyörätakki"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
+  },
+  {
+   "id": "VUXXSRHq8h",
+   "cool": 59.5,
+   "kind": "t-paita",
+   "brand": "Helmut Lang",
+   "raw_brand": "Helmut Lang",
+   "type": "T-paita",
+   "model": "",
+   "price": 35.5,
+   "value": 75,
+   "size": "MEN-INT-XXL",
+   "condition": "Erittäin hyvä",
+   "fav": 39,
+   "link": "https://www.sellpy.fi/item/VUXXSRHq8h",
+   "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/wN2XpaFLrI-717b-0.jpg",
+   "why": [
+    "taso A, hype 4/5",
+    "erikoista: graafinen painatus",
+    "kysytty: 39 ♥, noin 5.9× merkin tavallinen taso",
+    "hinta 47% arviosta (~75 €)"
+   ],
+   "feats": [
+    "merkki:Helmut Lang",
+    "tyyppi:t-paita",
+    "sana:graafinen painatus"
+   ],
+   "ts": 1798684481
   },
   {
    "id": "oYiD4DfGO2",
@@ -2225,35 +2257,7 @@
     "merkki:John Galliano",
     "tyyppi:kengät"
    ],
-   "ts": 1798680880
-  },
-  {
-   "id": "VUXXSRHq8h",
-   "cool": 59.4,
-   "kind": "t-paita",
-   "brand": "Helmut Lang",
-   "raw_brand": "Helmut Lang",
-   "type": "T-paita",
-   "model": "",
-   "price": 35.5,
-   "value": 75,
-   "size": "MEN-INT-XXL",
-   "condition": "Erittäin hyvä",
-   "fav": 39,
-   "link": "https://www.sellpy.fi/item/VUXXSRHq8h",
-   "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/wN2XpaFLrI-717b-0.jpg",
-   "why": [
-    "taso A, hype 4/5",
-    "erikoista: graafinen painatus",
-    "kysytty: 39 ♥, noin 5.9× merkin tavallinen taso",
-    "hinta 47% arviosta (~75 €)"
-   ],
-   "feats": [
-    "merkki:Helmut Lang",
-    "tyyppi:t-paita",
-    "sana:graafinen painatus"
-   ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "6vWlRmnJrv",
@@ -2281,7 +2285,7 @@
     "tyyppi:saappaat",
     "sana:edgy"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "DId65juOpO",
@@ -2309,7 +2313,7 @@
     "sana:leveät lahkeet",
     "sana:vintage"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "wuBXvzdoaD",
@@ -2337,7 +2341,7 @@
     "merkki:Heliot Emil",
     "tyyppi:housut"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "3qRM3GBL8A",
@@ -2365,7 +2369,7 @@
     "tyyppi:takki",
     "sana:tekninen"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "EzU61yCNLz",
@@ -2391,7 +2395,7 @@
     "merkki:Prada",
     "tyyppi:kauluspaita"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "Gx2xNV95Em",
@@ -2420,7 +2424,7 @@
     "tyyppi:kauluspaita",
     "sana:moniraitainen"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "g4UGtowHM7",
@@ -2450,7 +2454,7 @@
     "sana:biker-tyyli",
     "sana:moottoripyörätakki"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "UyKX6CEu0A",
@@ -2478,7 +2482,7 @@
     "sana:samettitakki",
     "sana:sametti"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "kuipGD6mDi",
@@ -2504,7 +2508,7 @@
     "merkki:Hermès",
     "tyyppi:kauluspaita"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "rXybEPFUEw",
@@ -2534,7 +2538,7 @@
     "tyyppi:t-paita",
     "sana:kokopainatus"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "2bhEPFi7i4",
@@ -2563,7 +2567,7 @@
     "sana:oversize",
     "sana:sotilastyyli"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "asViXf9Xdw",
@@ -2590,7 +2594,7 @@
     "merkki:Loro Piana",
     "tyyppi:kauluspaita"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "mFJGG2bEjh",
@@ -2616,7 +2620,7 @@
     "merkki:Arc'teryx",
     "tyyppi:takki"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   },
   {
    "id": "BAj7ZJNvfc",
@@ -2645,7 +2649,7 @@
     "sana:limited edition",
     "sana:tupla-swoosh"
    ],
-   "ts": 1798680880
+   "ts": 1798684481
   }
  ]
 }
