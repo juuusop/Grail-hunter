@@ -1,5 +1,75 @@
 [
  {
+  "id": "mySEW4TTnn",
+  "brand": "Salomon",
+  "title": "Salomon Polvisuoja Gel",
+  "price": 20.0,
+  "value": 40,
+  "score": 2.0,
+  "label": "✅ DIILI",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/mySEW4TTnn",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-13-k-3/mySEW4TTnn-dacd-single.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 43 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798722928,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "bkfxFKIrDC",
+  "brand": "Paul Smith",
+  "title": "Paul Smith Pullover",
+  "price": 21.0,
+  "value": 63,
+  "score": 3.0,
+  "label": "🔥 KOVA DIILI",
+  "category": "neule",
+  "condition": "Hyvä",
+  "size": "MEN-INT-XL",
+  "link": "https://www.sellpy.fi/item/bkfxFKIrDC",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-6/bkfxFKIrDC-1a35-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 32 €",
+   "kate ~3 € (ROI 11%, myy vinted ~33 €; brändiarvio ~47 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798722928,
+  "resale": 33,
+  "profit": 3,
+  "roi": 0.11,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~47 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~33 € → käteen ~30 € kulujen ja tinkimisen jälkeen",
+   "osto 21 € + toimitus = 27 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "tori-51768534",
   "brand": "Prada · Tori",
   "title": "Prada Milano neulepaita S valkoinen nuorten/miesten",
@@ -256,6 +326,41 @@
   }
  },
  {
+  "id": "kCBKZSJcl4",
+  "brand": "Dainese",
+  "title": "Dainese Suojaus",
+  "price": 16.0,
+  "value": 90,
+  "score": 5.62,
+  "label": "📉 🚨 INSANE",
+  "category": "nahkatakki",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/kCBKZSJcl4",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-23-l-4/tgOY7MWfUe-70b0-single.jpg",
+  "reasons": [
+   "hinta laski 17 → 16 €",
+   "taso C",
+   "harvinainen: verkko",
+   "Sellpyn mediaani tälle brändille 50 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": 17.0,
+  "ts": 1798720534,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "YOHI8lSyZo",
   "brand": "Saint Laurent",
   "title": "Saint Laurent Silmälasit SL92",
@@ -292,41 +397,6 @@
     "aurinkolasit: väärennetyimpiä tuotetyyppejä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
-  }
- },
- {
-  "id": "kCBKZSJcl4",
-  "brand": "Dainese",
-  "title": "Dainese Suojaus",
-  "price": 16.0,
-  "value": 90,
-  "score": 5.62,
-  "label": "📉 🚨 INSANE",
-  "category": "nahkatakki",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/kCBKZSJcl4",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-23-l-4/tgOY7MWfUe-70b0-single.jpg",
-  "reasons": [
-   "hinta laski 17 → 16 €",
-   "taso C",
-   "harvinainen: verkko",
-   "Sellpyn mediaani tälle brändille 50 €",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": 17.0,
-  "ts": 1798720534,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  },
  {
@@ -1262,6 +1332,47 @@
   }
  },
  {
+  "id": "nac0ePss0F",
+  "brand": "Acne Studios",
+  "title": "Acne Studios Paita Pine S Str Paw17",
+  "price": 22.5,
+  "value": 58,
+  "score": 2.56,
+  "label": "📉 🔥 KOVA DIILI",
+  "category": "kauluspaita",
+  "condition": "Hyvä",
+  "size": "MEN-EU-54",
+  "link": "https://www.sellpy.fi/item/nac0ePss0F",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-7/nrwJkjm5o2-616f-0.jpg",
+  "reasons": [
+   "hinta laski 24 → 22 €",
+   "taso B",
+   "Sellpyn mediaani tälle brändille 79 €",
+   "⚠️ kate ~-1 € (ROI -4%, myy vinted ~30 €; brändiarvio ~44 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": 24.0,
+  "ts": 1798663454,
+  "resale": 30,
+  "profit": -1,
+  "roi": -0.04,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~44 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~30 € → käteen ~27 € kulujen ja tinkimisen jälkeen",
+   "osto 22 € + toimitus = 28 €"
+  ],
+  "risk": {
+   "fake": 11,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "HABySR9JJ1",
   "brand": "Raf Simons",
   "title": "Eastpak x Raf Simons Olkalaukku",
@@ -1302,47 +1413,6 @@
    "why": [
     "jonkin verran väärennöksiä",
     "laukku: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "nac0ePss0F",
-  "brand": "Acne Studios",
-  "title": "Acne Studios Paita Pine S Str Paw17",
-  "price": 22.5,
-  "value": 58,
-  "score": 2.56,
-  "label": "📉 🔥 KOVA DIILI",
-  "category": "kauluspaita",
-  "condition": "Hyvä",
-  "size": "MEN-EU-54",
-  "link": "https://www.sellpy.fi/item/nac0ePss0F",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-7/nrwJkjm5o2-616f-0.jpg",
-  "reasons": [
-   "hinta laski 24 → 22 €",
-   "taso B",
-   "Sellpyn mediaani tälle brändille 79 €",
-   "⚠️ kate ~-1 € (ROI -4%, myy vinted ~30 €; brändiarvio ~44 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": 24.0,
-  "ts": 1798663454,
-  "resale": 30,
-  "profit": -1,
-  "roi": -0.04,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~44 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~30 € → käteen ~27 € kulujen ja tinkimisen jälkeen",
-   "osto 22 € + toimitus = 28 €"
-  ],
-  "risk": {
-   "fake": 11,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
   }
@@ -59390,98 +59460,6 @@
     "kengät: väärennetyimpiä tuotetyyppejä",
     "yksityismyyjä, ei tarkastusta",
     "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2470402837",
-  "brand": "Bottega Veneta · Marktplaats 🇳🇱",
-  "title": "Bottega Veneta Orbit Sneakers – Maat 43",
-  "price": 149.99,
-  "value": 441,
-  "score": 2.94,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Nieuw",
-  "size": "SHOES-EU-43",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2470402837-bottega-veneta-orbit-sneakers-maat-43",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/75a81171-2654-44d0-987a-7f5268e2debc?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "veneta ×1.2",
-   "Sellpyn mediaani tälle brändille 150 €",
-   "Japanissa myyty (kengät) mediaani 70 € (n=8)",
-   "⚠️ kate ~-124 € (ROI -82%, myy grailed ~38 €; Yahoo JP toteutuneet (kengät): mediaani 70 €, p25 21 € (n=8) → geneerinen ~46 € × 1.15 EU-taso)",
-   "130 EUR + ~20 € posti = 150 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795861544,
-  "resale": 38,
-  "profit": -124,
-  "roi": -0.82,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 70 €, p25 21 € (n=8) → geneerinen ~46 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~38 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
-   "osto 150 € + toimitus = 150 €"
-  ],
-  "risk": {
-   "fake": 52,
-   "fake_level": "korkea",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2470046246",
-  "brand": "Bottega Veneta · Marktplaats 🇳🇱",
-  "title": "Bottega veneta orbit",
-  "price": 159.99,
-  "value": 441,
-  "score": 2.76,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2470046246-bottega-veneta-orbit",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/41676e4c-4fd4-4454-98b8-6b9a4749d5d7?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "veneta ×1.2",
-   "Sellpyn mediaani tälle brändille 150 €",
-   "Japanissa myyty (kengät) mediaani 70 € (n=8)",
-   "⚠️ kate ~-134 € (ROI -83%, myy grailed ~38 €; Yahoo JP toteutuneet (kengät): mediaani 70 €, p25 21 € (n=8) → geneerinen ~46 € × 1.15 EU-taso)",
-   "140 EUR + ~20 € posti = 160 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795861544,
-  "resale": 38,
-  "profit": -134,
-  "roi": -0.83,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 70 €, p25 21 € (n=8) → geneerinen ~46 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~38 € → käteen ~26 € kulujen ja tinkimisen jälkeen",
-   "osto 160 € + toimitus = 160 €"
-  ],
-  "risk": {
-   "fake": 52,
-   "fake_level": "korkea",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta"
    ]
   }
  }
