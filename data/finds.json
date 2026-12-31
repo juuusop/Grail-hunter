@@ -1,5 +1,49 @@
 [
  {
+  "id": "TAKL01hhKO",
+  "brand": "Loro Piana",
+  "title": "Loro Piana Puvunhousut",
+  "price": 45.5,
+  "value": 94,
+  "score": 2.07,
+  "label": "📉 ✅ DIILI",
+  "category": "housut",
+  "condition": "Hyvä",
+  "size": "MEN-EU-60 (106 cm)",
+  "link": "https://www.sellpy.fi/item/TAKL01hhKO",
+  "image": "https://prod.images.sellpy.net/photoRobot-hanging-3-k-21/fbMDcq9oeA-87e4-0.jpg",
+  "reasons": [
+   "hinta laski 48 → 46 €",
+   "🩹 pieni reikä (takana)",
+   "taso A",
+   "fabric ×0.35",
+   "Sellpyn mediaani tälle brändille 159 €",
+   "Japanissa myyty mediaani 114 € (n=100)",
+   "⚠️ kate ~-3 € (ROI -5%, myy grailed ~70 €; brändiarvio ~70 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": 48.0,
+  "ts": 1798761382,
+  "resale": 70,
+  "profit": -3,
+  "roi": -0.05,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~70 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~70 € → käteen ~49 € kulujen ja tinkimisen jälkeen",
+   "osto 46 € + toimitus = 51 €"
+  ],
+  "risk": {
+   "fake": 13,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "PVQ7AF9CYa",
   "brand": "The North Face",
   "title": "The North Face Fleece-takki",
@@ -59387,45 +59431,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "oYoAlmj1Vq",
-  "brand": "Tiger of Sweden",
-  "title": "Tiger of Sweden Bleiseri",
-  "price": 15.0,
-  "value": 50,
-  "score": 3.36,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "Hyväksyttävä",
-  "size": "WMN-EU-44",
-  "link": "https://www.sellpy.fi/item/oYoAlmj1Vq",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-7-k-12/oYoAlmj1Vq-577a-0.jpg",
-  "reasons": [
-   "taso D",
-   "Sellpyn mediaani tälle brändille 24 €",
-   "kate ~3 € (ROI 13%, myy vinted ~26 €; brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795862245,
-  "resale": 26,
-  "profit": 3,
-  "roi": 0.13,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~38 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~26 € → käteen ~24 € kulujen ja tinkimisen jälkeen",
-   "osto 15 € + toimitus = 21 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
   }
  }
 ]

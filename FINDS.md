@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 31.12.2026 22:46 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 31.12.2026 23:56 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 31.12.2026 22:46 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/TAKL01hhKO"><img src="https://prod.images.sellpy.net/photoRobot-hanging-3-k-21/fbMDcq9oeA-87e4-0.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Loro Piana](https://www.sellpy.fi/item/TAKL01hhKO)**<br>Loro Piana Puvunhousut | **46 €** (oli 48)<br>arvio ~94 €<br>kate ~-3 € | 2.07 | housut<br>MEN-EU-60 (106 cm) | 31.12. 23:56 |
 | <a href="https://www.sellpy.fi/item/PVQ7AF9CYa"><img src="https://prod.images.sellpy.net/photoRobot-standard-4-k-6/PVQ7AF9CYa-883d-0.jpg" width="90"></a> | ✅ DIILI<br>**[The North Face](https://www.sellpy.fi/item/PVQ7AF9CYa)**<br>The North Face Fleece-takki | **24 €**<br>arvio ~56 €<br>kate ~-3 €<br>🩹 kunto: kulunut | 2.33 | takki<br>WMN-INT-XL | 31.12. 22:46 |
 | <a href="https://www.sellpy.fi/item/bpdSHKC42G"><img src="https://prod.images.sellpy.net/photoRobot-hanging-27-l-4/bpdSHKC42G-9c2a-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Jean Paul Gaultier](https://www.sellpy.fi/item/bpdSHKC42G)**<br>Jean Paul Gaultier Kynähame | **39 €** (oli 40)<br>arvio ~103 €<br>kate ~-18 € | 2.63 | muu<br>WMN-EU-46 | 31.12. 22:46 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/47586130"><img src="https://img.tori.net/dynamic/default/item/47586130/bfa1fd3e-58fd-4791-9983-21ee6203a4bb" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx · Tori](https://www.tori.fi/recommerce/forsale/item/47586130)**<br>Arc’teryx Cerium untuvatakki | **65 €**<br>arvio ~243 €<br>kate ~52 €<br>⚠️ feikkiriski 50 | 3.74 | takki<br>- | 31.12. 20:32 |
@@ -110,4 +111,3 @@ Päivitetty 31.12.2026 22:46 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/gxwhzpMZAH"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-k-7/ky2xI6UHFk-f1f5-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[The North Face](https://www.sellpy.fi/item/gxwhzpMZAH)**<br>The North Face Fleece-takki | **18 €**<br>arvio ~56 €<br>kate ~3 €<br>🩹 kunto: kulunut | 3.11 | takki<br>MEN-INT-XL | 30.12. 15:37 |
 | <a href="https://www.sellpy.fi/item/T0rY0WCQMp"><img src="https://prod.images.sellpy.net/photoRobot-standard-6-k-5/T0rY0WCQMp-0513-0.jpg" width="90"></a> | ✅ DIILI<br>**[Tuntematon (haku: kashmir)](https://www.sellpy.fi/item/T0rY0WCQMp)**<br>Liivi | **27 €**<br>arvio ~62 € | 2.28 | neule<br>ONE SIZE | 30.12. 15:27 |
 | <a href="https://www.sellpy.fi/item/X2lDrZYgTl"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-9/X2lDrZYgTl-a419-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/X2lDrZYgTl)**<br>New Balance Lenkkarit 998 | **81 €**<br>arvio ~129 € | 1.59 | kengät<br>SHOES-EU-45.5 | 30.12. 13:27 |
-| <a href="https://www.sellpy.fi/item/QTBYGqNqUN"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-5/CXkoNYTIUJ-415b-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Filippa K](https://www.sellpy.fi/item/QTBYGqNqUN)**<br>Filippa K Lenkkarit Morgan | **15 €**<br>arvio ~69 €<br>kate ~12 € | 4.62 | kengät<br>SHOES-EU-43 | 30.12. 12:37 |
