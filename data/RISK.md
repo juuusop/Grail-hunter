@@ -9,9 +9,9 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1024 | 0% | 24% | 21% | 0% |
+| sellpy.fi | 1025 | 0% | 24% | 21% | 0% |
 | marktplaats.nl | 144 | 35% | 41% | 7% | 7% |
-| tori.fi | 99 | 44% | 44% | 0% | 99% |
+| tori.fi | 98 | 45% | 44% | 0% | 99% |
 | blocket.se | 37 | 38% | 57% | 0% | 100% |
 | 2dehands.be | 35 | 31% | 51% | 0% | 11% |
 | emmy.fi | 18 | 0% | 22% | 0% | 0% |
@@ -46,7 +46,7 @@
 | Celine | 13 | 100% | 8% |
 | Bottega Veneta | 9 | 100% | 11% |
 | Fendi | 4 | 100% | 25% |
-| Canada Goose | 62 | 95% | 8% |
+| Canada Goose | 61 | 95% | 8% |
 | Moncler | 63 | 94% | 10% |
 | Maison Margiela | 15 | 93% | 13% |
 | Saint Laurent | 15 | 93% | 20% |

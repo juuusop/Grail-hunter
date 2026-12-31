@@ -1,5 +1,41 @@
 [
  {
+  "id": "bF9ua6ZK9a",
+  "brand": "Martine Sitbon",
+  "title": "Martine Sitbon Bleiseri Sofia",
+  "price": 61.0,
+  "value": 192,
+  "score": 3.15,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Erittäin hyvä",
+  "size": "WMN-EU-44",
+  "link": "https://www.sellpy.fi/item/bF9ua6ZK9a",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-9-k-5/bF9ua6ZK9a-5b4c-0.jpg",
+  "reasons": [
+   "taso C",
+   "kate ~33 € (ROI 50%, myy grailed ~144 €; brändiarvio ~144 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798703707,
+  "resale": 144,
+  "profit": 33,
+  "roi": 0.5,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~144 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~144 € → käteen ~100 € kulujen ja tinkimisen jälkeen",
+   "osto 61 € + toimitus = 67 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "UczbId4827",
   "brand": "The North Face",
   "title": "The North Face Fleece-takki",
@@ -59460,49 +59496,6 @@
    "fake_level": "matala",
    "cond": "?",
    "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tori-50474852",
-  "brand": "Canada Goose · Tori",
-  "title": "Aito Canada Goose expedition parka women",
-  "price": 125.0,
-  "value": 380,
-  "score": 3.04,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50474852",
-  "image": "https://img.tori.net/dynamic/default/item/50474852/d8369246-2afd-4d39-a9ce-f9d2bc04587d",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 174 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=50)",
-   "kate ~3 € (ROI 2%, myy grailed ~194 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 201 € (n=50) → geneerinen ~254 € × 1.15 EU-taso)"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795831521,
-  "resale": 194,
-  "profit": 3,
-  "roi": 0.02,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 201 € (n=50) → geneerinen ~254 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~194 € → käteen ~135 € kulujen ja tinkimisen jälkeen",
-   "osto 125 € + toimitus = 132 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
     "kunto ei tiedossa, pyydä lisäkuvat"
    ]
   }
