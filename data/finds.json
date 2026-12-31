@@ -1,5 +1,51 @@
 [
  {
+  "id": "6S0pR82I2d",
+  "brand": "Issey Miyake",
+  "title": "Bao Bao Issey Miyake Käsilaukku Lucent",
+  "price": 131.0,
+  "value": 180,
+  "score": 1.37,
+  "label": "📉 💎 HARVINAINEN",
+  "category": "laukku",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/6S0pR82I2d",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-15/6S0pR82I2d-2689-0.jpg",
+  "reasons": [
+   "hinta laski 133 → 131 €",
+   "taso B",
+   "bao bao ×1.2",
+   "harvinainen: verkko",
+   "malli 'bao bao' ~180 €",
+   "Sellpyn mediaani tälle brändille 86 €",
+   "Japanissa myyty mediaani 64 € (n=54)",
+   "⚠️ kate ~-14 € (ROI -11%, myy vestiaire ~180 €; malli 'bao bao' ~180 € (taulukko: Bao Bao -laukut, tasainen kysyntä))"
+  ],
+  "source": "brändi",
+  "old_price": 133.0,
+  "ts": 1798695909,
+  "resale": 180,
+  "profit": -14,
+  "roi": -0.11,
+  "exit": "vestiaire",
+  "resale_why": [
+   "malli 'bao bao' ~180 € (taulukko: Bao Bao -laukut, tasainen kysyntä)",
+   "myynti vestiaire ~180 € → käteen ~122 € kulujen ja tinkimisen jälkeen",
+   "osto 131 € + toimitus = 137 €"
+  ],
+  "risk": {
+   "fake": 13,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "ceDWcYMKCu",
   "brand": "New Balance (haku: made in usa new balance)",
   "title": "New Balance Lenkkitossut 990v5",
@@ -59456,49 +59502,6 @@
    "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
    "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
    "osto 27 € + toimitus = 33 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "bfvMIAYvHA",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo",
-  "price": 26.0,
-  "value": 67,
-  "score": 2.58,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Uusi",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/bfvMIAYvHA",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-11/bfvMIAYvHA-226e-single.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-13 € (ROI -42%, myy grailed ~27 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 27,
-  "profit": -13,
-  "roi": -0.42,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 26 € + toimitus = 32 €",
    "asuste: matala kate-kategoria, paljon tarjontaa"
   ],
   "risk": {

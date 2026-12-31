@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 31.12.2026 05:04 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 31.12.2026 05:45 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 31.12.2026 05:04 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/6S0pR82I2d"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-15/6S0pR82I2d-2689-0.jpg" width="90"></a> | 📉 💎 HARVINAINEN<br>**[Issey Miyake](https://www.sellpy.fi/item/6S0pR82I2d)**<br>Bao Bao Issey Miyake Käsilaukku Lucent | **131 €** (oli 133)<br>arvio ~180 €<br>kate ~-14 € | 1.37 | laukku<br>- | 31.12. 05:45 |
 | <a href="https://www.sellpy.fi/item/ceDWcYMKCu"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-7/ceDWcYMKCu-e23c-0.jpg" width="90"></a> | 📉 💎 HARVINAINEN<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/ceDWcYMKCu)**<br>New Balance Lenkkitossut 990v5 | **68 €** (oli 69)<br>arvio ~129 € | 1.9 | kengät<br>SHOES-EU-44 | 31.12. 05:04 |
 | <a href="https://www.sellpy.fi/item/ULKH0djrbY"><img src="https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/ULKH0djrbY-3f21-single.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Maison Margiela](https://www.sellpy.fi/item/ULKH0djrbY)**<br>Maison Margiela Rantakassi | **36 €** (oli 49)<br>arvio ~170 €<br>🟡 feikkiriski 22 | 4.72 | muu<br>- | 31.12. 02:24 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/51760854"><img src="https://img.tori.net/dynamic/default/item/51760854/afbed3f5-43aa-494f-bb0e-1758bf378f09" width="90"></a> | 🔥 KOVA DIILI<br>**[Moncler · Tori](https://www.tori.fi/recommerce/forsale/item/51760854)**<br>Moncler - Miesten takki | **100 €**<br>arvio ~334 €<br>kate ~34 €<br>⚠️ feikkiriski 50 | 3.34 | takki<br>- | 31.12. 01:43 |
@@ -110,4 +111,3 @@ Päivitetty 31.12.2026 05:04 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.tori.fi/recommerce/forsale/item/51128765"><img src="https://img.tori.net/dynamic/default/item/51128765/29d8cb61-45f1-49c7-8feb-bedaf9993f59" width="90"></a> | 🔥 KOVA DIILI<br>**[Amiri · Tori](https://www.tori.fi/recommerce/forsale/item/51128765)**<br>Amiri kengät | **75 €**<br>arvio ~226 €<br>kate ~1 €<br>⚠️ feikkiriski 52 | 3.01 | kengät<br>- | 30.12. 02:03 |
 | <a href="https://www.dba.dk/recommerce/forsale/item/8778157"><img src="https://images.dbastatic.dk/dynamic/default/f9/f96cc981-dcc3-46d1-85bd-f08daa48d66b" width="90"></a> | 🔥 KOVA DIILI<br>**[Brunello Cucinelli · DBA 🇩🇰](https://www.dba.dk/recommerce/forsale/item/8778157)**<br>Rød Brunello Cucinelli cashmere & silke V-hals sweater - NED | **111 €**<br>arvio ~285 €<br>kate ~38 €<br>🟡 feikkiriski 28 | 2.57 | neule<br>- | 30.12. 02:03 |
 | <a href="https://www.marktplaats.nl/v/kleding-dames/jassen-winter/m2474548386-jas-kiton-elisa-fanti-s-zwart-nieuwstaat"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/de399a75-45d3-410f-a10b-13617c2d4f16?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Kiton · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-dames/jassen-winter/m2474548386-jas-kiton-elisa-fanti-s-zwart-nieuwstaat)**<br>Jas Kiton, Elisa Fanti, S, zwart, nieuwstaat | **80 €**<br>arvio ~200 €<br>kate ~-10 € | 2.5 | muu<br>- | 30.12. 02:03 |
-| <a href="https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2468550074-canada-goose-winterjas-nieuw"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e1377181-e672-4026-805f-4050983c1654?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Canada Goose · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2468550074-canada-goose-winterjas-nieuw)**<br>Canada goose winterjas nieuw | **100 €**<br>arvio ~200 €<br>kate ~-21 €<br>🟡 feikkiriski 40 | 2.0 | muu<br>- | 30.12. 02:03 |
