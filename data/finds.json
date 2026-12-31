@@ -1,5 +1,44 @@
 [
  {
+  "id": "ZBievOetpJ",
+  "brand": "Masnada",
+  "title": "Masnada Mekko",
+  "price": 31.0,
+  "value": 180,
+  "score": 5.81,
+  "label": "📉 🚨 INSANE",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "WMN-INT-L/XL",
+  "link": "https://www.sellpy.fi/item/ZBievOetpJ",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-4-k-16/ekECeJw5ew-74b2-0.jpg",
+  "reasons": [
+   "hinta laski 32 → 31 €",
+   "harvinainen brändi",
+   "taso B",
+   "Japanissa myyty mediaani 51 € (n=6)",
+   "kate ~57 € (ROI 155%, myy grailed ~135 €; brändiarvio ~135 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": 32.0,
+  "ts": 1798732567,
+  "resale": 135,
+  "profit": 57,
+  "roi": 1.55,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~135 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~135 € → käteen ~94 € kulujen ja tinkimisen jälkeen",
+   "osto 31 € + toimitus = 37 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "ZSbPDeOdoc",
   "brand": "Tom Ford",
   "title": "Tom Ford Silmälasit TF 5184",
@@ -59397,49 +59436,6 @@
   "roi": null,
   "exit": "",
   "resale_why": [],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2470734551",
-  "brand": "Goyard · Marktplaats 🇳🇱",
-  "title": "Goyard duffelbag newTask Grijs",
-  "price": 119.99,
-  "value": 252,
-  "score": 2.1,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-reistassen-en-weekendtassen/m2470734551-goyard-duffelbag-newtask-grijs",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ba16292b-d550-4e24-94e2-9b279b10896d?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Japanissa myyty (muu) mediaani 425 € (n=41)",
-   "kate ~54 € (ROI 45%, myy grailed ~250 €; Yahoo JP toteutuneet (muu): mediaani 425 €, p25 166 € (n=41) → geneerinen ~296 € × 1.15 EU-taso)",
-   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795861544,
-  "resale": 250,
-  "profit": 54,
-  "roi": 0.45,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (muu): mediaani 425 €, p25 166 € (n=41) → geneerinen ~296 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~250 € → käteen ~174 € kulujen ja tinkimisen jälkeen",
-   "osto 120 € + toimitus = 120 €"
-  ],
   "risk": {
    "fake": 40,
    "fake_level": "keski",
