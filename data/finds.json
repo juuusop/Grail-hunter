@@ -1,5 +1,127 @@
 [
  {
+  "id": "tori-47586130",
+  "brand": "Arc'teryx · Tori",
+  "title": "Arc’teryx Cerium untuvatakki",
+  "price": 65.0,
+  "value": 243,
+  "score": 3.74,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/47586130",
+  "image": "https://img.tori.net/dynamic/default/item/47586130/bfa1fd3e-58fd-4791-9983-21ee6203a4bb",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 92 €",
+   "Japanissa myyty (takki) mediaani 282 € (n=26)",
+   "kate ~52 € (ROI 72%, myy grailed ~177 €; Yahoo JP toteutuneet (takki): mediaani 282 €, p25 182 € (n=26) → geneerinen ~232 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1798749162,
+  "resale": 177,
+  "profit": 52,
+  "roi": 0.72,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 282 €, p25 182 € (n=26) → geneerinen ~232 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~177 € → käteen ~124 € kulujen ja tinkimisen jälkeen",
+   "osto 65 € + toimitus = 72 €"
+  ],
+  "risk": {
+   "fake": 50,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2482872060",
+  "brand": "Canada Goose · Marktplaats 🇳🇱",
+  "title": "Canada goose chilliwack bomber",
+  "price": 100.0,
+  "value": 280,
+  "score": 2.8,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Gedragen",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2482872060-canada-goose-chilliwack-bomber",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c0ffe601-ed93-48e4-a08d-86baadfe112d?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 171 €",
+   "Japanissa myyty (takki) mediaani 242 € (n=45)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
+   "80 EUR + ~20 € posti = 100 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798749162,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 40,
+   "fake_level": "keski",
+   "cond": "kulunut",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
+  "id": "marktplaats-m2482536338",
+  "brand": "Masnada · Marktplaats 🇳🇱",
+  "title": "Toffe broek linnen mix stretch stoer stevig masnada 36 vib",
+  "price": 120.0,
+  "value": 200,
+  "score": 1.67,
+  "label": "💎 HARVINAINEN",
+  "category": "muu",
+  "condition": "Zo goed als nieuw",
+  "size": "-",
+  "link": "https://www.marktplaats.nl/v/kleding-dames/broeken-en-pantalons/m2482536338-toffe-broek-linnen-mix-stretch-stoer-stevig-masnada-36-vib",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b5e75d1b-f667-432e-bb1f-c471cc3589c3?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "harvinainen brändi",
+   "taso B",
+   "Japanissa myyty mediaani 51 € (n=6)",
+   "⚠️ kate ~-16 € (ROI -13%, myy grailed ~150 €; brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa))",
+   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "marktplaats",
+  "old_price": null,
+  "ts": 1798749162,
+  "resale": 150,
+  "profit": -16,
+  "roi": -0.13,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~150 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~150 € → käteen ~104 € kulujen ja tinkimisen jälkeen",
+   "osto 120 € + toimitus = 120 €"
+  ],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "3ZRdbzB3p6",
   "brand": "Dior",
   "title": "Christian Dior Olkahihna",
@@ -59303,135 +59425,6 @@
   ],
   "risk": {
    "fake": 28,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tori-50510593",
-  "brand": "Moncler · Tori",
-  "title": "Valkoinen moncler liivi hupulla",
-  "price": 70.0,
-  "value": 167,
-  "score": 2.39,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50510593",
-  "image": "https://img.tori.net/dynamic/default/item/50510593/ae442a85-b7e1-4cc3-8137-eeefbd7b8182",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty (muu) mediaani 183 € (n=14)",
-   "⚠️ kate ~-1 € (ROI -1%, myy grailed ~109 €; Yahoo JP toteutuneet (muu): mediaani 183 €, p25 103 € (n=14) → geneerinen ~143 € × 1.15 EU-taso)"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795861544,
-  "resale": 109,
-  "profit": -1,
-  "roi": -0.01,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (muu): mediaani 183 €, p25 103 € (n=14) → geneerinen ~143 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~109 € → käteen ~76 € kulujen ja tinkimisen jälkeen",
-   "osto 70 € + toimitus = 77 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tori-50495292",
-  "brand": "Moncler · Tori",
-  "title": "Moncler untuvatakki M musta",
-  "price": 140.0,
-  "value": 334,
-  "score": 2.39,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50495292",
-  "image": "https://img.tori.net/dynamic/default/item/50495292/aea78fc1-ffe3-4a91-b975-518f820ff197",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=57)",
-   "⚠️ kate ~-24 € (ROI -16%, myy grailed ~177 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso)"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795861544,
-  "resale": 177,
-  "profit": -24,
-  "roi": -0.16,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~177 € → käteen ~123 € kulujen ja tinkimisen jälkeen",
-   "osto 140 € + toimitus = 147 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tori-50484284",
-  "brand": "Moncler · Tori",
-  "title": "Moncler untuvatakki S harmaa",
-  "price": 150.0,
-  "value": 334,
-  "score": 2.23,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50484284",
-  "image": "https://img.tori.net/dynamic/default/item/50484284/df22882d-4367-4258-b103-e97978a1d3c3",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=57)",
-   "⚠️ kate ~-34 € (ROI -21%, myy grailed ~177 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso)"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795861544,
-  "resale": 177,
-  "profit": -34,
-  "roi": -0.21,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 157 € (n=57) → geneerinen ~232 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~177 € → käteen ~123 € kulujen ja tinkimisen jälkeen",
-   "osto 150 € + toimitus = 157 €"
-  ],
-  "risk": {
-   "fake": 40,
    "fake_level": "keski",
    "cond": "?",
    "why": [
