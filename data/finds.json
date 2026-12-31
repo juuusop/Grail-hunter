@@ -1,5 +1,79 @@
 [
  {
+  "id": "YOHI8lSyZo",
+  "brand": "Saint Laurent",
+  "title": "Saint Laurent Silmälasit SL92",
+  "price": 64.5,
+  "value": 158,
+  "score": 2.46,
+  "label": "📉 ✅ DIILI",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/YOHI8lSyZo",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/OxhqkvYxCo-bc5e-single.jpg",
+  "reasons": [
+   "hinta laski 68 → 64 €",
+   "taso A",
+   "Sellpyn mediaani tälle brändille 152 €",
+   "Japanissa myyty (muu) mediaani 13 € (n=34)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": 68.0,
+  "ts": 1798720531,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 27,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "kCBKZSJcl4",
+  "brand": "Dainese",
+  "title": "Dainese Suojaus",
+  "price": 16.0,
+  "value": 90,
+  "score": 5.62,
+  "label": "📉 🚨 INSANE",
+  "category": "nahkatakki",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/kCBKZSJcl4",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-23-l-4/tgOY7MWfUe-70b0-single.jpg",
+  "reasons": [
+   "hinta laski 17 → 16 €",
+   "taso C",
+   "harvinainen: verkko",
+   "Sellpyn mediaani tälle brändille 50 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": 17.0,
+  "ts": 1798720534,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "3ai2no3lIZ",
   "brand": "New Balance (haku: made in usa new balance)",
   "title": "New Balance Huppari",
@@ -59393,85 +59467,6 @@
     "paljon väärennetty brändi",
     "aurinkolasit: väärennetyimpiä tuotetyyppejä",
     "aitoustodiste mainittu ('sarjanumero')",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "5LphLwSLDO",
-  "brand": "Ermenegildo Zegna",
-  "title": "Ermenegildo Zegna Bleiseri",
-  "price": 46.0,
-  "value": 101,
-  "score": 2.19,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "Hyväksyttävä",
-  "size": "MEN-INT-XL",
-  "link": "https://www.sellpy.fi/item/5LphLwSLDO",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/XoPNNjMKMs-0f69-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 68 €",
-   "kate ~1 € (ROI 1%, myy grailed ~76 €; brändiarvio ~76 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795832054,
-  "resale": 76,
-  "profit": 1,
-  "roi": 0.01,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~76 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~76 € → käteen ~53 € kulujen ja tinkimisen jälkeen",
-   "osto 46 € + toimitus = 52 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "qEKhdn1VkU",
-  "brand": "The North Face",
-  "title": "The North Face Urheilutakki",
-  "price": 17.0,
-  "value": 80,
-  "score": 4.71,
-  "label": "🚨 INSANE",
-  "category": "takki",
-  "condition": "Erittäin hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/qEKhdn1VkU",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-13/hFzDMFtOuf-a6a9-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 41 €",
-   "kate ~15 € (ROI 65%, myy vinted ~42 €; brändiarvio ~60 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795832054,
-  "resale": 42,
-  "profit": 15,
-  "roi": 0.65,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~60 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~42 € → käteen ~38 € kulujen ja tinkimisen jälkeen",
-   "osto 17 € + toimitus = 23 €"
-  ],
-  "risk": {
-   "fake": 10,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
   }

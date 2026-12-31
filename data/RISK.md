@@ -1,6 +1,6 @@
 # Feikki- ja kuntoriski löydöissä
 
-1380 löytöä (data/finds.json). Heuristiikka: risk.py.
+1378 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **9%**, keskitaso: 29%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
@@ -9,7 +9,7 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1028 | 0% | 24% | 21% | 0% |
+| sellpy.fi | 1026 | 0% | 24% | 20% | 0% |
 | marktplaats.nl | 141 | 33% | 42% | 7% | 6% |
 | tori.fi | 97 | 45% | 44% | 0% | 99% |
 | blocket.se | 36 | 36% | 58% | 0% | 100% |
@@ -24,7 +24,7 @@
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
 | muu | 397 | 31% | 12% |
-| takki | 286 | 35% | 19% |
+| takki | 284 | 35% | 19% |
 | kengät | 189 | 56% | 26% |
 | asuste | 133 | 83% | 3% |
 | neule | 114 | 17% | 9% |
@@ -48,8 +48,8 @@
 | Fendi | 4 | 100% | 25% |
 | Canada Goose | 60 | 95% | 8% |
 | Moncler | 63 | 94% | 10% |
-| Maison Margiela | 15 | 93% | 13% |
 | Saint Laurent | 15 | 93% | 20% |
+| Maison Margiela | 15 | 93% | 13% |
 | Arc'teryx | 121 | 93% | 1% |
 | Valentino | 21 | 90% | 5% |
 | Balenciaga | 26 | 88% | 12% |
