@@ -3,14 +3,14 @@
 1381 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **9%**, keskitaso: 29%
-- kulunut/huono kunto: **16%**, kunto ei tiedossa: 13%
+- kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
 
 ## Alustoittain
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1026 | 0% | 24% | 21% | 0% |
-| marktplaats.nl | 143 | 34% | 41% | 7% | 7% |
+| sellpy.fi | 1028 | 0% | 24% | 21% | 0% |
+| marktplaats.nl | 141 | 33% | 42% | 7% | 6% |
 | tori.fi | 97 | 45% | 44% | 0% | 99% |
 | blocket.se | 37 | 38% | 57% | 0% | 100% |
 | 2dehands.be | 34 | 32% | 50% | 0% | 12% |
@@ -24,14 +24,14 @@
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
 | muu | 395 | 31% | 12% |
-| takki | 288 | 35% | 20% |
-| kengät | 192 | 57% | 26% |
+| takki | 289 | 35% | 20% |
+| kengät | 190 | 56% | 26% |
 | asuste | 132 | 83% | 3% |
 | neule | 114 | 17% | 9% |
 | housut | 101 | 5% | 20% |
 | laukku | 67 | 55% | 12% |
 | t-paita | 30 | 43% | 50% |
-| kauluspaita | 25 | 8% | 8% |
+| kauluspaita | 26 | 8% | 12% |
 | huppari | 25 | 20% | 24% |
 | korut | 8 | 75% | 12% |
 | nahkatakki | 4 | 0% | 25% |
@@ -63,8 +63,8 @@
 | Gucci | 18 | 72% | 17% |
 | Dolce & Gabbana | 6 | 67% | 33% |
 | Yves Saint Laurent | 15 | 67% | 27% |
-| Louis Vuitton | 24 | 62% | 12% |
 | Rick Owens | 5 | 60% | 0% |
+| Louis Vuitton | 22 | 59% | 14% |
 
 ## Riskisimmät löydöt
 

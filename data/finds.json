@@ -1,5 +1,84 @@
 [
  {
+  "id": "4RJMBAXDUg",
+  "brand": "Descente",
+  "title": "Descente Hiihtotakki",
+  "price": 21.0,
+  "value": 128,
+  "score": 6.1,
+  "label": "🚨 INSANE",
+  "category": "takki",
+  "condition": "Erittäin hyvä",
+  "size": "MEN-EU-54",
+  "link": "https://www.sellpy.fi/item/4RJMBAXDUg",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-9/OfHrnqFENN-4b10-single.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 46 €",
+   "kate ~34 € (ROI 125%, myy vinted ~67 €; brändiarvio ~96 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798706106,
+  "resale": 67,
+  "profit": 34,
+  "roi": 1.25,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~96 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~67 € → käteen ~60 € kulujen ja tinkimisen jälkeen",
+   "osto 21 € + toimitus = 27 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
+  "id": "NoIStVJgAG",
+  "brand": "The North Face",
+  "title": "The North Face Fleece-paita",
+  "price": 12.0,
+  "value": 25,
+  "score": 2.1,
+  "label": "✅ DIILI",
+  "category": "kauluspaita",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-INT-L",
+  "link": "https://www.sellpy.fi/item/NoIStVJgAG",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-10/5cCrsTN1Mk-8c7d-0.jpg",
+  "reasons": [
+   "🩹 likainen (kainalo (t))",
+   "taso C",
+   "Sellpyn mediaani tälle brändille 42 €",
+   "⚠️ kate ~-6 € (ROI -34%, myy vinted ~13 €; brändiarvio ~19 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798706106,
+  "resale": 13,
+  "profit": -6,
+  "roi": -0.34,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~19 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~13 € → käteen ~12 € kulujen ja tinkimisen jälkeen",
+   "osto 12 € + toimitus = 18 €"
+  ],
+  "risk": {
+   "fake": 5,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "1JTEJHX71m",
   "brand": "Rhude",
   "title": "Rhude T-paita",
@@ -59407,95 +59486,6 @@
     "kengät: väärennetyimpiä tuotetyyppejä",
     "yksityismyyjä, ei tarkastusta",
     "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2470883283",
-  "brand": "Louis Vuitton · Marktplaats 🇳🇱",
-  "title": "Louis Vuitton Tactic Sneakers Grijs",
-  "price": 120.0,
-  "value": 399,
-  "score": 3.33,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2470883283-louis-vuitton-tactic-sneakers-grijs",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/db42735c-7bc8-4ae0-9171-facb3becce20?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 190 €",
-   "Japanissa myyty mediaani 103 € (n=76)",
-   "kate ~26 € (ROI 22%, myy grailed ~209 €; brändiarvio ~299 € (ei mallivertailua eikä Yahoo-dataa))",
-   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795831522,
-  "resale": 209,
-  "profit": 26,
-  "roi": 0.22,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~299 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~209 € → käteen ~146 € kulujen ja tinkimisen jälkeen",
-   "osto 120 € + toimitus = 120 €"
-  ],
-  "risk": {
-   "fake": 52,
-   "fake_level": "korkea",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2470881615",
-  "brand": "Louis Vuitton · Marktplaats 🇳🇱",
-  "title": "Louis Vuitton Sneakers Wit/Grijs – Maat 43 – Nieuw",
-  "price": 120.0,
-  "value": 441,
-  "score": 3.67,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Nieuw",
-  "size": "SHOES-EU-43",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2470881615-louis-vuitton-sneakers-wit-grijs-maat-43-nieuw",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7f1bbcc0-bc01-442d-b330-16188977a724?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 190 €",
-   "Japanissa myyty mediaani 103 € (n=76)",
-   "kate ~42 € (ROI 35%, myy grailed ~232 €; brändiarvio ~331 € (ei mallivertailua eikä Yahoo-dataa))",
-   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795831522,
-  "resale": 232,
-  "profit": 42,
-  "roi": 0.35,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~331 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~232 € → käteen ~162 € kulujen ja tinkimisen jälkeen",
-   "osto 120 € + toimitus = 120 €"
-  ],
-  "risk": {
-   "fake": 65,
-   "fake_level": "korkea",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta"
    ]
   }
  }
