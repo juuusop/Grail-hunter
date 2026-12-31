@@ -1,5 +1,47 @@
 [
  {
+  "id": "1JTEJHX71m",
+  "brand": "Rhude",
+  "title": "Rhude T-paita",
+  "price": 17.0,
+  "value": 40,
+  "score": 2.33,
+  "label": "💎 HARVINAINEN",
+  "category": "t-paita",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-INT-XL",
+  "link": "https://www.sellpy.fi/item/1JTEJHX71m",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-7/NrDkq1sY7F-e63d-0.jpg",
+  "reasons": [
+   "🩹 värjäytynyt (koko esine/tuote)",
+   "taso D",
+   "runway ×1.4",
+   "harvinainen: runway",
+   "⚠️ kate ~-2 € (ROI -10%, myy grailed ~30 €; brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798704906,
+  "resale": 30,
+  "profit": -2,
+  "roi": -0.1,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~30 € → käteen ~20 € kulujen ja tinkimisen jälkeen",
+   "osto 17 € + toimitus = 23 €",
+   "t-paita: matala kate-kategoria, paljon tarjontaa"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "GgysUMxVjZ",
   "brand": "Issey Miyake",
   "title": "Issey Miyake x Littala Maustepurkki",
@@ -59426,50 +59468,6 @@
   "size": "SHOES-EU-43",
   "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2470881615-louis-vuitton-sneakers-wit-grijs-maat-43-nieuw",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7f1bbcc0-bc01-442d-b330-16188977a724?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 190 €",
-   "Japanissa myyty mediaani 103 € (n=76)",
-   "kate ~42 € (ROI 35%, myy grailed ~232 €; brändiarvio ~331 € (ei mallivertailua eikä Yahoo-dataa))",
-   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795831522,
-  "resale": 232,
-  "profit": 42,
-  "roi": 0.35,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~331 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~232 € → käteen ~162 € kulujen ja tinkimisen jälkeen",
-   "osto 120 € + toimitus = 120 €"
-  ],
-  "risk": {
-   "fake": 65,
-   "fake_level": "korkea",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2470881222",
-  "brand": "Louis Vuitton · Marktplaats 🇳🇱",
-  "title": "Louis Vuitton Sneakers Wit – Maat 44 – Nieuw",
-  "price": 120.0,
-  "value": 441,
-  "score": 3.67,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Nieuw",
-  "size": "SHOES-EU-44",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2470881222-louis-vuitton-sneakers-wit-maat-44-nieuw",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bf8aad4d-90f3-4fae-89d9-8ea7626e47eb?rule=ecg_mp_eps$_83.jpg",
   "reasons": [
    "taso A",
    "Sellpyn mediaani tälle brändille 190 €",

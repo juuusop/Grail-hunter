@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 31.12.2026 08:05 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 31.12.2026 08:15 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 31.12.2026 08:05 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/1JTEJHX71m"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-k-7/NrDkq1sY7F-e63d-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Rhude](https://www.sellpy.fi/item/1JTEJHX71m)**<br>Rhude T-paita | **17 €**<br>arvio ~40 €<br>kate ~-2 €<br>🩹 kunto: kulunut | 2.33 | t-paita<br>MEN-INT-XL | 31.12. 08:15 |
 | <a href="https://www.sellpy.fi/item/GgysUMxVjZ"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-8/GgysUMxVjZ-f83d-single.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Issey Miyake](https://www.sellpy.fi/item/GgysUMxVjZ)**<br>Issey Miyake x Littala Maustepurkki | **12 €** (oli 13)<br>arvio ~144 € | 12.0 | muu<br>- | 31.12. 08:05 |
 | <a href="https://www.sellpy.fi/item/xJYX6vxD4d"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-8/xJYX6vxD4d-8a3c-single.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Issey Miyake](https://www.sellpy.fi/item/xJYX6vxD4d)**<br>Issey Miyake x Littala Maustepurkki | **12 €** (oli 13)<br>arvio ~144 € | 12.0 | muu<br>- | 31.12. 08:05 |
 | <a href="https://www.sellpy.fi/item/bF9ua6ZK9a"><img src="https://prod.images.sellpy.net/photoRobot-standard-9-k-5/bF9ua6ZK9a-5b4c-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Martine Sitbon](https://www.sellpy.fi/item/bF9ua6ZK9a)**<br>Martine Sitbon Bleiseri Sofia | **61 €**<br>arvio ~192 €<br>kate ~33 € | 3.15 | takki<br>WMN-EU-44 | 31.12. 07:55 |
@@ -110,4 +111,3 @@ Päivitetty 31.12.2026 08:05 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/WVUIiUdZTB"><img src="https://prod.images.sellpy.net/photoRobot-case-6-k-21/QAuLMEXlm7-082b-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Raf Simons](https://www.sellpy.fi/item/WVUIiUdZTB)**<br>Eastpak x Raf Simons Reppu | **138 €**<br>arvio ~247 €<br>kate ~-99 € | 1.8 | laukku<br>- | 30.12. 02:36 |
 | <a href="https://www.sellpy.fi/item/AXc8zgewUG"><img src="https://prod.images.sellpy.net/photoRobot-hanging-3-k-21/rTjNLjwNdL-f6f5-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Helmut Lang](https://www.sellpy.fi/item/AXc8zgewUG)**<br>Helmut Lang Housut | **16 €**<br>arvio ~142 €<br>kate ~40 € | 8.86 | housut<br>WMN-EU-36 (96 cm, joustava) | 30.12. 02:36 |
 | <a href="https://www.sellpy.fi/item/6J9uQYE68A"><img src="https://prod.images.sellpy.net/photoRobot-manual-15-l-1/6J9uQYE68A-e7ab-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Yohji Yamamoto](https://www.sellpy.fi/item/6J9uQYE68A)**<br>Ys Rannekoru | **48 €**<br>arvio ~224 € | 4.62 | korut<br>- | 30.12. 02:36 |
-| <a href="https://www.sellpy.fi/item/fX5XjqWA9s"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-j-1/lYBoUY3mKC-154c-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Helmut Lang](https://www.sellpy.fi/item/fX5XjqWA9s)**<br>Helmut Lang Collegepaita | **30 €**<br>arvio ~107 €<br>kate ~19 € | 3.5 | huppari<br>MEN-INT-XL | 30.12. 02:36 |

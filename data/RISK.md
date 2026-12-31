@@ -9,8 +9,8 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1025 | 0% | 24% | 21% | 0% |
-| marktplaats.nl | 144 | 35% | 41% | 7% | 7% |
+| sellpy.fi | 1026 | 0% | 24% | 21% | 0% |
+| marktplaats.nl | 143 | 34% | 41% | 7% | 7% |
 | tori.fi | 97 | 45% | 44% | 0% | 99% |
 | blocket.se | 37 | 38% | 57% | 0% | 100% |
 | 2dehands.be | 34 | 32% | 50% | 0% | 12% |
@@ -25,12 +25,12 @@
 |---|---|---|---|
 | muu | 395 | 31% | 12% |
 | takki | 288 | 35% | 20% |
-| kengät | 193 | 57% | 26% |
+| kengät | 192 | 57% | 26% |
 | asuste | 132 | 83% | 3% |
 | neule | 114 | 17% | 9% |
 | housut | 101 | 5% | 20% |
 | laukku | 67 | 55% | 12% |
-| t-paita | 29 | 45% | 48% |
+| t-paita | 30 | 43% | 50% |
 | kauluspaita | 25 | 8% | 8% |
 | huppari | 25 | 20% | 24% |
 | korut | 8 | 75% | 12% |
@@ -63,7 +63,7 @@
 | Gucci | 18 | 72% | 17% |
 | Dolce & Gabbana | 6 | 67% | 33% |
 | Yves Saint Laurent | 15 | 67% | 27% |
-| Louis Vuitton | 25 | 64% | 12% |
+| Louis Vuitton | 24 | 62% | 12% |
 | Rick Owens | 5 | 60% | 0% |
 
 ## Riskisimmät löydöt
