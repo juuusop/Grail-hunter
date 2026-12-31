@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 31.12.2026 17:06 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 31.12.2026 20:26 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 31.12.2026 17:06 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/3ZRdbzB3p6"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/3ZRdbzB3p6-0692-single.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Dior](https://www.sellpy.fi/item/3ZRdbzB3p6)**<br>Christian Dior Olkahihna | **65 €** (oli 86)<br>arvio ~144 € | 2.22 | muu<br>- | 31.12. 20:26 |
 | <a href="https://www.sellpy.fi/item/UGKWLvii42"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/WxlWIThdsw-d7da-single.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Dolce & Gabbana](https://www.sellpy.fi/item/UGKWLvii42)**<br>Dolce & Gabbana Silmälasit DG 3204 | **30 €** (oli 32)<br>arvio ~65 €<br>🟡 feikkiriski 27 | 2.16 | muu<br>- | 31.12. 17:06 |
 | <a href="https://www.sellpy.fi/item/ZBievOetpJ"><img src="https://prod.images.sellpy.net/photoRobot-standard-4-k-16/ekECeJw5ew-74b2-0.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Masnada](https://www.sellpy.fi/item/ZBievOetpJ)**<br>Masnada Mekko | **31 €** (oli 32)<br>arvio ~180 €<br>kate ~57 € | 5.81 | muu<br>WMN-INT-L/XL | 31.12. 15:56 |
 | <a href="https://www.sellpy.fi/item/ZSbPDeOdoc"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/SPCLqgG05A-7948-single.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Tom Ford](https://www.sellpy.fi/item/ZSbPDeOdoc)**<br>Tom Ford Silmälasit TF 5184 | **75 €** (oli 79)<br>arvio ~180 € | 2.4 | muu<br>- | 31.12. 14:55 |
@@ -110,4 +111,3 @@ Päivitetty 31.12.2026 17:06 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2481714451-dior-b25-runner-sneaker-met-dior-oblique-motief"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/83ff92b1-d76d-4a63-904f-f39e3b8bda8c?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Dior · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2481714451-dior-b25-runner-sneaker-met-dior-oblique-motief)**<br>Dior B25 Runner Sneaker (met Dior Oblique-motief) | **90 €**<br>arvio ~336 €<br>kate ~33 €<br>⚠️ feikkiriski 65 | 3.73 | kengät<br>- | 30.12. 11:56 |
 | <a href="https://www.sellpy.fi/item/xX8s1MSok6"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/D9SyFQ9jit-34c1-single.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Saint Laurent](https://www.sellpy.fi/item/xX8s1MSok6)**<br>Saint Laurent Silmälasit SL 30 | **19 €** (oli 20)<br>arvio ~111 €<br>🟡 feikkiriski 34 · 🩹 kunto: kulunut | 5.84 | muu<br>- | 30.12. 11:46 |
 | <a href="https://www.sellpy.fi/item/dG8p6PyAIK"><img src="https://prod.images.sellpy.net/photoRobot-standard-4-k-7/dG8p6PyAIK-48cd-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Oscar Jacobson](https://www.sellpy.fi/item/dG8p6PyAIK)**<br>Oscar Jacobson Oxford-pusero | **11 €**<br>arvio ~76 €<br>kate ~19 € | 6.87 | kengät<br>MEN-EU_COLLAR-41 | 30.12. 11:36 |
-| <a href="https://www.sellpy.fi/item/KcAmmM3M2A"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-1/78UF2KH8V5-ade7-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Gucci](https://www.sellpy.fi/item/KcAmmM3M2A)**<br>Gucci Paita Slim | **30 €**<br>arvio ~115 €<br>kate ~24 € | 3.84 | kauluspaita<br>MEN-EU_COLLAR-41 | 30.12. 10:26 |

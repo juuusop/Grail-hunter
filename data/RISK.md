@@ -9,9 +9,9 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1026 | 0% | 23% | 21% | 0% |
+| sellpy.fi | 1027 | 0% | 23% | 21% | 0% |
 | marktplaats.nl | 137 | 33% | 42% | 7% | 7% |
-| tori.fi | 99 | 44% | 45% | 0% | 99% |
+| tori.fi | 98 | 45% | 45% | 0% | 99% |
 | blocket.se | 37 | 35% | 57% | 0% | 100% |
 | 2dehands.be | 33 | 33% | 48% | 0% | 12% |
 | emmy.fi | 18 | 0% | 22% | 0% | 0% |
@@ -48,7 +48,7 @@
 | Fendi | 4 | 100% | 25% |
 | Canada Goose | 60 | 95% | 8% |
 | Maison Margiela | 16 | 94% | 12% |
-| Moncler | 63 | 94% | 10% |
+| Moncler | 62 | 94% | 10% |
 | Saint Laurent | 15 | 93% | 20% |
 | Arc'teryx | 119 | 92% | 1% |
 | Valentino | 21 | 90% | 5% |
@@ -57,9 +57,9 @@
 | Loewe | 7 | 86% | 0% |
 | Supreme | 13 | 85% | 38% |
 | Givenchy | 6 | 83% | 33% |
-| Dior | 35 | 83% | 9% |
 | Prada | 23 | 83% | 17% |
 | Stone Island | 11 | 82% | 45% |
+| Dior | 36 | 81% | 8% |
 | Gucci | 18 | 72% | 17% |
 | Dolce & Gabbana | 6 | 67% | 33% |
 | Yves Saint Laurent | 15 | 67% | 27% |

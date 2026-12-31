@@ -1,5 +1,43 @@
 [
  {
+  "id": "3ZRdbzB3p6",
+  "brand": "Dior",
+  "title": "Christian Dior Olkahihna",
+  "price": 65.0,
+  "value": 144,
+  "score": 2.22,
+  "label": "📉 ✅ DIILI",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/3ZRdbzB3p6",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/3ZRdbzB3p6-0692-single.jpg",
+  "reasons": [
+   "hinta laski 86 → 65 €",
+   "taso A",
+   "Sellpyn mediaani tälle brändille 131 €",
+   "Japanissa myyty (muu) mediaani 9 € (n=8)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": 86.0,
+  "ts": 1798748784,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 18,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "UGKWLvii42",
   "brand": "Dolce & Gabbana",
   "title": "Dolce & Gabbana Silmälasit DG 3204",
@@ -59391,49 +59429,6 @@
    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
    "myynti grailed ~177 € → käteen ~123 € kulujen ja tinkimisen jälkeen",
    "osto 150 € + toimitus = 157 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tori-50301883",
-  "brand": "Moncler · Tori",
-  "title": "Moncler liivi",
-  "price": 80.0,
-  "value": 167,
-  "score": 2.09,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50301883",
-  "image": "https://img.tori.net/dynamic/default/item/50301883/4635e9f7-ef32-43c5-a077-4c3f533d2983",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty (muu) mediaani 183 € (n=14)",
-   "⚠️ kate ~-11 € (ROI -13%, myy grailed ~109 €; Yahoo JP toteutuneet (muu): mediaani 183 €, p25 103 € (n=14) → geneerinen ~143 € × 1.15 EU-taso)"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795861544,
-  "resale": 109,
-  "profit": -11,
-  "roi": -0.13,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (muu): mediaani 183 €, p25 103 € (n=14) → geneerinen ~143 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~109 € → käteen ~76 € kulujen ja tinkimisen jälkeen",
-   "osto 80 € + toimitus = 87 €"
   ],
   "risk": {
    "fake": 40,
