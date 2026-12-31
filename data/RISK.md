@@ -26,13 +26,13 @@
 | muu | 395 | 31% | 12% |
 | takki | 288 | 35% | 20% |
 | kengät | 194 | 57% | 26% |
-| asuste | 134 | 83% | 3% |
+| asuste | 133 | 83% | 3% |
 | neule | 114 | 17% | 9% |
 | housut | 101 | 5% | 20% |
 | laukku | 67 | 55% | 12% |
 | t-paita | 29 | 45% | 48% |
 | huppari | 25 | 20% | 24% |
-| kauluspaita | 23 | 9% | 9% |
+| kauluspaita | 24 | 8% | 8% |
 | korut | 8 | 75% | 12% |
 | nahkatakki | 4 | 0% | 25% |
 
@@ -50,7 +50,7 @@
 | Canada Goose | 63 | 95% | 8% |
 | Moncler | 63 | 94% | 10% |
 | Saint Laurent | 15 | 93% | 20% |
-| Arc'teryx | 123 | 93% | 1% |
+| Arc'teryx | 122 | 93% | 1% |
 | Valentino | 20 | 90% | 5% |
 | Balenciaga | 26 | 88% | 12% |
 | Hermès | 8 | 88% | 0% |

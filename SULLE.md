@@ -1,6 +1,6 @@
 # 🎯 Sulle: kovimmat piecet sun koossa
 
-Päivitetty 31.12.2026 05:35 UTC. Sellpyn miesten ja unisex-tuotteet sun koossa, enintään 150 €. Pisteet mittaavat, kuinka erikoinen piece on (merkki, malli, kysyntä, harvinaisuus, kunto), ei jälleenmyyntikatetta. Katso aina lappukuvat ja mitat ennen ostoa. Painot: `config.yaml` → `sulle`.
+Päivitetty 31.12.2026 06:35 UTC. Sellpyn miesten ja unisex-tuotteet sun koossa, enintään 150 €. Pisteet mittaavat, kuinka erikoinen piece on (merkki, malli, kysyntä, harvinaisuus, kunto), ei jälleenmyyntikatetta. Katso aina lappukuvat ja mitat ennen ostoa. Painot: `config.yaml` → `sulle`.
 
 ## 💼 Paketit, jotka mahtuvat 150 euroon
 
