@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 31.12.2026 07:15 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 31.12.2026 07:25 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 31.12.2026 07:15 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/1OvGCVFymK"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-21/suTMAG8zZD-50ca-0.jpg" width="90"></a> | ✅ DIILI<br>**[Maison Margiela](https://www.sellpy.fi/item/1OvGCVFymK)**<br>Maison Margiela Paita | **71 €**<br>arvio ~162 €<br>kate ~8 € | 2.28 | kauluspaita<br>WMN-EU-46 | 31.12. 07:25 |
 | <a href="https://www.sellpy.fi/item/nisgxx8YjO"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-4/nisgxx8YjO-046b-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Gucci](https://www.sellpy.fi/item/nisgxx8YjO)**<br>Gucci Taidekirja | **47 €**<br>arvio ~128 € | 2.72 | muu<br>- | 31.12. 07:15 |
 | <a href="https://www.sellpy.fi/item/VzCYuGftsv"><img src="https://prod.images.sellpy.net/photoRobot-standard-7-k-4/VzCYuGftsv-eaa3-0.jpg" width="90"></a> | ✅ DIILI<br>**[The North Face](https://www.sellpy.fi/item/VzCYuGftsv)**<br>The North Face Fleece-takki Flight Series | **36 €**<br>arvio ~72 €<br>kate ~-8 € | 2.0 | takki<br>WMN-INT-XL | 31.12. 07:15 |
 | <a href="https://www.sellpy.fi/item/2rUEAw0Wmm"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-8/2rUEAw0Wmm-65aa-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Oscar Jacobson](https://www.sellpy.fi/item/2rUEAw0Wmm)**<br>Oscar Jacobson Paita | **11 €**<br>arvio ~43 €<br>kate ~3 € | 3.93 | kauluspaita<br>MEN-EU_COLLAR-41 | 31.12. 06:35 |
@@ -110,4 +111,3 @@ Päivitetty 31.12.2026 07:15 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/6S0pR82I2d"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-15/6S0pR82I2d-2689-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Issey Miyake](https://www.sellpy.fi/item/6S0pR82I2d)**<br>Bao Bao Issey Miyake Käsilaukku Lucent | **133 €**<br>arvio ~180 €<br>kate ~-16 € | 1.35 | laukku<br>- | 30.12. 02:36 |
 | <a href="https://www.sellpy.fi/item/UQrRGhRooO"><img src="https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/UQrRGhRooO-d6ed-0-timed-sequence.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Yohji Yamamoto](https://www.sellpy.fi/item/UQrRGhRooO)**<br>Y's by Yohji Yamamoto Säärystimet | **158 €**<br>arvio ~258 €<br>kate ~-111 € | 1.63 | muu<br>ONE SIZE | 30.12. 02:36 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/51666634"><img src="https://img.tori.net/dynamic/default/item/51666634/12fff026-067f-4bbd-91b3-1392217b1dfd" width="90"></a> | ✅ DIILI<br>**[Arc'teryx · Tori](https://www.tori.fi/recommerce/forsale/item/51666634)**<br>Kuin uusi Arc'teryx Sirrus Dress pitkähihainen mekko / tunik | **49 €**<br>arvio ~122 €<br>kate ~-12 €<br>🟡 feikkiriski 40 | 2.48 | muu<br>MEN-INT-XL | 30.12. 02:35 |
-| <a href="https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/uiterlijk-cosmetica-en-make-up/m2482195603-thierry-mugler-make-up-etui"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b568aca7-78ac-4768-b2f9-363af2e599dc?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🚨 INSANE<br>**[Thierry Mugler · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/uiterlijk-cosmetica-en-make-up/m2482195603-thierry-mugler-make-up-etui)**<br>Thierry Mugler make-up etui | **30 €**<br>arvio ~280 € | 9.33 | muu<br>- | 30.12. 02:35 |

@@ -1,5 +1,47 @@
 [
  {
+  "id": "1OvGCVFymK",
+  "brand": "Maison Margiela",
+  "title": "Maison Margiela Paita",
+  "price": 71.0,
+  "value": 162,
+  "score": 2.28,
+  "label": "✅ DIILI",
+  "category": "kauluspaita",
+  "condition": "Hyvä",
+  "size": "WMN-EU-46",
+  "link": "https://www.sellpy.fi/item/1OvGCVFymK",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/suTMAG8zZD-50ca-0.jpg",
+  "reasons": [
+   "🩹 värjäytynyt (kaulus/ pääntie)",
+   "taso A",
+   "Sellpyn mediaani tälle brändille 132 €",
+   "Japanissa myyty mediaani 157 € (n=40)",
+   "kate ~8 € (ROI 10%, myy grailed ~122 €; brändiarvio ~122 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798701907,
+  "resale": 122,
+  "profit": 8,
+  "roi": 0.1,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~122 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~122 € → käteen ~85 € kulujen ja tinkimisen jälkeen",
+   "osto 71 € + toimitus = 77 €"
+  ],
+  "risk": {
+   "fake": 11,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "nisgxx8YjO",
   "brand": "Gucci",
   "title": "Gucci Taidekirja",
@@ -59465,49 +59507,6 @@
     "paljon väärennetty brändi",
     "yksityismyyjä, ei tarkastusta",
     "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "qBmt9W7wKD",
-  "brand": "Burberry",
-  "title": "Burberrys Miesten takki",
-  "price": 167.0,
-  "value": 336,
-  "score": 2.01,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "Hyvä",
-  "size": "MEN-EU-54",
-  "link": "https://www.sellpy.fi/item/qBmt9W7wKD",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-8-l-3/u3rlOKdkhg-4382-0.jpg",
-  "reasons": [
-   "taso B",
-   "trench ×1.8",
-   "made in england ×1.2",
-   "vintage ×1.2",
-   "Sellpyn mediaani tälle brändille 135 €",
-   "kate ~3 € (ROI 2%, myy grailed ~252 €; brändiarvio ~252 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808455,
-  "resale": 252,
-  "profit": 3,
-  "roi": 0.02,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~252 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~252 € → käteen ~176 € kulujen ja tinkimisen jälkeen",
-   "osto 167 € + toimitus = 173 €"
-  ],
-  "risk": {
-   "fake": 18,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
   }
  }
