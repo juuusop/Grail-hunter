@@ -1,5 +1,48 @@
 [
  {
+  "id": "tori-51760854",
+  "brand": "Moncler · Tori",
+  "title": "Moncler - Miesten takki",
+  "price": 100.0,
+  "value": 334,
+  "score": 3.34,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51760854",
+  "image": "https://img.tori.net/dynamic/default/item/51760854/afbed3f5-43aa-494f-bb0e-1758bf378f09",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 155 €",
+   "Japanissa myyty (takki) mediaani 318 € (n=65)",
+   "kate ~34 € (ROI 32%, myy grailed ~203 €; Yahoo JP toteutuneet (takki): mediaani 318 €, p25 212 € (n=65) → geneerinen ~265 € × 1.15 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1798681420,
+  "resale": 203,
+  "profit": 34,
+  "roi": 0.32,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (takki): mediaani 318 €, p25 212 € (n=65) → geneerinen ~265 € × 1.15 EU-taso",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~203 € → käteen ~141 € kulujen ja tinkimisen jälkeen",
+   "osto 100 € + toimitus = 107 €"
+  ],
+  "risk": {
+   "fake": 50,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "J2esBmgvYw",
   "brand": "Stenströms",
   "title": "Stenströms Paita Twofold Super Cotton",
@@ -59451,49 +59494,6 @@
   "size": "ONE SIZE",
   "link": "https://www.sellpy.fi/item/yp7FgEEbF5",
   "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-11/yp7FgEEbF5-d333-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-10 € (ROI -36%, myy grailed ~27 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 27,
-  "profit": -10,
-  "roi": -0.36,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 23 € + toimitus = 29 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "LHT8GQYpbH",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo Bird Head Toque",
-  "price": 23.0,
-  "value": 67,
-  "score": 2.92,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Uusi",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/LHT8GQYpbH",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-11/LHT8GQYpbH-605f-0-timed-sequence.jpg",
   "reasons": [
    "taso B",
    "Sellpyn mediaani tälle brändille 100 €",
