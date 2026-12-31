@@ -1,5 +1,43 @@
 [
  {
+  "id": "UGKWLvii42",
+  "brand": "Dolce & Gabbana",
+  "title": "Dolce & Gabbana Silmälasit DG 3204",
+  "price": 30.0,
+  "value": 65,
+  "score": 2.16,
+  "label": "📉 ✅ DIILI",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/UGKWLvii42",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/WxlWIThdsw-d7da-single.jpg",
+  "reasons": [
+   "hinta laski 32 → 30 €",
+   "taso C",
+   "Sellpyn mediaani tälle brändille 108 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": 32.0,
+  "ts": 1798736763,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 27,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "ZBievOetpJ",
   "brand": "Masnada",
   "title": "Masnada Mekko",
@@ -59405,44 +59443,6 @@
     "paljon väärennetty brändi",
     "yksityismyyjä, ei tarkastusta",
     "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2470739483",
-  "brand": "Goyard · Marktplaats 🇳🇱",
-  "title": "Goyard duffelbag",
-  "price": 119.99,
-  "value": 240,
-  "score": 2.0,
-  "label": "✅ DIILI",
-  "category": "muu",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-schoudertassen/m2470739483-goyard-duffelbag",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6876361f-cf9c-4bb8-8b1f-b9b1da0d1d3c?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Japanissa myyty (muu) mediaani 425 € (n=41)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
-   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795861544,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta"
    ]
   }
  }
