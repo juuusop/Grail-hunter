@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 31.12.2026 08:55 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 31.12.2026 09:45 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,9 @@ Päivitetty 31.12.2026 08:55 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/4rgLsG6ft1"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/4rgLsG6ft1-0d15-single.jpg" width="90"></a> | ✅ DIILI<br>**[Moschino](https://www.sellpy.fi/item/4rgLsG6ft1)**<br>Moschino Matkalaukun osoitelappu | **24 €**<br>arvio ~48 € | 2.0 | muu<br>- | 31.12. 09:45 |
+| <a href="https://www.sellpy.fi/item/5AOtats8OI"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-12/5AOtats8OI-3a2e-0.jpg" width="90"></a> | ✅ DIILI<br>**[The North Face](https://www.sellpy.fi/item/5AOtats8OI)**<br>The North Face Fleece-takki Circular Design | **36 €**<br>arvio ~72 €<br>kate ~-8 € | 2.0 | takki<br>MEN-INT-L | 31.12. 09:45 |
+| <a href="https://www.sellpy.fi/item/kwWKzV26GJ"><img src="https://prod.images.sellpy.net/photoRobot-standard-9-k-2/kwWKzV26GJ-d358-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Oscar Jacobson](https://www.sellpy.fi/item/kwWKzV26GJ)**<br>Oscar Jacobson Paita | **12 €**<br>arvio ~43 €<br>kate ~2 € | 3.6 | kauluspaita<br>MEN-EU_COLLAR-43 | 31.12. 09:45 |
 | <a href="https://www.sellpy.fi/item/jq7cSecXGl"><img src="https://prod.images.sellpy.net/photoRobot-fixed-21-l-2/lWYDukvP7n-0544-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Tod's](https://www.sellpy.fi/item/jq7cSecXGl)**<br>Tod's Kirjekuorilaukku | **60 €**<br>arvio ~158 €<br>kate ~15 € | 2.64 | laukku<br>- | 31.12. 08:55 |
 | <a href="https://www.sellpy.fi/item/4RJMBAXDUg"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-9/OfHrnqFENN-4b10-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Descente](https://www.sellpy.fi/item/4RJMBAXDUg)**<br>Descente Hiihtotakki | **21 €**<br>arvio ~128 €<br>kate ~34 € | 6.1 | takki<br>MEN-EU-54 | 31.12. 08:35 |
 | <a href="https://www.sellpy.fi/item/NoIStVJgAG"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-10/5cCrsTN1Mk-8c7d-0.jpg" width="90"></a> | ✅ DIILI<br>**[The North Face](https://www.sellpy.fi/item/NoIStVJgAG)**<br>The North Face Fleece-paita | **12 €**<br>arvio ~25 €<br>kate ~-6 €<br>🩹 kunto: kulunut | 2.1 | kauluspaita<br>MEN-INT-L | 31.12. 08:35 |
@@ -108,6 +111,3 @@ Päivitetty 31.12.2026 08:55 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/zfACsnF2mp"><img src="https://prod.images.sellpy.net/photoRobot-manual-15-l-1/8576uDIQnn-3145-single.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Prada](https://www.sellpy.fi/item/zfACsnF2mp)**<br>Prada Silmälasit VPR52X | **53 €** (oli 56)<br>arvio ~115 €<br>🟡 feikkiriski 27 | 2.17 | muu<br>- | 30.12. 02:36 |
 | <a href="https://www.sellpy.fi/item/8IJErTqwOJ"><img src="https://prod.images.sellpy.net/photoRobot-manual-23-l-4/FoGdpuzwbn-4a52-single.jpg" width="90"></a> | 🚨 INSANE<br>**[The Row](https://www.sellpy.fi/item/8IJErTqwOJ)**<br>The Row Säilytyslaatikko | **47 €**<br>arvio ~228 € | 4.85 | muu<br>- | 30.12. 02:36 |
 | <a href="https://www.sellpy.fi/item/HrrsiTYYlo"><img src="https://prod.images.sellpy.net/photoRobot-standard-10-l-6/HrrsiTYYlo-f775-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Arc'teryx](https://www.sellpy.fi/item/HrrsiTYYlo)**<br>Arc'teryx Urheilupaita | **27 €**<br>arvio ~68 €<br>kate ~2 €<br>🟡 feikkiriski 22 | 2.53 | t-paita<br>MEN-INT-M/L | 30.12. 02:36 |
-| <a href="https://www.sellpy.fi/item/88ZJYnnBEK"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-k-1/88ZJYnnBEK-288f-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Descente](https://www.sellpy.fi/item/88ZJYnnBEK)**<br>Descente Pyöräilypaita | **13 €**<br>arvio ~36 €<br>kate ~-2 €<br>🩹 kunto: kulunut | 2.76 | muu<br>MEN-INT-XL | 30.12. 02:36 |
-| <a href="https://www.sellpy.fi/item/JYclmtocZi"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-1/gdy2C4ZsZi-01ab-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Raf Simons](https://www.sellpy.fi/item/JYclmtocZi)**<br>Raf Simons Lenkkarit | **42 €**<br>arvio ~274 €<br>kate ~95 €<br>🩹 kunto: kulunut | 6.46 | kengät<br>SHOES-EU-45 | 30.12. 02:36 |
-| <a href="https://www.sellpy.fi/item/bpdSHKC42G"><img src="https://prod.images.sellpy.net/photoRobot-hanging-27-l-4/bpdSHKC42G-9c2a-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Jean Paul Gaultier](https://www.sellpy.fi/item/bpdSHKC42G)**<br>Jean Paul Gaultier Kynähame | **40 €**<br>arvio ~103 €<br>kate ~-19 € | 2.56 | muu<br>WMN-EU-46 | 30.12. 02:36 |
