@@ -1,5 +1,46 @@
 [
  {
+  "id": "ULKH0djrbY",
+  "brand": "Maison Margiela",
+  "title": "Maison Margiela Rantakassi",
+  "price": 36.0,
+  "value": 170,
+  "score": 4.72,
+  "label": "📉 🚨 INSANE",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/ULKH0djrbY",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/ULKH0djrbY-3f21-single.jpg",
+  "reasons": [
+   "hinta laski 49 → 36 €",
+   "taso A",
+   "rantakassi ×0.5",
+   "replica ×1.2",
+   "malli 'replica' ~170 €",
+   "Sellpyn mediaani tälle brändille 132 €",
+   "Japanissa myyty (muu) mediaani 183 € (n=7)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": 49.0,
+  "ts": 1798683884,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 22,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "tori-51760854",
   "brand": "Moncler · Tori",
   "title": "Moncler - Miesten takki",
@@ -59468,49 +59509,6 @@
    "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
    "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
    "osto 26 € + toimitus = 32 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "yp7FgEEbF5",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo Bird Head Toque",
-  "price": 23.0,
-  "value": 67,
-  "score": 2.92,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Uusi",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/yp7FgEEbF5",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-11/yp7FgEEbF5-d333-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-10 € (ROI -36%, myy grailed ~27 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 27,
-  "profit": -10,
-  "roi": -0.36,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 23 € + toimitus = 29 €",
    "asuste: matala kate-kategoria, paljon tarjontaa"
   ],
   "risk": {
