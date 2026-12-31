@@ -1,5 +1,39 @@
 [
  {
+  "id": "3ai2no3lIZ",
+  "brand": "New Balance (haku: made in usa new balance)",
+  "title": "New Balance Huppari",
+  "price": 12.0,
+  "value": 54,
+  "score": 4.46,
+  "label": "📉 🚨 INSANE",
+  "category": "huppari",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-INT-XXL",
+  "link": "https://www.sellpy.fi/item/3ai2no3lIZ",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-15-k-11/3ai2no3lIZ-ddff-0.jpg",
+  "reasons": [
+   "hinta laski 13 → 12 €",
+   "tiedoissa 'made in usa', brändiksi listattu 'New Balance'"
+  ],
+  "source": "haku",
+  "old_price": 13.0,
+  "ts": 1798718729,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "Am7HGw7TZZ",
   "brand": "Missoni",
   "title": "Missoni Tupsupipo",
@@ -59440,43 +59474,6 @@
     "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
-  }
- },
- {
-  "id": "JIz77jjTqm",
-  "brand": "Patagonia",
-  "title": "Patagonia Shortsit",
-  "price": 16.0,
-  "value": 49,
-  "score": 3.04,
-  "label": "🔥 KOVA DIILI",
-  "category": "housut",
-  "condition": "Hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/JIz77jjTqm",
-  "image": "https://prod.images.sellpy.net/photoRobot-hanging-9-k-10/yV1064ncbE-64af-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 66 €",
-   "kate ~1 € (ROI 6%, myy vinted ~26 €; brändiarvio ~37 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795832054,
-  "resale": 26,
-  "profit": 1,
-  "roi": 0.06,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~37 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~26 € → käteen ~23 € kulujen ja tinkimisen jälkeen",
-   "osto 16 € + toimitus = 22 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]

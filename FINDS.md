@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 31.12.2026 11:25 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 31.12.2026 12:05 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 31.12.2026 11:25 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/3ai2no3lIZ"><img src="https://prod.images.sellpy.net/photoRobot-standard-15-k-11/3ai2no3lIZ-ddff-0.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/3ai2no3lIZ)**<br>New Balance Huppari | **12 €** (oli 13)<br>arvio ~54 €<br>🩹 kunto: kulunut | 4.46 | huppari<br>MEN-INT-XXL | 31.12. 12:05 |
 | <a href="https://www.sellpy.fi/item/Am7HGw7TZZ"><img src="https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/DJV5svOv6F-092d-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Missoni](https://www.sellpy.fi/item/Am7HGw7TZZ)**<br>Missoni Tupsupipo | **22 €**<br>arvio ~58 €<br>kate ~2 € | 2.65 | muu<br>HATS-INT-M | 31.12. 11:25 |
 | <a href="https://www.sellpy.fi/item/eHeOJ0cw3F"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/eHeOJ0cw3F-24cf-single.jpg" width="90"></a> | ✅ DIILI<br>**[Valentino](https://www.sellpy.fi/item/eHeOJ0cw3F)**<br>Valentino Solmio | **29 €**<br>arvio ~63 €<br>🟡 feikkiriski 27 | 2.17 | asuste<br>- | 31.12. 10:45 |
 | <a href="https://www.sellpy.fi/item/4rgLsG6ft1"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/4rgLsG6ft1-0d15-single.jpg" width="90"></a> | ✅ DIILI<br>**[Moschino](https://www.sellpy.fi/item/4rgLsG6ft1)**<br>Moschino Matkalaukun osoitelappu | **24 €**<br>arvio ~48 € | 2.0 | muu<br>- | 31.12. 09:45 |
@@ -110,4 +111,3 @@ Päivitetty 31.12.2026 11:25 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/6qtFI9O4mY"><img src="https://prod.images.sellpy.net/photoRobot-hanging-16-k-2/6qtFI9O4mY-042e-0.jpg" width="90"></a> | ✅ DIILI<br>**[Woolrich](https://www.sellpy.fi/item/6qtFI9O4mY)**<br>Woolrich John Rich&Bros Collegeshortsit 181MWOSHOC | **18 €**<br>arvio ~45 €<br>kate ~-3 € | 2.48 | housut<br>MEN-INT-L | 30.12. 02:36 |
 | <a href="https://www.sellpy.fi/item/xX8s1MSok6"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/D9SyFQ9jit-34c1-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Saint Laurent](https://www.sellpy.fi/item/xX8s1MSok6)**<br>Saint Laurent Silmälasit SL 30 | **20 €**<br>arvio ~111 €<br>🟡 feikkiriski 34 · 🩹 kunto: kulunut | 5.54 | muu<br>- | 30.12. 02:36 |
 | <a href="https://www.sellpy.fi/item/dNe5YIjhEs"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/RAe2PqKAMi-e272-single.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Marni](https://www.sellpy.fi/item/dNe5YIjhEs)**<br>Marni Kaulakoru | **34 €** (oli 35)<br>arvio ~88 € | 2.63 | korut<br>- | 30.12. 02:36 |
-| <a href="https://www.sellpy.fi/item/zfACsnF2mp"><img src="https://prod.images.sellpy.net/photoRobot-manual-15-l-1/8576uDIQnn-3145-single.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Prada](https://www.sellpy.fi/item/zfACsnF2mp)**<br>Prada Silmälasit VPR52X | **53 €** (oli 56)<br>arvio ~115 €<br>🟡 feikkiriski 27 | 2.17 | muu<br>- | 30.12. 02:36 |
