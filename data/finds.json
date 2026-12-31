@@ -1,5 +1,82 @@
 [
  {
+  "id": "nisgxx8YjO",
+  "brand": "Gucci",
+  "title": "Gucci Taidekirja",
+  "price": 47.0,
+  "value": 128,
+  "score": 2.72,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/nisgxx8YjO",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-13-k-4/nisgxx8YjO-046b-single.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 156 €",
+   "Japanissa myyty mediaani 73 € (n=83)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798701306,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 18,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "VzCYuGftsv",
+  "brand": "The North Face",
+  "title": "The North Face Fleece-takki Flight Series",
+  "price": 36.0,
+  "value": 72,
+  "score": 2.0,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "WMN-INT-XL",
+  "link": "https://www.sellpy.fi/item/VzCYuGftsv",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-7-k-4/VzCYuGftsv-eaa3-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 42 €",
+   "⚠️ kate ~-8 € (ROI -19%, myy vinted ~38 €; brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798701306,
+  "resale": 38,
+  "profit": -8,
+  "roi": -0.19,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~38 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
+   "osto 36 € + toimitus = 42 €"
+  ],
+  "risk": {
+   "fake": 8,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "2rUEAw0Wmm",
   "brand": "Oscar Jacobson",
   "title": "Oscar Jacobson Paita",
@@ -59430,81 +59507,6 @@
    "cond": "ok",
    "why": [
     "paljon väärennetty brändi",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "iHZpcT52cF",
-  "brand": "New Balance (haku: made in usa new balance)",
-  "title": "New Balance Lenkkarit 990Td2",
-  "price": 125.0,
-  "value": 129,
-  "score": 1.03,
-  "label": "💎 HARVINAINEN",
-  "category": "kengät",
-  "condition": "Hyvä",
-  "size": "SHOES-EU-44",
-  "link": "https://www.sellpy.fi/item/iHZpcT52cF",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-5/iHZpcT52cF-4045-0.jpg",
-  "reasons": [
-   "tiedoissa 'made in usa', brändiksi listattu 'New Balance'",
-   "harvinainen: mesh"
-  ],
-  "source": "haku",
-  "old_price": null,
-  "ts": 1795808455,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "onrgCtr7CP",
-  "brand": "Arc'teryx",
-  "title": "Arc'teryx Pipo",
-  "price": 26.0,
-  "value": 67,
-  "score": 2.58,
-  "label": "🔥 KOVA DIILI",
-  "category": "asuste",
-  "condition": "Uusi",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/onrgCtr7CP",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-11-k-11/onrgCtr7CP-2598-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (asuste) mediaani 25 € (n=9)",
-   "⚠️ kate ~-13 € (ROI -42%, myy grailed ~27 €; Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795808453,
-  "resale": 27,
-  "profit": -13,
-  "roi": -0.42,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (asuste): mediaani 25 €, p25 20 € (n=9) → geneerinen ~22 € × 1.15 EU-taso",
-   "myynti grailed ~27 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 26 € + toimitus = 32 €",
-   "asuste: matala kate-kategoria, paljon tarjontaa"
-  ],
-  "risk": {
-   "fake": 27,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "asuste: väärennetyimpiä tuotetyyppejä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
   }
