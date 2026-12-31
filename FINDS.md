@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 31.12.2026 10:45 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 31.12.2026 11:25 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 31.12.2026 10:45 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/Am7HGw7TZZ"><img src="https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/DJV5svOv6F-092d-0-timed-sequence.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Missoni](https://www.sellpy.fi/item/Am7HGw7TZZ)**<br>Missoni Tupsupipo | **22 €**<br>arvio ~58 €<br>kate ~2 € | 2.65 | muu<br>HATS-INT-M | 31.12. 11:25 |
 | <a href="https://www.sellpy.fi/item/eHeOJ0cw3F"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/eHeOJ0cw3F-24cf-single.jpg" width="90"></a> | ✅ DIILI<br>**[Valentino](https://www.sellpy.fi/item/eHeOJ0cw3F)**<br>Valentino Solmio | **29 €**<br>arvio ~63 €<br>🟡 feikkiriski 27 | 2.17 | asuste<br>- | 31.12. 10:45 |
 | <a href="https://www.sellpy.fi/item/4rgLsG6ft1"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/4rgLsG6ft1-0d15-single.jpg" width="90"></a> | ✅ DIILI<br>**[Moschino](https://www.sellpy.fi/item/4rgLsG6ft1)**<br>Moschino Matkalaukun osoitelappu | **24 €**<br>arvio ~48 € | 2.0 | muu<br>- | 31.12. 09:45 |
 | <a href="https://www.sellpy.fi/item/5AOtats8OI"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-12/5AOtats8OI-3a2e-0.jpg" width="90"></a> | ✅ DIILI<br>**[The North Face](https://www.sellpy.fi/item/5AOtats8OI)**<br>The North Face Fleece-takki Circular Design | **36 €**<br>arvio ~72 €<br>kate ~-8 € | 2.0 | takki<br>MEN-INT-L | 31.12. 09:45 |
@@ -110,4 +111,3 @@ Päivitetty 31.12.2026 10:45 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/xX8s1MSok6"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/D9SyFQ9jit-34c1-single.jpg" width="90"></a> | 🚨 INSANE<br>**[Saint Laurent](https://www.sellpy.fi/item/xX8s1MSok6)**<br>Saint Laurent Silmälasit SL 30 | **20 €**<br>arvio ~111 €<br>🟡 feikkiriski 34 · 🩹 kunto: kulunut | 5.54 | muu<br>- | 30.12. 02:36 |
 | <a href="https://www.sellpy.fi/item/dNe5YIjhEs"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/RAe2PqKAMi-e272-single.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Marni](https://www.sellpy.fi/item/dNe5YIjhEs)**<br>Marni Kaulakoru | **34 €** (oli 35)<br>arvio ~88 € | 2.63 | korut<br>- | 30.12. 02:36 |
 | <a href="https://www.sellpy.fi/item/zfACsnF2mp"><img src="https://prod.images.sellpy.net/photoRobot-manual-15-l-1/8576uDIQnn-3145-single.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Prada](https://www.sellpy.fi/item/zfACsnF2mp)**<br>Prada Silmälasit VPR52X | **53 €** (oli 56)<br>arvio ~115 €<br>🟡 feikkiriski 27 | 2.17 | muu<br>- | 30.12. 02:36 |
-| <a href="https://www.sellpy.fi/item/8IJErTqwOJ"><img src="https://prod.images.sellpy.net/photoRobot-manual-23-l-4/FoGdpuzwbn-4a52-single.jpg" width="90"></a> | 🚨 INSANE<br>**[The Row](https://www.sellpy.fi/item/8IJErTqwOJ)**<br>The Row Säilytyslaatikko | **47 €**<br>arvio ~228 € | 4.85 | muu<br>- | 30.12. 02:36 |

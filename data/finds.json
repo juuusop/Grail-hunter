@@ -1,5 +1,43 @@
 [
  {
+  "id": "Am7HGw7TZZ",
+  "brand": "Missoni",
+  "title": "Missoni Tupsupipo",
+  "price": 22.0,
+  "value": 58,
+  "score": 2.65,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "HATS-INT-M",
+  "link": "https://www.sellpy.fi/item/Am7HGw7TZZ",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/DJV5svOv6F-092d-0-timed-sequence.jpg",
+  "reasons": [
+   "🩹 lankapako (edessä)",
+   "taso C",
+   "Sellpyn mediaani tälle brändille 118 €",
+   "kate ~2 € (ROI 7%, myy grailed ~44 €; brändiarvio ~44 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798716333,
+  "resale": 44,
+  "profit": 2,
+  "roi": 0.07,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~44 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti grailed ~44 € → käteen ~30 € kulujen ja tinkimisen jälkeen",
+   "osto 22 € + toimitus = 28 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "eHeOJ0cw3F",
   "brand": "Valentino",
   "title": "Valentino Solmio",
@@ -59439,49 +59477,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "r2qUSwKz7i",
-  "brand": "Canada Goose",
-  "title": "Canada Goose Kangaslaukku",
-  "price": 32.0,
-  "value": 120,
-  "score": 3.75,
-  "label": "🔥 KOVA DIILI",
-  "category": "laukku",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/r2qUSwKz7i",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/r2qUSwKz7i-6c42-0-timed-sequence.jpg",
-  "reasons": [
-   "taso B",
-   "kangaslaukku ×0.4",
-   "Sellpyn mediaani tälle brändille 174 €",
-   "Japanissa myyty mediaani 241 € (n=83)",
-   "kate ~23 € (ROI 61%, myy vestiaire ~90 €; brändiarvio ~90 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795832054,
-  "resale": 90,
-  "profit": 23,
-  "roi": 0.61,
-  "exit": "vestiaire",
-  "resale_why": [
-   "brändiarvio ~90 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vestiaire ~90 € → käteen ~61 € kulujen ja tinkimisen jälkeen",
-   "osto 32 € + toimitus = 38 €"
-  ],
-  "risk": {
-   "fake": 36,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "laukku: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
   }
  }
 ]
