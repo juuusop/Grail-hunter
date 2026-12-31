@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 31.12.2026 02:24 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 31.12.2026 05:04 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 31.12.2026 02:24 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/ceDWcYMKCu"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-7/ceDWcYMKCu-e23c-0.jpg" width="90"></a> | 📉 💎 HARVINAINEN<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/ceDWcYMKCu)**<br>New Balance Lenkkitossut 990v5 | **68 €** (oli 69)<br>arvio ~129 € | 1.9 | kengät<br>SHOES-EU-44 | 31.12. 05:04 |
 | <a href="https://www.sellpy.fi/item/ULKH0djrbY"><img src="https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/ULKH0djrbY-3f21-single.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Maison Margiela](https://www.sellpy.fi/item/ULKH0djrbY)**<br>Maison Margiela Rantakassi | **36 €** (oli 49)<br>arvio ~170 €<br>🟡 feikkiriski 22 | 4.72 | muu<br>- | 31.12. 02:24 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/51760854"><img src="https://img.tori.net/dynamic/default/item/51760854/afbed3f5-43aa-494f-bb0e-1758bf378f09" width="90"></a> | 🔥 KOVA DIILI<br>**[Moncler · Tori](https://www.tori.fi/recommerce/forsale/item/51760854)**<br>Moncler - Miesten takki | **100 €**<br>arvio ~334 €<br>kate ~34 €<br>⚠️ feikkiriski 50 | 3.34 | takki<br>- | 31.12. 01:43 |
 | <a href="https://www.sellpy.fi/item/J2esBmgvYw"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-k-5/J2esBmgvYw-e296-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Stenströms](https://www.sellpy.fi/item/J2esBmgvYw)**<br>Stenströms Paita Twofold Super Cotton | **11 €**<br>arvio ~36 €<br>kate ~0 € | 3.27 | kauluspaita<br>MEN-EU_COLLAR-42 | 30.12. 22:04 |
@@ -110,4 +111,3 @@ Päivitetty 31.12.2026 02:24 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.dba.dk/recommerce/forsale/item/8778157"><img src="https://images.dbastatic.dk/dynamic/default/f9/f96cc981-dcc3-46d1-85bd-f08daa48d66b" width="90"></a> | 🔥 KOVA DIILI<br>**[Brunello Cucinelli · DBA 🇩🇰](https://www.dba.dk/recommerce/forsale/item/8778157)**<br>Rød Brunello Cucinelli cashmere & silke V-hals sweater - NED | **111 €**<br>arvio ~285 €<br>kate ~38 €<br>🟡 feikkiriski 28 | 2.57 | neule<br>- | 30.12. 02:03 |
 | <a href="https://www.marktplaats.nl/v/kleding-dames/jassen-winter/m2474548386-jas-kiton-elisa-fanti-s-zwart-nieuwstaat"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/de399a75-45d3-410f-a10b-13617c2d4f16?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Kiton · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-dames/jassen-winter/m2474548386-jas-kiton-elisa-fanti-s-zwart-nieuwstaat)**<br>Jas Kiton, Elisa Fanti, S, zwart, nieuwstaat | **80 €**<br>arvio ~200 €<br>kate ~-10 € | 2.5 | muu<br>- | 30.12. 02:03 |
 | <a href="https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2468550074-canada-goose-winterjas-nieuw"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e1377181-e672-4026-805f-4050983c1654?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Canada Goose · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2468550074-canada-goose-winterjas-nieuw)**<br>Canada goose winterjas nieuw | **100 €**<br>arvio ~200 €<br>kate ~-21 €<br>🟡 feikkiriski 40 | 2.0 | muu<br>- | 30.12. 02:03 |
-| <a href="https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2482311375-canada-goose-jas"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/182e3ba1-64f5-4047-9718-d691df8a1d8e?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Canada Goose · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/jassen-winter/m2482311375-canada-goose-jas)**<br>Canada Goose Jas | **135 €**<br>arvio ~420 €<br>kate ~-10 €<br>🟡 feikkiriski 40 | 3.11 | takki<br>- | 30.12. 02:03 |
