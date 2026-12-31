@@ -1,5 +1,47 @@
 [
  {
+  "id": "jq7cSecXGl",
+  "brand": "Tod's",
+  "title": "Tod's Kirjekuorilaukku",
+  "price": 60.0,
+  "value": 158,
+  "score": 2.64,
+  "label": "🔥 KOVA DIILI",
+  "category": "laukku",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/jq7cSecXGl",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-21-l-2/lWYDukvP7n-0544-0-timed-sequence.jpg",
+  "reasons": [
+   "taso C",
+   "leather ×1.1",
+   "Sellpyn mediaani tälle brändille 106 €",
+   "kate ~15 € (ROI 22%, myy vestiaire ~118 €; brändiarvio ~118 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798707308,
+  "resale": 118,
+  "profit": 15,
+  "roi": 0.22,
+  "exit": "vestiaire",
+  "resale_why": [
+   "brändiarvio ~118 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vestiaire ~118 € → käteen ~81 € kulujen ja tinkimisen jälkeen",
+   "osto 60 € + toimitus = 66 €"
+  ],
+  "risk": {
+   "fake": 13,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "laukku: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "4RJMBAXDUg",
   "brand": "Descente",
   "title": "Descente Hiihtotakki",
@@ -59442,50 +59484,6 @@
    "cond": "kulunut",
    "why": [
     "selviä käytön jälkiä/vikoja"
-   ]
-  }
- },
- {
-  "id": "blocket-25054825",
-  "brand": "Loro Piana · Blocket 🇸🇪",
-  "title": "loro piana skor",
-  "price": 148.83,
-  "value": 465,
-  "score": 3.13,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.blocket.se/recommerce/forsale/item/25054825",
-  "image": "https://images.blocketcdn.se/dynamic/default/item/25054825/0c38c122-e114-47e5-81e0-29eb98b90e9c",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 148 €",
-   "Japanissa myyty mediaani 114 € (n=100)",
-   "💰 kate ~95 € (ROI 64%, myy grailed ~349 €; brändiarvio ~349 € (ei mallivertailua eikä Yahoo-dataa))",
-   "1500 SEK + ~15 € posti = 149 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "blocket",
-  "old_price": null,
-  "ts": 1795831522,
-  "resale": 349,
-  "profit": 95,
-  "roi": 0.64,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~349 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~349 € → käteen ~244 € kulujen ja tinkimisen jälkeen",
-   "osto 149 € + toimitus = 149 €"
-  ],
-  "risk": {
-   "fake": 52,
-   "fake_level": "korkea",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
    ]
   }
  }

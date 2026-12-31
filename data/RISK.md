@@ -9,10 +9,10 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1028 | 0% | 24% | 21% | 0% |
+| sellpy.fi | 1029 | 0% | 24% | 21% | 0% |
 | marktplaats.nl | 141 | 33% | 42% | 7% | 6% |
 | tori.fi | 97 | 45% | 44% | 0% | 99% |
-| blocket.se | 37 | 38% | 57% | 0% | 100% |
+| blocket.se | 36 | 36% | 58% | 0% | 100% |
 | 2dehands.be | 34 | 32% | 50% | 0% | 12% |
 | emmy.fi | 18 | 0% | 22% | 0% | 0% |
 | dba.dk | 14 | 43% | 36% | 0% | 100% |
@@ -25,11 +25,11 @@
 |---|---|---|---|
 | muu | 395 | 31% | 12% |
 | takki | 289 | 35% | 20% |
-| kengät | 190 | 56% | 26% |
+| kengät | 189 | 56% | 26% |
 | asuste | 132 | 83% | 3% |
 | neule | 114 | 17% | 9% |
 | housut | 101 | 5% | 20% |
-| laukku | 67 | 55% | 12% |
+| laukku | 68 | 54% | 12% |
 | t-paita | 30 | 43% | 50% |
 | kauluspaita | 26 | 8% | 12% |
 | huppari | 25 | 20% | 24% |
@@ -40,7 +40,7 @@
 
 | brändi | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| Loro Piana | 9 | 100% | 0% |
+| Loro Piana | 8 | 100% | 0% |
 | Goyard | 15 | 100% | 0% |
 | Chanel | 13 | 100% | 8% |
 | Celine | 13 | 100% | 8% |
