@@ -1,5 +1,45 @@
 [
  {
+  "id": "UczbId4827",
+  "brand": "The North Face",
+  "title": "The North Face Fleece-takki",
+  "price": 17.0,
+  "value": 80,
+  "score": 4.71,
+  "label": "🚨 INSANE",
+  "category": "takki",
+  "condition": "Erittäin hyvä",
+  "size": "WMN-INT-XL",
+  "link": "https://www.sellpy.fi/item/UczbId4827",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-l-3/nEhwo8kC85-235b-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 42 €",
+   "kate ~15 € (ROI 65%, myy vinted ~42 €; brändiarvio ~60 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798703108,
+  "resale": 42,
+  "profit": 15,
+  "roi": 0.65,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~60 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~42 € → käteen ~38 € kulujen ja tinkimisen jälkeen",
+   "osto 17 € + toimitus = 23 €"
+  ],
+  "risk": {
+   "fake": 10,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "1OvGCVFymK",
   "brand": "Maison Margiela",
   "title": "Maison Margiela Paita",
@@ -59455,49 +59495,6 @@
    "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
    "myynti grailed ~194 € → käteen ~135 € kulujen ja tinkimisen jälkeen",
    "osto 125 € + toimitus = 132 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tori-50475925",
-  "brand": "Canada Goose · Tori",
-  "title": "Canada Goose Takki",
-  "price": 140.0,
-  "value": 380,
-  "score": 2.71,
-  "label": "🔥 KOVA DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50475925",
-  "image": "https://img.tori.net/dynamic/default/item/50475925/a693da33-5c00-4e78-8a1d-5279ce0a572f",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 174 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=50)",
-   "⚠️ kate ~-12 € (ROI -8%, myy grailed ~194 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 201 € (n=50) → geneerinen ~254 € × 1.15 EU-taso)"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795831521,
-  "resale": 194,
-  "profit": -12,
-  "roi": -0.08,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 201 € (n=50) → geneerinen ~254 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~194 € → käteen ~135 € kulujen ja tinkimisen jälkeen",
-   "osto 140 € + toimitus = 147 €"
   ],
   "risk": {
    "fake": 40,
