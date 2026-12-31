@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 31.12.2026 14:45 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 31.12.2026 14:55 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 31.12.2026 14:45 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/ZSbPDeOdoc"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/SPCLqgG05A-7948-single.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Tom Ford](https://www.sellpy.fi/item/ZSbPDeOdoc)**<br>Tom Ford Silmälasit TF 5184 | **75 €** (oli 79)<br>arvio ~180 € | 2.4 | muu<br>- | 31.12. 14:55 |
 | <a href="https://www.sellpy.fi/item/QCzYJyrBhl"><img src="https://prod.images.sellpy.net/photoRobot-standard-4-k-10/QCzYJyrBhl-8db5-0.jpg" width="90"></a> | 🚨 INSANE<br>**[Oscar Jacobson](https://www.sellpy.fi/item/QCzYJyrBhl)**<br>Oscar Jacobson Bleiseri Jason | **15 €**<br>arvio ~60 €<br>kate ~7 €<br>🩹 kunto: kulunut | 4.03 | takki<br>MEN-EU-56 | 31.12. 14:45 |
 | <a href="https://www.sellpy.fi/item/mySEW4TTnn"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-3/mySEW4TTnn-dacd-single.jpg" width="90"></a> | ✅ DIILI<br>**[Salomon](https://www.sellpy.fi/item/mySEW4TTnn)**<br>Salomon Polvisuoja Gel | **20 €**<br>arvio ~40 € | 2.0 | muu<br>- | 31.12. 13:15 |
 | <a href="https://www.sellpy.fi/item/bkfxFKIrDC"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-6/bkfxFKIrDC-1a35-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Paul Smith](https://www.sellpy.fi/item/bkfxFKIrDC)**<br>Paul Smith Pullover | **21 €**<br>arvio ~63 €<br>kate ~3 € | 3.0 | neule<br>MEN-INT-XL | 31.12. 13:15 |
@@ -110,4 +111,3 @@ Päivitetty 31.12.2026 14:45 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/KcAmmM3M2A"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-1/78UF2KH8V5-ade7-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Gucci](https://www.sellpy.fi/item/KcAmmM3M2A)**<br>Gucci Paita Slim | **30 €**<br>arvio ~115 €<br>kate ~24 € | 3.84 | kauluspaita<br>MEN-EU_COLLAR-41 | 30.12. 10:26 |
 | <a href="https://www.sellpy.fi/item/PuLP8eXWjg"><img src="https://prod.images.sellpy.net/photoRobot-standard-13-l-3/t5797WFvWs-d42e-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Bally](https://www.sellpy.fi/item/PuLP8eXWjg)**<br>Bally T-paita | **15 €**<br>arvio ~52 €<br>kate ~6 € | 3.47 | t-paita<br>WMN-INT-XL | 30.12. 08:56 |
 | <a href="https://www.sellpy.fi/item/Me50mNYQbw"><img src="https://prod.images.sellpy.net/photoRobot-standard-7-k-1/Me50mNYQbw-cdae-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Tommy Hilfiger (haku: kashmir)](https://www.sellpy.fi/item/Me50mNYQbw)**<br>Tommy Hilfiger Pullover | **15 €**<br>arvio ~41 €<br>🩹 kunto: kulunut | 2.74 | neule<br>MEN-INT-L | 30.12. 08:36 |
-| <a href="https://www.sellpy.fi/item/adXWvLZ57R"><img src="https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/iPGhjnBsna-ba0f-0-timed-sequence.jpg" width="90"></a> | 🚨 INSANE<br>**[Gucci](https://www.sellpy.fi/item/adXWvLZ57R)**<br>Gucci Vauvan tarvikkeet | **31 €**<br>arvio ~128 €<br>🟡 feikkiriski 22 | 4.13 | muu<br>- | 30.12. 06:26 |

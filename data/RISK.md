@@ -9,8 +9,8 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1025 | 0% | 23% | 21% | 0% |
-| marktplaats.nl | 140 | 33% | 42% | 6% | 6% |
+| sellpy.fi | 1026 | 0% | 23% | 21% | 0% |
+| marktplaats.nl | 139 | 32% | 42% | 6% | 6% |
 | tori.fi | 99 | 44% | 45% | 0% | 99% |
 | blocket.se | 37 | 35% | 57% | 0% | 100% |
 | 2dehands.be | 33 | 33% | 48% | 0% | 12% |
@@ -23,9 +23,9 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 397 | 31% | 12% |
+| muu | 398 | 31% | 12% |
 | takki | 285 | 35% | 19% |
-| kengät | 189 | 56% | 26% |
+| kengät | 188 | 55% | 26% |
 | asuste | 131 | 82% | 3% |
 | neule | 114 | 17% | 9% |
 | housut | 100 | 5% | 20% |
@@ -47,7 +47,7 @@
 | Bottega Veneta | 6 | 100% | 0% |
 | Fendi | 4 | 100% | 25% |
 | Canada Goose | 60 | 95% | 8% |
-| Maison Margiela | 17 | 94% | 12% |
+| Maison Margiela | 16 | 94% | 12% |
 | Moncler | 63 | 94% | 10% |
 | Saint Laurent | 15 | 93% | 20% |
 | Arc'teryx | 119 | 92% | 1% |

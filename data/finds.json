@@ -1,5 +1,44 @@
 [
  {
+  "id": "ZSbPDeOdoc",
+  "brand": "Tom Ford",
+  "title": "Tom Ford Silmälasit TF 5184",
+  "price": 75.0,
+  "value": 180,
+  "score": 2.4,
+  "label": "📉 ✅ DIILI",
+  "category": "muu",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/ZSbPDeOdoc",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-7-k-21/SPCLqgG05A-7948-single.jpg",
+  "reasons": [
+   "hinta laski 79 → 75 €",
+   "taso B",
+   "Sellpyn mediaani tälle brändille 122 €",
+   "Japanissa myyty (muu) mediaani 100 € (n=48)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": 79.0,
+  "ts": 1798728931,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 12,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "aurinkolasit: väärennetyimpiä tuotetyyppejä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "QCzYJyrBhl",
   "brand": "Oscar Jacobson",
   "title": "Oscar Jacobson Bleiseri Jason",
@@ -59407,51 +59446,6 @@
    "cond": "ok",
    "why": [
     "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2470813092",
-  "brand": "Maison Margiela · Marktplaats 🇳🇱",
-  "title": "Maison Margiela Sneakers Beige/Wit Maat 45",
-  "price": 99.99,
-  "value": 368,
-  "score": 3.68,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Nieuw",
-  "size": "SHOES-EU-45",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2470813092-maison-margiela-sneakers-beige-wit-maat-45",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7d99188f-46e1-440a-8b22-e9f3ff51db09?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 125 €",
-   "Japanissa myyty (kengät) mediaani 171 € (n=7)",
-   "⚠️ kate ~-28 € (ROI -28%, myy grailed ~103 €; Yahoo JP toteutuneet (kengät): mediaani 171 €, p25 73 € (n=7) → geneerinen ~122 € × 1.15 EU-taso)",
-   "80 EUR + ~20 € posti = 100 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795861544,
-  "resale": 103,
-  "profit": -28,
-  "roi": -0.28,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (kengät): mediaani 171 €, p25 73 € (n=7) → geneerinen ~122 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~103 € → käteen ~72 € kulujen ja tinkimisen jälkeen",
-   "osto 100 € + toimitus = 100 €"
-  ],
-  "risk": {
-   "fake": 65,
-   "fake_level": "korkea",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
     "yksityismyyjä, ei tarkastusta"
    ]
   }
