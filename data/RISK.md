@@ -23,7 +23,7 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 397 | 31% | 12% |
+| muu | 396 | 31% | 12% |
 | takki | 284 | 35% | 19% |
 | kengät | 189 | 56% | 26% |
 | asuste | 133 | 83% | 3% |
@@ -31,7 +31,7 @@
 | housut | 100 | 5% | 20% |
 | laukku | 67 | 54% | 12% |
 | t-paita | 30 | 43% | 50% |
-| kauluspaita | 27 | 7% | 11% |
+| kauluspaita | 28 | 7% | 11% |
 | huppari | 25 | 20% | 24% |
 | korut | 8 | 75% | 12% |
 | nahkatakki | 4 | 0% | 25% |
@@ -57,7 +57,7 @@
 | Loewe | 7 | 86% | 0% |
 | Supreme | 13 | 85% | 38% |
 | Givenchy | 6 | 83% | 33% |
-| Dior | 36 | 83% | 8% |
+| Dior | 35 | 83% | 9% |
 | Stone Island | 11 | 82% | 45% |
 | Prada | 21 | 81% | 19% |
 | Gucci | 18 | 72% | 17% |

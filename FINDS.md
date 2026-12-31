@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 31.12.2026 12:35 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 31.12.2026 12:55 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 31.12.2026 12:35 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/HdByanel5R"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-3/azfqltVPmi-ad66-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Stenströms](https://www.sellpy.fi/item/HdByanel5R)**<br>Stenströms Paita Slimline | **12 €**<br>arvio ~36 €<br>kate ~-1 € | 3.0 | kauluspaita<br>MEN-EU_COLLAR-42 | 31.12. 12:55 |
 | <a href="https://www.sellpy.fi/item/kCBKZSJcl4"><img src="https://prod.images.sellpy.net/photoRobot-manual-23-l-4/tgOY7MWfUe-70b0-single.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Dainese](https://www.sellpy.fi/item/kCBKZSJcl4)**<br>Dainese Suojaus | **16 €** (oli 17)<br>arvio ~90 € | 5.62 | nahkatakki<br>- | 31.12. 12:35 |
 | <a href="https://www.sellpy.fi/item/YOHI8lSyZo"><img src="https://prod.images.sellpy.net/photoRobot-manual-7-k-21/OxhqkvYxCo-bc5e-single.jpg" width="90"></a> | 📉 ✅ DIILI<br>**[Saint Laurent](https://www.sellpy.fi/item/YOHI8lSyZo)**<br>Saint Laurent Silmälasit SL92 | **64 €** (oli 68)<br>arvio ~158 €<br>🟡 feikkiriski 27 | 2.46 | muu<br>- | 31.12. 12:35 |
 | <a href="https://www.sellpy.fi/item/3ai2no3lIZ"><img src="https://prod.images.sellpy.net/photoRobot-standard-15-k-11/3ai2no3lIZ-ddff-0.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/3ai2no3lIZ)**<br>New Balance Huppari | **12 €** (oli 13)<br>arvio ~54 €<br>🩹 kunto: kulunut | 4.46 | huppari<br>MEN-INT-XXL | 31.12. 12:05 |
@@ -110,4 +111,3 @@ Päivitetty 31.12.2026 12:35 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.2dehands.be/v/kleding-heren/jassen-zomer/m2482099543-moncler-hybrid-padded-cardigan-with-knitted-sleeves"><img src="https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/a5784c15-0992-4113-ac63-016835ab3af7?rule=ecg_mp_eps$_83.jpg" width="90"></a> | ✅ DIILI<br>**[Moncler · 2dehands 🇧🇪](https://www.2dehands.be/v/kleding-heren/jassen-zomer/m2482099543-moncler-hybrid-padded-cardigan-with-knitted-sleeves)**<br>Moncler hybrid padded cardigan with knitted sleeves | **100 €**<br>arvio ~220 €<br>kate ~-20 €<br>🟡 feikkiriski 28 | 2.2 | neule<br>- | 30.12. 03:52 |
 | <a href="https://www.blocket.se/recommerce/forsale/item/29274575"><img src="https://images.blocketcdn.se/dynamic/default/item/29274575/f91219ce-9119-4f54-8be9-4732f555472b" width="90"></a> | 🔥 KOVA DIILI<br>**[Saint Laurent · Blocket 🇸🇪](https://www.blocket.se/recommerce/forsale/item/29274575)**<br>Svarta Saint Laurent boots | **82 €**<br>arvio ~293 €<br>kate ~25 €<br>⚠️ feikkiriski 65 | 3.58 | kengät<br>- | 30.12. 03:52 |
 | <a href="https://www.sellpy.fi/item/XGZtBBq3Bi"><img src="https://prod.images.sellpy.net/photoRobot-standard-13-l-3/XGZtBBq3Bi-6c3c-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Stephan Schneider](https://www.sellpy.fi/item/XGZtBBq3Bi)**<br>Stephan Schneider Miesten takki | **44 €**<br>arvio ~144 €<br>kate ~25 € | 3.27 | takki<br>MEN-INT-XXL | 30.12. 02:36 |
-| <a href="https://www.sellpy.fi/item/6qtFI9O4mY"><img src="https://prod.images.sellpy.net/photoRobot-hanging-16-k-2/6qtFI9O4mY-042e-0.jpg" width="90"></a> | ✅ DIILI<br>**[Woolrich](https://www.sellpy.fi/item/6qtFI9O4mY)**<br>Woolrich John Rich&Bros Collegeshortsit 181MWOSHOC | **18 €**<br>arvio ~45 €<br>kate ~-3 € | 2.48 | housut<br>MEN-INT-L | 30.12. 02:36 |
