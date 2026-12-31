@@ -24,9 +24,9 @@
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
 | muu | 396 | 31% | 12% |
-| takki | 287 | 35% | 19% |
+| takki | 286 | 35% | 19% |
 | kengät | 189 | 56% | 26% |
-| asuste | 132 | 83% | 3% |
+| asuste | 133 | 83% | 3% |
 | neule | 114 | 17% | 9% |
 | housut | 101 | 5% | 20% |
 | laukku | 68 | 54% | 12% |
@@ -51,7 +51,7 @@
 | Maison Margiela | 15 | 93% | 13% |
 | Saint Laurent | 15 | 93% | 20% |
 | Arc'teryx | 121 | 93% | 1% |
-| Valentino | 20 | 90% | 5% |
+| Valentino | 21 | 90% | 5% |
 | Balenciaga | 26 | 88% | 12% |
 | Hermès | 8 | 88% | 0% |
 | Loewe | 7 | 86% | 0% |
