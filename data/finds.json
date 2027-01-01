@@ -1,5 +1,43 @@
 [
  {
+  "id": "y7Ghky69RD",
+  "brand": "Jil Sander",
+  "title": "Jil Sander Käsilaukku",
+  "price": 55.0,
+  "value": 173,
+  "score": 3.14,
+  "label": "🔥 KOVA DIILI",
+  "category": "laukku",
+  "condition": "Hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/y7Ghky69RD",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-2/y7Ghky69RD-6b5c-0.jpg",
+  "reasons": [
+   "taso B",
+   "Sellpyn mediaani tälle brändille 114 €",
+   "Japanissa myyty mediaani 23 € (n=51)",
+   "kate ~27 € (ROI 45%, myy vestiaire ~130 €; brändiarvio ~130 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798762580,
+  "resale": 130,
+  "profit": 27,
+  "roi": 0.45,
+  "exit": "vestiaire",
+  "resale_why": [
+   "brändiarvio ~130 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vestiaire ~130 € → käteen ~88 € kulujen ja tinkimisen jälkeen",
+   "osto 55 € + toimitus = 61 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "TAKL01hhKO",
   "brand": "Loro Piana",
   "title": "Loro Piana Puvunhousut",
@@ -59394,43 +59432,6 @@
     "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
-  }
- },
- {
-  "id": "m67pJNV6BT",
-  "brand": "Hannes Roether",
-  "title": "Hannes Roether Neulepaita",
-  "price": 27.0,
-  "value": 90,
-  "score": 3.33,
-  "label": "🔥 KOVA DIILI",
-  "category": "neule",
-  "condition": "Hyvä",
-  "size": "WMN-INT-2XL",
-  "link": "https://www.sellpy.fi/item/m67pJNV6BT",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-12/fqaoc3Kh88-6131-0.jpg",
-  "reasons": [
-   "taso C",
-   "Sellpyn mediaani tälle brändille 62 €",
-   "kate ~14 € (ROI 42%, myy grailed ~68 €; brändiarvio ~68 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795862245,
-  "resale": 68,
-  "profit": 14,
-  "roi": 0.42,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~68 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~68 € → käteen ~47 € kulujen ja tinkimisen jälkeen",
-   "osto 27 € + toimitus = 33 €"
-  ],
-  "risk": {
-   "fake": 1,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
