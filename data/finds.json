@@ -1,5 +1,44 @@
 [
  {
+  "id": "zaLLK5NrgL",
+  "brand": "Salomon",
+  "title": "Salomon Vaelluskengät Wings Flyte 2",
+  "price": 85.0,
+  "value": 80,
+  "score": 0.95,
+  "label": "💎 HARVINAINEN",
+  "category": "kengät",
+  "condition": "Erittäin hyvä",
+  "size": "SHOES-EU-44.67",
+  "link": "https://www.sellpy.fi/item/zaLLK5NrgL",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-10/zaLLK5NrgL-9ed1-0.jpg",
+  "reasons": [
+   "taso C",
+   "gore-tex ×1.15",
+   "harvinainen: verkko",
+   "Sellpyn mediaani tälle brändille 43 €",
+   "⚠️ kate ~-53 € (ROI -58%, myy vinted ~42 €; brändiarvio ~60 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798840142,
+  "resale": 42,
+  "profit": -53,
+  "roi": -0.58,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~60 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~42 € → käteen ~38 € kulujen ja tinkimisen jälkeen",
+   "osto 85 € + toimitus = 91 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "6J9uQYE68A",
   "brand": "Yohji Yamamoto",
   "title": "Ys Rannekoru",
@@ -59399,46 +59438,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "Iqvu3fDskk",
-  "brand": "Raf Simons",
-  "title": "Raf Simons Solmio",
-  "price": 77.0,
-  "value": 147,
-  "score": 1.91,
-  "label": "📉 💎 HARVINAINEN",
-  "category": "asuste",
-  "condition": "Erittäin hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/Iqvu3fDskk",
-  "image": "https://prod.images.sellpy.net/photoRobot-manual-23-l-2/Iqvu3fDskk-ff71-single.jpg",
-  "reasons": [
-   "hinta laski 88 → 77 €",
-   "harvinainen brändi",
-   "taso S",
-   "silkki ×1.05",
-   "Japanissa myyty mediaani 125 € (n=56)",
-   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
-  ],
-  "source": "brändi",
-  "old_price": 88.0,
-  "ts": 1795910115,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 12,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "asuste: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
   }
  }
 ]

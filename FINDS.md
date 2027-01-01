@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 01.01.2027 21:19 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 01.01.2027 21:49 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 01.01.2027 21:19 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/zaLLK5NrgL"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-10/zaLLK5NrgL-9ed1-0.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Salomon](https://www.sellpy.fi/item/zaLLK5NrgL)**<br>Salomon Vaelluskengät Wings Flyte 2 | **85 €**<br>arvio ~80 €<br>kate ~-53 € | 0.95 | kengät<br>SHOES-EU-44.67 | 01.01. 21:49 |
 | <a href="https://www.sellpy.fi/item/6J9uQYE68A"><img src="https://prod.images.sellpy.net/photoRobot-manual-15-l-1/6J9uQYE68A-e7ab-single.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Yohji Yamamoto](https://www.sellpy.fi/item/6J9uQYE68A)**<br>Ys Rannekoru | **43 €** (oli 48)<br>arvio ~224 € | 5.21 | korut<br>- | 01.01. 21:19 |
 | <a href="https://www.sellpy.fi/item/DasHFKwQu6"><img src="https://prod.images.sellpy.net/photoRobot-standard-7-k-9/DasHFKwQu6-d040-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Dirk Bikkembergs](https://www.sellpy.fi/item/DasHFKwQu6)**<br>Bikkembergs Paita | **11 €** (oli 12)<br>arvio ~43 €<br>kate ~3 € | 3.93 | kauluspaita<br>MEN-EU_COLLAR-41 | 01.01. 19:08 |
 | <a href="https://www.sellpy.fi/item/HE1bAoVnv5"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-6/HE1bAoVnv5-81f5-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Oscar Jacobson](https://www.sellpy.fi/item/HE1bAoVnv5)**<br>Oscar Jacobson Paita | **14 €**<br>arvio ~43 €<br>kate ~0 € | 3.09 | kauluspaita<br>MEN-EU_COLLAR-41 | 01.01. 18:48 |
@@ -110,4 +111,3 @@ Päivitetty 01.01.2027 21:19 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/ULKH0djrbY"><img src="https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/ULKH0djrbY-3f21-single.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Maison Margiela](https://www.sellpy.fi/item/ULKH0djrbY)**<br>Maison Margiela Rantakassi | **36 €** (oli 49)<br>arvio ~170 €<br>🟡 feikkiriski 22 | 4.72 | muu<br>- | 31.12. 02:24 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/51760854"><img src="https://img.tori.net/dynamic/default/item/51760854/afbed3f5-43aa-494f-bb0e-1758bf378f09" width="90"></a> | 🔥 KOVA DIILI<br>**[Moncler · Tori](https://www.tori.fi/recommerce/forsale/item/51760854)**<br>Moncler - Miesten takki | **100 €**<br>arvio ~334 €<br>kate ~34 €<br>⚠️ feikkiriski 50 | 3.34 | takki<br>- | 31.12. 01:43 |
 | <a href="https://www.sellpy.fi/item/J2esBmgvYw"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-k-5/J2esBmgvYw-e296-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Stenströms](https://www.sellpy.fi/item/J2esBmgvYw)**<br>Stenströms Paita Twofold Super Cotton | **11 €**<br>arvio ~36 €<br>kate ~0 € | 3.27 | kauluspaita<br>MEN-EU_COLLAR-42 | 30.12. 22:04 |
-| <a href="https://www.sellpy.fi/item/OXXgOMoZls"><img src="https://prod.images.sellpy.net/photoRobot-standard-9-l-2/OXXgOMoZls-5811-0.jpg" width="90"></a> | ✅ DIILI<br>**[Pal Offner](https://www.sellpy.fi/item/OXXgOMoZls)**<br>Pal Offner Neuletakki | **105 €**<br>arvio ~225 €<br>kate ~7 € | 2.14 | neule<br>ONE SIZE | 30.12. 21:04 |
