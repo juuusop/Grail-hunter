@@ -1,5 +1,44 @@
 [
  {
+  "id": "oWZKNtwkp4",
+  "brand": "Chanel",
+  "title": "Chanel Uninaamio",
+  "price": 24.0,
+  "value": 320,
+  "score": 13.33,
+  "label": "📉 🚨 INSANE",
+  "category": "muu",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/oWZKNtwkp4",
+  "image": "https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/oWZKNtwkp4-a57b-0-timed-sequence.jpg",
+  "reasons": [
+   "hinta laski 28 → 24 €",
+   "taso S",
+   "Sellpyn mediaani tälle brändille 124 €",
+   "Japanissa myyty (muu) mediaani 320 € (n=22)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": 28.0,
+  "ts": 1798798072,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 29,
+   "fake_level": "keski",
+   "cond": "ok",
+   "why": [
+    "paljon väärennetty brändi",
+    "hinta vain 8% arvosta",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "XPz2CaNRlu",
   "brand": "Tiger of Sweden",
   "title": "Tiger of Sweden Bleiseri",
@@ -59410,38 +59449,6 @@
   ],
   "risk": {
    "fake": 3,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "5yNTXEKKe5",
-  "brand": "VANISÈ (haku: kashmir)",
-  "title": "VANISÈ Neulepaita",
-  "price": 15.0,
-  "value": 59,
-  "score": 3.91,
-  "label": "🔥 KOVA DIILI",
-  "category": "neule",
-  "condition": "Erittäin hyvä",
-  "size": "ONE SIZE",
-  "link": "https://www.sellpy.fi/item/5yNTXEKKe5",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-l-4/5yNTXEKKe5-0b13-0.jpg",
-  "reasons": [
-   "tiedoissa 'kashmir', brändiksi listattu 'VANISÈ'",
-   "kashmir ×1.15"
-  ],
-  "source": "haku",
-  "old_price": null,
-  "ts": 1795862247,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 1,
    "fake_level": "matala",
    "cond": "ok",
    "why": []

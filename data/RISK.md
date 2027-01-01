@@ -1,6 +1,6 @@
 # Feikki- ja kuntoriski löydöissä
 
-1374 löytöä (data/finds.json). Heuristiikka: risk.py.
+1373 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **9%**, keskitaso: 29%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
@@ -9,7 +9,7 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1023 | 0% | 23% | 21% | 0% |
+| sellpy.fi | 1022 | 0% | 23% | 21% | 0% |
 | marktplaats.nl | 143 | 33% | 42% | 7% | 6% |
 | tori.fi | 94 | 47% | 43% | 0% | 99% |
 | blocket.se | 37 | 35% | 57% | 0% | 100% |
@@ -27,7 +27,7 @@
 | takki | 287 | 35% | 20% |
 | kengät | 188 | 55% | 26% |
 | asuste | 131 | 82% | 3% |
-| neule | 111 | 16% | 9% |
+| neule | 110 | 16% | 9% |
 | housut | 99 | 5% | 20% |
 | laukku | 68 | 53% | 12% |
 | t-paita | 30 | 43% | 50% |
@@ -40,8 +40,8 @@
 
 | brändi | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| Goyard | 12 | 100% | 0% |
 | Chanel | 12 | 100% | 8% |
+| Goyard | 12 | 100% | 0% |
 | Celine | 13 | 100% | 8% |
 | Bottega Veneta | 6 | 100% | 0% |
 | Fendi | 4 | 100% | 25% |
