@@ -1,5 +1,45 @@
 [
  {
+  "id": "GuPIhomEsk",
+  "brand": "The North Face",
+  "title": "The North Face Fleece-takki",
+  "price": 19.0,
+  "value": 72,
+  "score": 3.79,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Hyvä",
+  "size": "WMN-INT-XL",
+  "link": "https://www.sellpy.fi/item/GuPIhomEsk",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-3-k-2/GuPIhomEsk-4d1b-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 42 €",
+   "kate ~9 € (ROI 37%, myy vinted ~38 €; brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798815493,
+  "resale": 38,
+  "profit": 9,
+  "roi": 0.37,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~54 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~38 € → käteen ~34 € kulujen ja tinkimisen jälkeen",
+   "osto 19 € + toimitus = 25 €"
+  ],
+  "risk": {
+   "fake": 10,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "iqtHyOOizO",
   "brand": "Berner Kühl",
   "title": "Berner Kühl T-paita Supima Test Tee",
@@ -59411,46 +59451,6 @@
     "jonkin verran väärennöksiä",
     "yksityismyyjä, ei tarkastusta"
    ]
-  }
- },
- {
-  "id": "marktplaats-m2470550692",
-  "brand": "Thierry Mugler · Marktplaats 🇳🇱",
-  "title": "Documenten tas Thierry mugler Leder zwart",
-  "price": 32.5,
-  "value": 280,
-  "score": 8.62,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-schoudertassen/m2470550692-documenten-tas-thierry-mugler-leder-zwart",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b3899321-714f-418f-ac91-8ed74ee590b7?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "thierry ×1.4",
-   "Sellpyn mediaani tälle brändille 90 €",
-   "Japanissa myyty (muu) mediaani 130 € (n=56)",
-   "kate ~37 € (ROI 114%, myy grailed ~100 €; Yahoo JP toteutuneet (muu): mediaani 130 €, p25 44 € (n=56) → geneerinen ~87 € × 1.15 EU-taso)",
-   "12 EUR + ~20 € posti = 32 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795890934,
-  "resale": 100,
-  "profit": 37,
-  "roi": 1.14,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (muu): mediaani 130 €, p25 44 € (n=56) → geneerinen ~87 € × 1.15 EU-taso",
-   "myynti grailed ~100 € → käteen ~70 € kulujen ja tinkimisen jälkeen",
-   "osto 32 € + toimitus = 32 €"
-  ],
-  "risk": {
-   "fake": 3,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
