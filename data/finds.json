@@ -1,5 +1,42 @@
 [
  {
+  "id": "HE1bAoVnv5",
+  "brand": "Oscar Jacobson",
+  "title": "Oscar Jacobson Paita",
+  "price": 14.0,
+  "value": 43,
+  "score": 3.09,
+  "label": "🔥 KOVA DIILI",
+  "category": "kauluspaita",
+  "condition": "Hyvä",
+  "size": "MEN-EU_COLLAR-41",
+  "link": "https://www.sellpy.fi/item/HE1bAoVnv5",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-6/HE1bAoVnv5-81f5-0.jpg",
+  "reasons": [
+   "taso D",
+   "Sellpyn mediaani tälle brändille 36 €",
+   "kate ~0 € (ROI 2%, myy vinted ~23 €; brändiarvio ~32 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798829318,
+  "resale": 23,
+  "profit": 0,
+  "roi": 0.02,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~32 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~23 € → käteen ~20 € kulujen ja tinkimisen jälkeen",
+   "osto 14 € + toimitus = 20 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "ABfD2kg1tF",
   "brand": "The North Face",
   "title": "The North Face Lyhythihainen pusero",
@@ -59408,50 +59445,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "blocket-28542655",
-  "brand": "Canada Goose · Blocket 🇸🇪",
-  "title": "Canada Goose jacka",
-  "price": 157.75,
-  "value": 380,
-  "score": 2.41,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.blocket.se/recommerce/forsale/item/28542655",
-  "image": "https://images.blocketcdn.se/dynamic/default/item/28542655/abff996f-3072-44a5-9c6f-72c8acf35710",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 174 €",
-   "Japanissa myyty (takki) mediaani 306 € (n=50)",
-   "⚠️ kate ~-23 € (ROI -14%, myy grailed ~194 €; Yahoo JP toteutuneet (takki): mediaani 306 €, p25 201 € (n=50) → geneerinen ~254 € × 1.15 EU-taso)",
-   "1600 SEK + ~15 € posti = 158 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "blocket",
-  "old_price": null,
-  "ts": 1795890934,
-  "resale": 194,
-  "profit": -23,
-  "roi": -0.14,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 306 €, p25 201 € (n=50) → geneerinen ~254 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~194 € → käteen ~135 € kulujen ja tinkimisen jälkeen",
-   "osto 158 € + toimitus = 158 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
   }
  }
 ]

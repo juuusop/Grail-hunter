@@ -9,10 +9,10 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1025 | 0% | 23% | 21% | 0% |
+| sellpy.fi | 1026 | 0% | 23% | 21% | 0% |
 | marktplaats.nl | 140 | 34% | 42% | 7% | 6% |
 | tori.fi | 94 | 47% | 43% | 0% | 99% |
-| blocket.se | 37 | 35% | 57% | 0% | 100% |
+| blocket.se | 36 | 36% | 56% | 0% | 100% |
 | 2dehands.be | 33 | 33% | 48% | 0% | 12% |
 | emmy.fi | 18 | 0% | 22% | 0% | 0% |
 | dba.dk | 14 | 43% | 36% | 0% | 100% |
@@ -24,14 +24,14 @@
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
 | muu | 392 | 30% | 12% |
-| takki | 288 | 35% | 19% |
+| takki | 287 | 34% | 20% |
 | kengät | 188 | 55% | 26% |
 | asuste | 131 | 82% | 3% |
 | neule | 111 | 16% | 9% |
 | housut | 99 | 5% | 20% |
 | laukku | 68 | 53% | 12% |
 | t-paita | 31 | 42% | 52% |
-| kauluspaita | 28 | 7% | 11% |
+| kauluspaita | 29 | 7% | 10% |
 | huppari | 25 | 20% | 24% |
 | korut | 8 | 75% | 12% |
 | nahkatakki | 4 | 0% | 25% |
@@ -45,7 +45,7 @@
 | Celine | 13 | 100% | 8% |
 | Bottega Veneta | 6 | 100% | 0% |
 | Fendi | 4 | 100% | 25% |
-| Canada Goose | 61 | 95% | 10% |
+| Canada Goose | 60 | 95% | 10% |
 | Maison Margiela | 16 | 94% | 12% |
 | Moncler | 60 | 93% | 10% |
 | Saint Laurent | 14 | 93% | 21% |
