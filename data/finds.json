@@ -1,5 +1,43 @@
 [
  {
+  "id": "HkYEEOftb0",
+  "brand": "Etro",
+  "title": "Etro Bleiseri",
+  "price": 59.0,
+  "value": 134,
+  "score": 2.28,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "Erittäin hyvä",
+  "size": "WMN-EU-50",
+  "link": "https://www.sellpy.fi/item/HkYEEOftb0",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-2/0sMDFuPNZ8-7f60-0.jpg",
+  "reasons": [
+   "taso C",
+   "silkki ×1.05",
+   "Sellpyn mediaani tälle brändille 68 €",
+   "⚠️ kate ~-2 € (ROI -2%, myy vinted ~70 €; brändiarvio ~100 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798793872,
+  "resale": 70,
+  "profit": -2,
+  "roi": -0.02,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~100 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~70 € → käteen ~63 € kulujen ja tinkimisen jälkeen",
+   "osto 59 € + toimitus = 65 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "CBxYhGxLbM",
   "brand": "Nike (haku: sacai)",
   "title": "Nike Lenkkarit Nike sacai",
@@ -59402,47 +59440,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "6DTwvFoEOl",
-  "brand": "The North Face",
-  "title": "The North Face Urheilupaita",
-  "price": 17.5,
-  "value": 40,
-  "score": 2.29,
-  "label": "📉 ✅ DIILI",
-  "category": "muu",
-  "condition": "Erittäin hyvä",
-  "size": "MEN-INT-L",
-  "link": "https://www.sellpy.fi/item/6DTwvFoEOl",
-  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-l-2/6DTwvFoEOl-5f5b-0.jpg",
-  "reasons": [
-   "hinta laski 19 → 18 €",
-   "taso C",
-   "Sellpyn mediaani tälle brändille 41 €",
-   "⚠️ kate ~-4 € (ROI -19%, myy vinted ~21 €; brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": 19.0,
-  "ts": 1795862246,
-  "resale": 21,
-  "profit": -4,
-  "roi": -0.19,
-  "exit": "vinted",
-  "resale_why": [
-   "brändiarvio ~30 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti vinted ~21 € → käteen ~19 € kulujen ja tinkimisen jälkeen",
-   "osto 18 € + toimitus = 23 €"
-  ],
-  "risk": {
-   "fake": 8,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": [
-    "jonkin verran väärennöksiä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
   }
  }
 ]
