@@ -1,6 +1,6 @@
 # Feikki- ja kuntoriski löydöissä
 
-1375 löytöä (data/finds.json). Heuristiikka: risk.py.
+1374 löytöä (data/finds.json). Heuristiikka: risk.py.
 
 - korkea feikkiriski: **9%**, keskitaso: 29%
 - kulunut/huono kunto: **16%**, kunto ei tiedossa: 12%
@@ -9,7 +9,7 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1024 | 0% | 23% | 21% | 0% |
+| sellpy.fi | 1023 | 0% | 23% | 21% | 0% |
 | marktplaats.nl | 143 | 33% | 42% | 7% | 6% |
 | tori.fi | 94 | 47% | 43% | 0% | 99% |
 | blocket.se | 37 | 35% | 57% | 0% | 100% |
@@ -25,7 +25,7 @@
 |---|---|---|---|
 | muu | 396 | 30% | 12% |
 | takki | 285 | 35% | 20% |
-| kengät | 189 | 56% | 26% |
+| kengät | 188 | 55% | 26% |
 | asuste | 131 | 82% | 3% |
 | neule | 112 | 16% | 9% |
 | housut | 99 | 5% | 20% |
@@ -62,7 +62,7 @@
 | Dior | 36 | 81% | 8% |
 | Gucci | 18 | 72% | 17% |
 | Dolce & Gabbana | 6 | 67% | 33% |
-| Yves Saint Laurent | 15 | 67% | 27% |
+| Yves Saint Laurent | 14 | 64% | 21% |
 | Rick Owens | 5 | 60% | 0% |
 | Louis Vuitton | 22 | 59% | 14% |
 

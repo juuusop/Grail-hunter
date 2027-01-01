@@ -1,5 +1,40 @@
 [
  {
+  "id": "CBxYhGxLbM",
+  "brand": "Nike (haku: sacai)",
+  "title": "Nike Lenkkarit Nike sacai",
+  "price": 45.0,
+  "value": 189,
+  "score": 4.2,
+  "label": "📉 🚨 INSANE",
+  "category": "kengät",
+  "condition": "Hyvä",
+  "size": "SHOES-EU-44",
+  "link": "https://www.sellpy.fi/item/CBxYhGxLbM",
+  "image": "https://prod.images.sellpy.net/photoRobot-case-14-k-5/CBxYhGxLbM-b2d4-0.jpg",
+  "reasons": [
+   "hinta laski 52 → 45 €",
+   "🩹 likainen (pinta)",
+   "tiedoissa 'sacai', brändiksi listattu 'Nike'",
+   "runway ×1.4",
+   "harvinainen: runway"
+  ],
+  "source": "haku",
+  "old_price": 52.0,
+  "ts": 1798779432,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "marktplaats-m2482712835",
   "brand": "Balenciaga · Marktplaats 🇳🇱",
   "title": "Balenciaga Track Sneakers",
@@ -59407,52 +59442,6 @@
    "why": [
     "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
-   ]
-  }
- },
- {
-  "id": "DD6hRDyvNO",
-  "brand": "Yves Saint Laurent",
-  "title": "Yves Saint Laurent Loafers Rive Gauche",
-  "price": 101.0,
-  "value": 213,
-  "score": 2.11,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "Hyväksyttävä",
-  "size": "SHOES-EU-43.5",
-  "link": "https://www.sellpy.fi/item/DD6hRDyvNO",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-6-k-21/OpaIDTY3db-585e-0.jpg",
-  "reasons": [
-   "taso B",
-   "nahka ×1.1",
-   "leather ×1.1",
-   "rive gauche ×1.5",
-   "Sellpyn mediaani tälle brändille 98 €",
-   "kate ~4 € (ROI 4%, myy grailed ~160 €; brändiarvio ~160 € (ei mallivertailua eikä Yahoo-dataa))"
-  ],
-  "source": "brändi",
-  "old_price": null,
-  "ts": 1795862245,
-  "resale": 160,
-  "profit": 4,
-  "roi": 0.04,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~160 € (ei mallivertailua eikä Yahoo-dataa)",
-   "myynti grailed ~160 € → käteen ~111 € kulujen ja tinkimisen jälkeen",
-   "osto 101 € + toimitus = 107 €"
-  ],
-  "risk": {
-   "fake": 14,
-   "fake_level": "matala",
-   "cond": "kulunut",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "aitoustodiste mainittu ('sarjanumero')",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
-    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
    ]
   }
  }
