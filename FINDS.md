@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 01.01.2027 18:48 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 01.01.2027 19:08 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 01.01.2027 18:48 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/DasHFKwQu6"><img src="https://prod.images.sellpy.net/photoRobot-standard-7-k-9/DasHFKwQu6-d040-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Dirk Bikkembergs](https://www.sellpy.fi/item/DasHFKwQu6)**<br>Bikkembergs Paita | **11 €** (oli 12)<br>arvio ~43 €<br>kate ~3 € | 3.93 | kauluspaita<br>MEN-EU_COLLAR-41 | 01.01. 19:08 |
 | <a href="https://www.sellpy.fi/item/HE1bAoVnv5"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-6/HE1bAoVnv5-81f5-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Oscar Jacobson](https://www.sellpy.fi/item/HE1bAoVnv5)**<br>Oscar Jacobson Paita | **14 €**<br>arvio ~43 €<br>kate ~0 € | 3.09 | kauluspaita<br>MEN-EU_COLLAR-41 | 01.01. 18:48 |
 | <a href="https://www.sellpy.fi/item/ABfD2kg1tF"><img src="https://prod.images.sellpy.net/photoRobot-standard-7-k-4/ABfD2kg1tF-9520-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[The North Face](https://www.sellpy.fi/item/ABfD2kg1tF)**<br>The North Face Lyhythihainen pusero | **17 €**<br>arvio ~45 €<br>kate ~-2 € | 2.65 | neule<br>MEN-INT-XL | 01.01. 16:48 |
 | <a href="https://www.sellpy.fi/item/GuPIhomEsk"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-k-2/GuPIhomEsk-4d1b-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[The North Face](https://www.sellpy.fi/item/GuPIhomEsk)**<br>The North Face Fleece-takki | **19 €**<br>arvio ~72 €<br>kate ~9 € | 3.79 | takki<br>WMN-INT-XL | 01.01. 14:58 |
@@ -110,4 +111,3 @@ Päivitetty 01.01.2027 18:48 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/J2esBmgvYw"><img src="https://prod.images.sellpy.net/photoRobot-standard-3-k-5/J2esBmgvYw-e296-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Stenströms](https://www.sellpy.fi/item/J2esBmgvYw)**<br>Stenströms Paita Twofold Super Cotton | **11 €**<br>arvio ~36 €<br>kate ~0 € | 3.27 | kauluspaita<br>MEN-EU_COLLAR-42 | 30.12. 22:04 |
 | <a href="https://www.sellpy.fi/item/OXXgOMoZls"><img src="https://prod.images.sellpy.net/photoRobot-standard-9-l-2/OXXgOMoZls-5811-0.jpg" width="90"></a> | ✅ DIILI<br>**[Pal Offner](https://www.sellpy.fi/item/OXXgOMoZls)**<br>Pal Offner Neuletakki | **105 €**<br>arvio ~225 €<br>kate ~7 € | 2.14 | neule<br>ONE SIZE | 30.12. 21:04 |
 | <a href="https://www.sellpy.fi/item/nac0ePss0F"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-7/nrwJkjm5o2-616f-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Acne Studios](https://www.sellpy.fi/item/nac0ePss0F)**<br>Acne Studios Paita Pine S Str Paw17 | **22 €** (oli 24)<br>arvio ~58 €<br>kate ~-1 € | 2.56 | kauluspaita<br>MEN-EU-54 | 30.12. 20:44 |
-| <a href="https://www.sellpy.fi/item/HABySR9JJ1"><img src="https://prod.images.sellpy.net/photoRobot-fixed-22-l-4/HABySR9JJ1-72f2-single.jpg" width="90"></a> | 💎 HARVINAINEN<br>**[Raf Simons](https://www.sellpy.fi/item/HABySR9JJ1)**<br>Eastpak x Raf Simons Olkalaukku | **114 €**<br>arvio ~147 €<br>kate ~-94 € | 1.29 | laukku<br>- | 30.12. 20:44 |

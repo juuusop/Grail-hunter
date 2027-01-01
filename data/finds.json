@@ -1,5 +1,43 @@
 [
  {
+  "id": "DasHFKwQu6",
+  "brand": "Dirk Bikkembergs",
+  "title": "Bikkembergs Paita",
+  "price": 11.0,
+  "value": 43,
+  "score": 3.93,
+  "label": "📉 🔥 KOVA DIILI",
+  "category": "kauluspaita",
+  "condition": "Hyvä",
+  "size": "MEN-EU_COLLAR-41",
+  "link": "https://www.sellpy.fi/item/DasHFKwQu6",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-7-k-9/DasHFKwQu6-d040-0.jpg",
+  "reasons": [
+   "hinta laski 12 → 11 €",
+   "taso D",
+   "Sellpyn mediaani tälle brändille 20 €",
+   "kate ~3 € (ROI 20%, myy vinted ~23 €; brändiarvio ~32 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": 12.0,
+  "ts": 1798830521,
+  "resale": 23,
+  "profit": 3,
+  "roi": 0.2,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~32 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~23 € → käteen ~20 € kulujen ja tinkimisen jälkeen",
+   "osto 11 € + toimitus = 17 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "HE1bAoVnv5",
   "brand": "Oscar Jacobson",
   "title": "Oscar Jacobson Paita",
@@ -59406,45 +59444,6 @@
     "jonkin verran väärennöksiä",
     "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
    ]
-  }
- },
- {
-  "id": "PKfY599TRA",
-  "brand": "Jean Paul Gaultier",
-  "title": "Jean Paul Gaultier Käsilaukku",
-  "price": 52.5,
-  "value": 162,
-  "score": 3.09,
-  "label": "📉 🔥 KOVA DIILI",
-  "category": "laukku",
-  "condition": "Hyvä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/PKfY599TRA",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-l-2/E7GeOlSMW8-a3a1-0.jpg",
-  "reasons": [
-   "hinta laski 56 → 52 €",
-   "taso A",
-   "Sellpyn mediaani tälle brändille 102 €",
-   "Japanissa myyty (laukku) mediaani 58 € (n=10)",
-   "⚠️ kate ~-31 € (ROI -53%, myy vestiaire ~40 €; Yahoo JP toteutuneet (laukku): mediaani 58 €, p25 20 € (n=10) → geneerinen ~39 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": 55.5,
-  "ts": 1795910114,
-  "resale": 40,
-  "profit": -31,
-  "roi": -0.53,
-  "exit": "vestiaire",
-  "resale_why": [
-   "Yahoo JP toteutuneet (laukku): mediaani 58 €, p25 20 € (n=10) → geneerinen ~39 € × 1.15 EU-taso",
-   "myynti vestiaire ~40 € → käteen ~27 € kulujen ja tinkimisen jälkeen",
-   "osto 52 € + toimitus = 58 €"
-  ],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]

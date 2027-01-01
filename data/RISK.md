@@ -23,7 +23,7 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 392 | 30% | 12% |
+| muu | 391 | 30% | 12% |
 | takki | 287 | 34% | 20% |
 | kengät | 188 | 55% | 26% |
 | asuste | 131 | 82% | 3% |
@@ -31,7 +31,7 @@
 | housut | 99 | 5% | 20% |
 | laukku | 68 | 53% | 12% |
 | t-paita | 31 | 42% | 52% |
-| kauluspaita | 29 | 7% | 10% |
+| kauluspaita | 30 | 7% | 10% |
 | huppari | 25 | 20% | 24% |
 | korut | 8 | 75% | 12% |
 | nahkatakki | 4 | 0% | 25% |
