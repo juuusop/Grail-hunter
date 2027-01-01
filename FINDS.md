@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 01.01.2027 08:57 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 01.01.2027 09:47 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 01.01.2027 08:57 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/XPz2CaNRlu"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-9/XPz2CaNRlu-4fba-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Tiger of Sweden](https://www.sellpy.fi/item/XPz2CaNRlu)**<br>Tiger of Sweden Bleiseri | **18 €**<br>arvio ~65 €<br>kate ~7 € | 3.6 | takki<br>MEN-EU-54 | 01.01. 09:47 |
 | <a href="https://www.sellpy.fi/item/HkYEEOftb0"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-2/0sMDFuPNZ8-7f60-0.jpg" width="90"></a> | ✅ DIILI<br>**[Etro](https://www.sellpy.fi/item/HkYEEOftb0)**<br>Etro Bleiseri | **59 €**<br>arvio ~134 €<br>kate ~-2 € | 2.28 | takki<br>WMN-EU-50 | 01.01. 08:57 |
 | <a href="https://www.sellpy.fi/item/CBxYhGxLbM"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-5/CBxYhGxLbM-b2d4-0.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Nike (haku: sacai)](https://www.sellpy.fi/item/CBxYhGxLbM)**<br>Nike Lenkkarit Nike sacai | **45 €** (oli 52)<br>arvio ~189 € | 4.2 | kengät<br>SHOES-EU-44 | 01.01. 04:57 |
 | <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2482712835-balenciaga-track-sneakers"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d8d68cbc-2722-4380-b105-5582acbadf05?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Balenciaga · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2482712835-balenciaga-track-sneakers)**<br>Balenciaga Track Sneakers | **105 €**<br>arvio ~323 €<br>kate ~13 €<br>⚠️ feikkiriski 52 | 3.08 | kengät<br>- | 01.01. 01:55 |
@@ -110,4 +111,3 @@ Päivitetty 01.01.2027 08:57 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2480207291-thom-browne-luxe-sneakers-groen-wit-maat-44-nieuw"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b1e1dadf-4bc1-45ef-9ab3-351795cc619d?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Thom Browne · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2480207291-thom-browne-luxe-sneakers-groen-wit-maat-44-nieuw)**<br>Thom Browne Luxe Sneakers Groen/Wit - Maat 44 - Nieuw | **75 €**<br>arvio ~294 €<br>kate ~79 € | 3.92 | kengät<br>SHOES-EU-44 | 30.12. 19:36 |
 | <a href="https://www.marktplaats.nl/v/kleding-heren/jassen-zomer/m2445942991-thom-browne"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8e2b9ec8-e059-4ca6-8240-3bb8133a6210?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Thom Browne · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/jassen-zomer/m2445942991-thom-browne)**<br>Thom Browne | **63 €**<br>arvio ~160 € | 2.54 | muu<br>- | 30.12. 19:36 |
 | <a href="https://www.sellpy.fi/item/teNBeqlcL2"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-21/teNBeqlcL2-f74b-0.jpg" width="90"></a> | 📉 🔥 KOVA DIILI<br>**[Givenchy](https://www.sellpy.fi/item/teNBeqlcL2)**<br>Givenchy Bleiseri | **56 €** (oli 66)<br>arvio ~216 €<br>kate ~51 €<br>🟡 feikkiriski 22 | 3.86 | takki<br>MEN-EU-56 | 30.12. 18:27 |
-| <a href="https://www.sellpy.fi/item/ww0pYHJjN1"><img src="https://prod.images.sellpy.net/photoRobot-fixed-11-k-10/ww0pYHJjN1-f048-0-timed-sequence.jpg" width="90"></a> | 🚨 INSANE<br>**[Arc'teryx](https://www.sellpy.fi/item/ww0pYHJjN1)**<br>Arc'teryx Vyölaukku | **36 €**<br>arvio ~156 €<br>kate ~-22 €<br>🟡 feikkiriski 36 | 4.32 | laukku<br>- | 30.12. 17:07 |
