@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 01.01.2027 10:07 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 01.01.2027 13:28 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 01.01.2027 10:07 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/iqtHyOOizO"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-10/iqtHyOOizO-6800-0.jpg" width="90"></a> | ✅ DIILI<br>**[Berner Kühl](https://www.sellpy.fi/item/iqtHyOOizO)**<br>Berner Kühl T-paita Supima Test Tee | **11 €**<br>arvio ~22 €<br>kate ~-7 €<br>🩹 kunto: kulunut | 2.0 | t-paita<br>MEN-INT-XL | 01.01. 13:28 |
 | <a href="https://www.sellpy.fi/item/oWZKNtwkp4"><img src="https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/oWZKNtwkp4-a57b-0-timed-sequence.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Chanel](https://www.sellpy.fi/item/oWZKNtwkp4)**<br>Chanel Uninaamio | **24 €** (oli 28)<br>arvio ~320 €<br>🟡 feikkiriski 29 | 13.33 | muu<br>- | 01.01. 10:07 |
 | <a href="https://www.sellpy.fi/item/XPz2CaNRlu"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-9/XPz2CaNRlu-4fba-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Tiger of Sweden](https://www.sellpy.fi/item/XPz2CaNRlu)**<br>Tiger of Sweden Bleiseri | **18 €**<br>arvio ~65 €<br>kate ~7 € | 3.6 | takki<br>MEN-EU-54 | 01.01. 09:47 |
 | <a href="https://www.sellpy.fi/item/HkYEEOftb0"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-2/0sMDFuPNZ8-7f60-0.jpg" width="90"></a> | ✅ DIILI<br>**[Etro](https://www.sellpy.fi/item/HkYEEOftb0)**<br>Etro Bleiseri | **59 €**<br>arvio ~134 €<br>kate ~-2 € | 2.28 | takki<br>WMN-EU-50 | 01.01. 08:57 |
@@ -110,4 +111,3 @@ Päivitetty 01.01.2027 10:07 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/zWiNsJtcB2"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-1/zWiNsJtcB2-7dcd-0.jpg" width="90"></a> | 📉 🚨 INSANE<br>**[Nike (haku: fragment design)](https://www.sellpy.fi/item/zWiNsJtcB2)**<br>Nike Urheilukengät Zoom Spiridon | **24 €** (oli 25)<br>arvio ~171 € | 7.14 | kengät<br>SHOES-EU-44.5 | 30.12. 20:14 |
 | <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2482641579-loro-piana-heren-sneakers-nieuw-in-olijfgroen"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9821fe1a-15ad-4de2-a0a0-38f25fe618ba?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Loro Piana · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2482641579-loro-piana-heren-sneakers-nieuw-in-olijfgroen)**<br>Loro Piana Heren Sneakers - Nieuw in Olijfgroen | **160 €**<br>arvio ~514 €<br>kate ~109 €<br>⚠️ feikkiriski 52 | 3.22 | kengät<br>- | 30.12. 19:47 |
 | <a href="https://www.marktplaats.nl/v/kleding-heren/schoenen/m2480207291-thom-browne-luxe-sneakers-groen-wit-maat-44-nieuw"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b1e1dadf-4bc1-45ef-9ab3-351795cc619d?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Thom Browne · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/schoenen/m2480207291-thom-browne-luxe-sneakers-groen-wit-maat-44-nieuw)**<br>Thom Browne Luxe Sneakers Groen/Wit - Maat 44 - Nieuw | **75 €**<br>arvio ~294 €<br>kate ~79 € | 3.92 | kengät<br>SHOES-EU-44 | 30.12. 19:36 |
-| <a href="https://www.marktplaats.nl/v/kleding-heren/jassen-zomer/m2445942991-thom-browne"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8e2b9ec8-e059-4ca6-8240-3bb8133a6210?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Thom Browne · Marktplaats 🇳🇱](https://www.marktplaats.nl/v/kleding-heren/jassen-zomer/m2445942991-thom-browne)**<br>Thom Browne | **63 €**<br>arvio ~160 € | 2.54 | muu<br>- | 30.12. 19:36 |

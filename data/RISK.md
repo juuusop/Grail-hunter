@@ -9,8 +9,8 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1022 | 0% | 23% | 21% | 0% |
-| marktplaats.nl | 143 | 33% | 42% | 7% | 6% |
+| sellpy.fi | 1023 | 0% | 23% | 21% | 0% |
+| marktplaats.nl | 142 | 33% | 42% | 7% | 6% |
 | tori.fi | 94 | 47% | 43% | 0% | 99% |
 | blocket.se | 37 | 35% | 57% | 0% | 100% |
 | 2dehands.be | 33 | 33% | 48% | 0% | 12% |
@@ -23,14 +23,14 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 395 | 30% | 12% |
+| muu | 394 | 30% | 12% |
 | takki | 287 | 35% | 20% |
 | kengät | 188 | 55% | 26% |
 | asuste | 131 | 82% | 3% |
 | neule | 110 | 16% | 9% |
 | housut | 99 | 5% | 20% |
 | laukku | 68 | 53% | 12% |
-| t-paita | 30 | 43% | 50% |
+| t-paita | 31 | 42% | 52% |
 | kauluspaita | 28 | 7% | 11% |
 | huppari | 25 | 20% | 24% |
 | korut | 8 | 75% | 12% |

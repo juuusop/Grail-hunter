@@ -1,5 +1,45 @@
 [
  {
+  "id": "iqtHyOOizO",
+  "brand": "Berner Kühl",
+  "title": "Berner Kühl T-paita Supima Test Tee",
+  "price": 11.0,
+  "value": 22,
+  "score": 2.0,
+  "label": "✅ DIILI",
+  "category": "t-paita",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-INT-XL",
+  "link": "https://www.sellpy.fi/item/iqtHyOOizO",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-5-k-10/iqtHyOOizO-6800-0.jpg",
+  "reasons": [
+   "🩹 värjäytynyt (kaulus/ pääntie)",
+   "taso C",
+   "⚠️ kate ~-7 € (ROI -38%, myy vinted ~12 €; brändiarvio ~16 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798810096,
+  "resale": 12,
+  "profit": -7,
+  "roi": -0.38,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~16 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~12 € → käteen ~10 € kulujen ja tinkimisen jälkeen",
+   "osto 11 € + toimitus = 17 €",
+   "t-paita: matala kate-kategoria, paljon tarjontaa"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "oWZKNtwkp4",
   "brand": "Chanel",
   "title": "Chanel Uninaamio",
@@ -59405,47 +59445,6 @@
    "Yahoo JP toteutuneet (muu): mediaani 130 €, p25 44 € (n=56) → geneerinen ~87 € × 1.15 EU-taso",
    "myynti grailed ~100 € → käteen ~70 € kulujen ja tinkimisen jälkeen",
    "osto 32 € + toimitus = 32 €"
-  ],
-  "risk": {
-   "fake": 3,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
-  }
- },
- {
-  "id": "marktplaats-m2470437880",
-  "brand": "Thierry Mugler · Marktplaats 🇳🇱",
-  "title": "Nieuwe Leren Aktetas van Thierry Mugler",
-  "price": 30.0,
-  "value": 294,
-  "score": 9.8,
-  "label": "🚨 INSANE",
-  "category": "muu",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/tassen-schoudertassen/m2470437880-nieuwe-leren-aktetas-van-thierry-mugler",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bd5091ac-1ca3-4387-99a9-8fa782201643?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "thierry ×1.4",
-   "Sellpyn mediaani tälle brändille 90 €",
-   "Japanissa myyty (muu) mediaani 130 € (n=56)",
-   "kate ~43 € (ROI 143%, myy grailed ~105 €; Yahoo JP toteutuneet (muu): mediaani 130 €, p25 44 € (n=56) → geneerinen ~87 € × 1.15 EU-taso)",
-   "10 EUR + ~20 € posti = 30 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795890934,
-  "resale": 105,
-  "profit": 43,
-  "roi": 1.43,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (muu): mediaani 130 €, p25 44 € (n=56) → geneerinen ~87 € × 1.15 EU-taso",
-   "myynti grailed ~105 € → käteen ~73 € kulujen ja tinkimisen jälkeen",
-   "osto 30 € + toimitus = 30 €"
   ],
   "risk": {
    "fake": 3,
