@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 02.01.2027 12:51 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 02.01.2027 13:01 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,7 @@ Päivitetty 02.01.2027 12:51 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/vNeIiNYrHh"><img src="https://prod.images.sellpy.net/photoRobot-standard-5-k-15/np92Dg5hCi-de97-0.jpg" width="90"></a> | ✅ DIILI<br>**[The North Face](https://www.sellpy.fi/item/vNeIiNYrHh)**<br>The North Face Huppari | **16 €**<br>arvio ~34 €<br>kate ~-6 € | 2.11 | huppari<br>WMN-INT-XL | 02.01. 13:01 |
 | <a href="https://www.sellpy.fi/item/fqTXDBAp2T"><img src="https://prod.images.sellpy.net/photoRobot-standard-6-k-14/d8raz1aTiV-6bdb-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[The North Face](https://www.sellpy.fi/item/fqTXDBAp2T)**<br>The North Face Huppari | **10 €**<br>arvio ~34 €<br>kate ~0 € | 3.38 | huppari<br>MEN-EU-52 | 02.01. 12:51 |
 | <a href="https://www.sellpy.fi/item/TF9jDNkOBI"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-10/TF9jDNkOBI-fc7c-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Alden](https://www.sellpy.fi/item/TF9jDNkOBI)**<br>Alden Lesti | **81 €**<br>arvio ~308 €<br>kate ~153 € | 3.8 | kengät<br>- | 02.01. 12:51 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/51776088"><img src="https://img.tori.net/dynamic/default/item/51776088/8598d4f7-96a3-4cfc-8e8e-a701139c3811" width="90"></a> | 🚨 INSANE<br>**[Yohji Yamamoto · Tori](https://www.tori.fi/recommerce/forsale/item/51776088)**<br>Yohji Yamamoto hame/mekko | **30 €**<br>arvio ~213 €<br>kate ~13 € | 7.09 | muu<br>- | 02.01. 12:12 |
@@ -110,4 +111,3 @@ Päivitetty 02.01.2027 12:51 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/1OvGCVFymK"><img src="https://prod.images.sellpy.net/photoRobot-standard-1-k-21/suTMAG8zZD-50ca-0.jpg" width="90"></a> | ✅ DIILI<br>**[Maison Margiela](https://www.sellpy.fi/item/1OvGCVFymK)**<br>Maison Margiela Paita | **71 €**<br>arvio ~162 €<br>kate ~8 € | 2.28 | kauluspaita<br>WMN-EU-46 | 31.12. 07:25 |
 | <a href="https://www.sellpy.fi/item/nisgxx8YjO"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-4/nisgxx8YjO-046b-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Gucci](https://www.sellpy.fi/item/nisgxx8YjO)**<br>Gucci Taidekirja | **47 €**<br>arvio ~128 € | 2.72 | muu<br>- | 31.12. 07:15 |
 | <a href="https://www.sellpy.fi/item/VzCYuGftsv"><img src="https://prod.images.sellpy.net/photoRobot-standard-7-k-4/VzCYuGftsv-eaa3-0.jpg" width="90"></a> | ✅ DIILI<br>**[The North Face](https://www.sellpy.fi/item/VzCYuGftsv)**<br>The North Face Fleece-takki Flight Series | **36 €**<br>arvio ~72 €<br>kate ~-8 € | 2.0 | takki<br>WMN-INT-XL | 31.12. 07:15 |
-| <a href="https://www.sellpy.fi/item/2rUEAw0Wmm"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-8/2rUEAw0Wmm-65aa-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Oscar Jacobson](https://www.sellpy.fi/item/2rUEAw0Wmm)**<br>Oscar Jacobson Paita | **11 €**<br>arvio ~43 €<br>kate ~3 € | 3.93 | kauluspaita<br>MEN-EU_COLLAR-41 | 31.12. 06:35 |
