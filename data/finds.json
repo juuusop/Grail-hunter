@@ -1,5 +1,91 @@
 [
  {
+  "id": "tori-51776088",
+  "brand": "Yohji Yamamoto · Tori",
+  "title": "Yohji Yamamoto hame/mekko",
+  "price": 30.0,
+  "value": 213,
+  "score": 7.09,
+  "label": "🚨 INSANE",
+  "category": "muu",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.tori.fi/recommerce/forsale/item/51776088",
+  "image": "https://img.tori.net/dynamic/default/item/51776088/8598d4f7-96a3-4cfc-8e8e-a701139c3811",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 87 €",
+   "Japanissa myyty (muu) mediaani 70 € (n=22)",
+   "kate ~13 € (ROI 35%, myy grailed ~72 €; Yahoo JP toteutuneet (muu): mediaani 70 €, p25 38 € (n=22) → geneerinen ~54 € × 1.4 EU-taso)"
+  ],
+  "source": "tori",
+  "old_price": null,
+  "ts": 1798891966,
+  "resale": 72,
+  "profit": 13,
+  "roi": 0.35,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (muu): mediaani 70 €, p25 38 € (n=22) → geneerinen ~54 € × 1.4 EU-taso",
+   "myynti grailed ~72 € → käteen ~50 € kulujen ja tinkimisen jälkeen",
+   "osto 30 € + toimitus = 37 €"
+  ],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "?",
+   "why": [
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
+  "id": "blocket-29306592",
+  "brand": "Stone Island · Blocket 🇸🇪",
+  "title": "Stone Island Shadow Project Chelsea boots  44 - Vibram - originalkartong",
+  "price": 148.6,
+  "value": 298,
+  "score": 2.0,
+  "label": "✅ DIILI",
+  "category": "kengät",
+  "condition": "-",
+  "size": "-",
+  "link": "https://www.blocket.se/recommerce/forsale/item/29306592",
+  "image": "https://images.blocketcdn.se/dynamic/default/item/29306592/1e8a916d-e44b-4e90-a134-463d7f4dcdde",
+  "reasons": [
+   "taso B",
+   "shadow project ×1.6",
+   "harvinainen: shadow project",
+   "Sellpyn mediaani tälle brändille 120 €",
+   "⚠️ kate ~-40 € (ROI -27%, myy grailed ~156 €; brändiarvio ~224 € (ei mallivertailua eikä Yahoo-dataa))",
+   "1500 SEK + ~15 € posti = 149 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
+  ],
+  "source": "blocket",
+  "old_price": null,
+  "ts": 1798891966,
+  "resale": 156,
+  "profit": -40,
+  "roi": -0.27,
+  "exit": "grailed",
+  "resale_why": [
+   "brändiarvio ~224 € (ei mallivertailua eikä Yahoo-dataa)",
+   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
+   "myynti grailed ~156 € → käteen ~109 € kulujen ja tinkimisen jälkeen",
+   "osto 149 € + toimitus = 149 €"
+  ],
+  "risk": {
+   "fake": 52,
+   "fake_level": "korkea",
+   "cond": "?",
+   "why": [
+    "paljon väärennetty brändi",
+    "kengät: väärennetyimpiä tuotetyyppejä",
+    "yksityismyyjä, ei tarkastusta",
+    "kunto ei tiedossa, pyydä lisäkuvat"
+   ]
+  }
+ },
+ {
   "id": "2dehands-m2483148295",
   "brand": "Kiton · 2dehands 🇧🇪",
   "title": "Kiton stropdas",
@@ -59354,94 +59440,6 @@
    "cond": "?",
    "why": [
     "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "tori-50349270",
-  "brand": "Arc'teryx · Tori",
-  "title": "Arcteryx takki",
-  "price": 120.0,
-  "value": 243,
-  "score": 2.03,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50349270",
-  "image": "https://img.tori.net/dynamic/default/item/50349270/3aa30330-12ad-4703-ae43-fe9a2cd89780",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 100 €",
-   "Japanissa myyty (takki) mediaani 321 € (n=28)",
-   "kate ~15 € (ROI 12%, myy grailed ~204 €; Yahoo JP toteutuneet (takki): mediaani 321 €, p25 212 € (n=28) → geneerinen ~266 € × 1.15 EU-taso)"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795910908,
-  "resale": 204,
-  "profit": 15,
-  "roi": 0.12,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 321 €, p25 212 € (n=28) → geneerinen ~266 € × 1.15 EU-taso",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~204 € → käteen ~142 € kulujen ja tinkimisen jälkeen",
-   "osto 120 € + toimitus = 127 €"
-  ],
-  "risk": {
-   "fake": 40,
-   "fake_level": "keski",
-   "cond": "?",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta",
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2471012172",
-  "brand": "Saint Laurent · Marktplaats 🇳🇱",
-  "title": "Saint Laurent SL/01 sneakers bordeauxrood",
-  "price": 120.0,
-  "value": 308,
-  "score": 2.57,
-  "label": "🔥 KOVA DIILI",
-  "category": "kengät",
-  "condition": "Zo goed als nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2471012172-saint-laurent-sl-01-sneakers-bordeauxrood",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/636bf30e-159a-4c95-b78a-371401c592df?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 153 €",
-   "Japanissa myyty mediaani 17 € (n=72)",
-   "⚠️ kate ~-7 € (ROI -6%, myy grailed ~162 €; brändiarvio ~231 € (ei mallivertailua eikä Yahoo-dataa))",
-   "100 EUR + ~20 € posti = 120 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795910908,
-  "resale": 162,
-  "profit": -7,
-  "roi": -0.06,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~231 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~162 € → käteen ~113 € kulujen ja tinkimisen jälkeen",
-   "osto 120 € + toimitus = 120 €"
-  ],
-  "risk": {
-   "fake": 52,
-   "fake_level": "korkea",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
-    "yksityismyyjä, ei tarkastusta"
    ]
   }
  }
