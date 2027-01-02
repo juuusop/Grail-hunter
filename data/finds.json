@@ -1,5 +1,43 @@
 [
  {
+  "id": "2dehands-m2483148295",
+  "brand": "Kiton · 2dehands 🇧🇪",
+  "title": "Kiton stropdas",
+  "price": 53.0,
+  "value": 140,
+  "score": 2.64,
+  "label": "🔥 KOVA DIILI",
+  "category": "muu",
+  "condition": "Gedragen",
+  "size": "-",
+  "link": "https://www.2dehands.be/v/kleding-heren/stropdassen/m2483148295-kiton-stropdas",
+  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/2151bb35-d07d-4878-a3de-064c99cd727b?rule=ecg_mp_eps$_83.jpg",
+  "reasons": [
+   "taso A",
+   "Sellpyn mediaani tälle brändille 128 €",
+   "Japanissa myyty (muu) mediaani 111 € (n=30)",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)",
+   "33 EUR + ~20 € posti = 53 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
+   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
+  ],
+  "source": "2dehands",
+  "old_price": null,
+  "ts": 1798855191,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
   "id": "zaLLK5NrgL",
   "brand": "Salomon",
   "title": "Salomon Vaelluskengät Wings Flyte 2",
@@ -59405,39 +59443,6 @@
     "kengät: väärennetyimpiä tuotetyyppejä",
     "yksityismyyjä, ei tarkastusta"
    ]
-  }
- },
- {
-  "id": "gGR9dXDnXC",
-  "brand": "New Balance (haku: made in usa new balance)",
-  "title": "New Balance Urheilukengät 993",
-  "price": 74.0,
-  "value": 129,
-  "score": 1.74,
-  "label": "📉 💎 HARVINAINEN",
-  "category": "kengät",
-  "condition": "Hyvä",
-  "size": "SHOES-EU-44",
-  "link": "https://www.sellpy.fi/item/gGR9dXDnXC",
-  "image": "https://prod.images.sellpy.net/photoRobot-case-14-l-1/gGR9dXDnXC-0e7f-0.jpg",
-  "reasons": [
-   "hinta laski 82 → 74 €",
-   "tiedoissa 'made in usa', brändiksi listattu 'New Balance'",
-   "harvinainen: verkko"
-  ],
-  "source": "haku",
-  "old_price": 82.0,
-  "ts": 1795910116,
-  "resale": null,
-  "profit": null,
-  "roi": null,
-  "exit": "",
-  "resale_why": [],
-  "risk": {
-   "fake": 2,
-   "fake_level": "matala",
-   "cond": "ok",
-   "why": []
   }
  }
 ]
