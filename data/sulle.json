@@ -1,6 +1,6 @@
 {
  "format": 2,
- "generated": 1798857604,
+ "generated": 1798858807,
  "full_ts": 1798857604,
  "brands_hash": "da13f33efa0c",
  "codes": [
@@ -824,8 +824,8 @@
    1798622820
   ],
   "ArBHYLaswQ": [
-   35.5,
-   1798670048
+   23.5,
+   1798858807
   ],
   "l6PuFmGeGK": [
    52.0,
@@ -911,6 +911,15 @@
     "sana:moottoripyörätakki"
    ],
    "ts": 1798716953
+  },
+  "8297358462": {
+   "id": "ArBHYLaswQ",
+   "f": [
+    "merkki:Vivienne Westwood",
+    "tyyppi:neule",
+    "sana:kirjailtu"
+   ],
+   "ts": 1798858810
   }
  },
  "taste": {},
@@ -1774,6 +1783,34 @@
    "ts": 1798857604
   },
   {
+   "id": "ArBHYLaswQ",
+   "cool": 61.5,
+   "kind": "neule",
+   "brand": "Vivienne Westwood",
+   "raw_brand": "Vivienne Westwood",
+   "type": "Neuletakki",
+   "model": "",
+   "price": 23.5,
+   "value": 108,
+   "size": "MEN-INT-L",
+   "condition": "Hyvä",
+   "fav": 46,
+   "link": "https://www.sellpy.fi/item/ArBHYLaswQ",
+   "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/ArBHYLaswQ-56cb-0.jpg",
+   "why": [
+    "taso B, hype 4/5",
+    "erikoista: kirjailtu",
+    "kysytty: 46 ♥, noin 3.9× merkin tavallinen taso",
+    "hinta 22% arviosta (~108 €)"
+   ],
+   "feats": [
+    "merkki:Vivienne Westwood",
+    "tyyppi:neule",
+    "sana:kirjailtu"
+   ],
+   "ts": 1798858807
+  },
+  {
    "id": "2K5EHvbEqT",
    "cool": 61.3,
    "kind": "kauluspaita",
@@ -1999,34 +2036,6 @@
     "sana:moottoripyörätakki",
     "sana:vintage",
     "sana:tekninen"
-   ],
-   "ts": 1798857604
-  },
-  {
-   "id": "ArBHYLaswQ",
-   "cool": 60.6,
-   "kind": "neule",
-   "brand": "Vivienne Westwood",
-   "raw_brand": "Vivienne Westwood",
-   "type": "Neuletakki",
-   "model": "",
-   "price": 35.5,
-   "value": 108,
-   "size": "MEN-INT-L",
-   "condition": "Hyvä",
-   "fav": 46,
-   "link": "https://www.sellpy.fi/item/ArBHYLaswQ",
-   "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/ArBHYLaswQ-56cb-0.jpg",
-   "why": [
-    "taso B, hype 4/5",
-    "erikoista: kirjailtu",
-    "kysytty: 46 ♥, noin 3.4× merkin tavallinen taso",
-    "hinta 33% arviosta (~108 €)"
-   ],
-   "feats": [
-    "merkki:Vivienne Westwood",
-    "tyyppi:neule",
-    "sana:kirjailtu"
    ],
    "ts": 1798857604
   },
