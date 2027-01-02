@@ -1,6 +1,6 @@
 {
  "format": 2,
- "generated": 1798872045,
+ "generated": 1798874448,
  "full_ts": 1798872045,
  "brands_hash": "da13f33efa0c",
  "codes": [
@@ -842,6 +842,10 @@
   "4AvmThJQtA": [
    144.0,
    1798716931
+  ],
+  "A3LXZkK2xf": [
+   144.0,
+   1798874448
   ]
  },
  "posted": {
@@ -920,6 +924,15 @@
     "sana:kirjailtu"
    ],
    "ts": 1798858810
+  },
+  "8301659540": {
+   "id": "A3LXZkK2xf",
+   "f": [
+    "merkki:Comme des Garçons Homme",
+    "tyyppi:neule",
+    "sana:made in japan"
+   ],
+   "ts": 1798874451
   }
  },
  "taste": {},
@@ -2010,6 +2023,34 @@
    "ts": 1798872045
   },
   {
+   "id": "A3LXZkK2xf",
+   "cool": 60.7,
+   "kind": "neule",
+   "brand": "Comme des Garçons Homme",
+   "raw_brand": "Comme des Garçons Homme Deux",
+   "type": "Neulepaita",
+   "model": "",
+   "price": 144.0,
+   "value": 172,
+   "size": "MEN-INT-L",
+   "condition": "Erittäin hyvä",
+   "fav": 29,
+   "link": "https://www.sellpy.fi/item/A3LXZkK2xf",
+   "image": "https://prod.images.sellpy.net/photoRobot-standard-7-k-12/H4GIcc7vrA-dce2-0.jpg",
+   "why": [
+    "taso B, hype 3/5",
+    "erikoista: made in japan",
+    "kysytty: 29 ♥, noin 6.1× merkin tavallinen taso",
+    "harvinainen: 3 kpl sun koossa ja budjetissa koko Sellpyssä"
+   ],
+   "feats": [
+    "merkki:Comme des Garçons Homme",
+    "tyyppi:neule",
+    "sana:made in japan"
+   ],
+   "ts": 1798874448
+  },
+  {
    "id": "Xt5xjnQU5l",
    "cool": 60.7,
    "kind": "nahkatakki",
@@ -2658,34 +2699,6 @@
     "sana:vintage",
     "sana:vahattu",
     "sana:sotilastyyli"
-   ],
-   "ts": 1798872045
-  },
-  {
-   "id": "ct3EVAscCf",
-   "cool": 57.8,
-   "kind": "takki",
-   "brand": "Moncler",
-   "raw_brand": "Moncler",
-   "type": "Bomber-takki",
-   "model": "Thym",
-   "price": 100.5,
-   "value": 317,
-   "size": "MEN-INT-3XL",
-   "condition": "Hyvä",
-   "fav": 9,
-   "link": "https://www.sellpy.fi/item/ct3EVAscCf",
-   "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-21/ct3EVAscCf-b9a3-0.jpg",
-   "why": [
-    "taso A, hype 4/5",
-    "erikoista: tekninen",
-    "kysytty: 9 ♥, noin 1.7× merkin tavallinen taso",
-    "hinta 32% arviosta (~317 €)"
-   ],
-   "feats": [
-    "merkki:Moncler",
-    "tyyppi:takki",
-    "sana:tekninen"
    ],
    "ts": 1798872045
   }
