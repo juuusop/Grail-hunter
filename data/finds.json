@@ -1,5 +1,82 @@
 [
  {
+  "id": "fqTXDBAp2T",
+  "brand": "The North Face",
+  "title": "The North Face Huppari",
+  "price": 10.0,
+  "value": 34,
+  "score": 3.38,
+  "label": "🔥 KOVA DIILI",
+  "category": "huppari",
+  "condition": "Hyvä",
+  "size": "MEN-EU-52",
+  "link": "https://www.sellpy.fi/item/fqTXDBAp2T",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-6-k-14/d8raz1aTiV-6bdb-0.jpg",
+  "reasons": [
+   "taso C",
+   "Sellpyn mediaani tälle brändille 42 €",
+   "kate ~0 € (ROI 1%, myy vinted ~18 €; brändiarvio ~26 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798894288,
+  "resale": 18,
+  "profit": 0,
+  "roi": 0.01,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~26 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~18 € → käteen ~16 € kulujen ja tinkimisen jälkeen",
+   "osto 10 € + toimitus = 16 €"
+  ],
+  "risk": {
+   "fake": 12,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
+  "id": "TF9jDNkOBI",
+  "brand": "Alden",
+  "title": "Alden Lesti",
+  "price": 81.0,
+  "value": 308,
+  "score": 3.8,
+  "label": "🔥 KOVA DIILI",
+  "category": "kengät",
+  "condition": "Erittäin hyvä",
+  "size": "-",
+  "link": "https://www.sellpy.fi/item/TF9jDNkOBI",
+  "image": "https://prod.images.sellpy.net/photoRobot-manual-13-k-10/TF9jDNkOBI-fc7c-single.jpg",
+  "reasons": [
+   "taso A",
+   "Japanissa myyty (kengät) mediaani 387 € (n=77)",
+   "💰 kate ~153 € (ROI 176%, myy grailed ~344 €; Yahoo JP toteutuneet (kengät): mediaani 387 €, p25 211 € (n=77) → geneerinen ~299 € × 1.15 EU-taso)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798894288,
+  "resale": 344,
+  "profit": 153,
+  "roi": 1.76,
+  "exit": "grailed",
+  "resale_why": [
+   "Yahoo JP toteutuneet (kengät): mediaani 387 €, p25 211 € (n=77) → geneerinen ~299 € × 1.15 EU-taso",
+   "myynti grailed ~344 € → käteen ~240 € kulujen ja tinkimisen jälkeen",
+   "osto 81 € + toimitus = 87 €"
+  ],
+  "risk": {
+   "fake": 2,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": []
+  }
+ },
+ {
   "id": "tori-51776088",
   "brand": "Yohji Yamamoto · Tori",
   "title": "Yohji Yamamoto hame/mekko",
@@ -59357,90 +59434,6 @@
    "fake_level": "matala",
    "cond": "ok",
    "why": []
-  }
- },
- {
-  "id": "GwLNDi9f5t",
-  "brand": "Chanel",
-  "title": "Chanel Olkalaukku N°1 De Chanel",
-  "price": 80.0,
-  "value": 336,
-  "score": 4.2,
-  "label": "📉 🚨 INSANE",
-  "category": "laukku",
-  "condition": "Hyväksyttävä",
-  "size": "-",
-  "link": "https://www.sellpy.fi/item/GwLNDi9f5t",
-  "image": "https://prod.images.sellpy.net/photoRobot-fixed-5-k-21/GwLNDi9f5t-3f7b-0-timed-sequence.jpg",
-  "reasons": [
-   "hinta laski 200 → 80 €",
-   "taso S",
-   "Sellpyn mediaani tälle brändille 132 €",
-   "Japanissa myyty (laukku) mediaani 175 € (n=27)",
-   "⚠️ kate ~-23 € (ROI -26%, myy vestiaire ~93 €; Yahoo JP toteutuneet (laukku): mediaani 175 €, p25 56 € (n=27) → geneerinen ~116 € × 1.15 EU-taso)"
-  ],
-  "source": "brändi",
-  "old_price": 200.0,
-  "ts": 1795931930,
-  "resale": 93,
-  "profit": -23,
-  "roi": -0.26,
-  "exit": "vestiaire",
-  "resale_why": [
-   "Yahoo JP toteutuneet (laukku): mediaani 175 €, p25 56 € (n=27) → geneerinen ~116 € × 1.15 EU-taso",
-   "myynti vestiaire ~93 € → käteen ~63 € kulujen ja tinkimisen jälkeen",
-   "osto 80 € + toimitus = 86 €"
-  ],
-  "risk": {
-   "fake": 36,
-   "fake_level": "keski",
-   "cond": "kulunut",
-   "why": [
-    "paljon väärennetty brändi",
-    "laukku: väärennetyimpiä tuotetyyppejä",
-    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv",
-    "selviä käytön jälkiä/vikoja (kengissä/laukuissa kuluma syö resale-hintaa)"
-   ]
-  }
- },
- {
-  "id": "tori-50506065",
-  "brand": "Jil Sander · Tori",
-  "title": "Jil Sander harmaa bleiseri 40",
-  "price": 100.0,
-  "value": 243,
-  "score": 2.43,
-  "label": "✅ DIILI",
-  "category": "takki",
-  "condition": "-",
-  "size": "-",
-  "link": "https://www.tori.fi/recommerce/forsale/item/50506065",
-  "image": "https://img.tori.net/dynamic/default/item/50506065/c09c38cf-c43f-4faf-b8fb-5b37a260924c",
-  "reasons": [
-   "taso B",
-   "Sellpyn mediaani tälle brändille 108 €",
-   "Japanissa myyty (takki) mediaani 145 € (n=13)",
-   "⚠️ kate ~-33 € (ROI -30%, myy grailed ~107 €; Yahoo JP toteutuneet (takki): mediaani 145 €, p25 51 € (n=13) → geneerinen ~98 € × 1.15 EU-taso)"
-  ],
-  "source": "tori",
-  "old_price": null,
-  "ts": 1795910908,
-  "resale": 107,
-  "profit": -33,
-  "roi": -0.3,
-  "exit": "grailed",
-  "resale_why": [
-   "Yahoo JP toteutuneet (takki): mediaani 145 €, p25 51 € (n=13) → geneerinen ~98 € × 1.15 EU-taso",
-   "myynti grailed ~107 € → käteen ~74 € kulujen ja tinkimisen jälkeen",
-   "osto 100 € + toimitus = 107 €"
-  ],
-  "risk": {
-   "fake": 3,
-   "fake_level": "matala",
-   "cond": "?",
-   "why": [
-    "kunto ei tiedossa, pyydä lisäkuvat"
-   ]
   }
  }
 ]

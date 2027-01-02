@@ -1,6 +1,6 @@
 # 🦅 Grail Hunter: löydöt
 
-Päivitetty 02.01.2027 12:12 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
+Päivitetty 02.01.2027 12:51 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi olla jo myyty.
 
 ## 🔥 Viikon parhaat
 
@@ -51,6 +51,8 @@ Päivitetty 02.01.2027 12:12 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 
 | | Löytö | Hinta | Pisteet | Tyyppi / koko | Löydetty (UTC) |
 |---|---|---|---|---|---|
+| <a href="https://www.sellpy.fi/item/fqTXDBAp2T"><img src="https://prod.images.sellpy.net/photoRobot-standard-6-k-14/d8raz1aTiV-6bdb-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[The North Face](https://www.sellpy.fi/item/fqTXDBAp2T)**<br>The North Face Huppari | **10 €**<br>arvio ~34 €<br>kate ~0 € | 3.38 | huppari<br>MEN-EU-52 | 02.01. 12:51 |
+| <a href="https://www.sellpy.fi/item/TF9jDNkOBI"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-10/TF9jDNkOBI-fc7c-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Alden](https://www.sellpy.fi/item/TF9jDNkOBI)**<br>Alden Lesti | **81 €**<br>arvio ~308 €<br>kate ~153 € | 3.8 | kengät<br>- | 02.01. 12:51 |
 | <a href="https://www.tori.fi/recommerce/forsale/item/51776088"><img src="https://img.tori.net/dynamic/default/item/51776088/8598d4f7-96a3-4cfc-8e8e-a701139c3811" width="90"></a> | 🚨 INSANE<br>**[Yohji Yamamoto · Tori](https://www.tori.fi/recommerce/forsale/item/51776088)**<br>Yohji Yamamoto hame/mekko | **30 €**<br>arvio ~213 €<br>kate ~13 € | 7.09 | muu<br>- | 02.01. 12:12 |
 | <a href="https://www.blocket.se/recommerce/forsale/item/29306592"><img src="https://images.blocketcdn.se/dynamic/default/item/29306592/1e8a916d-e44b-4e90-a134-463d7f4dcdde" width="90"></a> | ✅ DIILI<br>**[Stone Island · Blocket 🇸🇪](https://www.blocket.se/recommerce/forsale/item/29306592)**<br>Stone Island Shadow Project Chelsea boots  44 - Vibram - ori | **149 €**<br>arvio ~298 €<br>kate ~-40 €<br>⚠️ feikkiriski 52 | 2.0 | kengät<br>- | 02.01. 12:12 |
 | <a href="https://www.2dehands.be/v/kleding-heren/stropdassen/m2483148295-kiton-stropdas"><img src="https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/2151bb35-d07d-4878-a3de-064c99cd727b?rule=ecg_mp_eps$_83.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Kiton · 2dehands 🇧🇪](https://www.2dehands.be/v/kleding-heren/stropdassen/m2483148295-kiton-stropdas)**<br>Kiton stropdas | **53 €**<br>arvio ~140 €<br>🩹 kunto: kulunut | 2.64 | muu<br>- | 02.01. 01:59 |
@@ -109,5 +111,3 @@ Päivitetty 02.01.2027 12:12 UTC. Pisteet = arvioitu arvo / hinta. Tuote voi oll
 | <a href="https://www.sellpy.fi/item/nisgxx8YjO"><img src="https://prod.images.sellpy.net/photoRobot-manual-13-k-4/nisgxx8YjO-046b-single.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Gucci](https://www.sellpy.fi/item/nisgxx8YjO)**<br>Gucci Taidekirja | **47 €**<br>arvio ~128 € | 2.72 | muu<br>- | 31.12. 07:15 |
 | <a href="https://www.sellpy.fi/item/VzCYuGftsv"><img src="https://prod.images.sellpy.net/photoRobot-standard-7-k-4/VzCYuGftsv-eaa3-0.jpg" width="90"></a> | ✅ DIILI<br>**[The North Face](https://www.sellpy.fi/item/VzCYuGftsv)**<br>The North Face Fleece-takki Flight Series | **36 €**<br>arvio ~72 €<br>kate ~-8 € | 2.0 | takki<br>WMN-INT-XL | 31.12. 07:15 |
 | <a href="https://www.sellpy.fi/item/2rUEAw0Wmm"><img src="https://prod.images.sellpy.net/photoRobot-standard-2-k-8/2rUEAw0Wmm-65aa-0.jpg" width="90"></a> | 🔥 KOVA DIILI<br>**[Oscar Jacobson](https://www.sellpy.fi/item/2rUEAw0Wmm)**<br>Oscar Jacobson Paita | **11 €**<br>arvio ~43 €<br>kate ~3 € | 3.93 | kauluspaita<br>MEN-EU_COLLAR-41 | 31.12. 06:35 |
-| <a href="https://www.sellpy.fi/item/6S0pR82I2d"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-15/6S0pR82I2d-2689-0.jpg" width="90"></a> | 📉 💎 HARVINAINEN<br>**[Issey Miyake](https://www.sellpy.fi/item/6S0pR82I2d)**<br>Bao Bao Issey Miyake Käsilaukku Lucent | **131 €** (oli 133)<br>arvio ~180 €<br>kate ~-14 € | 1.37 | laukku<br>- | 31.12. 05:45 |
-| <a href="https://www.sellpy.fi/item/ceDWcYMKCu"><img src="https://prod.images.sellpy.net/photoRobot-case-14-k-7/ceDWcYMKCu-e23c-0.jpg" width="90"></a> | 📉 💎 HARVINAINEN<br>**[New Balance (haku: made in usa new balance)](https://www.sellpy.fi/item/ceDWcYMKCu)**<br>New Balance Lenkkitossut 990v5 | **68 €** (oli 69)<br>arvio ~129 € | 1.9 | kengät<br>SHOES-EU-44 | 31.12. 05:04 |

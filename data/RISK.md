@@ -9,10 +9,10 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1025 | 0% | 23% | 21% | 0% |
-| marktplaats.nl | 140 | 34% | 42% | 7% | 6% |
-| tori.fi | 94 | 47% | 43% | 0% | 99% |
-| blocket.se | 36 | 36% | 56% | 0% | 100% |
+| sellpy.fi | 1026 | 0% | 23% | 20% | 0% |
+| marktplaats.nl | 139 | 33% | 42% | 7% | 6% |
+| tori.fi | 93 | 47% | 42% | 0% | 99% |
+| blocket.se | 37 | 38% | 54% | 0% | 100% |
 | 2dehands.be | 34 | 32% | 47% | 3% | 12% |
 | emmy.fi | 18 | 0% | 22% | 0% | 0% |
 | dba.dk | 14 | 43% | 36% | 0% | 100% |
@@ -23,16 +23,16 @@
 
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| muu | 392 | 30% | 12% |
-| takki | 287 | 34% | 20% |
-| kengät | 189 | 55% | 25% |
+| muu | 393 | 30% | 12% |
+| takki | 285 | 34% | 20% |
+| kengät | 190 | 55% | 25% |
 | asuste | 130 | 83% | 3% |
 | neule | 110 | 16% | 9% |
 | housut | 99 | 5% | 20% |
-| laukku | 68 | 53% | 12% |
+| laukku | 67 | 52% | 10% |
 | t-paita | 31 | 42% | 52% |
 | kauluspaita | 30 | 7% | 10% |
-| huppari | 25 | 20% | 24% |
+| huppari | 26 | 19% | 23% |
 | korut | 8 | 75% | 12% |
 | nahkatakki | 4 | 0% | 25% |
 
@@ -40,7 +40,7 @@
 
 | brändi | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
-| Chanel | 12 | 100% | 8% |
+| Chanel | 11 | 100% | 0% |
 | Goyard | 12 | 100% | 0% |
 | Celine | 13 | 100% | 8% |
 | Bottega Veneta | 6 | 100% | 0% |
@@ -48,17 +48,17 @@
 | Canada Goose | 60 | 95% | 10% |
 | Maison Margiela | 16 | 94% | 12% |
 | Moncler | 60 | 93% | 10% |
-| Saint Laurent | 14 | 93% | 21% |
-| Arc'teryx | 120 | 92% | 1% |
+| Arc'teryx | 119 | 92% | 1% |
+| Saint Laurent | 13 | 92% | 23% |
 | Valentino | 21 | 90% | 5% |
 | Balenciaga | 27 | 89% | 11% |
 | Loro Piana | 9 | 89% | 0% |
 | Loewe | 8 | 88% | 0% |
 | Hermès | 8 | 88% | 0% |
 | Supreme | 13 | 85% | 38% |
+| Stone Island | 12 | 83% | 42% |
 | Givenchy | 6 | 83% | 33% |
 | Prada | 23 | 83% | 17% |
-| Stone Island | 11 | 82% | 45% |
 | Dior | 36 | 81% | 8% |
 | Gucci | 18 | 72% | 17% |
 | Dolce & Gabbana | 6 | 67% | 33% |
