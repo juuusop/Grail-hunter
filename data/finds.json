@@ -1,5 +1,119 @@
 [
  {
+  "id": "l5Iblj75RD",
+  "brand": "Oakley",
+  "title": "Oakley Päällyspaita",
+  "price": 19.0,
+  "value": 40,
+  "score": 2.12,
+  "label": "✅ DIILI",
+  "category": "takki",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-INT-L",
+  "link": "https://www.sellpy.fi/item/l5Iblj75RD",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-1-k-21/3ucaCpnE4u-e676-0.jpg",
+  "reasons": [
+   "🩹 lankapako (edessä), lankapako (hiha/hihat), likainen (kainalo (t)), värjäytynyt (kyynärpää/kyynärpäät)",
+   "taso C",
+   "Sellpyn mediaani tälle brändille 29 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798895489,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 3,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "tekstissä 'inspired'",
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
+  "id": "GkDR6Z4f6q",
+  "brand": "Tiger of Sweden",
+  "title": "Tiger of Sweden Bleiseri Jarvis",
+  "price": 12.0,
+  "value": 45,
+  "score": 3.78,
+  "label": "🔥 KOVA DIILI",
+  "category": "takki",
+  "condition": "Hyväksyttävä",
+  "size": "MEN-EU-52",
+  "link": "https://www.sellpy.fi/item/GkDR6Z4f6q",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-7-k-9/LVsZQ5MJvM-fc1a-0.jpg",
+  "reasons": [
+   "🩹 värjäytynyt (olkapää/olkapäät)",
+   "taso D",
+   "Sellpyn mediaani tälle brändille 27 €",
+   "kate ~3 € (ROI 19%, myy vinted ~24 €; brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa))"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798895489,
+  "resale": 24,
+  "profit": 3,
+  "roi": 0.19,
+  "exit": "vinted",
+  "resale_why": [
+   "brändiarvio ~34 € (ei mallivertailua eikä Yahoo-dataa)",
+   "myynti vinted ~24 € → käteen ~21 € kulujen ja tinkimisen jälkeen",
+   "osto 12 € + toimitus = 18 €"
+  ],
+  "risk": {
+   "fake": 1,
+   "fake_level": "matala",
+   "cond": "kulunut",
+   "why": [
+    "selviä käytön jälkiä/vikoja"
+   ]
+  }
+ },
+ {
+  "id": "HrXu5ww3UQ",
+  "brand": "Kith",
+  "title": "KITH T-paita",
+  "price": 24.0,
+  "value": 27,
+  "score": 1.12,
+  "label": "💎 HARVINAINEN",
+  "category": "t-paita",
+  "condition": "Hyvä",
+  "size": "MEN-INT-XL",
+  "link": "https://www.sellpy.fi/item/HrXu5ww3UQ",
+  "image": "https://prod.images.sellpy.net/photoRobot-standard-2-k-12/77klLYNKIk-2f53-0.jpg",
+  "reasons": [
+   "taso D",
+   "harvinainen: box logo",
+   "Sellpyn mediaani tälle brändille 24 €",
+   "kate: ei arvioitavissa (ei vaate/kenkä/laukku tai vain materiaali)"
+  ],
+  "source": "brändi",
+  "old_price": null,
+  "ts": 1798895489,
+  "resale": null,
+  "profit": null,
+  "roi": null,
+  "exit": "",
+  "resale_why": [],
+  "risk": {
+   "fake": 10,
+   "fake_level": "matala",
+   "cond": "ok",
+   "why": [
+    "jonkin verran väärennöksiä",
+    "Sellpy lajittelee itse + myy vain aitoja (linjaus), palautus 30 pv"
+   ]
+  }
+ },
+ {
   "id": "vNeIiNYrHh",
   "brand": "The North Face",
   "title": "The North Face Huppari",
@@ -59297,137 +59411,6 @@
    "cond": "ok",
    "why": [
     "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2471211155",
-  "brand": "Moncler · Marktplaats 🇳🇱",
-  "title": "Moncler trui",
-  "price": 100.0,
-  "value": 231,
-  "score": 2.31,
-  "label": "✅ DIILI",
-  "category": "neule",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/truien-en-vesten/m2471211155-moncler-trui",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d5517823-8bdd-4599-bf49-b4d3029888e4?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty mediaani 227 € (n=80)",
-   "⚠️ kate ~-16 € (ROI -16%, myy grailed ~121 €; brändiarvio ~173 € (ei mallivertailua eikä Yahoo-dataa))",
-   "80 EUR + ~20 € posti = 100 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795936939,
-  "resale": 121,
-  "profit": -16,
-  "roi": -0.16,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~173 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~121 € → käteen ~84 € kulujen ja tinkimisen jälkeen",
-   "osto 100 € + toimitus = 100 €"
-  ],
-  "risk": {
-   "fake": 28,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2471211019",
-  "brand": "Moncler · Marktplaats 🇳🇱",
-  "title": "Moncler trui",
-  "price": 100.0,
-  "value": 231,
-  "score": 2.31,
-  "label": "✅ DIILI",
-  "category": "neule",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/truien-en-vesten/m2471211019-moncler-trui",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6bf72c7c-756c-43ab-a8a4-4e589c89ba64?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 133 €",
-   "Japanissa myyty mediaani 227 € (n=80)",
-   "⚠️ kate ~-16 € (ROI -16%, myy grailed ~121 €; brändiarvio ~173 € (ei mallivertailua eikä Yahoo-dataa))",
-   "80 EUR + ~20 € posti = 100 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795936939,
-  "resale": 121,
-  "profit": -16,
-  "roi": -0.16,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~173 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~121 € → käteen ~84 € kulujen ja tinkimisen jälkeen",
-   "osto 100 € + toimitus = 100 €"
-  ],
-  "risk": {
-   "fake": 28,
-   "fake_level": "keski",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "yksityismyyjä, ei tarkastusta"
-   ]
-  }
- },
- {
-  "id": "marktplaats-m2471304763",
-  "brand": "Loewe · Marktplaats 🇳🇱",
-  "title": "Loewe x On Cloudtilt Bruine Sneakers",
-  "price": 145.0,
-  "value": 323,
-  "score": 2.23,
-  "label": "✅ DIILI",
-  "category": "kengät",
-  "condition": "Nieuw",
-  "size": "-",
-  "link": "https://www.marktplaats.nl/v/kleding-heren/schoenen/m2471304763-loewe-x-on-cloudtilt-bruine-sneakers",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/317a821a-2396-41af-b02d-974f94eca93d?rule=ecg_mp_eps$_83.jpg",
-  "reasons": [
-   "taso A",
-   "Sellpyn mediaani tälle brändille 160 €",
-   "Japanissa myyty mediaani 97 € (n=94)",
-   "⚠️ kate ~-27 € (ROI -18%, myy grailed ~170 €; brändiarvio ~242 € (ei mallivertailua eikä Yahoo-dataa))",
-   "125 EUR + ~20 € posti = 145 € perillä (arvio, mukana pisteissä); kysy myyjältä lähettääkö Suomeen",
-   "'bieden vanaf': myyjän alin tarjous, lopullinen hinta voi olla korkeampi"
-  ],
-  "source": "marktplaats",
-  "old_price": null,
-  "ts": 1795936939,
-  "resale": 170,
-  "profit": -27,
-  "roi": -0.18,
-  "exit": "grailed",
-  "resale_why": [
-   "brändiarvio ~242 € (ei mallivertailua eikä Yahoo-dataa)",
-   "⚠️ feikkiriski yksityismyyjältä (×0.7): pyydä kuvat lapuista/koodeista ennen ostoa",
-   "myynti grailed ~170 € → käteen ~118 € kulujen ja tinkimisen jälkeen",
-   "osto 145 € + toimitus = 145 €"
-  ],
-  "risk": {
-   "fake": 52,
-   "fake_level": "korkea",
-   "cond": "ok",
-   "why": [
-    "paljon väärennetty brändi",
-    "kengät: väärennetyimpiä tuotetyyppejä",
     "yksityismyyjä, ei tarkastusta"
    ]
   }

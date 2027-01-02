@@ -9,8 +9,8 @@
 
 | alusta | n | feikki korkea | keski | kulunut/huono | kunto ? |
 |---|---|---|---|---|---|
-| sellpy.fi | 1027 | 0% | 23% | 20% | 0% |
-| marktplaats.nl | 139 | 33% | 42% | 7% | 6% |
+| sellpy.fi | 1030 | 0% | 23% | 21% | 0% |
+| marktplaats.nl | 136 | 33% | 42% | 7% | 7% |
 | tori.fi | 93 | 47% | 42% | 0% | 99% |
 | blocket.se | 37 | 38% | 54% | 0% | 100% |
 | 2dehands.be | 34 | 32% | 47% | 3% | 12% |
@@ -24,13 +24,13 @@
 | kategoria | n | feikki korkea+keski | kulunut/huono |
 |---|---|---|---|
 | muu | 393 | 30% | 12% |
-| takki | 285 | 34% | 20% |
-| kengät | 190 | 55% | 25% |
+| takki | 287 | 34% | 20% |
+| kengät | 189 | 54% | 25% |
 | asuste | 130 | 83% | 3% |
-| neule | 110 | 16% | 9% |
+| neule | 108 | 15% | 9% |
 | housut | 99 | 5% | 20% |
 | laukku | 67 | 52% | 10% |
-| t-paita | 31 | 42% | 52% |
+| t-paita | 32 | 41% | 50% |
 | kauluspaita | 30 | 7% | 10% |
 | huppari | 27 | 19% | 22% |
 | korut | 8 | 75% | 12% |
@@ -47,14 +47,14 @@
 | Fendi | 4 | 100% | 25% |
 | Canada Goose | 60 | 95% | 10% |
 | Maison Margiela | 16 | 94% | 12% |
-| Moncler | 60 | 93% | 10% |
+| Moncler | 58 | 93% | 10% |
 | Arc'teryx | 119 | 92% | 1% |
 | Saint Laurent | 13 | 92% | 23% |
 | Valentino | 21 | 90% | 5% |
 | Balenciaga | 27 | 89% | 11% |
 | Loro Piana | 9 | 89% | 0% |
-| Loewe | 8 | 88% | 0% |
 | Hermès | 8 | 88% | 0% |
+| Loewe | 7 | 86% | 0% |
 | Supreme | 13 | 85% | 38% |
 | Stone Island | 12 | 83% | 42% |
 | Givenchy | 6 | 83% | 33% |
